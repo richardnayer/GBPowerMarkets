@@ -16,13 +16,13 @@ Humans can add, reorder or remove items at any time.
 - [ ] **P3 · R-032 · Lookups for the remaining coded columns, and the publisher foreign key.** R-010 D5/D6.
   - Draft sourced lookups for SOURCES `source_type` and `doc_type`, and for the LK_DSO_PRODUCT_VARIANT columns `product_fit`, `payment_structure`, `availability_refinement` and `utilisation_instruction_timing` (FMR-PD Table 3).
   - Make SOURCES `publisher` a strict foreign key: add Companies House to ORGANISATIONS (it needs a sourced `org_type`), and allow a blank publisher only for `internal` sources (SRC-0042). _R-025 added two more publishers given as names: "legislation.gov.uk (The National Archives)" (SRC-0051..0053) and "NEMO Committee" (SRC-0054, SRC-0055)._
-- [ ] **P2 · R-033 · Machine-readable citations for the R-009 facts.** Validator X9 found 9 sources that no foreign key reaches.
+- [~] **P2 · R-033 · Machine-readable citations for the R-009 facts.** Validator X9 found 9 sources that no foreign key reaches.
   - SRC-0030 and SRC-0043..0045 are cited only in `research/drafts/R-009/KEY_DATA_DSO_COLUMNS.csv`, which gives a source and locator for each KEY_DATA `Standard Variant` value.
   - SRC-0004, 0018, 0023, 0039 and 0040 are cited only in ORGANISATIONS `notes`.
   - _Added by R-025:_ SRC-0048 (Quick Reserve rules: the `gsp_group` aggregation for MEC-0010/0011) and SRC-0052 (Energy Act 2013) are cited only in research/change_log.csv or `notes`. SRC-0054 (EUPHEMIA) is cited only in MARKET_INFO `Notes`. SRC-0056 (SSEN, Flexible Power) is cited only in `notes`.
 
   Move all of these into CITATIONS once R-023 creates it.
-- [ ] **P2 · R-018 · SQLite build with readable views.** A stdlib `sqlite3` script that loads the CSVs into a SQLite file with foreign keys enforced, so the build fails on a broken reference. Add views that join the tables back into readable wide form. Output goes to a git-ignored build folder; the CSVs stay the master copy. Decided in R-001 Question 6. Use the schema from R-010.
+- [ ] **P3 · R-035 · Extend the SQLite views as new tables arrive.** When R-023 (CITATIONS, CHANGE_LOG), R-032 (lookups for source_type, doc_type and the DSO variant columns) and Phase 4 `INSTRUMENT_INFO` land, add or update views in `scripts/build_sqlite.py` (for example a citations view per fact, and labels in `v_dso_variant`). _R-018 decisions D1-D5 were answered and applied 2026-11-23 (see the R-018 proposal), so only the view extensions remain._
 - [ ] **P3 · R-024 · Instrument settlement type and clearing houses.** Moved out of R-020 (its D12): no current column uses these; they belong to Phase 4 `INSTRUMENT_INFO`.
   - Draft `LK_SETTLEMENT_TYPE`: ICE physical via ECVN (SRC-0010), EEX cash or physical fulfilment (SRC-0009), OTC physical / financial (SRC-0041 para 2.13).
   - Add a `clearing_house` role (LK_ORG_ROLE) with rows for MEC-0035..0056. Add ICE Clear Europe Limited (Companies House 06219884, read in R-020) and European Commodity Clearing AG to ORGANISATIONS, each with a source that names it as the clearing house for these contracts.
@@ -49,7 +49,7 @@ Humans can add, reorder or remove items at any time.
 - [ ] **P2 · R-015 · Fill DSO MARKET_INFO/TECHNICAL fields from FMR-PD.** Elexon FMR-PD v4.2 Table 3 gives, for each standard variant: payment structure, availability and utilisation payment units (GBP/MW/h, GBP/MWh), max response time (2 or 15 min), minimum utilisation time (30 min) and instruction timing. Draft sourced values for the 41 standard-mapped DSO rows. _R-008 approved 2026-11-23. Use the KEY_DATA `Standard Variant` codes and `LK_DSO_PRODUCT_VARIANT` (R-021)._
 - [ ] **P3 · R-013 · Verify DSO `Direction` values.** All 46 DSO rows say `Up/Down`. Most DSO sub-markets are demand turn-down / generation turn-up (DTD/GTU) only. FMR-SMD and NGED split DTD/GTU from DTU/GTD (e.g. NGED `SU_HV_DTUGTD`, `SAOU_DA_DTUGTD`). Check each row against the DNO's own statement.
 - [ ] **P3 · R-016 · DSO coverage gaps.** Products found in 2026/27 DNO statements but missing from the CSV: SSEN "Legacy-Secure" and the LMA Interim Payment service; NGED `SU_SPP`/`SU_SEP`, DTU variants and FlexUp; SPEN's day-ahead DTU at the B6 boundary. Decide which to add as rows (or as windows, under R-001 Question 4).
-- [ ] **P2 · R-023 · Phase 2 governance tables.** Draft the rest of R-001 Phase 2, which is approved:
+- [~] **P2 · R-023 · Phase 2 governance tables.** Draft the rest of R-001 Phase 2, which is approved:
   - `CITATIONS` (Change 5), with `CIT-NNNNNN` IDs;
   - record-level `record_status`, `last_verified_date`, `last_verified_by` and a `confidence` field (Changes 7-8);
   - `CHANGE_LOG` with `CHG-NNNNNN` IDs (Change 8), including how to migrate `research/change_log.csv`.
@@ -64,6 +64,11 @@ Humans can add, reorder or remove items at any time.
   - Run `python scripts/validate.py` before committing.
 
 ## Done
+
+- [x] **P2 · R-018 · SQLite build with readable views.** _Done 2026-11-23 (pending review of D1-D5)._
+  - _`scripts/build_sqlite.py` and `.gitignore` (`build/`). It validates first, builds 27 STRICT tables with keys and foreign keys, creates 6 `v_*` views and exports them to `build/views/*.csv`._
+  - _Tested: current data builds; a broken foreign key and a broken type each fail with a clear message._
+  - _Proposal: `research/proposals/2026-11-23-R-018-sqlite-build-and-views.md`._
 
 - [x] **P2 · R-025 · Apply R-020 (after approval)** and **R-031 · Schema entries for R-020's tables.** _Done 2026-11-23 in one commit, with `scripts/apply_r025.py`._
   - _Decisions: the human approved D1-D12, with D5 amended (Flexible Power is a platform operated by NGED, not an organisation; ORG-0038 not created) and D9 amended (EUPHEMIA kept in Notes; no `Clearing Algorithm` column)._

@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-11-23 · R-018 · Human decisions and review fixes
+**Outcome:** done
+**Summary:** Main session. The human approved R-018 D1-D5, with D5 = add `build_info` (build time, git commit, uncommitted-changes flag, row counts). `.gitignore` gained `__pycache__/`. Review fix: the view export now deletes only its own `v_*.csv` files, not every CSV in the folder. Rebuilt and checked: 27 tables, 6 views exported, build_info filled, validator 0 errors.
+**Proposal:** research/proposals/2026-11-23-R-018-sqlite-build-and-views.md ("Human decisions")
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
+## 2026-11-23 · R-018 · SQLite build with readable views
+**Outcome:** done (pending review of D1-D5)
+**Summary:** Wrote `scripts/build_sqlite.py` (standard library only). It imports the validator and stops on any error, builds 27 STRICT tables with keys and foreign keys from `datapackage.json`, loads in one transaction, runs `foreign_key_check`, and creates 6 `v_*` views (mechanism, full, role, DSO variant, organisation, platform) with lookup labels and `; `-joined organisation and platform names. Views export to `build/views/*.csv` (BOM, CRLF). Added `.gitignore` with `build/`. Tests: current data builds (112 mechanism rows, 245 roles); a broken foreign key and a broken type in scratch copies each fail with a clear message, also with the validator bypassed. No file in `CSV/` or `scripts/validate.py` was changed.
+**Proposal:** research/proposals/2026-11-23-R-018-sqlite-build-and-views.md
+**Sources consulted:** none (engineering; R-010 section 5 and R-001 Question 6)
+**Open questions for human:** D1 snake_case now or Phase 3; D2 labels under original column names; D3 meaning of "current" role; D4 when to run the build; D5 optional `build_info` table; whether to add `__pycache__/` to `.gitignore`
+**Suggested new backlog items:** R-035 (extend views as new tables land)
+
 ## 2026-11-23 · R-025 + R-031 · Apply R-020 and declare its tables in the schema
 **Outcome:** done
 **Summary:** Main session, on the human's instruction, in one commit as R-031 requires.
