@@ -248,3 +248,8 @@ No cell value broke a type, pattern, key or cross-table rule.
   rule either: git stores it with LF, and Git for Windows `sh` parses a CRLF copy without error.
 - **D7:** the hook is not installed yet, at the human's request (R-034). To install it:
   `git config core.hooksPath scripts/hooks`.
+
+**Later change (R-025, 2026-11-23):** rule X11 now reads operators from `MECHANISM_ORG_ROLE`, because
+KEY_DATA `Market Operator` was dropped. Two rules were added: X12 (a platform row's org is the platform's
+operator; dates in order) and X13 (every mechanism except OTC trading has an operator or delivery body;
+warning).

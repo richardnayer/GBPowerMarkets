@@ -1,6 +1,6 @@
 # Remaining lookups, LK_PLATFORM and MECHANISM_ORG_ROLE
 **Backlog item:** R-020
-**Status:** pending review
+**Status:** approved 2026-11-23 with D5 and D9 amended (see "Human decisions" at the end). Applied as R-025, with the schema entries (R-031), by `scripts/apply_r025.py`.
 **Date:** 2026-11-23
 **IDs:** new `ORG-0036`..`ORG-0038`, `SRC-0046`..`SRC-0060`; proposed new prefix `MOR-` (6 digits) for MECHANISM_ORG_ROLE rows.
 
@@ -203,3 +203,34 @@ is now. If R-010 D5 (a strict publisher foreign key) is approved, they join Comp
    - MEC-0065 `Nor` is cleared;
    - `GSP` becomes `gsp_group`;
    - the MEC-0007/0009 EAC values are carried over with flags.
+
+## Human decisions (2026-11-23)
+
+- **D1-D4, D6-D8 and D10-D12:** approved as recommended, together with the 12 flagged mapping rows, the
+  94 DSO platform fills and the 13 new role rows.
+- **D5 (amended):** Flexible Power is not added as an organisation, because it is a platform and not a
+  company. `LK_PLATFORM.flexible_power` is operated by NGED (ORG-0014), which owns the trademark (SRC-0057).
+  - Its 14 dispatch-platform rows (NGED MEC-0067..0074, SSEN MEC-0104..0109) point to ORG-0014.
+  - SRC-0057 (the Flexible Power website) has NGED as its publisher.
+  - ORG-0038 was never created. Piclo (ORG-0036) and Electron (ORG-0037) are added as drafted.
+- **D9 (amended):** no `Clearing Algorithm` column and no `LK_CLEARING_ALGORITHM` yet, because no source
+  confirms the value. MARKET_INFO `Notes` for MEC-0064/0065 records "Clearing algorithm: EUPHEMIA",
+  unconfirmed. R-026 proposes the column if a primary source confirms it; the draft lookup stays in
+  `research/drafts/R-020/`.
+
+**How R-025/R-031 applied it (main session, 2026-11-23):**
+- **New tables in CSV/:** 8 lookups and `MECHANISM_ORG_ROLE` (245 rows, `MOR-` IDs).
+- **Appended rows:** ORG-0036/0037, SRC-0046..0060 and `platform_provider`. The two notes in
+  `EXISTING_ROW_UPDATES.csv` were appended to SRC-0002 and ORG-0014.
+- **Converted to codes:** Pricing Structure, Auction Type, Market Structure, Market Objective, Dispatcher
+  and Aggregation. KEY_DATA `Market Operator` and MARKET_INFO `Market Platform` were dropped (D3), after
+  a check that every value they held is present as a role row.
+- **Schema:** `CSV/datapackage.json` gained the 9 resources and the new foreign keys (R-031).
+- **Validator changes:** X11 now reads roles from `MECHANISM_ORG_ROLE`. New rules:
+  - X12: a platform row's org must be the platform's operator.
+  - X13: every mechanism except OTC trading has an operator or delivery body.
+- **Fix found by the dry run:** the validator rejected the `version_or_date` of SRC-0051..0053, which
+  were phrases. They were reworded date-first, e.g. `2026-11-23 (revised text as viewed; no outstanding
+  effects shown)`, with the meaning unchanged.
+- **Records:** 46 rows in research/change_log.csv. Backup: research/backups/2026-11-23-pre-r025/.
+  Validator: 0 errors, 18 warnings (see R-032, R-033).

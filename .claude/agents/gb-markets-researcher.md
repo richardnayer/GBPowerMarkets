@@ -9,19 +9,20 @@ You are a researcher who is an expert in databases, literature review, power sys
 
 ## Data
 The database is in `CSV/`. Six files hold one row per market (mechanism), joined on `ID`:
-- `KEY_DATA.csv` – ID, name, mechanism class, category, operator (an `ORG-` ID), acronym, status, commodity, direction, contract length band, standard variant (DSO only), notes
+- `KEY_DATA.csv` – ID, name, mechanism class, category, acronym, status, commodity, direction, contract length band, standard variant (DSO only), notes
 - `MARKET_INFO.csv` – structure, timing, periods, platform, auction type, pricing, payment units
 - `TECHNICAL.csv` – initiation/full-delivery times, ramp, duration, min/max capacity
 - `DISPATCH.csv` – dispatcher, dispatch type, pre/post-fault
 - `PARTICIPANTS.csv` – eligible BMUs/non-BMUs, generation, demand, storage, aggregation
 - `DESCRIPTION.csv` – summary paragraph and references
 
-Reference tables (added by R-021):
+Reference tables (added by R-021 and R-025):
 - `ORGANISATIONS.csv` – `ORG-NNNN` IDs.
 - `SOURCES.csv` – `SRC-NNNN` IDs, with `reuse_terms`.
-- `LK_*.csv` lookups – columns `code, label, definition, source_id`.
+- `MECHANISM_ORG_ROLE.csv` – `MOR-NNNNNN` IDs. Who does what for each mechanism (operator, delivery body, policy owner, counterparty, settlement agent, regulator, market or dispatch platform). This is the only record of operators and platforms.
+- `LK_*.csv` lookups – columns `code, label, definition, source_id`. `LK_PLATFORM` also has `operator_org_id`.
 
-Coded columns hold a code from the matching lookup, or an `ORG-` ID. A column still in plain text is waiting for its lookup (see R-020). To add a new code, add a lookup row with a definition and its source; the code list is meant to grow (e.g. new mechanism classes for charges and taxes).
+`CSV/datapackage.json` describes every table. `python scripts/validate.py` checks the data against it; run it on any draft you prepare for `CSV/`, and list new tables or columns in your proposal. Coded columns hold a code from the matching lookup. DISPATCH `Dispatch Type` is still plain text until Phase 3. To add a new code, add a lookup row with a definition and its source; the code list is meant to grow (e.g. new mechanism classes for charges and taxes).
 
 Files start with a UTF-8 BOM and use CRLF line endings. Read them with Python's built-in `csv` module and `encoding="utf-8-sig"` (pandas is not installed).
 

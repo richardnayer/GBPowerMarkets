@@ -48,7 +48,11 @@ What is checked
     X9  every source is referenced by at least one foreign key (warning; the message says whether
         it is mentioned in free text instead)
     X10 every MEC-/ORG-/SRC- ID mentioned in a text cell (not a key column) exists (warning)
-    X11 a live mechanism's Market Operator is a former name, i.e. has valid_to set (warning)
+    X11 a live mechanism has a current role (no valid_to) held by a former name, i.e. an
+        organisation with valid_to set (warning)
+    X12 mechanism_org_role: only platform roles name a platform; a platform row's org_id is that
+        platform's operator_org_id (R-020 D4); valid_from <= valid_to
+    X13 every mechanism except otc_bilateral has an operator or delivery_body row (warning)
   The report ends with the next free ID for each prefixed table.
 
 Import use (for example by the R-018 SQLite build):
@@ -646,7 +650,7 @@ def check_primary_and_foreign_keys(tables, report):
 
 
 # --------------------------------------------------------------------------------------------
-# Cross-table rules (X1-X11)
+# Cross-table rules (X1-X13)
 # --------------------------------------------------------------------------------------------
 def cross_table_rules(tables, report):
     def ok(n):
@@ -694,15 +698,42 @@ def cross_table_rules(tables, report):
                 report.warn(scope, 'X3 standard variant', f'key_data {r["ID"]}: dso_flexibility row '
                             'has no Standard Variant (on hold, or not yet researched?)')
 
-        # X11 live mechanism run by a former name
-        if ok('organisations'):
+        # X11 live mechanism with a current role held by a former name (roles live in
+        # mechanism_org_role since R-025; key_data no longer has Market Operator)
+        if ok('organisations') and ok('mechanism_org_role'):
             ended = {o['org_id']: o['valid_to'] for o in tables['organisations'].records
                      if o.get('valid_to')}
+            live = {r['ID'] for r in kd.records if r.get('Status') == 'live'}
+            for m in tables['mechanism_org_role'].records:
+                if m['mechanism_id'] in live and not m.get('valid_to') and m['org_id'] in ended:
+                    report.warn(scope, 'X11 former name', f'mechanism_org_role {m["role_id"]}: live '
+                                f'mechanism {m["mechanism_id"]} has a current {m["role"]} role held by '
+                                f'{m["org_id"]}, a former name (valid_to {ended[m["org_id"]]})')
+
+        # X13 every mechanism except OTC trading has an operator or delivery body
+        if ok('mechanism_org_role'):
+            runs = {m['mechanism_id'] for m in tables['mechanism_org_role'].records
+                    if m['role'] in ('operator', 'delivery_body')}
             for r in kd.records:
-                op = r.get('Market Operator', '')
-                if r.get('Status') == 'live' and op in ended:
-                    report.warn(scope, 'X11 former operator', f'key_data {r["ID"]}: live, but its '
-                                f'Market Operator {op} is a former name (valid_to {ended[op]})')
+                if r['ID'] not in runs and r.get('Mechanism Class') != 'otc_bilateral':
+                    report.warn(scope, 'X13 no operator', f'key_data {r["ID"]}: no operator or '
+                                'delivery_body row in mechanism_org_role')
+
+    # X12 mechanism_org_role: platform rows and dates
+    if ok('mechanism_org_role'):
+        plat_op = ({p['code']: p['operator_org_id'] for p in tables['lk_platform'].records}
+                   if ok('lk_platform') else {})
+        for m in tables['mechanism_org_role'].records:
+            pc, rid = m.get('platform_code', ''), m['role_id']
+            if pc and m['role'] not in ('market_platform', 'dispatch_platform'):
+                report.error(scope, 'X12 roles', f'{rid}: platform_code {pc!r} on a {m["role"]!r} row '
+                             '(only platform roles name a platform)')
+            if pc and pc in plat_op and m['org_id'] != plat_op[pc]:
+                report.error(scope, 'X12 roles', f'{rid}: org_id {m["org_id"]} is not the operator of '
+                             f'platform {pc} ({plat_op[pc]})')
+            vf, vt = m.get('valid_from'), m.get('valid_to')
+            if vf and vt and vf > vt:
+                report.error(scope, 'X12 roles', f'{rid}: valid_from {vf} is after valid_to {vt}')
 
     # X4 DSO variant: product_code vs nearest_product_code
     if ok('lk_dso_product_variant'):
@@ -880,7 +911,7 @@ def validate(source, package_relpath, max_shown=20):
         tables[t.name] = t
         report.notes[t.name] = f'{res.get("path", "")}: {len(t.records)} rows'
     check_primary_and_foreign_keys(tables, report)
-    report.notes['cross-table rules'] = 'X1-X11'
+    report.notes['cross-table rules'] = 'X1-X13'
     cross_table_rules(tables, report)
     ids = next_free_ids(tables)
     if ids:

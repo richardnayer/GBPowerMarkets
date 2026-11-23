@@ -13,15 +13,15 @@ Humans can add, reorder or remove items at any time.
 
 ## Open
 
-- [ ] **P2 · R-031 · Schema entries for R-020's tables.** When R-020 is applied, add resources to `CSV/datapackage.json` for LK_PLATFORM, LK_PRICING_RULE, LK_AUCTION_TYPE, LK_AGGREGATION_LEVEL, LK_SETTLEMENT_TYPE, the role lookup and MECHANISM_ORG_ROLE. Replace the plain-text typing of each converted column with a foreign key. Do it in the same commit as the R-020 apply step: validator check P2 fails on any CSV that is not declared.
 - [ ] **P3 · R-032 · Lookups for the remaining coded columns, and the publisher foreign key.** R-010 D5/D6.
   - Draft sourced lookups for SOURCES `source_type` and `doc_type`, and for the LK_DSO_PRODUCT_VARIANT columns `product_fit`, `payment_structure`, `availability_refinement` and `utilisation_instruction_timing` (FMR-PD Table 3).
-  - Make SOURCES `publisher` a strict foreign key: add Companies House to ORGANISATIONS (it needs a sourced `org_type`), and allow a blank publisher only for `internal` sources (SRC-0042).
+  - Make SOURCES `publisher` a strict foreign key: add Companies House to ORGANISATIONS (it needs a sourced `org_type`), and allow a blank publisher only for `internal` sources (SRC-0042). _R-025 added two more publishers given as names: "legislation.gov.uk (The National Archives)" (SRC-0051..0053) and "NEMO Committee" (SRC-0054, SRC-0055)._
 - [ ] **P2 · R-033 · Machine-readable citations for the R-009 facts.** Validator X9 found 9 sources that no foreign key reaches.
   - SRC-0030 and SRC-0043..0045 are cited only in `research/drafts/R-009/KEY_DATA_DSO_COLUMNS.csv`, which gives a source and locator for each KEY_DATA `Standard Variant` value.
   - SRC-0004, 0018, 0023, 0039 and 0040 are cited only in ORGANISATIONS `notes`.
+  - _Added by R-025:_ SRC-0048 (Quick Reserve rules: the `gsp_group` aggregation for MEC-0010/0011) and SRC-0052 (Energy Act 2013) are cited only in research/change_log.csv or `notes`. SRC-0054 (EUPHEMIA) is cited only in MARKET_INFO `Notes`. SRC-0056 (SSEN, Flexible Power) is cited only in `notes`.
 
-  Move both sets into CITATIONS once R-023 creates it.
+  Move all of these into CITATIONS once R-023 creates it.
 - [ ] **P2 · R-018 · SQLite build with readable views.** A stdlib `sqlite3` script that loads the CSVs into a SQLite file with foreign keys enforced, so the build fails on a broken reference. Add views that join the tables back into readable wide form. Output goes to a git-ignored build folder; the CSVs stay the master copy. Decided in R-001 Question 6. Use the schema from R-010.
 - [ ] **P3 · R-024 · Instrument settlement type and clearing houses.** Moved out of R-020 (its D12): no current column uses these; they belong to Phase 4 `INSTRUMENT_INFO`.
   - Draft `LK_SETTLEMENT_TYPE`: ICE physical via ECVN (SRC-0010), EEX cash or physical fulfilment (SRC-0009), OTC physical / financial (SRC-0041 para 2.13).
@@ -32,7 +32,7 @@ Humans can add, reorder or remove items at any time.
   - The EUPHEMIA description (SRC-0054) does not mention GB.
   - SEMOpx's pages and two Ofgem 2019 decisions do not mention it either.
 
-  Read the SEMOpx intraday auction rules or market rules, or a Nord Pool/EPEX SEM-GB rulebook. Then confirm or correct `Clearing Algorithm` = `euphemia`, fill MEC-0065 `Market Objective` (cleared from `Nor`), and check the Nord Pool GB auctions' objective (MEC-0062/0063).
+  Read the SEMOpx intraday auction rules or market rules, or a Nord Pool/EPEX SEM-GB rulebook. Then confirm or correct `Clearing Algorithm` = `euphemia`, fill MEC-0065 `Market Objective` (cleared from `Nor`), and check the Nord Pool GB auctions' objective (MEC-0062/0063). _Human decision 2026-11-23 (R-020 D9 amended): there is no `Clearing Algorithm` column yet. EUPHEMIA is recorded in MARKET_INFO `Notes` for MEC-0064/0065. If a primary source confirms it, propose the column and `LK_CLEARING_ALGORITHM` (draft in `research/drafts/R-020/LK_CLEARING_ALGORITHM.csv`)._
 - [ ] **P3 · R-027 · Verify carried-over EAC values for MEC-0007 (MFR LFSM) and MEC-0009 (Static FFR).**
   - MEC-0007's MARKET_INFO values (platform, pricing, auction type, structure, objective) look copied down from the EAC rows (R-001 data-quality list). MFR is a Grid Code requirement, not an EAC product.
   - MEC-0009: the SMP is confirmed (SRC-0050), but EAC is not. SRC-0039 does not list Static FFR, and its rules name only a "Designated Auction Platform".
@@ -60,13 +60,18 @@ Humans can add, reorder or remove items at any time.
 ## Blocked / needs human input
 
 - [?] **P3 · R-034 · Install the pre-commit hook (human action).** The human chose not to install it yet (2026-11-23). When ready, run `git config core.hooksPath scripts/hooks` from the repository root; to undo it, run `git config --unset core.hooksPath`. Until then, run `python scripts/validate.py` before committing changes to `CSV/`.
-- [?] **P2 · R-025 · Apply R-020 (after approval).** Blocked on the human's decisions D1-D12 in `research/proposals/2026-11-23-R-020-remaining-lookups-and-org-roles.md`.
-  - Apply mechanically from `research/drafts/R-020/`: `COLUMN_ACTIONS.csv`, `VALUE_MAPPING.csv`, the `*_additions.csv` files and `EXISTING_ROW_UPDATES.csv`. Log each change in research/change_log.csv.
-  - Do it in the same commit as R-031 (schema entries). Note for R-031: the tables to declare are LK_PLATFORM, LK_ORG_ROLE, LK_PRICING_RULE, LK_AUCTION_TYPE, LK_MARKET_STRUCTURE, LK_MARKET_OBJECTIVE, LK_CLEARING_ALGORITHM, LK_DISPATCHER, LK_AGGREGATION_LEVEL and MECHANISM_ORG_ROLE. LK_SETTLEMENT_TYPE has moved to R-024.
   - If D3 is approved, also remove the KEY_DATA `Market Operator` foreign key, and add the rule "platform row org_id = LK_PLATFORM.operator_org_id".
   - Run `python scripts/validate.py` before committing.
 
 ## Done
+
+- [x] **P2 · R-025 · Apply R-020 (after approval)** and **R-031 · Schema entries for R-020's tables.** _Done 2026-11-23 in one commit, with `scripts/apply_r025.py`._
+  - _Decisions: the human approved D1-D12, with D5 amended (Flexible Power is a platform operated by NGED, not an organisation; ORG-0038 not created) and D9 amended (EUPHEMIA kept in Notes; no `Clearing Algorithm` column)._
+  - _Data: 9 new tables (8 lookups and MECHANISM_ORG_ROLE, 245 rows). KEY_DATA `Market Operator` and MARKET_INFO `Market Platform` dropped. 6 text columns converted to codes._
+  - _Schema: `CSV/datapackage.json` now has 27 resources._
+  - _Validator: X11 now reads MECHANISM_ORG_ROLE; X12 (platform rows) and X13 (every mechanism except OTC has an operator) added. It passes with 0 errors and 18 warnings._
+  - _Also: SRC-0051..0053 `version_or_date` reworded date-first to fit the schema (meaning unchanged)._
+  - _Records: 46 rows in research/change_log.csv; backup in `research/backups/2026-11-23-pre-r025/`._
 
 - [x] **P2 · R-020 · Remaining lookups and MECHANISM_ORG_ROLE.** _Done 2026-11-23 (pending review):_
   - _Drafts in `research/drafts/R-020/`, regenerated and machine-checked by `build/build_r020.py`:_
