@@ -16,6 +16,25 @@ Entry template:
 
 ---
 
+## 2026-11-23 · R-025 + R-031 · Apply R-020 and declare its tables in the schema
+**Outcome:** done
+**Summary:** Main session, on the human's instruction, in one commit as R-031 requires.
+- **Decisions:** the human approved R-020 D1-D12, with two amendments:
+  - D5: Flexible Power is a platform operated by NGED, not an organisation. ORG-0038 is not created; its 14 role rows, the platform's operator and SRC-0057's publisher point to ORG-0014.
+  - D9: EUPHEMIA is kept in MARKET_INFO `Notes` for MEC-0064/0065, with no new column, until R-026 sources it.
+- **Applied with `scripts/apply_r025.py`:**
+  - 9 new tables: 8 lookups and MECHANISM_ORG_ROLE (245 rows).
+  - Appended ORG-0036/0037, SRC-0046..0060 and `platform_provider`.
+  - 6 text columns converted to codes. KEY_DATA `Market Operator` and MARKET_INFO `Market Platform` dropped, after a check that every value is held as a role row.
+  - `CSV/datapackage.json` updated to 27 resources (R-031).
+- **Validator:** X11 now reads roles; X12 (platform rows) and X13 (every mechanism except OTC has an operator) added.
+- **Dry run:** run against a scratch copy with the real validator, it caught 3 schema errors in new SOURCES rows: `version_or_date` given as a phrase, not a date. They were reworded date-first, with the meaning unchanged.
+- **Result:** 0 errors, 18 warnings. The warnings are publishers given as names (R-032), sources cited only in free text (R-033) and MEC-0076 on hold. 46 change-log rows. Backup: research/backups/2026-11-23-pre-r025/.
+**Proposal:** research/proposals/2026-11-23-R-020-remaining-lookups-and-org-roles.md ("Human decisions")
+**Sources consulted:** none new
+**Open questions for human:** none
+**Suggested new backlog items:** none (R-026, R-032 and R-033 updated)
+
 ## 2026-11-23 · R-020 · Remaining lookups, LK_PLATFORM and MECHANISM_ORG_ROLE
 **Outcome:** done (pending review). The run was resumed once after a usage limit.
 **Summary:** Drafted in `research/drafts/R-020/` (BOM, CRLF, `csv` module). `build/build_r020.py` regenerates the drafts and fails on any coverage or reference error. `CSV/` is untouched.
