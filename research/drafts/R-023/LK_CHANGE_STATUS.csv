@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+pending,Pending,Proposed in a file under research/proposals/ and not yet decided.,SRC-0042
+approved,Approved,A human reviewer approved the change; it is not yet applied to CSV/.,SRC-0042
+rejected,Rejected,A human reviewer rejected the change; CSV/ was not changed.,SRC-0042
+applied,Applied,The change was applied to CSV/.,SRC-0042

@@ -16,6 +16,35 @@ Entry template:
 
 ---
 
+## 2026-11-23 · Overnight plan (human delegation)
+**Outcome:** plan
+**Summary:** The human asked the main session to take over and run agents to complete the R-001 phases overnight, so that detailed research can start tomorrow. The steps run one at a time, each committed separately, with a backup before any data change and nothing pushed:
+1. R-055: apply R-023 (Phase 2), once R-002/R-003 finish.
+2. R-056: Phase 3+4 design (Opus).
+3. R-057: apply Phase 3.
+4. R-058: apply Phase 4.
+5. R-059: views, instructions and backlog.
+
+The main session reviews each step (validator, SQLite build and spot checks) before committing. R-023 decisions D1-D11 were taken under the delegation, as recommended, with D5 = `project owner`. R-002/R-003 content stays pending for the human; only their Phase 4 facts are used as design input. Any step that would lose data, or needs a judgement beyond the human's answered questions, stops and is left for the human.
+**Proposal:** n/a
+**Sources consulted:** none
+**Open questions for human:** review the overnight decisions and commits
+**Suggested new backlog items:** R-055 to R-059
+
+## 2026-11-23 · R-023 + R-033 · Phase 2 governance tables and machine-readable citations
+**Outcome:** done (pending review of D1-D11). `CSV/` and `scripts/` untouched.
+**Summary:** Drafted in `research/drafts/R-023/` (BOM, CRLF, `csv` module; `build/build_r023.py` and `build/build_schema_fragment.py` regenerate them and fail on a bad reference).
+- **Tables:** CITATIONS (polymorphic `table_name` + `record_key`, field-level, `support` and `confidence` columns), CHANGE_LOG, and 5 lookups (`LK_RECORD_STATUS`, `LK_CONFIDENCE`, `LK_CITATION_SUPPORT`, `LK_CHANGE_STATUS`, `LK_CHANGE_TYPE`). New internal source SRC-0061 (the original six-file dataset).
+- **Design settled in the proposal:** `confidence` lives on citations only (record confidence is derived); the three record columns go on 8 curated tables (not SOURCES or lookups); no `mechanism_id` on CITATIONS (a derived view instead).
+- **Seeded 201 citations** from existing provenance: 51 Standard Variant (R-008 evidence file), 15 for the X9 sources, 135 from the R-009/R-020 mapping notes. Seven `contradicts` rows record doubts (MEC-0019 and MEC-0023 status; MEC-0035..0039 Direction).
+- **Notes:** the 6 PARTICIPANTS `Suppliers` qualifiers are cleared (moved to low-confidence citations). The co-optimisation, via-BM, EUPHEMIA and EPEX-URL notes stay until Phase 4 or R-026 or R-040.
+- **Migration:** `research/change_log.csv` (407 rows) becomes 1,339 CHANGE_LOG rows, one per ID, with `legacy_log_row` to regroup them; the old file is frozen after the apply.
+- **Test:** on a scratch copy with the drafts and `datapackage_fragment.json` merged, the validator gives 0 errors and 12 warnings (all 10 X9 warnings gone; 3 new X10 warnings come from verbatim old log text naming ORG-0038). Mutation tests for a bad status, bad confidence and duplicate change ID each fail. X9 should become an error; X10 should skip the log text; new rules X14..X18 are proposed.
+**Proposal:** research/proposals/2026-11-23-R-023-governance-tables-and-citations.md
+**Sources consulted:** none new (all from existing SOURCES rows and repository files)
+**Open questions for human:** D1-D11 in the proposal; in particular D5 (the published form of `reviewer` and `last_verified_by`) and D4 (whether approval of a proposal sets `verified`).
+**Suggested new backlog items:** R-040 (SOURCES rows for URLs cited only in notes), R-041 (Phase 4 relationship rows from the notes), R-042 (citation coverage and the Suppliers check), R-043 (validator and agent-instruction changes)
+
 ## 2026-11-23 · R-018 · Human decisions and review fixes
 **Outcome:** done
 **Summary:** Main session. The human approved R-018 D1-D5, with D5 = add `build_info` (build time, git commit, uncommitted-changes flag, row counts). `.gitignore` gained `__pycache__/`. Review fix: the view export now deletes only its own `v_*.csv` files, not every CSV in the folder. Rebuilt and checked: 27 tables, 6 views exported, build_info filled, validator 0 errors.

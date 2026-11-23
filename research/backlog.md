@@ -13,15 +13,30 @@ Humans can add, reorder or remove items at any time.
 
 ## Open
 
+- [ ] **P1 · R-055 · Apply R-023 (Phase 2 completion).** Decisions D1-D11 were decided by the main session under the human's delegation (2026-11-23, night).
+  - Apply the R-023 drafts to `CSV/`, using the `scratch_apply.py` logic, together with the validator changes from R-043 (X9 becomes an error; X10 skips the change_log text and knows MOR/CIT/CHG; X14-X18).
+  - Make `scripts/build_sqlite.py` check citation targets too.
+  - From then on, apply scripts log to `CSV/CHANGE_LOG.csv`, and `research/change_log.csv` is frozen.
+  - Waits for R-002 and R-003 to finish, because they validate their drafts against `CSV/`. The agent applies it; the main session reviews it before committing.
+- [ ] **P1 · R-056 · (opus) · R-001 Phases 3 and 4: detailed design and migration spec.** The human delegated completion of the R-001 phases to the main session (2026-11-23, night), so that detailed research can start on the final structure.
+  - Work within the answered Questions 2-7 and Changes 1a, 9-13.
+  - Specify every table, snake_case column (with unit suffix), key, lookup and migration step.
+  - Use the R-002/R-003 `PHASE4_FACTS.csv` as test cases.
+  - Output is a proposal and a migration spec only.
+- [ ] **P1 · R-057 · Apply R-001 Phase 3,** per R-056, after main-session review.
+- [ ] **P1 · R-058 · Apply R-001 Phase 4,** per R-056, after main-session review.
+- [ ] **P1 · R-059 · After the restructure.**
+  - Update the SQLite views (R-035), the validator and the researcher's instructions.
+  - Convert the pending R-002/R-003 drafts to the new structure.
+  - Re-plan the backlog for detailed research to fill the database.
+
 - [ ] **P3 · R-032 · Lookups for the remaining coded columns, and the publisher foreign key.** R-010 D5/D6.
   - Draft sourced lookups for SOURCES `source_type` and `doc_type`, and for the LK_DSO_PRODUCT_VARIANT columns `product_fit`, `payment_structure`, `availability_refinement` and `utilisation_instruction_timing` (FMR-PD Table 3).
   - Make SOURCES `publisher` a strict foreign key: add Companies House to ORGANISATIONS (it needs a sourced `org_type`), and allow a blank publisher only for `internal` sources (SRC-0042). _R-025 added two more publishers given as names: "legislation.gov.uk (The National Archives)" (SRC-0051..0053) and "NEMO Committee" (SRC-0054, SRC-0055)._
-- [~] **P2 · R-033 · Machine-readable citations for the R-009 facts.** Validator X9 found 9 sources that no foreign key reaches.
-  - SRC-0030 and SRC-0043..0045 are cited only in `research/drafts/R-009/KEY_DATA_DSO_COLUMNS.csv`, which gives a source and locator for each KEY_DATA `Standard Variant` value.
-  - SRC-0004, 0018, 0023, 0039 and 0040 are cited only in ORGANISATIONS `notes`.
-  - _Added by R-025:_ SRC-0048 (Quick Reserve rules: the `gsp_group` aggregation for MEC-0010/0011) and SRC-0052 (Energy Act 2013) are cited only in research/change_log.csv or `notes`. SRC-0054 (EUPHEMIA) is cited only in MARKET_INFO `Notes`. SRC-0056 (SSEN, Flexible Power) is cited only in `notes`.
-
-  Move all of these into CITATIONS once R-023 creates it.
+- [ ] **P2 · R-040 · SOURCES rows for URLs cited only in notes.** Found by R-023. The NESO Trading page (MEC-0027) and the NESO Demand Flexibility Service page (MEC-0028) are named in R-009 VALUE_MAPPING notes, and the EPEX block-parameter PDF is in MARKET_INFO `Notes` for MEC-0057..0060. None is in SOURCES, and a row needs a read `accessed_date`. Read the pages, add the rows, cite them in CITATIONS, then clear the EPEX `Notes` cells.
+- [ ] **P3 · R-041 · Phase 4 relationship rows from the R-021 notes.** Needs the Phase 4 design approved first (R-001 Change 13). Turn MARKET_INFO `Notes` "Co-optimised with Response & Reserve" (MEC-0001..0007, 0009..0011) into `co_optimised_with` rows and "Utilisation is paid via the Balancing Mechanism" (MEC-0010/0011) into `settles_via` rows, then clear those Notes (R-023 proposal, section 5).
+- [ ] **P3 · R-042 · Citation coverage.** Found by R-023. (a) Cite the claims inside ORGANISATIONS `notes` that name an SRC ID. (b) Research and cite PARTICIPANTS `Suppliers` for MEC-0001..0006 against the NESO service terms (SRC-0047), replacing the SRC-0061 low-confidence citations. (c) Add a coverage report (non-blank values with no citation, by table) so `verified` can be required to be fully cited (validator X17).
+- [ ] **P2 · R-043 · Validator and agent-instruction changes for R-023.** Needs R-023 approved. In `scripts/validate.py`: X9 to error; X10 skips the `change_log` text columns and adds `MOR`, `CIT`, `CHG`; new rules X14..X18 (R-023 proposal, "Validator"). Update `.claude/agents/gb-markets-researcher.md`: log changes to `CSV/CHANGE_LOG.csv`, flag new rows `proposed`, add citations. For the SQLite views (`v_record_mechanism`, `v_all_citations`) see R-035.
 - [ ] **P3 · R-035 · Extend the SQLite views as new tables arrive.** When R-023 (CITATIONS, CHANGE_LOG), R-032 (lookups for source_type, doc_type and the DSO variant columns) and Phase 4 `INSTRUMENT_INFO` land, add or update views in `scripts/build_sqlite.py` (for example a citations view per fact, and labels in `v_dso_variant`). _R-018 decisions D1-D5 were answered and applied 2026-11-23 (see the R-018 proposal), so only the view extensions remain._
 - [ ] **P3 · R-024 · Instrument settlement type and clearing houses.** Moved out of R-020 (its D12): no current column uses these; they belong to Phase 4 `INSTRUMENT_INFO`.
   - Draft `LK_SETTLEMENT_TYPE`: ICE physical via ECVN (SRC-0010), EEX cash or physical fulfilment (SRC-0009), OTC physical / financial (SRC-0041 para 2.13).
@@ -49,12 +64,6 @@ Humans can add, reorder or remove items at any time.
 - [ ] **P2 · R-015 · Fill DSO MARKET_INFO/TECHNICAL fields from FMR-PD.** Elexon FMR-PD v4.2 Table 3 gives, for each standard variant: payment structure, availability and utilisation payment units (GBP/MW/h, GBP/MWh), max response time (2 or 15 min), minimum utilisation time (30 min) and instruction timing. Draft sourced values for the 41 standard-mapped DSO rows. _R-008 approved 2026-11-23. Use the KEY_DATA `Standard Variant` codes and `LK_DSO_PRODUCT_VARIANT` (R-021)._
 - [ ] **P3 · R-013 · Verify DSO `Direction` values.** All 46 DSO rows say `Up/Down`. Most DSO sub-markets are demand turn-down / generation turn-up (DTD/GTU) only. FMR-SMD and NGED split DTD/GTU from DTU/GTD (e.g. NGED `SU_HV_DTUGTD`, `SAOU_DA_DTUGTD`). Check each row against the DNO's own statement.
 - [ ] **P3 · R-016 · DSO coverage gaps.** Products found in 2026/27 DNO statements but missing from the CSV: SSEN "Legacy-Secure" and the LMA Interim Payment service; NGED `SU_SPP`/`SU_SEP`, DTU variants and FlexUp; SPEN's day-ahead DTU at the B6 boundary. Decide which to add as rows (or as windows, under R-001 Question 4).
-- [~] **P2 · R-023 · Phase 2 governance tables.** Draft the rest of R-001 Phase 2, which is approved:
-  - `CITATIONS` (Change 5), with `CIT-NNNNNN` IDs;
-  - record-level `record_status`, `last_verified_date`, `last_verified_by` and a `confidence` field (Changes 7-8);
-  - `CHANGE_LOG` with `CHG-NNNNNN` IDs (Change 8), including how to migrate `research/change_log.csv`.
-
-  Then move the R-021 qualifier notes into their proper place, e.g. the low-confidence `Suppliers = no` for MEC-0001..0006 (PARTICIPANTS `Notes`).
 - [ ] **P3 · R-022 · (opus) · Contract length: band, min/max or yes/no per duration?** Human request (2026-11-23). `LK_CONTRACT_LENGTH_BAND` now holds min/max ISO 8601 durations. As research covers more markets, review whether contract length is better recorded as yes/no for set durations (e.g. day / week / month / year / multi-year), or as actual lengths on `SUB_MARKET` rows (R-001 Change 12), from which the bands and yes/no flags could be derived. Revisit after R-002 (CM/CfD agreements run for years) and when Phase 3 is designed.
 
 ## Blocked / needs human input
@@ -64,6 +73,9 @@ Humans can add, reorder or remove items at any time.
   - Run `python scripts/validate.py` before committing.
 
 ## Done
+
+- [x] **P2 · R-023 · Phase 2 governance tables, with R-033 (machine-readable citations).** _Done 2026-11-23 (pending review of D1-D11)._ Drafts in `research/drafts/R-023/`: CITATIONS (201 seeded rows, clears all 10 X9 warnings), CHANGE_LOG (407 old rows to 1,339), record-status columns on 8 tables, 5 lookups, SRC-0061, schema fragment. Scratch validation: 0 errors, 12 warnings. Follow-ups: R-040 to R-043. _Proposal: `research/proposals/2026-11-23-R-023-governance-tables-and-citations.md`._
+- [x] **P2 · R-033 · Machine-readable citations for the R-009 facts.** _Folded into R-023, done 2026-11-23: the unlinked sources (SRC-0004, 0018, 0030, 0043..0045, 0048, 0052, 0054, 0056) are cited in the R-023 CITATIONS draft. SRC-0023, 0039 and 0040 were already reached by foreign keys._
 
 - [x] **P2 · R-018 · SQLite build with readable views.** _Done 2026-11-23 (pending review of D1-D5)._
   - _`scripts/build_sqlite.py` and `.gitignore` (`build/`). It validates first, builds 27 STRICT tables with keys and foreign keys, creates 6 `v_*` views and exports them to `build/views/*.csv`._

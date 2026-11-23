@@ -1,6 +1,6 @@
 # Database structure review: keys, naming, vocabularies, provenance and scope extension
 **Backlog item:** R-001
-**Status:** Phase 1: approved 2026-11-23, applied (R-007). Phase 2: design approved 2026-11-23, not yet applied (R-009, R-010); content added under it is still flagged `proposed` for human review. Phases 3-4: pending review. All questions answered 2026-11-23.
+**Status:** Phase 1: approved 2026-11-23, applied (R-007). Phase 2: design approved 2026-11-23, not yet applied (R-009, R-010); content added under it is still flagged `proposed` for human review. Phases 3-4: the human delegated their completion to the main session (2026-11-23, night): detailed design R-056, applied as R-057/R-058, within the answers to Questions 2-7. All questions answered 2026-11-23.
 **Date:** 2026-11-23
 
 ## Summary

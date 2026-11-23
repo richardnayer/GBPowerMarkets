@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+high,High,"The cited source states the value directly, in a primary document.",SRC-0042
+medium,Medium,"The value is a judgement drawn from what the source says, or the source is secondary, or only part of the value is stated.",SRC-0042
+low,Low,"The source does not state the value, or points the other way, or the value was carried over without a check.",SRC-0042

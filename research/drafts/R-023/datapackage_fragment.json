@@ -1,0 +1,977 @@
+{
+  "_about": "R-023 additions to CSV/datapackage.json. Merge with research/drafts/R-023/build/scratch_apply.py. added_fields are appended in the order given, because fieldsMatch is exact.",
+  "new_resources": [
+    {
+      "name": "lk_record_status",
+      "path": "LK_RECORD_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: record status",
+      "description": "Review state of a record. Used by the record_status column of the eight curated tables (R-001 Change 8).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_confidence",
+      "path": "LK_CONFIDENCE.csv",
+      "type": "table",
+      "title": "Lookup: confidence",
+      "description": "How well one citation justifies the stored value. Used by citations.confidence (R-001 Change 7).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_citation_support",
+      "path": "LK_CITATION_SUPPORT.csv",
+      "type": "table",
+      "title": "Lookup: citation support",
+      "description": "Whether a citation backs, contradicts or only gives context for the value. Used by citations.support.. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_change_status",
+      "path": "LK_CHANGE_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: change status",
+      "description": "Where a change stands in the proposal workflow. Used by change_log.status (R-001 Change 8).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_change_type",
+      "path": "LK_CHANGE_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: change type",
+      "description": "The kind of change recorded. Used by change_log.change_type.. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "citations",
+      "path": "CITATIONS.csv",
+      "type": "table",
+      "title": "Citations (field-level provenance)",
+      "description": "One row per source that supports, contradicts or gives context for one field of one record (R-001 Change 5; field-level, decided in R-001 Question 5). table_name names a resource in this package; record_key is the value of that resource's primary key; field_name is one of its columns, or * for the whole record. This reference cannot be declared as a foreign key, because it points at many tables: scripts/validate.py checks it (rule X14) and the SQLite build must check it too. The source_id columns of the lookup tables and of mechanism_org_role record the main source of the whole record and are not repeated here. A blank cell with no citation means no source has been recorded: look at the record's record_status.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "citation_id",
+            "type": "string",
+            "description": "Permanent citation ID: CIT- plus 6 digits (R-001 Change 1a).",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "CIT-[0-9]{6}"
+            }
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "description": "Resource name of the cited table, as in datapackage.json (for example key_data, market_info, mechanism_org_role, lk_platform).",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "record_key",
+            "type": "string",
+            "description": "Primary key value of the cited record: an ID such as MEC-0001, or a code in a lookup table.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Column of the cited table, spelled as in its header at the time of citing, or * where one source covers the whole record (R-001 Question 5). When Phase 3 renames headers, the migration rewrites this column.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "The cited source (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          },
+          {
+            "name": "locator",
+            "type": "string",
+            "description": "Where in the source: page, section, paragraph, figure or table. PDF pages are given as PDF page numbers."
+          },
+          {
+            "name": "support",
+            "type": "string",
+            "description": "Whether the source supports, contradicts or only gives context. Code from LK_CITATION_SUPPORT.",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "description": "How well this source alone justifies the stored value. Code from LK_CONFIDENCE. A record's overall confidence is derived from its citations, not stored (R-023).",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "quote_or_note",
+            "type": "string",
+            "description": "A short note, or a very short extract, saying what the source says. Written in the project's own words wherever possible, because the dataset is to be published."
+          }
+        ],
+        "primaryKey": [
+          "citation_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "support"
+            ],
+            "reference": {
+              "resource": "lk_citation_support",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "confidence"
+            ],
+            "reference": {
+              "resource": "lk_confidence",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "change_log",
+      "path": "CHANGE_LOG.csv",
+      "type": "table",
+      "title": "Change log",
+      "description": "One row per changed cell, record or table, giving the audit trail of what changed, why and who approved it (R-001 Change 8). Rows migrated from research/change_log.csv (R-023) have one row per ID: a grouped row with ';'-joined IDs became several rows that share legacy_log_row. Rows for a whole table, column or schema change leave record_key blank. table_name and field_name are as they were on the date of the change, so they can name tables or columns that no longer exist. Only applied changes are written here today; pending and rejected proposals live in research/proposals/.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "change_id",
+            "type": "string",
+            "description": "Permanent change ID: CHG- plus 6 digits (R-001 Change 1a).",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "CHG-[0-9]{6}"
+            }
+          },
+          {
+            "name": "backlog_item",
+            "type": "string",
+            "description": "Backlog item that made the change, e.g. R-021.",
+            "constraints": {
+              "required": true,
+              "pattern": "R-[0-9]{3}"
+            }
+          },
+          {
+            "name": "proposal_file",
+            "type": "string",
+            "description": "Path of the approved proposal, relative to the repository root."
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "description": "Resource name of the changed table, or datapackage for a schema change. The mechanism ID rename (change_type rename_id) is recorded against key_data although it touched all six mechanism files.",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "record_key",
+            "type": "string",
+            "description": "Primary key of the changed record, in the current ID format. Blank for a change to a whole table, column or schema. For rename_id it is the new ID."
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Changed column, as named on the date of the change. Blank for a record, table or schema change."
+          },
+          {
+            "name": "change_type",
+            "type": "string",
+            "description": "Kind of change. Code from LK_CHANGE_TYPE.",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "old_value",
+            "type": "string",
+            "description": "Value before the change, as text. (absent) where there was none."
+          },
+          {
+            "name": "new_value",
+            "type": "string",
+            "description": "Value after the change, as text."
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the change, where the reason names exactly one source in SOURCES. Citations, not this column, record what supports a value.",
+            "constraints": {
+              "pattern": "SRC-[0-9]{4}"
+            }
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why the change was made, as recorded when it was applied.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Workflow state. Code from LK_CHANGE_STATUS.",
+            "constraints": {
+              "required": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "reviewer",
+            "type": "string",
+            "description": "Who decided the change: a role or name, as the project owner chooses to publish it."
+          },
+          {
+            "name": "decided_date",
+            "type": "date",
+            "description": "Date the reviewer approved or rejected the change."
+          },
+          {
+            "name": "applied_date",
+            "type": "date",
+            "description": "Date the change was applied to CSV/."
+          },
+          {
+            "name": "legacy_log_row",
+            "type": "integer",
+            "description": "For rows migrated from research/change_log.csv: its 1-based data row number as at 2026-11-23. Rows that share a number came from one grouped row.",
+            "constraints": {
+              "minimum": 1
+            }
+          }
+        ],
+        "primaryKey": [
+          "change_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "change_type"
+            ],
+            "reference": {
+              "resource": "lk_change_type",
+              "fields": [
+                "code"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "status"
+            ],
+            "reference": {
+              "resource": "lk_change_status",
+              "fields": [
+                "code"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "added_fields": {
+    "key_data": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "market_info": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "technical": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "dispatch": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "participants": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "description": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "organisations": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ],
+    "mechanism_org_role": [
+      {
+        "name": "record_status",
+        "type": "string",
+        "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+        "constraints": {
+          "required": true,
+          "pattern": "[a-z][a-z0-9_]*"
+        }
+      },
+      {
+        "name": "last_verified_date",
+        "type": "date",
+        "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+      },
+      {
+        "name": "last_verified_by",
+        "type": "string",
+        "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+      }
+    ]
+  },
+  "added_foreign_keys": {
+    "key_data": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "market_info": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "technical": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "dispatch": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "participants": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "description": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "organisations": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ],
+    "mechanism_org_role": [
+      {
+        "fields": [
+          "record_status"
+        ],
+        "reference": {
+          "resource": "lk_record_status",
+          "fields": [
+            "code"
+          ]
+        }
+      }
+    ]
+  },
+  "description_updates": {
+    "sources": "Every document or web page cited by the dataset (R-001 Change 5), with its reuse terms. Field-level citations are in citations; the columns source_id elsewhere record the main source of a whole record."
+  }
+}
