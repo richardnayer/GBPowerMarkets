@@ -1,0 +1,11 @@
+﻿ID,Market Name,Market Structure,Market Timing,Market Period [mins],Period Coverage,Settlement Period [mins],Auction Type,Pricing Structure,Market Objective,Market Co-Optimisation,Overholding,Availability Payment,Utilisation Payment,Payment Unit,Parent-Child Orders,Max Parent-Child Generations,Max Children per Parent,Max Parents per Child,Curve Orders,Block Orders,Maximum Block Size,Loop Blocks,Curtailable Blocks,Linked Blocks,Exclusive Blocks,Exclusive Links,Notes
+MEC-0113,Hinkley Point C CfD,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0114,Nuclear Regulated Asset Base (Sizewell C),,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0115,Dispatchable Power Agreement (Power CCUS),,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0116,Renewables Obligation (GB),,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0117,Feed-in Tariffs (FIT),,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0118,Smart Export Guarantee,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0119,Renewable Energy Guarantees of Origin (REGO),,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0120,Interconnector Cap and Floor,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0121,Hydrogen to Power Business Model,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEC-0122,Wholesale Contracts for Difference,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,6 @@
+﻿code,label,definition,source_id
+network_charge,Network charge,"A charge that recovers the cost of owning, building and running the transmission or distribution wires. It is set under an industry charging methodology and billed to the users of the network.",SRC-0100
+system_charge,System charge,"A charge that recovers the cost of running the system rather than owning the wires, such as the cost of balancing supply and demand in real time or of operating central settlement. It is billed under an industry code.",SRC-0101
+policy_levy,Policy levy,"A charge on electricity suppliers that pays for a government-backed scheme or for the running costs of the bodies that deliver it. Its rate is fixed under legislation or a licence condition, not by network or market costs.",SRC-0116
+tax,Tax,"A tax collected by HMRC under tax legislation on electricity, on the fuels used to generate it, or on its business consumption.",SRC-0111
+emissions_trading,Emissions trading scheme,"A cap-and-trade scheme in which an authority issues a limited number of tradable allowances, each covering one tonne of carbon dioxide equivalent, and emitters must surrender one for each tonne they emit.",SRC-0110

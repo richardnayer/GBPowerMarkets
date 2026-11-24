@@ -1,0 +1,96 @@
+﻿table_name,record_id,field_name,source_id,locator,quote_or_note
+key_data,MEC-0113,Market Name,SRC-0086,"collection page, strike price and term paragraph",Name as used by the source.
+key_data,MEC-0113,Mechanism Class,SRC-0086,"collection page, strike price and term paragraph",Judgement against the lookup definition; see proposal.
+key_data,MEC-0113,Category,SRC-0086,"collection page, strike price and term paragraph",Judgement against the lookup definition.
+key_data,MEC-0113,Status,SRC-0086,"collection page, strike price and term paragraph",Status as read on 2026-11-23.
+key_data,MEC-0113,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0114,Market Name,SRC-0085,page text,Name as used by the source.
+key_data,MEC-0114,Mechanism Class,SRC-0085,page text,Judgement against the lookup definition; see proposal.
+key_data,MEC-0114,Category,SRC-0085,page text,Judgement against the lookup definition.
+key_data,MEC-0114,Status,SRC-0085,page text,Status as read on 2026-11-23.
+key_data,MEC-0114,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0115,Market Name,SRC-0087,"Business model summary, Term length and Parties",Name as used by the source.
+key_data,MEC-0115,Mechanism Class,SRC-0087,"Business model summary, Term length and Parties",Judgement against the lookup definition; see proposal.
+key_data,MEC-0115,Category,SRC-0087,"Business model summary, Term length and Parties",Judgement against the lookup definition.
+key_data,MEC-0115,Status,SRC-0087,"Business model summary, Term length and Parties",Status as read on 2026-11-23.
+key_data,MEC-0115,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0116,Market Name,SRC-0072,scheme page,Name as used by the source.
+key_data,MEC-0116,Mechanism Class,SRC-0072,scheme page,Judgement against the lookup definition; see proposal.
+key_data,MEC-0116,Category,SRC-0072,scheme page,Judgement against the lookup definition.
+key_data,MEC-0116,Status,SRC-0072,scheme page,Status as read on 2026-11-23.
+key_data,MEC-0116,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0117,Market Name,SRC-0078,scheme page,Name as used by the source.
+key_data,MEC-0117,Mechanism Class,SRC-0078,scheme page,Judgement against the lookup definition; see proposal.
+key_data,MEC-0117,Category,SRC-0078,scheme page,Judgement against the lookup definition.
+key_data,MEC-0117,Status,SRC-0078,scheme page,Status as read on 2026-11-23.
+key_data,MEC-0117,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0118,Market Name,SRC-0080,scheme page,Name as used by the source.
+key_data,MEC-0118,Mechanism Class,SRC-0080,scheme page,Judgement against the lookup definition; see proposal.
+key_data,MEC-0118,Category,SRC-0080,scheme page,Judgement against the lookup definition.
+key_data,MEC-0118,Status,SRC-0080,scheme page,Status as read on 2026-11-23.
+key_data,MEC-0118,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0119,Market Name,SRC-0082,scheme page,Name as used by the source.
+key_data,MEC-0119,Mechanism Class,SRC-0082,scheme page,Judgement against the lookup definition; see proposal.
+key_data,MEC-0119,Category,SRC-0082,scheme page,Judgement against the lookup definition.
+key_data,MEC-0119,Status,SRC-0082,scheme page,Status as read on 2026-11-23.
+key_data,MEC-0119,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0120,Market Name,SRC-0092,Overview of the main cap and floor regime features (p.8),Name as used by the source.
+key_data,MEC-0120,Mechanism Class,SRC-0092,Overview of the main cap and floor regime features (p.8),Judgement against the lookup definition; see proposal.
+key_data,MEC-0120,Category,SRC-0092,Overview of the main cap and floor regime features (p.8),Judgement against the lookup definition.
+key_data,MEC-0120,Status,SRC-0092,Overview of the main cap and floor regime features (p.8),Status as read on 2026-11-23.
+key_data,MEC-0120,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0121,Market Name,SRC-0093,page text,Name as used by the source.
+key_data,MEC-0121,Mechanism Class,SRC-0093,page text,Judgement against the lookup definition; see proposal.
+key_data,MEC-0121,Category,SRC-0093,page text,Judgement against the lookup definition.
+key_data,MEC-0121,Status,SRC-0093,page text,Status as read on 2026-11-23.
+key_data,MEC-0121,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0122,Market Name,SRC-0094,consultation summary,Name as used by the source.
+key_data,MEC-0122,Mechanism Class,SRC-0094,consultation summary,Judgement against the lookup definition; see proposal.
+key_data,MEC-0122,Category,SRC-0094,consultation summary,Judgement against the lookup definition.
+key_data,MEC-0122,Status,SRC-0094,consultation summary,Status as read on 2026-11-23.
+key_data,MEC-0122,Direction,SRC-0042,LK_DIRECTION,Schemes have no delivery direction; not_applicable by project convention.
+key_data,MEC-0116,Notes,SRC-0076,Closure and exit years,"Closure 31 March 2017, grace periods to 31 March 2019, exits 2027-2037."
+key_data,MEC-0116,Notes,SRC-0077,Consultation page,Fixed price certificate consultation published 3 November 2026.
+key_data,MEC-0117,Notes,SRC-0078,Closure paragraph,Closed to new applicants from 1 April 2019.
+key_data,MEC-0118,Notes,SRC-0081,Art. 3,5 MW limit; payment duty is in licence conditions.
+key_data,MEC-0114,Notes,SRC-0084,"ss.16, 19",Designation and supplier obligation.
+key_data,MEC-0115,Notes,SRC-0088,Press release,Contracts signed 10 December 2024.
+key_data,MEC-0120,Notes,SRC-0097,Consultation list,8 October 2026 licence modification decision.
+key_data,MEC-0113,Notes,SRC-0086,strike price and term,35 years from commissioning.
+key_data,MEC-0029,Direction,SRC-0042,see KEY_DATA_corrections.csv note,A capacity payment has no up/down delivery direction (LK_DIRECTION definition).
+key_data,MEC-0029,Contract Length Band,SRC-0068,see KEY_DATA_corrections.csv note,T-1 awards one-year agreements only (multi-year not awarded in T-1); delivery year runs 1 October to 30 September (SRC-0067).
+key_data,MEC-0030,Status,SRC-0070,see KEY_DATA_corrections.csv note,T-4 auction for 2029/30 ran 10 March 2026; parameters for 2030/31 set July 2026 (SRC-0069).
+key_data,MEC-0030,Direction,SRC-0042,see KEY_DATA_corrections.csv note,As MEC-0029.
+key_data,MEC-0031,Direction,SRC-0042,see KEY_DATA_corrections.csv note,A CfD has no up/down delivery direction.
+key_data,MEC-0031,Notes,SRC-0065,see KEY_DATA_corrections.csv note,Notes was blank.
+key_data,MEC-0032,Status,SRC-0090,see KEY_DATA_corrections.csv note,Only a minded-to list of 16 Window 1 projects exists (26 June 2026); no cap and floor award is final (SRC-0091).
+key_data,MEC-0032,Direction,SRC-0042,see KEY_DATA_corrections.csv note,As MEC-0031.
+key_data,MEC-0032,Commodity,SRC-0089,see KEY_DATA_corrections.csv note,Storage projects earn revenue from energy and balancing services; low confidence (D5).
+key_data,MEC-0032,Notes,SRC-0089,see KEY_DATA_corrections.csv note,Notes was blank.
+key_data,MEC-0032,Status,SRC-0096,Window 1 timeline,No final decision on the decision page.
+mechanism_org_role,MOR-000500,*,SRC-0086,see notes,Government collection; Secretary of State directed LCCC to offer the CfD.
+mechanism_org_role,MOR-000501,*,SRC-0086,see notes,Named as the body directed to offer the CfD.
+mechanism_org_role,MOR-000502,*,SRC-0086,see notes,Administers the contract; recorded as operator so each mechanism has one (validator X13).
+mechanism_org_role,MOR-000503,*,SRC-0084,see notes,Secretary of State designates the revenue collection counterparty (s.16) and the nuclear company.
+mechanism_org_role,MOR-000504,*,SRC-0085,see notes,Counterparty for the revenue collection contracts.
+mechanism_org_role,MOR-000505,*,SRC-0085,see notes,Administers the levy; recorded as operator for X13.
+mechanism_org_role,MOR-000506,*,SRC-0084,see notes,The Authority enforces requirements under the revenue regulations (s.22).
+mechanism_org_role,MOR-000507,*,SRC-0087,see notes,"Business model published by BEIS, now DESNZ."
+mechanism_org_role,MOR-000508,*,SRC-0087,see notes,DPA counterparty.
+mechanism_org_role,MOR-000509,*,SRC-0087,see notes,Administers the contract; recorded as operator for X13.
+mechanism_org_role,MOR-000510,*,SRC-0072,see notes,"Accredits stations, issues ROCs and runs the buy-out fund."
+mechanism_org_role,MOR-000511,*,SRC-0074,see notes,Secretary of State sets the obligation level through DESNZ.
+mechanism_org_role,MOR-000512,*,SRC-0078,see notes,Runs the central FIT register and levelisation.
+mechanism_org_role,MOR-000513,*,SRC-0078,see notes,DESNZ sets policy and tariff rates.
+mechanism_org_role,MOR-000514,*,SRC-0080,see notes,Publishes SEG licensee list and guidance; the Order gives it these duties (SRC-0081).
+mechanism_org_role,MOR-000515,*,SRC-0082,see notes,Administers REGO for GB.
+mechanism_org_role,MOR-000516,*,SRC-0082,see notes,Ofgem acts on behalf of DESNZ.
+mechanism_org_role,MOR-000517,*,SRC-0092,see notes,Sets and applies the regime.
+mechanism_org_role,MOR-000518,*,SRC-0093,see notes,Publisher of the factsheet. Operating body not yet named.
+mechanism_org_role,MOR-000519,*,SRC-0093,see notes,Placeholder so X13 passes; replace when a delivery body or counterparty is designated (D6).
+mechanism_org_role,MOR-000520,*,SRC-0094,see notes,Consultation owner (the Scottish Government is also involved; not recorded).
+mechanism_org_role,MOR-000521,*,SRC-0094,see notes,Placeholder for X13; the consultation proposes a delivery body and a counterparty not yet named (D6).
+mechanism_org_role,MOR-000522,*,SRC-0089,see notes,Central intermediary under Ofgem decision: collects BSUoS from suppliers and pays floor top-ups (section 8). Licence conditions still being finalised.
+lk_mechanism_class,certificate_scheme,definition,SRC-0072,scheme page,ROCs issued per MWh; suppliers present or pay buy-out.
+lk_mechanism_class,certificate_scheme,definition,SRC-0082,scheme page,One REGO per MWh; proof of origin.
+lk_category,decarbonisation,definition,SRC-0082,scheme page,REGO supports fuel mix disclosure.

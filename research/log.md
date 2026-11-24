@@ -16,6 +16,23 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-002 · Government power-support mechanisms
+**Outcome:** done (pending review). The run was resumed once after a session closed; nothing had been written before then.
+**Summary:** Inventory of 22 mechanisms. Drafted 10 new core rows (HPC CfD, Nuclear RAB, DPA, RO, FIT, SEG, REGO, interconnector cap and floor live; Hydrogen to Power and Wholesale CfD planned), 23 role rows, 36 sources, the classes `certificate_scheme` and `decarbonisation`, 10 corrections to MEC-0029..0032 (for example MEC-0030 status blank to live, MEC-0032 live to planned), 80 Phase 4 facts and 95 draft citations. Scratch copy `build/scratch_r002/` validates with 0 errors and 48 warnings (X9 and X7 only, plus the known X3). `CSV/` and `scripts/` untouched. SRC-0061 is used by R-023, so sources start at SRC-0062; role IDs use MOR-000500+.
+**Proposal:** research/proposals/2026-11-24-R-002-government-support-mechanisms.md
+**Sources consulted:** gov.uk (CfD AR8 collection, AR7 press releases, CM parameter letters, auction monitor reports, RO/FIT guidance, HPC, DPA, H2P, WCfD consultation), Ofgem (RO, FIT, SEG, REGO, LDES decision and minded-to documents, interconnector handbook), NESO (CM, CfD role), EMR Settlement (Sizewell C), legislation.gov.uk (RO Order 2015, FIT Order 2012, SEG Order 2019, SI 2022/1247, Nuclear Energy (Financing) Act 2022, Energy Act 2013). One secondary source: CMS law firm summary of the AR8 framework.
+**Open questions for human:** D1-D9 in the proposal. Main ones: status for schemes closed to new entrants; MEC-0032 live to planned; contract length bands above one year (R-022); X13 placeholders.
+**Suggested new backlog items:** R-045 (primary AR8 framework), R-046 (closed schemes), R-047 (medium-confidence checks)
+
+## 2026-11-24 · R-003 · Charges, levies and taxes
+**Outcome:** done (pending review)
+**Summary:** Inventoried GB power-system charges, levies and taxes and drafted 15 core rows (TNUoS, DUoS, BSUoS, BSC costs, CfD levy and operational levy, CM supplier charge and settlement levy, RO obligation, FiT levelisation, Nuclear RAB levy, AAHEDC, CCL, CPS, UK ETS) in `research/drafts/R-003/`, with roles, organisations (HMRC, HM Treasury, UK ETS Authority), 24 sources, lookup rows (the five reserved classes, `balancing_cost_recovery`, `not_applicable` commodity, `statutory_authority`), 151 draft citations and 128 Phase 4 facts. Scratch copy of `CSV/` with the drafts appended: validator 0 errors, 30 warnings (12 mine). The run was resumed once after the session closed. Not opened: the Treasury statement on CPS removal (403), the SSEN DUoS statement, the FiT spreadsheet; those rows are low confidence or provisional.
+**Proposal:** research/proposals/2026-11-24-R-003-charges-levies-and-taxes.md
+**Sources consulted:** NESO final TNUoS and BSUoS reports, AAHEDC statement; EMRS notices and key figures; GOV.UK CCL/CPS, UK ETS overview, RO level, levy response; Ofgem RO buy-out, ECO/RO paper, DUoS SCR; Elexon BSC costs; DCUSA index; legislation.gov.uk contents pages (full URLs in SOURCES_additions.csv).
+**Open questions for human:** D1-D9 in the proposal (categories for levies, commodity `not_applicable`, contract length blank, HMRC org type, `operator` role for charging bodies, provisional DUoS/CM operators, CPS removal unverified, overlap with R-002, Phase 4 evidence).
+**Suggested new backlog items:** R-050 to R-054 (added).
+
+
 ## 2026-11-23 · Overnight plan (human delegation)
 **Outcome:** plan
 **Summary:** The human asked the main session to take over and run agents to complete the R-001 phases overnight, so that detailed research can start tomorrow. The steps run one at a time, each committed separately, with a backup before any data change and nothing pushed:

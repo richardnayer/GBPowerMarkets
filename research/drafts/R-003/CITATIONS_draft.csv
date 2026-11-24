@@ -1,0 +1,152 @@
+﻿table_name,record_id,field_name,source_id,locator,quote_or_note
+key_data,MEC-0140,Market Name,SRC-0100,title page,The report is titled Final TNUoS Tariffs and uses the name Transmission Network Use of System charges.
+key_data,MEC-0140,Status,SRC-0100,p.6,Final tariffs for 2026/27 took effect 1 April 2026.
+key_data,MEC-0140,Notes,SRC-0100,p.6; p.25; p.46-47,GBP 7.61bn recovered from generation (zonal) and demand (locational plus a residual per site per day).
+key_data,MEC-0140,Mechanism Class,SRC-0100,see Market Name citation,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0140,Category,SRC-0100,see Market Name citation,Category network_cost_recovery: the purpose the source gives for the charge.
+key_data,MEC-0140,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0140,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0141,Market Name,SRC-0117,document index,DCUSA Schedules 16-18 hold the distribution charging methodologies.
+key_data,MEC-0141,Status,SRC-0118,page text,Ofgem treats DUoS as current and under review. Status live is an inference (R-051).
+key_data,MEC-0141,Notes,SRC-0117,document index,Methodologies are in DCUSA schedules; DNO role rows are provisional.
+key_data,MEC-0141,Mechanism Class,SRC-0117,see Market Name citation,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0141,Category,SRC-0117,see Market Name citation,Category network_cost_recovery: the purpose the source gives for the charge.
+key_data,MEC-0141,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0141,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0142,Market Name,SRC-0101,title page,BSUoS = Balancing Services Use of System.
+key_data,MEC-0142,Status,SRC-0101,p.2,Fixed Tariffs 7 and 8 apply April 2026 to March 2027.
+key_data,MEC-0142,Notes,SRC-0101,p.10; p.5; Table 2 p.15,Final demand only since April 2023 (CMP308); fixed tariff method; costs include balancing and internal costs.
+key_data,MEC-0142,Mechanism Class,SRC-0101,see Market Name citation,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0142,Category,SRC-0101,see Market Name citation,Category balancing_cost_recovery: the purpose the source gives for the charge.
+key_data,MEC-0142,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0142,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0143,Market Name,SRC-0119,page title,"Page is titled BSC Costs and Charges; the row name is descriptive, not an official scheme name."
+key_data,MEC-0143,Status,SRC-0119,last modified 2025-12-01,Page describes the current arrangements.
+key_data,MEC-0143,Notes,SRC-0119,page text,Funding Shares and Main/SVA Specified Charges under BSC Section D.
+key_data,MEC-0143,Mechanism Class,SRC-0119,see Market Name citation,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0143,Category,SRC-0119,see Market Name citation,Category balancing_cost_recovery: the purpose the source gives for the charge.
+key_data,MEC-0143,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0143,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0144,Market Name,SRC-0107,"Part 2, Chapter 2",Regulations provide for the supplier obligation and the interim levy rate; the name is descriptive.
+key_data,MEC-0144,Status,SRC-0106,Q1 2027 bulletin,Rate set for 1 Jan-31 Mar 2027.
+key_data,MEC-0144,Notes,SRC-0106,Q4 2026 bulletin,Q4 2026 rate cut from GBP 5.529 to 0.000/MWh from 5 November 2026.
+key_data,MEC-0144,Mechanism Class,SRC-0107,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0144,Category,SRC-0107,see Market Name citation,Category investment_support: the purpose the source gives for the charge.
+key_data,MEC-0144,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0144,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0145,Market Name,SRC-0116,levy table,The LCCC CfD operational costs levy.
+key_data,MEC-0145,Status,SRC-0116,timing section,Levy takes effect 1 April 2026 for 2026/27.
+key_data,MEC-0145,Notes,SRC-0116,levy table,"Charged to suppliers; budget GBP 38,274k."
+key_data,MEC-0145,Mechanism Class,SRC-0116,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0145,Category,SRC-0116,see Market Name citation,Category investment_support: the purpose the source gives for the charge.
+key_data,MEC-0145,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0145,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0146,Market Name,SRC-0108,"Part 3, reg 6",Regulation 6 is headed capacity market supplier charge.
+key_data,MEC-0146,Status,SRC-0123,page text,Monthly schedules for 2026/27 issued by end of July 2026.
+key_data,MEC-0146,Notes,SRC-0123,page text,"Based on demand 4pm-7pm on working days Nov-Feb, net of EII exemptions."
+key_data,MEC-0146,Mechanism Class,SRC-0108,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0146,Category,SRC-0108,see Market Name citation,Category capacity_adequacy: the purpose the source gives for the charge.
+key_data,MEC-0146,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0146,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0147,Market Name,SRC-0108,"Part 3, reg 9",Regulation 9 is headed settlement costs levy.
+key_data,MEC-0147,Status,SRC-0116,ESC levy,Budget GBP 9.112m for 2026/27.
+key_data,MEC-0147,Notes,SRC-0116,ESC levy,Funds the ESC.
+key_data,MEC-0147,Mechanism Class,SRC-0108,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0147,Category,SRC-0108,see Market Name citation,Category capacity_adequacy: the purpose the source gives for the charge.
+key_data,MEC-0147,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0147,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0148,Market Name,SRC-0113,page text,Suppliers pay the buy-out price for each ROC not presented; the name is descriptive.
+key_data,MEC-0148,Status,SRC-0114,page text,Obligation level published for 2026-27.
+key_data,MEC-0148,Notes,SRC-0115,PDF p.1,Government funds 75% of domestic RO costs from April 2026 to 2028-29.
+key_data,MEC-0148,Mechanism Class,SRC-0113,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0148,Category,SRC-0113,see Market Name citation,Category investment_support: the purpose the source gives for the charge.
+key_data,MEC-0148,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0148,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0149,Market Name,SRC-0120,page title,Ofgem reports on Feed-in Tariff levelisation by quarter; the name is descriptive.
+key_data,MEC-0149,Status,SRC-0120,page text,Levelisation report for April-June 2026 published 31 August 2026.
+key_data,MEC-0149,Notes,SRC-0120,page text,Mechanism described from general knowledge; the spreadsheet was not opened (low confidence).
+key_data,MEC-0149,Mechanism Class,SRC-0120,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0149,Category,SRC-0120,see Market Name citation,Category investment_support: the purpose the source gives for the charge.
+key_data,MEC-0149,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0149,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0150,Market Name,SRC-0116,levy table,The Nuclear RAB operational costs levy has its own rate; the interim levy rate is in SRC-0105.
+key_data,MEC-0150,Status,SRC-0105,item 7,Nuclear RAB interim levy rates confirmed through Q1 2026.
+key_data,MEC-0150,Notes,SRC-0116,legislation list,Nuclear RAB (Revenue Collection) Regulations 2023.
+key_data,MEC-0150,Mechanism Class,SRC-0116,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0150,Category,SRC-0116,see Market Name citation,Category investment_support: the purpose the source gives for the charge.
+key_data,MEC-0150,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0150,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0151,Market Name,SRC-0103,title page,Charging statement for the AAHEDC scheme.
+key_data,MEC-0151,Status,SRC-0103,Schedule 1,2026/27 tariff 0.044269 p/kWh.
+key_data,MEC-0151,Notes,SRC-0103,"paras 1.1-1.7, 3.1",Energy Act 2004; licence condition F8; suppliers liable.
+key_data,MEC-0151,Mechanism Class,SRC-0103,see Market Name citation,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0151,Category,SRC-0103,see Market Name citation,Category network_cost_recovery: the purpose the source gives for the charge.
+key_data,MEC-0151,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0151,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0152,Market Name,SRC-0111,page title,Climate Change Levy rates guidance.
+key_data,MEC-0152,Status,SRC-0111,rates table,Rates set for each year to 2028.
+key_data,MEC-0152,Notes,SRC-0111,rates table; exemption note,Domestic and charity non-business supplies outside the rates; CCA holders get a 92% discount on electricity.
+key_data,MEC-0152,Mechanism Class,SRC-0111,see Market Name citation,Classed tax because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0152,Category,SRC-0111,see Market Name citation,Category decarbonisation: the purpose the source gives for the charge.
+key_data,MEC-0152,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0152,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0153,Market Name,SRC-0111,Carbon Price Support section,Page lists Carbon Price Support rates.
+key_data,MEC-0153,Status,SRC-0111,Carbon Price Support section,Rates listed to 31 March 2028.
+key_data,MEC-0153,Notes,SRC-0121,not opened,Press-reported removal from April 2028; primary text unread. Low confidence.
+key_data,MEC-0153,Mechanism Class,SRC-0111,see Market Name citation,Classed tax because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0153,Category,SRC-0111,see Market Name citation,Category decarbonisation: the purpose the source gives for the charge.
+key_data,MEC-0153,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+key_data,MEC-0153,Commodity,SRC-0042,,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+key_data,MEC-0154,Market Name,SRC-0110,What is the UK ETS?,The page uses the name UK Emissions Trading Scheme (UK ETS).
+key_data,MEC-0154,Status,SRC-0110,What is the UK ETS?,Scheme operating; maritime added from 1 July 2026.
+key_data,MEC-0154,Commodity,SRC-0110,How do ETS work?,One allowance equals one tonne of CO2e.
+key_data,MEC-0154,Mechanism Class,SRC-0110,see Market Name citation,Classed emissions_trading because of how the charge is set and who pays it (lookup definition).
+key_data,MEC-0154,Category,SRC-0110,see Market Name citation,Category decarbonisation: the purpose the source gives for the charge.
+key_data,MEC-0154,Direction,SRC-0042,,not_applicable: a charge has no delivery direction (project convention).
+mechanism_org_role,MOR-000246,role,SRC-0100,see source note,Calculates and publishes the TNUoS tariffs under CUSC para 14.29 and bills users.
+mechanism_org_role,MOR-000247,role,SRC-0100,see source note,"Approves CUSC modifications that change the methodology (CMP463 approved for 1 April 2026, report p.9)."
+mechanism_org_role,MOR-000248,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000249,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000250,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000251,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000252,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000253,role,SRC-0117,see source note,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0117 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+mechanism_org_role,MOR-000254,role,SRC-0118,see source note,Ofgem is reviewing DUoS reform and has granted derogations on residuals.
+mechanism_org_role,MOR-000255,role,SRC-0101,see source note,Publishes the fixed BSUoS tariffs and runs the tariff-setting process.
+mechanism_org_role,MOR-000256,role,SRC-0101,see source note,Approved CMP408/CMP415 in October 2024 (report p.5).
+mechanism_org_role,MOR-000257,role,SRC-0119,see source note,Elexon recovers its costs and its agents' costs from BSC Parties under BSC Section D.
+mechanism_org_role,MOR-000258,role,SRC-0106,see source note,"LCCC determines the interim levy rate and total reserve amount (SI 2014/2014 regs 6 and 10, per SRC-0105)."
+mechanism_org_role,MOR-000259,role,SRC-0116,see source note,The supplier obligation regulations are DESNZ policy; DESNZ responded on the levy budgets.
+mechanism_org_role,MOR-000260,role,SRC-0116,see source note,LCCC sets the operational costs levy rate from its budget (reg 23 of SI 2014/2014).
+mechanism_org_role,MOR-000261,role,SRC-0116,see source note,DESNZ consulted on and decided the LCCC budget.
+mechanism_org_role,MOR-000262,role,SRC-0108,see source note,Provisional: Part 3 of SI 2014/3354 (contents read) creates the charge; the Electricity Settlements Company is the settlement body. EMRS calculates each supplier's monthly schedule (SRC-0123). Verify the body that invoices (R-051).
+mechanism_org_role,MOR-000263,role,SRC-0123,see source note,EMRS issues each supplier a schedule of monthly charges and credit cover.
+mechanism_org_role,MOR-000264,role,SRC-0116,see source note,DESNZ owns the Capacity Market regulations and the ESC budget decision.
+mechanism_org_role,MOR-000265,role,SRC-0116,see source note,The levy funds the ESC budget (reg 9 of SI 2014/3354).
+mechanism_org_role,MOR-000266,role,SRC-0116,see source note,DESNZ consulted on and decided the ESC budget.
+mechanism_org_role,MOR-000267,role,SRC-0114,see source note,Ofgem administers the Renewables Obligation and publishes the buy-out price (SRC-0113).
+mechanism_org_role,MOR-000268,role,SRC-0114,see source note,DESNZ sets the obligation level under the Renewables Obligation Order 2015.
+mechanism_org_role,MOR-000269,role,SRC-0120,see source note,Ofgem publishes the levelisation reports for the Feed-in Tariff scheme.
+mechanism_org_role,MOR-000270,role,SRC-0105,see source note,LCCC determines the Nuclear RAB interim levy rate (Nuclear RAB (Revenue Collection) Regulations 2023 reg 5).
+mechanism_org_role,MOR-000271,role,SRC-0116,see source note,DESNZ decided the Nuclear RAB operational costs levy budget.
+mechanism_org_role,MOR-000272,role,SRC-0103,see source note,NESO sets the tariff under licence condition F8 and collects it from suppliers.
+mechanism_org_role,MOR-000273,role,SRC-0103,see source note,NESO reports to Ofgem under condition F8 Part D (statement para 1.7).
+mechanism_org_role,MOR-000274,role,SRC-0111,see source note,HMRC publishes the rates and collects the levy (the supplier charges the customer).
+mechanism_org_role,MOR-000275,role,SRC-0112,see source note,"Rates are fixed in Finance Acts; the 2028 changes are legislated in Finance Bill 2026-27. Publisher of SRC-0112 not confirmed, so this row is provisional."
+mechanism_org_role,MOR-000276,role,SRC-0111,see source note,HMRC page lists the CPS rates and who is liable.
+mechanism_org_role,MOR-000277,role,SRC-0121,see source note,Provisional: the source naming the Treasury was not opened.
+mechanism_org_role,MOR-000278,role,SRC-0110,see source note,"The UK ETS Authority runs the scheme (members: UK, Scottish and Welsh governments and DAERA)."
+organisations,ORG-0050,name,SRC-0111,see source note,Organisation named in the source; see ORGANISATIONS notes for limits.
+organisations,ORG-0051,name,SRC-0121,see source note,Organisation named in the source; see ORGANISATIONS notes for limits.
+organisations,ORG-0052,name,SRC-0110,see source note,Organisation named in the source; see ORGANISATIONS notes for limits.
+lk_mechanism_class,network_charge,definition,SRC-0100,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_mechanism_class,system_charge,definition,SRC-0101,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_mechanism_class,policy_levy,definition,SRC-0116,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_mechanism_class,tax,definition,SRC-0111,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_mechanism_class,emissions_trading,definition,SRC-0110,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_category,network_cost_recovery,definition,SRC-0100,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_category,balancing_cost_recovery,definition,SRC-0101,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_category,decarbonisation,definition,SRC-0110,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_commodity,emissions_allowance,definition,SRC-0110,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_commodity,not_applicable,definition,SRC-0042,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+lk_org_type,statutory_authority,definition,SRC-0110,see source note,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.

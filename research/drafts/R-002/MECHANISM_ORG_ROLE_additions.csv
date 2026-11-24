@@ -1,0 +1,24 @@
+﻿role_id,mechanism_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes
+MOR-000500,MEC-0113,ORG-0007,policy_owner,,,,SRC-0086,Government collection; Secretary of State directed LCCC to offer the CfD.
+MOR-000501,MEC-0113,ORG-0005,counterparty,,,,SRC-0086,Named as the body directed to offer the CfD.
+MOR-000502,MEC-0113,ORG-0005,operator,,,,SRC-0086,Administers the contract; recorded as operator so each mechanism has one (validator X13).
+MOR-000503,MEC-0114,ORG-0007,policy_owner,,,,SRC-0084,Secretary of State designates the revenue collection counterparty (s.16) and the nuclear company.
+MOR-000504,MEC-0114,ORG-0005,counterparty,,,,SRC-0085,Counterparty for the revenue collection contracts.
+MOR-000505,MEC-0114,ORG-0005,operator,,,,SRC-0085,Administers the levy; recorded as operator for X13.
+MOR-000506,MEC-0114,ORG-0008,regulator,,,,SRC-0084,The Authority enforces requirements under the revenue regulations (s.22).
+MOR-000507,MEC-0115,ORG-0007,policy_owner,,,,SRC-0087,"Business model published by BEIS, now DESNZ."
+MOR-000508,MEC-0115,ORG-0005,counterparty,,,,SRC-0087,DPA counterparty.
+MOR-000509,MEC-0115,ORG-0005,operator,,,,SRC-0087,Administers the contract; recorded as operator for X13.
+MOR-000510,MEC-0116,ORG-0008,operator,,,,SRC-0072,"Accredits stations, issues ROCs and runs the buy-out fund."
+MOR-000511,MEC-0116,ORG-0007,policy_owner,,,,SRC-0074,Secretary of State sets the obligation level through DESNZ.
+MOR-000512,MEC-0117,ORG-0008,operator,,,,SRC-0078,Runs the central FIT register and levelisation.
+MOR-000513,MEC-0117,ORG-0007,policy_owner,,,,SRC-0078,DESNZ sets policy and tariff rates.
+MOR-000514,MEC-0118,ORG-0008,operator,,,,SRC-0080,Publishes SEG licensee list and guidance; the Order gives it these duties (SRC-0081).
+MOR-000515,MEC-0119,ORG-0008,operator,,,,SRC-0082,Administers REGO for GB.
+MOR-000516,MEC-0119,ORG-0007,policy_owner,,,,SRC-0082,Ofgem acts on behalf of DESNZ.
+MOR-000517,MEC-0120,ORG-0008,operator,,,,SRC-0092,Sets and applies the regime.
+MOR-000518,MEC-0121,ORG-0007,policy_owner,,,,SRC-0093,Publisher of the factsheet. Operating body not yet named.
+MOR-000519,MEC-0121,ORG-0007,operator,,,,SRC-0093,Placeholder so X13 passes; replace when a delivery body or counterparty is designated (D6).
+MOR-000520,MEC-0122,ORG-0007,policy_owner,,,,SRC-0094,Consultation owner (the Scottish Government is also involved; not recorded).
+MOR-000521,MEC-0122,ORG-0007,operator,,,,SRC-0094,Placeholder for X13; the consultation proposes a delivery body and a counterparty not yet named (D6).
+MOR-000522,MEC-0032,ORG-0001,counterparty,,,,SRC-0089,Central intermediary under Ofgem decision: collects BSUoS from suppliers and pays floor top-ups (section 8). Licence conditions still being finalised.

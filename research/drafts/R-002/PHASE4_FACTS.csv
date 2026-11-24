@@ -1,0 +1,81 @@
+﻿fact_id,mechanism_id,attribute,value,unit,valid_from,valid_to,source_id,locator,confidence,note
+F-001,MEC-0031,legal_basis,Energy Act 2013 Part 2 Ch 2 (ss.6-26); Contracts for Difference (Allocation) Regulations 2014 (SI 2014/2011),,,,SRC-0095,"s.6, s.13; SRC-0053 reg 2",high,
+F-002,MEC-0031,funding_route,"Supplier obligation: suppliers pay the counterparty (funded_by: CfD supplier obligation levy, for R-003)",,,,SRC-0095,s.9,high,
+F-003,MEC-0031,allocation_method,"Sealed bid; one sealed bid per project for offshore, onshore and solar; up to four flexible bids for other technologies (AR8)",,2026-07-06,,SRC-0066,Sealed bids,medium,Secondary source
+F-004,MEC-0031,allocation_frequency,Annual rounds from AR5,,2023,,SRC-0021,collection page,high,"AR1 Oct 2014, AR2 2017, AR3 2019, AR4 2021-22"
+F-005,MEC-0031,contract_length,15 or 20 years depending on technology (AR7),years,2026-01-14,,SRC-0065,AR7 and AR7a section,medium,Per-technology split not given
+F-006,MEC-0031,strike_price AR7 offshore England/Wales,91.20,GBP/MWh (2024 prices),2026-01-14,,SRC-0063,results,high,
+F-007,MEC-0031,strike_price AR7 offshore Scotland,89.49,GBP/MWh (2024 prices),2026-01-14,,SRC-0063,results,high,
+F-008,MEC-0031,strike_price AR7 floating offshore,216.46,GBP/MWh (price year not stated),2026-01-14,,SRC-0063,results,medium,
+F-009,MEC-0031,strike_price AR7a onshore wind,72.24,GBP/MWh (2024 prices),2026-02-10,,SRC-0064,results,high,21% below ASP of 92
+F-010,MEC-0031,strike_price AR7a solar,65.23,GBP/MWh (2024 prices),2026-02-10,,SRC-0064,results,high,13% below ASP of 75
+F-011,MEC-0031,capacity_awarded AR7 offshore,8.4,GW,2026-01-14,,SRC-0063,results,high,
+F-012,MEC-0031,capacity_awarded AR7a solar / onshore / tidal,4.9 / 1.3 / 0.0209,GW,2026-02-10,,SRC-0064,results,high,
+F-013,MEC-0031,"administrative_strike_price AR8 offshore / floating (FLOW, ODOW) / solar / onshore",113 / 271 / 75 / 92,GBP/MWh (2024 prices),2026-07-06,,SRC-0066,Administrative Strike Prices,medium,Secondary; verify against the Allocation Framework
+F-014,MEC-0031,indexation,Base Year CPI reverts to October CPI of the year before the Base Year (AR8),,2026-07-06,,SRC-0066,Indexation,medium,Secondary
+F-015,MEC-0031,clean_industry_bonus_budget AR8,515,GBP million,2026-07-18,,SRC-0066,Clean Industry Bonus,medium,Secondary
+F-016,MEC-0031,counterparty,Low Carbon Contracts Company (LCCC); delivery body NESO,,,,SRC-0065,NESO role,high,
+F-017,MEC-0029,allocation_method,Descending clock auction,,,,SRC-0070,"CM Rules 5.5.9, Appendix A",high,
+F-018,MEC-0029,clearing_price DY2026/27,5.00,GBP/kW/yr,2026-03-04,,SRC-0071,"Section 4: Clearing Round 15, 3-4 March 2026",high,
+F-019,MEC-0029,capacity_procured DY2026/27,7192.317,MW,2026-03-04,,SRC-0071,Section 4,high,
+F-020,MEC-0029,target_capacity DY2026/27,6.3,GW,,,SRC-0068,parameter table,high,
+F-021,MEC-0029,price_cap,75,GBP/kW/yr,2026-02,,SRC-0068,parameter table,high,
+F-022,MEC-0029,contract_length,1 year only; multi-year agreements not awarded in T-1,years,,,SRC-0068,note under table,high,
+F-023,MEC-0029,target_capacity DY2027/28,5.0,GW,2026-07,,SRC-0069,T-1 table,high,Auction date not in source
+F-024,MEC-0030,clearing_price DY2029/30,27.10,GBP/kW/yr,2026-03-10,,SRC-0070,Section 4: Clearing Round 10,high,
+F-025,MEC-0030,capacity_procured DY2029/30,40108.608,MW,2026-03-10,,SRC-0070,Section 4,high,
+F-026,MEC-0030,target_capacity DY2029/30,39.4,GW,2026-02,,SRC-0068,parameter table,high,
+F-027,MEC-0030,contract_length,"15-year, 9-year (declared low carbon), 3-year agreements, thresholds GBP 350 / 205 / 65 per kW (2029/30); GBP 360 / 215 / 65 (2030/31)",,2026-02,,SRC-0068,table; SRC-0069 for 2030/31,high,Thresholds indexed to 2024/25 inflation
+F-028,MEC-0030,target_capacity DY2030/31,40.9,GW,2026-07,,SRC-0069,T-4 table,high,
+F-029,MEC-0030,price_cap,75,GBP/kW/yr,2026-07,,SRC-0069,T-4 table,high,
+F-030,MEC-0029,legal_basis,Electricity Capacity Regulations 2014 (SI 2014/2043); Capacity Market Rules 2014,,,,SRC-0051,"reg 2, reg 24",high,
+F-031,MEC-0113,contract_length,35,years from commissioning,,,SRC-0086,collection page,high,
+F-032,MEC-0113,strike_price,92.50 (89.50 if Sizewell C reaches FID),GBP/MWh (2012 prices),,,SRC-0086,collection page,high,
+F-033,MEC-0113,counterparty,"LCCC, directed by the Secretary of State to offer the CfD",,,,SRC-0086,collection page,high,
+F-034,MEC-0114,legal_basis,Nuclear Energy (Financing) Act 2022,,2022,,SRC-0084,Part 2,high,
+F-035,MEC-0114,counterparty,LCCC (revenue collection contracts),,2025-07-22,,SRC-0085,page text,high,
+F-036,MEC-0114,funding_route,"Levy on electricity suppliers (s.19) (funded_by: Nuclear RAB levy, for R-003)",,,,SRC-0084,s.19,high,
+F-037,MEC-0114,final_investment_decision,2025-07-22,date,2025-07-22,,SRC-0085,page text,high,
+F-038,MEC-0115,legal_basis,Energy Act 2013 s.10 direction to LCCC; Contracts for Difference (Definition of Eligible Generator) Regulations 2014,,,,SRC-0087,Energy Act 2013 and eligibility,high,
+F-039,MEC-0115,contract_length,"10 to 15 years, chosen by the generator",years,2022-11,,SRC-0087,Term length,high,
+F-040,MEC-0115,indexation,Availability payment rate fully indexed to CPI,,2022-11,,SRC-0087,Availability Payment table,high,
+F-041,MEC-0115,counterparty,LCCC,,,,SRC-0087,Parties,high,
+F-042,MEC-0115,allocation_method,"Selected through CCUS cluster sequencing, then directed by the Secretary of State",,2022-11,,SRC-0087,Energy Act 2013 and eligibility,medium,Business model summary of 2022; process may have changed
+F-043,MEC-0115,first_contract,"Net Zero Teesside Power, signed 2024-12-10",date,2024-12-10,,SRC-0088,page text,high,
+F-044,MEC-0116,legal_basis,Renewables Obligation Order 2015 (SI 2015/1947) (GB),,2015,,SRC-0073,"Parts 2, 8",high,
+F-045,MEC-0116,obligation_level,0.472,ROCs/MWh (GB),2026-04-01,2027-03-31,SRC-0074,page,high,
+F-046,MEC-0116,buy_out_price,69.34,GBP/ROC,2026-04-01,2027-03-31,SRC-0075,page,high,
+F-047,MEC-0116,indexation,CPI (was RPI) from 1 April 2026,,2026-04-01,,SRC-0075,indexation basis,high,
+F-048,MEC-0116,closure_to_new_capacity,2017-03-31 (grace periods to 2019-03-31),date,2017-03-31,,SRC-0076,page,high,Ofgem page says 1 April 2017 (SRC-0072)
+F-049,MEC-0116,scheme_end,Generators leave 2027 to 2037,,2027,2037,SRC-0076,page,high,
+F-050,MEC-0116,funding_route,Buy-out fund recycled to suppliers; cost passes to bills (R-003: RO buy-out),,,,SRC-0072,page,high,
+F-051,MEC-0116,proposed_reform,Fixed price certificates replacing tradable ROCs (consultation closes 2027-01-12),,2026-11-03,,SRC-0077,page,high,Start year not on the page
+F-052,MEC-0117,legal_basis,Feed-in Tariffs Order 2012 (SI 2012/2782),,2012,,SRC-0079,contents,high,
+F-053,MEC-0117,contract_length,10 to 25 years by technology and commissioning date,years,,,SRC-0078,End date of payments paragraph,high,
+F-054,MEC-0117,funding_route,"Levelisation across licensed suppliers by market share (funded_by: FIT levelisation, for R-003)",,,,SRC-0078,Who pays,high,
+F-055,MEC-0117,closure_to_new_applicants,2019-04-01,date,2019-04-01,,SRC-0078,first paragraph,high,
+F-056,MEC-0118,legal_basis,Smart Export Guarantee Order 2019 (SI 2019/1005) and supply licence conditions under Energy Act 2008 s.41,,2020-01-01,,SRC-0081,Explanatory note,high,
+F-057,MEC-0118,capacity_limit,5 (micro-CHP 0.05),MW,2020-01-01,,SRC-0080,page,high,
+F-058,MEC-0118,price_basis,Set by each licensee; must be above zero; no minimum,,2020-01-01,,SRC-0080,Tariff rules,high,
+F-059,MEC-0118,funding_route,Supplier costs; no levy,,2020-01-01,,SRC-0080,page,medium,Absence of a levy is inferred
+F-060,MEC-0119,legal_basis,"Electricity (Guarantees of Origin of Electricity Produced from Renewable Energy Sources) Regulations 2003 (SI 2003/2562) as amended, including SI 2022/1247",,,,SRC-0083,Part 2,medium,Base regulations not opened
+F-061,MEC-0119,allocation_method,"Issued on application, one per MWh of eligible output",,,,SRC-0082,page,high,
+F-062,MEC-0120,legal_basis,Electricity interconnector licence conditions (cap and floor); Ofgem regime handbook,,,,SRC-0092,Overview,medium,Licence conditions not read
+F-063,MEC-0120,contract_length,25,years,,,SRC-0092,Overview (p.8),high,
+F-064,MEC-0120,allocation_method,"Application windows assessed by Ofgem: pilot, Window 1 (5), Window 2 (3), Window 3 (3)",,,,SRC-0092,Scope of the handbook,high,
+F-065,MEC-0120,review_frequency,"Revenue compared with cap and floor every five years by default, or yearly where approved",,,,SRC-0092,Overview,high,
+F-066,MEC-0120,funding_route,Top-ups and clawback pass through the system operator licence (nature of the charge not read; R-003),,,,SRC-0092,Section on Nemo Link licence changes,low,
+F-067,MEC-0032,legal_basis,Ofgem regime implemented through special licence conditions; award by Ofgem decision,,,,SRC-0091,Introduction,medium,
+F-068,MEC-0032,contract_length,"minimum 20, benchmark 25",years,2025-09-23,,SRC-0089,para 2.2,high,
+F-069,MEC-0032,indexation,"Outturn CPIH, annually",,2025-09-23,,SRC-0089,paras 2.42-2.43,high,
+F-070,MEC-0032,funding_route,"BSUoS, collected by NESO from suppliers (funded_by: BSUoS, for R-003)",,2025-09-23,,SRC-0089,section 8,high,
+F-071,MEC-0032,allocation_method,"Application window, eligibility assessment, project assessment; no auction",,2025-04-08,,SRC-0096,timeline,high,
+F-072,MEC-0032,allocation_frequency,Window 1 opened 2025-04-08; later windows may follow,,2025-04-08,,SRC-0090,Next steps,high,
+F-073,MEC-0032,projects_selected,"16 (minded-to, not final)",projects,2026-06-26,,SRC-0090,press release,high,
+F-074,MEC-0121,legal_basis,Energy Independence Bill (powers to create a revenue support scheme by regulations),,2026-11-04,,SRC-0093,Legislative powers,high,
+F-075,MEC-0121,allocation_method,Allocation round then bilateral contract negotiation,,2026-11-04,,SRC-0093,Allocation,high,
+F-076,MEC-0121,funding_route,"Possible levy on electricity suppliers, modelled on CfD (for R-003)",,2026-11-04,,SRC-0093,Levy,high,
+F-077,MEC-0122,allocation_method,"Auction run by a delivery body, similar to NESO for CfDs (proposed)",,2026-10-28,,SRC-0094,summary,high,
+F-078,MEC-0122,contract_length,5 or 10 years (proposed),years,2026-10-28,,SRC-0094,summary,high,
+F-079,MEC-0122,funding_route,Supplier Obligation levy (proposed),,2026-10-28,,SRC-0094,summary,high,
+F-080,MEC-0122,allocation_frequency,First allocation round expected late 2027; contracts from 2028,,2026-10-28,,SRC-0094,summary,high,

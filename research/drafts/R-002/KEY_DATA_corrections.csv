@@ -1,0 +1,11 @@
+﻿ID,Column,Current,Proposed,source_id,note
+MEC-0029,Direction,,not_applicable,SRC-0042,A capacity payment has no up/down delivery direction (LK_DIRECTION definition).
+MEC-0029,Contract Length Band,,month_to_year,SRC-0068,T-1 awards one-year agreements only (multi-year not awarded in T-1); delivery year runs 1 October to 30 September (SRC-0067).
+MEC-0030,Status,,live,SRC-0070,T-4 auction for 2029/30 ran 10 March 2026; parameters for 2030/31 set July 2026 (SRC-0069).
+MEC-0030,Direction,,not_applicable,SRC-0042,As MEC-0029.
+MEC-0031,Direction,,not_applicable,SRC-0042,A CfD has no up/down delivery direction.
+MEC-0031,Notes,,"Covers allocation rounds AR1 to AR8 and AR7a (one scheme; rounds are sub-markets for Phase 3). AR7 cleared January 2026, AR7a February 2026; AR8 allocation framework published 6 July 2026. Agreements run 15 or 20 years by technology, so no contract length band fits (D3). Status checked 2026-11-23.",SRC-0065,Notes was blank.
+MEC-0032,Status,live,planned,SRC-0090,Only a minded-to list of 16 Window 1 projects exists (26 June 2026); no cap and floor award is final (SRC-0091).
+MEC-0032,Direction,,not_applicable,SRC-0042,As MEC-0031.
+MEC-0032,Commodity,,active_power,SRC-0089,Storage projects earn revenue from energy and balancing services; low confidence (D5).
+MEC-0032,Notes,,"Ofgem regime: 20-year minimum (25-year benchmark) revenue cap and floor, indexed to CPIH; floor top-ups funded through BSUoS with NESO as payment intermediary. Window 1 final decisions expected later in 2026. Status checked 2026-11-23.",SRC-0089,Notes was blank.
