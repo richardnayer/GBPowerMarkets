@@ -45,8 +45,10 @@ What is checked
         should join up without gaps or overlaps (warning)
     X6  organisations: valid_from <= valid_to; no row is its own parent or predecessor, and the
         chains have no loops; a predecessor's valid_to is before its successor's valid_from
-    X7  sources: url is an absolute http(s) URL unless source_type is internal; a publisher written
-        as an ORG- ID must exist (a publisher given as a plain name is a warning)
+    X7  sources: url is an absolute http(s) URL unless source_type is internal; the publisher is an
+        ORG- ID that exists in organisations (error; a plain name is no longer accepted, R-032).
+        A blank publisher is a warning unless source_type is internal (not yet confirmed; human
+        decision 2026-11-24 for SRC-0117)
     X8  sources: reuse_terms is blank for a non-internal source (warning)
     X9  every source is referenced by at least one foreign key, including citations.source_id
         (error since R-055; a source nothing points at has no purpose in the package)
@@ -940,7 +942,11 @@ def cross_table_rules(tables, report):
                 if org_ids is not None and pub not in org_ids:
                     report.error(scope, 'X7 sources', f'{sid}: publisher {pub} is not in organisations')
             elif pub:
-                report.warn(scope, 'X7 sources', f'{sid}: publisher {pub!r} is a name, not an ORG- ID')
+                report.error(scope, 'X7 sources', f'{sid}: publisher {pub!r} is a name, not an ORG- ID '
+                             '(R-032: publisher is a foreign key to organisations)')
+            elif not internal:
+                report.warn(scope, 'X7 sources', f'{sid}: publisher is blank (not yet confirmed); only an '
+                            'internal source has no publisher by design')
             if not internal and not s.get('reuse_terms'):
                 report.warn(scope, 'X8 reuse terms', f'{sid}: reuse_terms is blank (R-019)')
 

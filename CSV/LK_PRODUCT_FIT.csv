@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+standard,Standard,"A product defined in the Elexon Flexibility Market Rules on product definitions (FMR-PD Table 3), which DNOs are expected to use.",SRC-0026
+legacy,Legacy,"A product from the earlier Energy Networks Association active power product set (Sustain, Secure, Dynamic, Restore), which the FMR-PD standard products replace.",SRC-0029
+non_standard,Non-standard,"A DNO-specific product outside the FMR-PD standard set, offered under a derogation from the market rules.",SRC-0012

@@ -150,7 +150,10 @@ def load_order(resources):
     while pending:
         ready = [n for n in pending if deps[n] <= done]
         if not ready:
-            raise BuildError('circular foreign keys between tables: ' + ', '.join(pending))
+            # R-032: sources.publisher -> organisations and organisations.source_id -> sources form a cycle.
+            # Rows load with defer_foreign_keys=ON and PRAGMA foreign_key_check runs afterwards, so the order
+            # inside a cycle does not matter: load the table with the fewest unmet parents first.
+            ready = [min(pending, key=lambda n: len(deps[n] - done))]
         for n in ready:
             order.append(n)
             done.add(n)

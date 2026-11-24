@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+utilisation_only,Utilisation only,"The provider is paid only for energy delivered when instructed; there is no availability payment (FMR-PD Table 2, payment structure).",SRC-0026
+availability_and_utilisation,Availability and utilisation,"The provider is paid both to be available in an agreed window and for energy delivered when instructed (FMR-PD Table 2, payment structure).",SRC-0026
+not_applicable,Not applicable,"FMR-PD defines no value for this product, because it is a legacy or non-standard product outside Table 3. The payment structure of such a product is in its definition text.",SRC-0026

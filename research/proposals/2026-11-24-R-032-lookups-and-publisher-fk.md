@@ -74,3 +74,7 @@ SRC-0002 to ORG-0041; the 12 legislation.gov.uk sources (SRC-0051, 0052, 0053, 0
 ## Next free IDs after this draft
 
 ORG-0046 (the range ORG-0041 to 0045 is used up), SRC-0147 (SRC-0140 to 0146 used), CIT-000808 (CIT-000800 to 0807 used). The apply step re-checks these against any rows that R-089 adds.
+
+## Applied
+
+Human decisions 2026-11-24: D1-D4 and D6-D8 approved as recommended; D5: UK Parliament dropped for now. Applied the same day with `scripts/apply_r032.py` (backup `research/backups/2026-11-24-pre-r032/`). Left out: ORG-0045, SRC-0145, CIT-000807 and the `legislature` org type. SRC-0117's publisher is blank; `validate.py` X7 treats a blank publisher on a non-internal source as a warning (not yet confirmed), not an error. CHANGE_LOG +75 (CHG-003739..003813). Validator 0 errors, 8 warnings; SQLite builds 65 tables. R-096 re-checks Parliament.

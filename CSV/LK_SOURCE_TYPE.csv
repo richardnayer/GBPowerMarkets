@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+primary,Primary,"The document comes from the body that makes the rule, runs the scheme or publishes the data it describes (regulator, system operator, code administrator, exchange, government, legislation).",SRC-0042
+secondary,Secondary,"The document reports or interprets a primary source (law-firm note, press report, academic paper). Use only as supporting context; the standing preference is a primary source. No row uses it yet.",SRC-0042
+internal,Internal,"A project document, such as a design proposal or a backup of earlier data. Its url may be a path inside this repository, and its publisher may be blank.",SRC-0042

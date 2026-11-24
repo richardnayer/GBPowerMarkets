@@ -12,3 +12,7 @@ industry_body,Industry body,An association of licensed companies that develops s
 platform_provider,Platform provider,"A company or joint initiative that runs a software platform on which buyers and providers register, trade, dispatch or settle flexibility services, without itself buying or selling the service.",SRC-0013
 statutory_authority,Statutory authority,"A body, or a group of governments acting together, that legislation names to run a scheme and that is not a company.",SRC-0108
 tax_authority,Tax authority,"A government body that collects a tax and publishes its rates and guidance, but does not set energy policy or run a scheme itself.",SRC-0107
+registry,Public registry,"A public body that keeps an official register and makes it available to the public, for example the register of companies.",SRC-0140
+official_publisher,Official publisher,A government body that is the official archive or publisher of legislation and other state records.,SRC-0141
+contractual_body,Contractual body,A body formed by contract among member organisations to coordinate common tasks; it has no legal personality of its own.,SRC-0142
+code_company,Code company,The company that is named as a party to an industry code agreement and carries its legal framework. It is not necessarily the body that provides the code secretariat.,SRC-0143
