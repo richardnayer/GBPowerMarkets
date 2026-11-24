@@ -51,3 +51,7 @@ SRC-0036 and SRC-0034 were fetched again (NESO pages); no new rows for them. SRC
 - Resolve MEC-0024 (see 1) before drafting its summary; also decide MEC-0025's status.
 - Read the Y-1 and Y-4 service terms for contract length, payment and eligibility; read the LCM service page (Piclo) for pricing and size.
 - Add `replaces` relationship DFS to LCM is already REL-0043; add MEC-0023 `part_of` links if the human wants a stability market family.
+
+## Applied
+
+Approved 2026-11-24 with one wording change: the MEC-0019 summary says NESO "has announced that the Demand Flexibility Service is to replace it from 7 October 2026". MEC-0024 held for R-076. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch3/approved/` (backup `research/backups/2026-11-24-pre-r004-b3/`, CHANGE_LOG +27).

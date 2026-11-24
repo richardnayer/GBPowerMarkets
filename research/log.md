@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-006 batch 2 and R-004 batch 3 applied (main session)
+**Outcome:** done.
+**Summary:** Human approved both as recommended. R-006 batch 2: statuses and `status_as_of` for 20 NESO mechanisms (STOR and Distributed ReStart `closed`; OFR kept `live`), 5 milestones, Slow Reserve `replaces` STOR; unconfirmed items held (Slow Reserve go-live date, Quick Reserve replaces OFR). R-004 batch 3: 8 summaries. Leads passed to R-076. Validator 0 errors, 10 warnings.
+**Proposal:** research/proposals/2026-11-24-R-006-status-batch2.md; research/proposals/2026-11-24-R-004-description-batch3.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-24 · R-006 batch 2 · status and `status_as_of`, NESO services (MEC-0001..0017, 0024..0028)
 **Outcome:** partial, pending review (CSV/ untouched; dry-run passes, validator 0 errors).
 **Summary:** 20 mechanisms get `status_as_of` 2026-11-24; MEC-0016 STOR and MEC-0025 Distributed ReStart (a project that ended Oct 2023) go to `closed`; MEC-0017 OFR stays `live` with no date (closure still in the future tense); MEC-0024 ESRE untouched. Drafted SRC-0168..0173, CIT-000866..000909, MIL-000012..000018, REL-0044..0047 (SR replaces STOR, QR replaces OFR).

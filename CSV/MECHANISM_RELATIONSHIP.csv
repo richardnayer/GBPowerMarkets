@@ -42,3 +42,5 @@ REL-0040,MEC-0122,MEC-0127,funded_by,,,SRC-0094,Proposal only: the consultation 
 REL-0041,MEC-0029,MEC-0129,funded_by,,,SRC-0119,Suppliers pay the monthly supplier charge to fund Capacity Market payments.,proposed,,
 REL-0042,MEC-0029,MEC-0130,funded_by,,,SRC-0112,The settlement costs levy pays for the Electricity Settlements Company to run the Capacity Market.,proposed,,
 REL-0043,MEC-0028,MEC-0019,replaces,2026-10-07,,SRC-0160,NESO page: from 7 October 2026 DFS replaces the Local Constraint Market for constraint management actions. Same date caveat as the MEC-0019 closed milestone.,proposed,,
+REL-0044,MEC-0012,MEC-0016,replaces,,,SRC-0148,NESO STOR page: the service has been replaced by Slow Reserve. Valid_from left blank (no source date for the replacement).,proposed,,
+REL-0045,MEC-0013,MEC-0016,replaces,,,SRC-0148,As REL-0044 (Slow Reserve covers both directions).,proposed,,
