@@ -9,6 +9,12 @@ Usage
   python scripts/coverage_report.py --no-columns    leave out the per-column listing
   python scripts/coverage_report.py --package PATH  read another datapackage.json
   python scripts/coverage_report.py --out DIR       output folder (default build/coverage)
+  python scripts/coverage_report.py --check         also apply the release thresholds; exit 1 if any is missed
+  python scripts/coverage_report.py --check --thresholds FILE.json   override defaults (R-086)
+
+Release check (--check, R-086): THRESHOLDS below is the default table; a JSON file given with
+--thresholds overrides any key. Every miss is printed as FAIL with the measured value. The data is
+expected to fail today (research is not finished); the check is a pre-release gate, not a validator.
 
 Scope: only non-deprecated mechanisms, and rows of other tables that belong to them and are not
 deprecated. ORGANISATIONS and SOURCES are counted whole. Lookup tables (LK_*), CITATIONS and
@@ -70,6 +76,22 @@ ITEM = {'description': 'R-004', 'status_date': 'R-006', 'operator': 'R-051/R-050
         'dso_variant': 'R-068..R-073', 'dso_details': 'R-015', 'subtype': 'R-015/R-024/R-078/R-079',
         'sub_market': 'R-065/R-067/R-068..R-073/R-080', 'parameters': 'R-052/R-067/R-065/R-080',
         'eligibility': 'R-074..R-077', 'blank_cells': 'R-074..R-077', 'contract_length': 'R-068..R-073/R-080'}
+
+# Release thresholds (R-086). Edit here or override with --thresholds FILE.json (same keys).
+THRESHOLDS = OrderedDict([
+    ('min_cited_share_pct', 90),            # filled cells with a citation or record source, all profiled tables
+    ('min_filled_share_pct', 75),           # filled / (filled + blank), columns outside OPTIONAL
+    ('max_live_without_summary', 0),        # live mechanisms with no DESCRIPTION summary
+    ('max_live_without_status', 0),         # blank status
+    ('max_live_without_status_as_of', 0),   # status with no status_as_of date
+    ('max_live_without_operator', 0),       # no operator/delivery_body role (OTC exempt)
+    ('max_live_without_citation', 0),       # no CITATIONS row at all
+    ('max_priority1_gaps', 0),              # gaps.csv rows with priority 1
+    ('max_sources_blank_reuse_terms', 0),   # non-internal sources only
+    ('max_sources_blank_accessed_date', 0),
+    ('max_sources_blank_publisher', 0),     # non-internal sources only
+    ('max_milestones_blank_source', 0),
+])
 
 
 def load(package_relpath):
@@ -305,6 +327,61 @@ def write_csv(path, rows, fields):
         w.writerows(rows)
 
 
+def profile_sources(tables):
+    """Blank-cell profile of SOURCES and MILESTONE source coverage (R-086)."""
+    out = OrderedDict()
+    src = tables.get('sources')
+    if src is not None and src.ok:
+        recs = [r for r in src.records if r.get('record_status') != 'deprecated']
+        out['sources'] = len(recs)
+        for col in ('reuse_terms', 'accessed_date', 'publisher', 'version_or_date', 'archive_url'):
+            if col in src.header:
+                rows = [r for r in recs if r.get(col, '') == '']
+                if col in ('publisher', 'reuse_terms'):      # internal sources have neither
+                    rows = [r for r in rows if r.get('source_type') != 'internal']
+                out[col] = [r['source_id'] for r in rows]
+        used = {r['source_id'] for r in tables['citations'].records} if 'citations' in tables else set()
+        for name, t in tables.items():
+            if name not in ('sources', 'citations') and 'source_id' in t.header:
+                used.update(r['source_id'] for r in t.records if r.get('source_id'))
+        out['unused'] = [r['source_id'] for r in recs if r['source_id'] not in used]
+        out['by_type'] = Counter(r.get('source_type', '') for r in recs)
+    ms = tables.get('milestone')
+    if ms is not None and ms.ok:
+        out['milestones'] = len(ms.records)
+        out['milestone_blank_source'] = [r['milestone_id'] for r in ms.records if not r.get('source_id')]
+    return out
+
+
+def run_checks(th, cols, gaps, lines, sprof):
+    """Return (name, measured, limit, ok, direction) tuples."""
+    filled = sum(c['filled'] for c in cols)
+    cited = sum(c['cited'] for c in cols)
+    ofilled = sum(c['filled'] for c in cols if c['column'] not in OPTIONAL)
+    oblank = sum(c['blank'] for c in cols if c['column'] not in OPTIONAL)
+    g = Counter(x['gap_type'] for x in gaps)
+    res = []
+
+    def lo(key, val):
+        res.append((key, val, th[key], val >= th[key], 'min'))
+
+    def hi(key, val):
+        res.append((key, val, th[key], val <= th[key], 'max'))
+    lo('min_cited_share_pct', round(100 * cited / filled, 1) if filled else 0)
+    lo('min_filled_share_pct', round(100 * ofilled / (ofilled + oblank), 1) if ofilled + oblank else 0)
+    hi('max_live_without_summary', sum(1 for l in lines if l['summary'] != 'yes'))
+    hi('max_live_without_status', g['blank_status'])
+    hi('max_live_without_status_as_of', g['no_status_date'] + g['blank_status'])
+    hi('max_live_without_operator', g['no_operator'])
+    hi('max_live_without_citation', sum(1 for l in lines if l['citation_rows'] == 0))
+    hi('max_priority1_gaps', sum(1 for x in gaps if x['priority'] == 1))
+    hi('max_sources_blank_reuse_terms', len(sprof.get('reuse_terms', [])))
+    hi('max_sources_blank_accessed_date', len(sprof.get('accessed_date', [])))
+    hi('max_sources_blank_publisher', len(sprof.get('publisher', [])))
+    hi('max_milestones_blank_source', len(sprof.get('milestone_blank_source', [])))
+    return res
+
+
 def pct(a, b):
     return f'{100 * a // b:3d}%' if b else '  - '
 
@@ -314,6 +391,8 @@ def main(argv=None):
     ap.add_argument('--package', default=DEFAULT_PACKAGE)
     ap.add_argument('--out', default=os.path.join('build', 'coverage'))
     ap.add_argument('--no-columns', action='store_true', help='leave out the per-column listing')
+    ap.add_argument('--check', action='store_true', help='apply release thresholds; exit 1 if any is missed')
+    ap.add_argument('--thresholds', help='JSON file overriding the default THRESHOLDS keys (with --check)')
     args = ap.parse_args(argv)
     try:
         sys.stdout.reconfigure(errors='replace')
@@ -388,8 +467,44 @@ def main(argv=None):
     P(f'Mechanisms with no citation row at all: {nolines} of {len(lines)}; with a summary: '
       f'{sum(1 for l in lines if l["summary"] == "yes")}; with a status date: '
       f'{sum(1 for l in lines if l["status_date"] == "yes")}')
+    P('')
+    sp = profile_sources(tables)
+    if sp:
+        P('Sources and milestones (R-086)')
+
+        def ids(lst):
+            return (' ' + ', '.join(lst[:8]) + (' ...' if len(lst) > 8 else '')) if lst else ''
+        if 'sources' in sp:
+            P(f'  sources: {sp["sources"]} rows; by type: ' + ', '.join(f'{k} {v}' for k, v in sp['by_type'].most_common()))
+            for col in ('reuse_terms', 'accessed_date', 'publisher', 'version_or_date', 'archive_url'):
+                if col in sp:
+                    note = ' (non-internal only)' if col in ('publisher', 'reuse_terms') else ''
+                    P(f'    blank {col}{note}: {len(sp[col])}{ids(sp[col])}')
+            P(f'    not referenced by any citation or record source_id: {len(sp["unused"])}{ids(sp["unused"])}')
+        if 'milestones' in sp:
+            P(f'  milestones: {sp["milestones"]} rows; blank source_id: {len(sp["milestone_blank_source"])}')
+        P('')
     P('Files written: ' + args.out.replace(os.sep, '/') + '/gaps.csv, columns.csv, mechanisms.csv')
-    return 0
+    if not args.check:
+        return 0
+    th = OrderedDict(THRESHOLDS)
+    if args.thresholds:
+        import json
+        with open(args.thresholds, encoding='utf-8') as f:
+            over = json.load(f)
+        bad = [k for k in over if k not in th]
+        if bad:
+            P('Unknown threshold key(s): ' + ', '.join(bad))
+            return 2
+        th.update(over)
+    res = run_checks(th, cols, gaps, lines, sp)
+    P('')
+    P('Release check (R-086): ' + (args.thresholds or 'default thresholds'))
+    for name, val, lim, ok, d in res:
+        P(f'  {"PASS" if ok else "FAIL"}  {name:34s} measured {val:>7}   {"at least" if d == "min" else "at most"} {lim}')
+    fails = [r for r in res if not r[3]]
+    P(f'{len(fails)} of {len(res)} checks failed' + ('' if fails else '; release check passed'))
+    return 1 if fails else 0
 
 
 if __name__ == '__main__':
