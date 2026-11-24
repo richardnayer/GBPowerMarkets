@@ -33,7 +33,7 @@ The structure is final (59 tables, R-001 Phases 1-4). The next phase is research
 _Order = value. The first items unlock or speed up the rest, then come the filling items, then the rest. Pick the first open item you can do. Re-planned by R-059 on 2026-11-24 for the "fill the database" phase._
 
 - [ ] **P1 · R-004 · Fill DESCRIPTION summaries.** `DESCRIPTION.csv` has 7 rows for about 76 active mechanisms (a row exists only when there is a value). Draft `summary_paragraph` (2-4 sentences, own words, cited) for about 10 mechanisms per run, creating `proposed` DESCRIPTION rows. Batches; mark each when done:
-  - [x] batch 1: NESO frequency response, MEC-0001..0009 _(drafted 2026-11-24, pending review: research/proposals/2026-11-24-R-004-description-batch1.md; drafts in research/drafts/R-004/batch1/; scratch test 0 errors)_
+  - [x] batch 1: NESO frequency response, MEC-0001..0009 _(approved and applied 2026-11-24 with `scripts/apply_r004_b1.py`: DESCRIPTION +9, SOURCES +2, CITATIONS +17, CHANGE_LOG +28; backup `research/backups/2026-11-24-pre-r004-b1/`; proposal research/proposals/2026-11-24-R-004-description-batch1.md)_
   - [ ] batch 2: NESO reserve, MEC-0014..0018 (MEC-0010..0013 already have rows)
   - [ ] batch 3: NESO constraints, voltage, stability, restoration, MEC-0019..0028
   - [ ] batch 4: Balancing Mechanism and OTC, MEC-0026, 0033, 0034, and exchange auctions and continuous, MEC-0057..0066 (MEC-0062 and 0063 have rows)

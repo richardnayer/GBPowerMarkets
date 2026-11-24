@@ -46,3 +46,8 @@ Existing sources reused: SRC-0047 (Response Services Procurement Rules v6, effec
 ## Follow-up
 - R-087: confirm the MARKET_INFO auction and gate-closure fields for MEC-0007 and MEC-0009 and the market-period definition (items 1-4 above).
 - Fetch the Response Service Terms and the Static FFR Service Terms for activation details (Service Terms were not text-readable here).
+
+## Applied
+
+Approved by the human on 2026-11-24 and applied the same day with `scripts/apply_r004_b1.py` (DESCRIPTION +9, SOURCES +2, CITATIONS +17, CHANGE_LOG +28, CHG-003708..003735; backup `research/backups/2026-11-24-pre-r004-b1/`). Validator: 0 errors, 26 warnings. Rows stay `proposed`. The contradictions above go to R-087 and R-027.
+
