@@ -909,9 +909,13 @@
           {
             "name": "delivery_start_date",
             "type": "date",
-            "description": "First delivery date covered (e.g. a regulatory or delivery year)."
+            "description": "First day of the delivery period this sub-market covers, for example the first day of a delivery year or of a round's delivery window. Blank means not researched. v_sub_market derives the delivery status (not started, ongoing, ended) from this and delivery_end_date and today's date (R-064); the status is not stored."
           },
-          {"name": "delivery_end_date", "type": "date", "description": "Last delivery date covered."},
+          {
+            "name": "delivery_end_date",
+            "type": "date",
+            "description": "Last day of the delivery period this sub-market covers. Blank means not researched or open-ended. See delivery_start_date for the derived delivery status."
+          },
           {
             "name": "status",
             "type": "string",

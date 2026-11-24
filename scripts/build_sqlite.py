@@ -44,6 +44,8 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
   v_sub_market      one row per SUB_MARKET row, with the family name, labels and the contract-length flags
                     (day, week, month, year, multi-year) derived from min/max_contract_length, or from the band
                     when those are blank (R-022). Durations are read as PnY, PnM, PnW or PnD (365, 30, 7, 1 days)
+                    The Delivery Status column (R-064) is derived at build time from delivery_start_date and
+                    delivery_end_date and today's date: 'not started', 'ongoing' or 'ended' (blank without dates)
   v_eligibility, v_parameter_values   the long tables with names and labels
   v_mechanism_relationship  one row per MECHANISM_RELATIONSHIP row in each direction (2 rows per stored row):
                     the reading from the first mechanism ('is co-optimised with') and the inverse reading from
@@ -445,7 +447,14 @@ LEFT JOIN lk_contract_length_band b ON b.code = s.contract_length_band"""
                 f'{flag(30)} AS "Month Contracts"', f'{flag(365)} AS "Year Contracts"',
                 "CASE WHEN g.basis IS NULL THEN NULL WHEN g.open_ended = 1 OR g.hi_days > 365 THEN 'yes' "
                 "ELSE 'no' END AS \"Multi-Year Contracts\"",
-                'g.basis AS "Contract Length Basis"', 's.notes AS "Notes"'])
+                'g.basis AS "Contract Length Basis"',
+                # delivery status (R-064), derived from the delivery dates and today's date, never stored
+                "CASE WHEN NULLIF(s.delivery_start_date, '') IS NULL AND NULLIF(s.delivery_end_date, '') IS NULL THEN NULL "
+                "WHEN NULLIF(s.delivery_end_date, '') < date('now') THEN 'ended' "
+                "WHEN NULLIF(s.delivery_start_date, '') > date('now') THEN 'not started' "
+                "WHEN NULLIF(s.delivery_start_date, '') IS NULL THEN NULL "
+                "ELSE 'ongoing' END AS \"Delivery Status\"",
+                's.notes AS "Notes"'])
     views['v_sub_market'] = ('SELECT ' + ',\n  '.join(items) + '\nFROM sub_market s\n'
                              + 'JOIN mechanism k ON k.mechanism_id = s.mechanism_id\n'
                              + 'JOIN vh_sub_market_range g ON g.sub_market_id = s.sub_market_id\n'

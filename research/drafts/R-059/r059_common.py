@@ -204,3 +204,9 @@ def convert_old_citations(path, mapper, skip_records=()):
 # MOR IDs: R-002's provisional MOR-000500..000522 -> 000246..000268; R-003's MOR-000246..000278 -> 000269..000301
 MOR2 = {f'MOR-{500 + i:06d}': f'MOR-{MOR0 + i:06d}' for i in range(23)}
 MOR3 = {f'MOR-{246 + i:06d}': f'MOR-{MOR0 + 23 + i:06d}' for i in range(33)}
+# Role rows dropped by the human's decisions of 2026-11-24 (R-064): the 5 placeholder operator rows (LCCC for
+# HPC, Nuclear RAB and DPA; DESNZ for H2P and WCfD), the 6 provisional DUoS operator rows (one per DNO group)
+# and the inferred Capacity Market supplier charge operator (ESC). Not renumbered: gaps in MOR- IDs are fine.
+DROP_MOR = {'MOR-000248', 'MOR-000251', 'MOR-000255', 'MOR-000265', 'MOR-000267',
+            'MOR-000271', 'MOR-000272', 'MOR-000273', 'MOR-000274', 'MOR-000275', 'MOR-000276',
+            'MOR-000285'}

@@ -3,3 +3,5 @@ active_power,Active power and energy,"Real power, measured in MW, and the energy
 reactive_power,Reactive power,"The part of AC power set by the phase difference between voltage and current, measured in MVAr. It is absorbed or injected to control voltage.",SRC-0038
 stability,Stability (inertia and short-circuit level),Contributions to system inertia and short-circuit level that help the system withstand disturbances.,SRC-0033
 firm_capacity,Firm capacity,"A commitment to have reliable capacity (MW) available at times of system stress, paid for separately from any energy sold.",SRC-0022
+emissions_allowance,Emissions allowance,"A tradable permit to emit one tonne of carbon dioxide equivalent, issued under an emissions trading scheme.",SRC-0108
+not_applicable,Not applicable,"Researched: the mechanism trades or delivers no commodity. It is a charge, levy or tax worked out from a quantity or a sum of money.",SRC-0042

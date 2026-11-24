@@ -9,7 +9,7 @@ mechanism,MEC-0031,record_status,draft,proposed,SRC-0065,New sourced facts (J4).
 mechanism,MEC-0032,status,live,planned,SRC-0090,Only a minded-to list of 16 Window 1 projects exists (26 June 2026); no cap and floor award is final (SRC-0091).
 mechanism,MEC-0032,status_as_of,,2026-11-23,SRC-0090,Status checked on the date the sources were read.
 mechanism,MEC-0032,direction,,not_applicable,SRC-0042,A cap and floor has no up/down delivery direction.
-mechanism,MEC-0032,commodity,,active_power,SRC-0089,Storage projects earn revenue from energy and balancing services; low confidence (R-002 D5).
+lk_category,investment_support,definition,Encouraging investment in new low-carbon generation or storage by reducing long-term revenue risk.,"Encouraging investment in new low-carbon generation or storage, or in network assets such as interconnectors, by reducing long-term revenue risk.",SRC-0092,Widened so that the interconnector cap and floor fits the category (human decision 2026-11-24).
 mechanism,MEC-0032,notes,,"Ofgem regime: revenue cap and floor, indexed to CPIH; floor top-ups funded through BSUoS with NESO as payment intermediary. Window 1 final decisions expected later in 2026.",SRC-0089,Notes was blank.
 mechanism,MEC-0032,record_status,draft,proposed,SRC-0089,New sourced facts (J4).
 sub_market,SUB-000001,min_contract_length,,P1Y,SRC-0068,T-1 awards one-year agreements only.

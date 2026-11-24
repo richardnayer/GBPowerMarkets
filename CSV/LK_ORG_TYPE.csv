@@ -10,3 +10,5 @@ settlement_agent,Settlement agent,A company that calculates and administers sett
 code_administrator,Code administrator,A company that administers an industry code and runs the central systems and processes that the code requires.,SRC-0019
 industry_body,Industry body,An association of licensed companies that develops shared guidance and standards but does not run mechanisms itself.,SRC-0028
 platform_provider,Platform provider,"A company or joint initiative that runs a software platform on which buyers and providers register, trade, dispatch or settle flexibility services, without itself buying or selling the service.",SRC-0013
+statutory_authority,Statutory authority,"A body, or a group of governments acting together, that legislation names to run a scheme and that is not a company.",SRC-0108
+tax_authority,Tax authority,"A government body that collects a tax and publishes its rates and guidance, but does not set energy policy or run a scheme itself.",SRC-0107

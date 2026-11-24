@@ -56,7 +56,10 @@ def lookups_r003():
     lk['LK_ORG_TYPE'] = [
         {'code': 'statutory_authority', 'label': 'Statutory authority',
          'definition': 'A body, or a group of governments acting together, that legislation names to run a scheme '
-                       'and that is not a company.', 'source_id': remap3('SRC-0110')}]
+                       'and that is not a company.', 'source_id': remap3('SRC-0110')},
+        {'code': 'tax_authority', 'label': 'Tax authority',
+         'definition': 'A government body that collects a tax and publishes its rates and guidance, but does not '
+                       'set energy policy or run a scheme itself.', 'source_id': remap3('SRC-0109')}]
     lk['LK_INDUSTRY_CODE'] = [
         {'code': 'cusc', 'label': 'Connection and Use of System Code',
          'definition': 'The industry code that sets the transmission charging methodologies, including TNUoS and '
@@ -120,7 +123,7 @@ MECH_NOTES = {
     TNUOS: "Annual charge recovering transmission owners' allowed revenue from generators (zonal, per kW of "
            "transmission entry capacity) and from demand (locational plus a fixed daily residual per site). Billed by NESO.",
     DUOS: 'Charges by each distribution network operator for use of its network, under the DCUSA charging '
-          'methodologies. Rates differ by DNO area. The six DNO operator roles are provisional until a charging '
+          'methodologies. Rates differ by DNO area. No operator role is recorded until each DNO charging '
           'statement is read (R-051).',
     BSUOS: "Recovers NESO's balancing costs and related internal costs. Paid by final demand only since April "
            "2023. Set as a fixed GBP/MWh tariff for each half-year.",
@@ -148,12 +151,12 @@ MECH_NOTES = {
          'holders.',
     CPS: 'Tax on fuels used to generate electricity, paid by generating-station owners and CHP operators. Reported '
          'by press to be removed from April 2028; the Treasury statement was not opened (R-054), so the status stays '
-         'live and no closure is recorded. Jurisdiction uk follows the R-056 seed; CPS may apply in GB only (to check).',
+         'live and no closure is recorded. Applies in Great Britain.',
     ETS: 'Cap-and-trade scheme run by the UK ETS Authority for power, industry, aviation and (from 1 July 2026) '
          'domestic maritime emissions. Allowances are issued by free allocation and auction and traded. Auction and '
          'secondary-market mechanics are not covered here (R-050).',
 }
-UK_JUR = {CCL, CPS, ETS}
+UK_JUR = {CCL}      # human decision 2026-11-24: CCL uk; UK ETS and Carbon Price Support gb
 
 
 def mechanisms_r003(cit):
@@ -169,9 +172,12 @@ def mechanisms_r003(cit):
                if r['table_name'] == 'mechanism' and r['field_name'] == 'name'}
     for m in M:
         mid = m['mechanism_id']
-        cit.add('mechanism', mid, 'jurisdiction', src=namesrc[mid], loc='', conf='low' if mid in UK_JUR else 'medium',
-                note=('Judgement: UK-wide tax or scheme, following the R-056 seed; not read from the source.'
-                      if mid in UK_JUR else 'Judgement: the charge or levy applies in Great Britain.'))
+        jnote = {CCL: 'Judgement: UK-wide tax (project owner decision 2026-11-24, following the R-056 seed); not read from the source.',
+                 CPS: 'Judgement: applies in Great Britain only (project owner decision 2026-11-24); not read from the source.',
+                 ETS: 'Judgement: the UK ETS covers Great Britain power; Northern Ireland power stays in the EU ETS under the Windsor Framework (project owner decision 2026-11-24); not read from the source.'}
+        cit.add('mechanism', mid, 'jurisdiction', src=namesrc[mid], loc='',
+                conf='low' if mid in jnote else 'medium',
+                note=jnote.get(mid, 'Judgement: the charge or levy applies in Great Britain.'))
         cit.add('mechanism', mid, 'status_as_of', src=namesrc[mid], loc='', conf='high',
                 note='Status read from the source on the stated date (accessed 2026-11-23).')
     return M
@@ -461,6 +467,8 @@ def roles_r003():
     out = []
     for r in rd(os.path.join(D3, 'MECHANISM_ORG_ROLE_additions.csv')):
         old_id = r['role_id']
+        if MOR3[old_id] in DROP_MOR:      # provisional DUoS and CM supplier charge operator rows (decision 2026-11-24)
+            continue
         r = {k: remap3(v) for k, v in r.items()}
         r['role_id'] = MOR3[old_id]
         r['sub_market_id'] = ''
@@ -474,6 +482,10 @@ def organisations_r003():
     for r in rd(os.path.join(D3, 'ORGANISATIONS_additions.csv')):
         r = {k: remap3(v) for k, v in r.items()}
         r['record_status'] = RS
+        if r['org_id'] == 'ORG-0038':      # HMRC: new tax_authority type (human decision 2026-11-24)
+            r['org_type'] = 'tax_authority'
+            r['notes'] = ('Publishes and administers the Climate Change Levy and Carbon Price Support guidance '
+                          '(GOV.UK page published by HMRC). url and registry_id not confirmed.')
         out.append(r)
     return out
 

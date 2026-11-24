@@ -7,4 +7,7 @@ voltage,Voltage,Absorbing or injecting reactive power to keep network voltages w
 stability,Stability,"Services that help the system ride through disturbances, such as inertia and short-circuit level.",SRC-0033
 restoration,Restoration,Capability to restore electricity supplies after a total or partial shutdown of the system.,SRC-0034
 capacity_adequacy,Capacity adequacy,Making sure enough reliable capacity is available to meet demand at times of system stress.,SRC-0022
-investment_support,Investment support,Encouraging investment in new low-carbon generation or storage by reducing long-term revenue risk.,SRC-0021
+investment_support,Investment support,"Encouraging investment in new low-carbon generation or storage, or in network assets such as interconnectors, by reducing long-term revenue risk.",SRC-0021
+decarbonisation,Decarbonisation,"Cutting, pricing or accounting for greenhouse-gas emissions linked to electricity supply, for example certificates that show electricity came from renewable sources, or a price or tax on carbon emissions that discourages high-carbon generation.",SRC-0082
+network_cost_recovery,Network cost recovery,"Recovering the cost of electricity networks, including schemes that spread distribution costs across a wider base of customers.",SRC-0098
+balancing_cost_recovery,Balancing cost recovery,"Recovering the cost of balancing supply and demand in real time and of running the central balancing and settlement arrangements, as distinct from the cost of the network assets.",SRC-0099

@@ -25,9 +25,6 @@ def lookups_r002():
                        'or a price or tax on carbon emissions that discourages high-carbon generation.'),
         'source_id': 'SRC-0082'}]
     lk['LK_ALLOCATION_METHOD'] = [
-        {'code': 'sealed_bid', 'label': 'Sealed-bid allocation round',
-         'definition': ('Applicants submit one sealed bid each; a delivery body clears the bids against a '
-                        'budget and issues contracts to the successful bids.'), 'source_id': 'SRC-0066'},
         {'code': 'descending_clock_auction', 'label': 'Descending clock auction',
          'definition': ('A multi-round auction in which the price falls round by round until supply no '
                         'longer exceeds the amount procured; all winners get the clearing price.'),
@@ -64,15 +61,9 @@ def lookups_r002():
         {'code': 'strike_price', 'label': 'Strike price',
          'definition': ('The price per MWh a CfD generator is guaranteed, as set in the contract or in the '
                         'allocation round result. Qualify by technology or zone.'), 'source_id': 'SRC-0095'},
-        {'code': 'administrative_strike_price', 'label': 'Administrative strike price',
-         'definition': ('The highest strike price the government will accept in an allocation round for a '
-                        'technology. Bids above it are rejected.'), 'source_id': 'SRC-0066'},
         {'code': 'capacity_awarded', 'label': 'Capacity awarded',
          'definition': 'Generation or storage capacity that won contracts or support in a round.',
          'source_id': 'SRC-0063'},
-        {'code': 'clean_industry_bonus_budget', 'label': 'Clean Industry Bonus budget',
-         'definition': 'Money set aside for the CfD Clean Industry Bonus in an allocation round.',
-         'source_id': 'SRC-0066'},
         {'code': 'clearing_price', 'label': 'Clearing price',
          'definition': 'The price at which an auction cleared and that every winner receives.',
          'source_id': 'SRC-0071'},
@@ -139,8 +130,7 @@ def mechanisms_r002(cit):
                'gb', 'live', 'active_power', 'not_applicable',
                'Ofgem regime that sets a revenue cap and floor over 25 years for interconnectors. Nemo Link '
                '(pilot), 5 Window 1, 3 Window 2 and 3 Window 3 projects are covered. Window 3 licence changes '
-               'were decided on 8 October 2026. The category is a judgement (R-002 D4): the investment_support '
-               'definition names generation and storage.'))
+               'were decided on 8 October 2026.'))
     a(mech_row('MEC-0121', 'Hydrogen to Power Business Model', 'H2P', 'revenue_support_scheme',
                'investment_support', 'gb', 'planned', 'active_power', 'not_applicable',
                'Planned revenue support for hydrogen-fired power stations. The Energy Independence Bill '
@@ -198,8 +188,12 @@ def edits_r002(cit):
          'Only a minded-to list of 16 Window 1 projects exists (26 June 2026); no cap and floor award is final (SRC-0091).')
     edit('mechanism', 'MEC-0032', 'status_as_of', '', TODAY_READ, 'SRC-0090', 'Status checked on the date the sources were read.')
     edit('mechanism', 'MEC-0032', 'direction', '', 'not_applicable', 'SRC-0042', 'A cap and floor has no up/down delivery direction.')
-    edit('mechanism', 'MEC-0032', 'commodity', '', 'active_power', 'SRC-0089',
-         'Storage projects earn revenue from energy and balancing services; low confidence (R-002 D5).')
+    # Human decision 2026-11-24 (R-064): MEC-0032 commodity stays blank (not yet researched); status becomes planned.
+    edit('lk_category', 'investment_support', 'definition',
+         'Encouraging investment in new low-carbon generation or storage by reducing long-term revenue risk.',
+         'Encouraging investment in new low-carbon generation or storage, or in network assets such as '
+         'interconnectors, by reducing long-term revenue risk.', 'SRC-0092',
+         'Widened so that the interconnector cap and floor fits the category (human decision 2026-11-24).')
     edit('mechanism', 'MEC-0032', 'notes', '',
          'Ofgem regime: revenue cap and floor, indexed to CPIH; floor top-ups funded through BSUoS with NESO as '
          'payment intermediary. Window 1 final decisions expected later in 2026.', 'SRC-0089', 'Notes was blank.')
@@ -230,8 +224,8 @@ def edits_r002(cit):
             note='Only a minded-to list of 16 Window 1 projects exists; no award is final.')
     cit.add('mechanism', 'MEC-0032', 'status', src='SRC-0096', loc='Window 1 timeline', conf='medium',
             note='The decision page gives no final decision.')
-    cit.add('mechanism', 'MEC-0032', 'commodity', src='SRC-0089', loc='financial framework', conf='low',
-            note='Storage projects earn revenue from energy and balancing services; the decision does not name a commodity.')
+    cit.add('lk_category', 'investment_support', 'definition', src='SRC-0092', loc='Overview', conf='medium',
+            note='The Ofgem handbook covers interconnector cap and floor as a revenue-risk reduction for network investment.')
     cit.add('mechanism', 'MEC-0032', 'notes', src='SRC-0089', loc='paras 2.2, 2.42-2.43, section 8', conf='high',
             note='Cap and floor with CPIH indexation, funded through BSUoS.')
     cit.add('sub_market', 'SUB-000001', 'min_contract_length', 'F-022')

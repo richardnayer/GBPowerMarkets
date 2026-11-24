@@ -1,0 +1,3713 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "gb-power-markets",
+  "title": "GB power markets, products and financial mechanisms",
+  "description": "A database of Great Britain's electricity markets, balancing and flexibility services, government schemes and related mechanisms, with their operators, reference codes and sources. The CSV files are the master copy; this file describes them and is the data dictionary. Conventions: every CSV is UTF-8 with a byte order mark and CRLF line endings (R-001 Question 6; the BOM is to be reviewed before publication, R-019). A blank cell means not yet researched. The codes not_applicable and unknown are real values from the lookup tables, not missing values (R-001 Change 7). Coded columns are checked with foreign keys to the LK_* lookups, ORGANISATIONS or SOURCES rather than with lists written into this file, so a new code needs only a new lookup row. IDs are permanent (R-001 Change 1a). Headers are snake_case with the unit as a suffix (_s seconds, _minutes, _days, _mw, _pu_per_s; R-001 Question 3); ISO 8601 durations carry their own unit. Numeric columns may also hold not_applicable or unknown, declared as labelled missing values of that field. scripts/validate.py checks the data against this file, plus cross-table rules that a Table Schema cannot express. The data licence has not been chosen yet (R-019). Structure: R-001 Phases 1-4 (design R-056).",
+  "keywords": ["electricity", "Great Britain", "power markets", "balancing services", "flexibility", "ancillary services"],
+  "resources": [
+    {
+      "name": "mechanism",
+      "path": "MECHANISM.csv",
+      "type": "table",
+      "title": "Mechanisms",
+      "description": "One row per mechanism: a market, product family, service, scheme, charge or tax (R-001 Change 13, Question 2). Holds only attributes common to all classes. Class-specific attributes are in the optional 1:1 subtype tables (market_info, technical, instrument_info, scheme_info, charge_info), allowed by LK_MECHANISM_CLASS. Procurement windows, rounds and tenors are SUB_MARKET rows (Question 4). Was KEY_DATA (Phase 3).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "Permanent mechanism ID: MEC- plus 4 digits (R-001 Change 1a). Never renumbered or reused; a merged record keeps its ID with record_status deprecated.",
+            "constraints": {"required": true, "unique": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the mechanism. For a product family it names the family; its procurement windows, rounds or tenors are SUB_MARKET rows.",
+            "constraints": {"required": true}
+          },
+          {"name": "acronym", "type": "string", "description": "Common abbreviation, if there is one."},
+          {
+            "name": "mechanism_class",
+            "type": "string",
+            "description": "What kind of mechanism this is. It decides which subtype tables apply (LK_MECHANISM_CLASS has_* columns, Phase 4). Code from LK_MECHANISM_CLASS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "The system need or purpose the mechanism serves. Code from LK_CATEGORY.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Where the mechanism applies (R-001 Question 7). Code from LK_JURISDICTION.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Lifecycle status. Code from LK_STATUS.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "status_as_of",
+            "type": "date",
+            "description": "Date on which the status was last checked against a source (R-006)."
+          },
+          {
+            "name": "closed_to_new_entrants_from",
+            "type": "date",
+            "description": "Date from which no new participants or projects are admitted, while existing ones continue (e.g. the Renewables Obligation from 2017-04-01). Status stays live while existing contracts run (R-002 D1)."
+          },
+          {
+            "name": "commodity",
+            "type": "string",
+            "description": "The physical quantity traded or procured. Code from LK_COMMODITY.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "direction",
+            "type": "string",
+            "description": "Direction of the action, relative to net export to the system. not_applicable is a real code, not a missing value. Code from LK_DIRECTION.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "standard_variant",
+            "type": "string",
+            "description": "DSO product variant (Elexon FMR-PD), or a legacy or non-standard product. Filled only when mechanism_class is dso_flexibility. Code from LK_DSO_PRODUCT_VARIANT.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "merged_into_mechanism_id",
+            "type": "string",
+            "description": "For a deprecated record merged into a product family: the family row that replaces it (R-001 Change 12). Blank otherwise.",
+            "constraints": {"pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text. Never the only home of a sourced fact."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_class"], "reference": {"resource": "lk_mechanism_class", "fields": ["code"]}},
+          {"fields": ["category"], "reference": {"resource": "lk_category", "fields": ["code"]}},
+          {"fields": ["jurisdiction"], "reference": {"resource": "lk_jurisdiction", "fields": ["code"]}},
+          {"fields": ["status"], "reference": {"resource": "lk_status", "fields": ["code"]}},
+          {"fields": ["commodity"], "reference": {"resource": "lk_commodity", "fields": ["code"]}},
+          {"fields": ["direction"], "reference": {"resource": "lk_direction", "fields": ["code"]}},
+          {
+            "fields": ["standard_variant"],
+            "reference": {"resource": "lk_dso_product_variant", "fields": ["code"]}
+          },
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}},
+          {
+            "fields": ["merged_into_mechanism_id"],
+            "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}
+          }
+        ]
+      }
+    },
+    {
+      "name": "market_info",
+      "path": "MARKET_INFO.csv",
+      "type": "table",
+      "title": "Market information (subtype)",
+      "description": "Optional 1:1 subtype for traded and procured markets (R-001 Change 9): structure, gate closure, periods, auction and pricing. A row exists only if it holds a value. Order types are in ORDER_TYPES; their limits in PARAMETER_VALUES.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID); one row at most per mechanism.",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "market_structure",
+            "type": "string",
+            "description": "Who trades with whom. Code from LK_MARKET_STRUCTURE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "gate_closure_offset_days",
+            "type": "integer",
+            "description": "Day of gate closure relative to the delivery day: -1 = the day before (D-1), 0 = the delivery day."
+          },
+          {
+            "name": "gate_closure_time",
+            "type": "string",
+            "description": "Local time of gate closure, HH:MM, in gate_closure_time_zone.",
+            "constraints": {"pattern": "([01][0-9]|2[0-3]):[0-5][0-9]"}
+          },
+          {
+            "name": "gate_closure_time_zone",
+            "type": "string",
+            "description": "IANA time zone of gate_closure_time, e.g. Europe/London. GMT is kept where the source said GMT (R-005 to check). Blank if the source gave none.",
+            "constraints": {"pattern": "[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*"}
+          },
+          {
+            "name": "min_market_period_minutes",
+            "type": "integer",
+            "description": "Shortest delivery period traded, in minutes. Equal to the maximum when the market has one period length.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "max_market_period_minutes",
+            "type": "integer",
+            "description": "Longest delivery period traded, in minutes.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "min_settlement_period_minutes",
+            "type": "integer",
+            "description": "Shortest settlement period, in minutes.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "max_settlement_period_minutes",
+            "type": "integer",
+            "description": "Longest settlement period, in minutes.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "delivery_window_start",
+            "type": "string",
+            "description": "Start of the daily delivery window covered, HH:MM local time.",
+            "constraints": {"pattern": "([01][0-9]|2[0-3]):[0-5][0-9]"}
+          },
+          {
+            "name": "delivery_window_end",
+            "type": "string",
+            "description": "End of the daily delivery window covered, HH:MM local time (24:00 = end of day).",
+            "constraints": {"pattern": "([01][0-9]|2[0-3]):[0-5][0-9]|24:00"}
+          },
+          {
+            "name": "auction_type",
+            "type": "string",
+            "description": "Auction design. Code from LK_AUCTION_TYPE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "pricing_rule",
+            "type": "string",
+            "description": "How the price paid is set (was Pricing Structure). Code from LK_PRICING_RULE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "market_objective",
+            "type": "string",
+            "description": "What the clearing optimises. Code from LK_MARKET_OBJECTIVE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "co_optimised",
+            "type": "string",
+            "description": "Whether the market is cleared jointly with other mechanisms. The partners are MECHANISM_RELATIONSHIP co_optimised_with rows (Phase 4). Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "availability_payment",
+            "type": "string",
+            "description": "Whether providers are paid for availability. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "utilisation_payment",
+            "type": "string",
+            "description": "Whether providers are paid for utilisation. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "payment_unit",
+            "type": "string",
+            "description": "Unit of the availability or utilisation price. Code from LK_UNIT.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "notes", "type": "string", "description": "Free text."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {
+            "fields": ["market_structure"],
+            "reference": {"resource": "lk_market_structure", "fields": ["code"]}
+          },
+          {"fields": ["auction_type"], "reference": {"resource": "lk_auction_type", "fields": ["code"]}},
+          {"fields": ["pricing_rule"], "reference": {"resource": "lk_pricing_rule", "fields": ["code"]}},
+          {
+            "fields": ["market_objective"],
+            "reference": {"resource": "lk_market_objective", "fields": ["code"]}
+          },
+          {"fields": ["co_optimised"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["availability_payment"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["utilisation_payment"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["payment_unit"], "reference": {"resource": "lk_unit", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "technical",
+      "path": "TECHNICAL.csv",
+      "type": "table",
+      "title": "Technical and dispatch requirements (subtype)",
+      "description": "Optional 1:1 subtype (R-001 Changes 10-11): response times, ramp, duration, capacity limits, aggregation and dispatch. DISPATCH was merged into it in Phase 3. Numeric columns hold numbers in the unit of their suffix, or the codes not_applicable / unknown.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID); one row at most per mechanism.",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "max_initiation_time_s",
+            "type": "number",
+            "description": "Maximum time from the trigger to the start of the response, seconds. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "max_time_to_full_delivery_s",
+            "type": "number",
+            "description": "Maximum time from the trigger to full delivery, seconds. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "lag_upper_bound_tolerance_s",
+            "type": "number",
+            "description": "Upper bound of the allowed response lag, seconds. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "ramp_time_upper_bound_s",
+            "type": "number",
+            "description": "Upper bound of the ramp time, seconds. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "ramp_rate_lower_bound_pu_per_s",
+            "type": "number",
+            "description": "Lower bound of the ramp rate, as a fraction of contracted MW per second (2 = 100% in 0.5 s). Unit to be confirmed against NESO service terms (R-001 Change 2). A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "delivery_duration_minutes",
+            "type": "number",
+            "description": "Duration for which delivery must be sustained, minutes. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "min_capacity_mw",
+            "type": "number",
+            "description": "Minimum capacity a provider must offer, MW. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "max_capacity_mw",
+            "type": "number",
+            "description": "Maximum capacity one provider may offer, MW. A number only. Also accepts the codes not_applicable and unknown, declared as labelled missing values of this field (R-001 Change 7; R-056 section 3.4).",
+            "missingValues": [
+              {"value": "", "label": "not yet researched"},
+              {"value": "not_applicable", "label": "researched: the attribute does not apply"},
+              {"value": "unknown", "label": "researched: no authoritative source found"}
+            ],
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "aggregation_level",
+            "type": "string",
+            "description": "The level at which assets may be aggregated (was PARTICIPANTS Aggregation; Change 10). Code from LK_AGGREGATION_LEVEL.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "dispatcher",
+            "type": "string",
+            "description": "Who decides when the provider delivers (was DISPATCH Dispatcher). Code from LK_DISPATCHER.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "dispatch_method",
+            "type": "string",
+            "description": "How delivery is triggered (was DISPATCH Dispatch Type). Code from LK_DISPATCH_METHOD.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "pre_fault",
+            "type": "string",
+            "description": "Whether the service is used before a fault. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "post_fault",
+            "type": "string",
+            "description": "Whether the service is used after a fault. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "notes", "type": "string", "description": "Free text."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {
+            "fields": ["aggregation_level"],
+            "reference": {"resource": "lk_aggregation_level", "fields": ["code"]}
+          },
+          {"fields": ["dispatcher"], "reference": {"resource": "lk_dispatcher", "fields": ["code"]}},
+          {"fields": ["dispatch_method"], "reference": {"resource": "lk_dispatch_method", "fields": ["code"]}},
+          {"fields": ["pre_fault"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["post_fault"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "description",
+      "path": "DESCRIPTION.csv",
+      "type": "table",
+      "title": "Descriptions",
+      "description": "Optional 1:1 table of summaries (R-004). A row exists only if it holds a value.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID); one row at most per mechanism.",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "summary_paragraph",
+            "type": "string",
+            "description": "A short summary in the project's own words."
+          },
+          {
+            "name": "useful_references",
+            "type": "string",
+            "description": "Legacy reference URLs from the original dataset, \"; \"-separated. To be replaced by SOURCES and CITATIONS rows once read (R-040), then dropped."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "instrument_info",
+      "path": "INSTRUMENT_INFO.csv",
+      "type": "table",
+      "title": "Instrument information (subtype)",
+      "description": "Optional 1:1 subtype for exchange_derivative and otc_bilateral mechanisms (R-001 Change 13). Tenors are SUB_MARKET contract_tenor rows.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "instrument_type",
+            "type": "string",
+            "description": "Futures, option, forward and so on. Code from LK_INSTRUMENT_TYPE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "load_shape",
+            "type": "string",
+            "description": "Delivery shape, e.g. base or peak. Code from LK_LOAD_SHAPE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "contract_code", "type": "string", "description": "The venue's own product code."},
+          {
+            "name": "contract_size",
+            "type": "number",
+            "description": "Size of one contract, in contract_size_unit.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "contract_size_unit",
+            "type": "string",
+            "description": "Unit of contract_size (e.g. mw, mwh). Code from LK_UNIT.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "tick_size",
+            "type": "number",
+            "description": "Minimum price step, in tick_size_unit.",
+            "constraints": {"minimum": 0}
+          },
+          {
+            "name": "tick_size_unit",
+            "type": "string",
+            "description": "Unit of tick_size (e.g. gbp_per_mwh). Code from LK_UNIT.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code of the price.",
+            "constraints": {"pattern": "[A-Z]{3}"}
+          },
+          {
+            "name": "settlement_type",
+            "type": "string",
+            "description": "Physical (and how) or cash settlement (R-024). Code from LK_SETTLEMENT_TYPE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_trading_rule",
+            "type": "string",
+            "description": "When trading in a contract stops, in words."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text. Venue = operator role; clearing house = clearing_house role (MECHANISM_ORG_ROLE); underlying = has_underlying relationship."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["instrument_type"], "reference": {"resource": "lk_instrument_type", "fields": ["code"]}},
+          {"fields": ["load_shape"], "reference": {"resource": "lk_load_shape", "fields": ["code"]}},
+          {"fields": ["contract_size_unit"], "reference": {"resource": "lk_unit", "fields": ["code"]}},
+          {"fields": ["tick_size_unit"], "reference": {"resource": "lk_unit", "fields": ["code"]}},
+          {"fields": ["settlement_type"], "reference": {"resource": "lk_settlement_type", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "scheme_info",
+      "path": "SCHEME_INFO.csv",
+      "type": "table",
+      "title": "Scheme information (subtype)",
+      "description": "Optional 1:1 subtype for capacity_mechanism, revenue_support_scheme and certificate_scheme mechanisms (R-001 Change 13).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "legal_basis",
+            "type": "string",
+            "description": "The statute, regulations or licence conditions that create the scheme, in words. The documents themselves are SOURCES rows cited on this field."
+          },
+          {
+            "name": "allocation_method",
+            "type": "string",
+            "description": "How contracts or support are awarded. Code from LK_ALLOCATION_METHOD.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "allocation_frequency",
+            "type": "string",
+            "description": "How often allocation happens. Code from LK_FREQUENCY.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "min_agreement_length",
+            "type": "duration",
+            "description": "Shortest agreement length offered under the scheme, ISO 8601 duration (e.g. P1Y). Per-round or per-auction lengths are on SUB_MARKET (R-022)."
+          },
+          {
+            "name": "max_agreement_length",
+            "type": "duration",
+            "description": "Longest agreement length offered, ISO 8601 duration (e.g. P15Y)."
+          },
+          {
+            "name": "price_basis",
+            "type": "string",
+            "description": "What the price or payment is based on. Code from LK_PRICE_BASIS.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "indexation",
+            "type": "string",
+            "description": "Index used to uprate prices or payments. Code from LK_INDEXATION.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "eligibility_summary",
+            "type": "string",
+            "description": "Who may apply, in words. Participant types are ELIGIBILITY rows."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text. Policy owner, counterparty and delivery body are MECHANISM_ORG_ROLE rows; funding is a funded_by relationship; dated values are PARAMETER_VALUES rows."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {
+            "fields": ["allocation_method"],
+            "reference": {"resource": "lk_allocation_method", "fields": ["code"]}
+          },
+          {"fields": ["allocation_frequency"], "reference": {"resource": "lk_frequency", "fields": ["code"]}},
+          {"fields": ["price_basis"], "reference": {"resource": "lk_price_basis", "fields": ["code"]}},
+          {"fields": ["indexation"], "reference": {"resource": "lk_indexation", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "charge_info",
+      "path": "CHARGE_INFO.csv",
+      "type": "table",
+      "title": "Charge information (subtype)",
+      "description": "Optional 1:1 subtype for network_charge, system_charge, policy_levy, tax and emissions_trading mechanisms (R-001 Change 13).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "legal_basis",
+            "type": "string",
+            "description": "The statute, regulations or licence conditions behind the charge, in words."
+          },
+          {
+            "name": "governing_code",
+            "type": "string",
+            "description": "Industry code holding the charging methodology (e.g. CUSC, DCUSA, BSC), or none. Code from LK_INDUSTRY_CODE.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "governing_code_section",
+            "type": "string",
+            "description": "Section or schedule of the governing code, e.g. \"Section 14\"."
+          },
+          {
+            "name": "charging_basis",
+            "type": "string",
+            "description": "What the charge is levied on, in words (e.g. supplier demand 4pm-7pm on winter working days)."
+          },
+          {
+            "name": "charging_unit",
+            "type": "string",
+            "description": "Main unit in which rates are published. Code from LK_UNIT.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "tariff_period",
+            "type": "string",
+            "description": "Period for which a rate is set. Code from LK_TARIFF_PERIOD.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "locational",
+            "type": "string",
+            "description": "Whether rates vary by location. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "zone_basis", "type": "string", "description": "If locational: the zones used, in words."},
+          {
+            "name": "single_published_rate",
+            "type": "string",
+            "description": "yes: one rate per tariff period applies to all payers and is recorded in PARAMETER_VALUES; no: the amount is set per payer (e.g. the Capacity Market supplier charge), so PARAMETER_VALUES holds only budgets or totals. Code from LK_YESNO.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "exemptions_summary",
+            "type": "string",
+            "description": "Main exemptions and reliefs, in words."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text. The charging body is the operator role (R-003 D5); payers are ELIGIBILITY charged_party rows; what the charge funds is a funded_by relationship."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["mechanism_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["governing_code"], "reference": {"resource": "lk_industry_code", "fields": ["code"]}},
+          {"fields": ["charging_unit"], "reference": {"resource": "lk_unit", "fields": ["code"]}},
+          {"fields": ["tariff_period"], "reference": {"resource": "lk_tariff_period", "fields": ["code"]}},
+          {"fields": ["locational"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["single_published_rate"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "sub_market",
+      "path": "SUB_MARKET.csv",
+      "type": "table",
+      "title": "Sub-markets, rounds and tenors",
+      "description": "One row per procurement window, allocation round, auction window or contract tenor of a product family (R-001 Change 12, Question 4). The term follows Elexon FMR-SMD: one operator procuring one product in one time period.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "sub_market_id",
+            "type": "string",
+            "description": "Permanent sub-market ID: SUB- plus 6 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "SUB-[0-9]{6}"}
+          },
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The product family (MEC- ID) this sub-market belongs to.",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "sub_market_type",
+            "type": "string",
+            "description": "DSO sub-market, auction window, allocation round or contract tenor. Code from LK_SUB_MARKET_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the sub-market as its operator uses it (e.g. \"Sub-Market 3\", \"T-4 auction\", \"AR7\", \"Month\").",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "external_code",
+            "type": "string",
+            "description": "The operator's own code for the sub-market, if any."
+          },
+          {
+            "name": "legacy_mechanism_id",
+            "type": "string",
+            "description": "The mechanism row this sub-market was created from in Phase 3 (deprecated unless it is the family row itself). Blank for later rows.",
+            "constraints": {"pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "contract_length_band",
+            "type": "string",
+            "description": "FMR-SMD auction contract length band, where a source gives only the band (was KEY_DATA Contract Length Band). Code from LK_CONTRACT_LENGTH_BAND.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "min_contract_length",
+            "type": "duration",
+            "description": "Shortest contract length offered, ISO 8601 duration (R-022). For a futures tenor, min = max = the tenor."
+          },
+          {
+            "name": "max_contract_length",
+            "type": "duration",
+            "description": "Longest contract length offered, ISO 8601 duration. The day / week / month / year / multi-year flags are derived from min and max in a view, not stored (R-022)."
+          },
+          {
+            "name": "procurement_lead_time",
+            "type": "duration",
+            "description": "Time from procurement to the start of delivery, ISO 8601 duration (e.g. P4Y for a T-4 auction)."
+          },
+          {
+            "name": "procurement_frequency",
+            "type": "string",
+            "description": "How often the sub-market procures or trades. Code from LK_FREQUENCY.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "delivery_start_date",
+            "type": "date",
+            "description": "First delivery date covered (e.g. a regulatory or delivery year)."
+          },
+          {"name": "delivery_end_date", "type": "date", "description": "Last delivery date covered."},
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Lifecycle status of this sub-market. Code from LK_STATUS.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "status_as_of", "type": "date", "description": "Date the status was last checked."},
+          {"name": "notes", "type": "string", "description": "Free text."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["sub_market_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {
+            "fields": ["legacy_mechanism_id"],
+            "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}
+          },
+          {"fields": ["sub_market_type"], "reference": {"resource": "lk_sub_market_type", "fields": ["code"]}},
+          {
+            "fields": ["contract_length_band"],
+            "reference": {"resource": "lk_contract_length_band", "fields": ["code"]}
+          },
+          {"fields": ["procurement_frequency"], "reference": {"resource": "lk_frequency", "fields": ["code"]}},
+          {"fields": ["status"], "reference": {"resource": "lk_status", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "order_types",
+      "path": "ORDER_TYPES.csv",
+      "type": "table",
+      "title": "Order types",
+      "description": "One row per mechanism and order type (R-001 Change 9). Replaces the MARKET_INFO order columns; an order type is added only when sourced.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "order_type_id",
+            "type": "string",
+            "description": "Permanent order-type row ID: ORD- plus 6 digits (new prefix, R-056).",
+            "constraints": {"required": true, "unique": true, "pattern": "ORD-[0-9]{6}"}
+          },
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "order_type",
+            "type": "string",
+            "description": "The order type. Code from LK_ORDER_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "supported",
+            "type": "string",
+            "description": "Whether the market accepts this order type. Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text. Limits (e.g. maximum block size) are PARAMETER_VALUES rows with this order_type_id."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["order_type_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["order_type"], "reference": {"resource": "lk_order_type", "fields": ["code"]}},
+          {"fields": ["supported"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "eligibility",
+      "path": "ELIGIBILITY.csv",
+      "type": "table",
+      "title": "Eligibility and charged parties",
+      "description": "Long-format table of who may take part in, or must pay, each mechanism (R-001 Change 10; was PARTICIPANTS). A new participant type is a new row and lookup code, not a column.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "eligibility_id",
+            "type": "string",
+            "description": "Permanent eligibility row ID: ELG- plus 6 digits (new prefix, R-056).",
+            "constraints": {"required": true, "unique": true, "pattern": "ELG-[0-9]{6}"}
+          },
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "participant_type",
+            "type": "string",
+            "description": "The kind of participant. Code from LK_PARTICIPANT_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "participation_role",
+            "type": "string",
+            "description": "provider (may take part) or charged_party (must pay or comply). Code from LK_PARTICIPATION_ROLE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "applies",
+            "type": "string",
+            "description": "yes: this participant type has this role; no: it does not. Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "conditions",
+            "type": "string",
+            "description": "Conditions or limits, in words (e.g. minimum size)."
+          },
+          {"name": "notes", "type": "string", "description": "Free text."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["eligibility_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {
+            "fields": ["participant_type"],
+            "reference": {"resource": "lk_participant_type", "fields": ["code"]}
+          },
+          {
+            "fields": ["participation_role"],
+            "reference": {"resource": "lk_participation_role", "fields": ["code"]}
+          },
+          {"fields": ["applies"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "parameter_values",
+      "path": "PARAMETER_VALUES.csv",
+      "type": "table",
+      "title": "Parameter values (dated)",
+      "description": "Dated numeric values of a mechanism, sub-market or order type: rates, prices, limits, targets (R-001 Change 13). Values that change over time are new rows, never overwrites. Created in Phase 3 to hold the MARKET_INFO order limits.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "parameter_value_id",
+            "type": "string",
+            "description": "Permanent parameter value ID: PAR- plus 6 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "PAR-[0-9]{6}"}
+          },
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "sub_market_id",
+            "type": "string",
+            "description": "The sub-market, round or tenor the value belongs to, if any.",
+            "constraints": {"pattern": "SUB-[0-9]{6}"}
+          },
+          {
+            "name": "order_type_id",
+            "type": "string",
+            "description": "The order type the value belongs to, if any.",
+            "constraints": {"pattern": "ORD-[0-9]{6}"}
+          },
+          {
+            "name": "parameter",
+            "type": "string",
+            "description": "What the value measures. Code from LK_PARAMETER.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "qualifier",
+            "type": "string",
+            "description": "What the value is for within the parameter, in words (e.g. \"offshore wind, England and Wales\", \"half-hourly demand\")."
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "The value: a number only, in unit.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of value, as published (not rescaled). Code from LK_UNIT.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "price_base_year",
+            "type": "year",
+            "description": "For real-terms prices: the price base year (e.g. 2024 for \"2024 prices\")."
+          },
+          {
+            "name": "valid_from",
+            "type": "date",
+            "description": "First day the value applies. Blank if the source gives no start date."
+          },
+          {
+            "name": "valid_to",
+            "type": "date",
+            "description": "Last day the value applies. Blank if open-ended (no end date published)."
+          },
+          {"name": "as_of_date", "type": "date", "description": "Date the value was published or decided."},
+          {
+            "name": "value_status",
+            "type": "string",
+            "description": "final, draft, forecast or proposed. Blank = not stated. Code from LK_VALUE_STATUS.",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "The main source of the value. Further sources are CITATIONS rows.",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {"name": "notes", "type": "string", "description": "Free text."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["parameter_value_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["sub_market_id"], "reference": {"resource": "sub_market", "fields": ["sub_market_id"]}},
+          {"fields": ["order_type_id"], "reference": {"resource": "order_types", "fields": ["order_type_id"]}},
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["parameter"], "reference": {"resource": "lk_parameter", "fields": ["code"]}},
+          {"fields": ["unit"], "reference": {"resource": "lk_unit", "fields": ["code"]}},
+          {"fields": ["value_status"], "reference": {"resource": "lk_value_status", "fields": ["code"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "mechanism_relationship",
+      "path": "MECHANISM_RELATIONSHIP.csv",
+      "type": "table",
+      "title": "Relationships between mechanisms",
+      "description": "How mechanisms link: variant, underlying, funding, settlement, co-optimisation, replacement and coupling (R-001 Change 13).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "relationship_id",
+            "type": "string",
+            "description": "Permanent relationship ID: REL- plus 4 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "REL-[0-9]{4}"}
+          },
+          {
+            "name": "from_mechanism_id",
+            "type": "string",
+            "description": "The subject mechanism (read: from relationship_type to).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "to_mechanism_id",
+            "type": "string",
+            "description": "The object mechanism.",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "relationship_type",
+            "type": "string",
+            "description": "The link. For a symmetric type the row is stored once, with from_mechanism_id < to_mechanism_id. Code from LK_RELATIONSHIP_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {"name": "valid_from", "type": "date", "description": "First day the link holds, if known."},
+          {"name": "valid_to", "type": "date", "description": "Last day the link holds, if it has ended."},
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "The main source of the link. Further sources are CITATIONS rows.",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Free text: the basis of the link and any doubt."
+          },
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record: draft (not yet researched against sources), proposed (sourced, waiting for a human reviewer), verified (accepted by a human reviewer), deprecated (retired or merged; ID kept). Code from LK_RECORD_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record. Filled only when record_status is verified."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record (published as a role label, e.g. project owner). Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["relationship_id"],
+        "foreignKeys": [
+          {
+            "fields": ["from_mechanism_id"],
+            "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}
+          },
+          {"fields": ["to_mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {
+            "fields": ["relationship_type"],
+            "reference": {"resource": "lk_relationship_type", "fields": ["code"]}
+          },
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "mechanism_org_role",
+      "path": "MECHANISM_ORG_ROLE.csv",
+      "type": "table",
+      "title": "Mechanism roles: who does what",
+      "description": "One row per role an organisation holds for a mechanism: operator, delivery body, policy owner, counterparty, settlement agent, regulator, market platform or dispatch platform (codes in lk_org_role). Replaces key_data Market Operator and market_info Market Platform (R-020, R-025). A platform row names the system in platform_code, and its org_id must be that system's operator (rule X12).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "role_id",
+            "type": "string",
+            "description": "Permanent ID (R-001 Change 1a): MOR- plus 6 digits.",
+            "constraints": {"required": true, "unique": true, "pattern": "MOR-[0-9]{6}"}
+          },
+          {
+            "name": "mechanism_id",
+            "type": "string",
+            "description": "The mechanism (MEC- ID).",
+            "constraints": {"required": true, "pattern": "MEC-[0-9]{4}"}
+          },
+          {
+            "name": "sub_market_id",
+            "type": "string",
+            "description": "If the role applies to one sub-market only (e.g. a platform used for one window): that SUB_MARKET row, which must belong to mechanism_id. Blank = the whole mechanism.",
+            "constraints": {"pattern": "SUB-[0-9]{6}"}
+          },
+          {
+            "name": "org_id",
+            "type": "string",
+            "description": "The organisation (ORG- ID).",
+            "constraints": {"required": true, "pattern": "ORG-[0-9]{4}"}
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "description": "The role. Code from LK_ORG_ROLE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "platform_code",
+            "type": "string",
+            "description": "For platform roles: the system, a code from LK_PLATFORM. Blank where the system has no sourced name (e.g. the exchanges' own trading systems).",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "valid_from",
+            "type": "date",
+            "description": "First day the role applied. Blank: before our records start, or not yet researched."
+          },
+          {
+            "name": "valid_to",
+            "type": "date",
+            "description": "Last day the role applied. Blank: still current."
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the role (SRC- ID).",
+            "constraints": {"pattern": "SRC-[0-9]{4}", "required": true}
+          },
+          {"name": "notes", "type": "string", "description": "Free-text notes."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["role_id"],
+        "foreignKeys": [
+          {"fields": ["mechanism_id"], "reference": {"resource": "mechanism", "fields": ["mechanism_id"]}},
+          {"fields": ["sub_market_id"], "reference": {"resource": "sub_market", "fields": ["sub_market_id"]}},
+          {"fields": ["org_id"], "reference": {"resource": "organisations", "fields": ["org_id"]}},
+          {"fields": ["role"], "reference": {"resource": "lk_org_role", "fields": ["code"]}},
+          {"fields": ["platform_code"], "reference": {"resource": "lk_platform", "fields": ["code"]}},
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "organisations",
+      "path": "ORGANISATIONS.csv",
+      "type": "table",
+      "title": "Organisations",
+      "description": "Organisations that operate, regulate, settle or otherwise take part in mechanisms. Former names have their own rows, linked by predecessor_org_id and bounded by valid_from and valid_to (R-009).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "org_id",
+            "type": "string",
+            "description": "Permanent organisation ID: ORG- plus 4 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "ORG-[0-9]{4}"}
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Registered or official name.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {"name": "short_name", "type": "string", "description": "Common short name or brand."},
+          {
+            "name": "org_type",
+            "type": "string",
+            "description": "Kind of organisation. Code from LK_ORG_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "parent_org_id",
+            "type": "string",
+            "description": "Parent organisation (ORG- ID), for example the DNO group that a distribution licensee belongs to.",
+            "constraints": {"pattern": "ORG-[0-9]{4}"}
+          },
+          {"name": "url", "type": "string", "description": "Official website.", "format": "uri"},
+          {
+            "name": "valid_from",
+            "type": "date",
+            "description": "First day this name applied. Blank: applied before our records start, or not yet researched."
+          },
+          {
+            "name": "valid_to",
+            "type": "date",
+            "description": "Last day this name applied. Blank: still current."
+          },
+          {
+            "name": "predecessor_org_id",
+            "type": "string",
+            "description": "The earlier name or body that this row replaces (ORG- ID).",
+            "constraints": {"pattern": "ORG-[0-9]{4}"}
+          },
+          {
+            "name": "registry_id",
+            "type": "string",
+            "description": "Company register ID in org-id.guide form: list code then identifier, e.g. GB-COH-11014226 (Companies House). Renamed companies share one value.",
+            "constraints": {"pattern": "[A-Z]{2}-[A-Z0-9]{2,8}-[A-Za-z0-9]+"}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for this row (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {"name": "notes", "type": "string", "description": "Free-text notes."},
+          {
+            "name": "record_status",
+            "type": "string",
+            "description": "Review state of this record. Code from LK_RECORD_STATUS. draft: not yet researched against sources; proposed: sourced by a researcher, waiting for a human reviewer; verified: accepted by a human reviewer; deprecated: retired, ID kept.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "last_verified_date",
+            "type": "date",
+            "description": "Date a human reviewer last checked this record against its sources. Filled only when record_status is verified (checked by scripts/validate.py)."
+          },
+          {
+            "name": "last_verified_by",
+            "type": "string",
+            "description": "Who verified the record: a role or name, as the project owner chooses to publish it. Filled only when record_status is verified."
+          }
+        ],
+        "primaryKey": ["org_id"],
+        "foreignKeys": [
+          {"fields": ["org_type"], "reference": {"resource": "lk_org_type", "fields": ["code"]}},
+          {"fields": ["parent_org_id"], "reference": {"fields": ["org_id"]}},
+          {"fields": ["predecessor_org_id"], "reference": {"fields": ["org_id"]}},
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["record_status"], "reference": {"resource": "lk_record_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "sources",
+      "path": "SOURCES.csv",
+      "type": "table",
+      "title": "Sources",
+      "description": "Every document or web page cited by the dataset (R-001 Change 5), with its reuse terms. Field-level citations are in citations; the columns source_id elsewhere record the main source of a whole record.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Permanent source ID: SRC- plus 4 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Title of the document or page.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "publisher",
+            "type": "string",
+            "description": "Publisher: an ORG- ID where the publisher is in ORGANISATIONS, otherwise its name (R-001 Change 5). scripts/validate.py checks that an ORG- ID resolves.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Canonical URL. A path inside this repository is allowed only when source_type is internal (checked by scripts/validate.py).",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_type",
+            "type": "string",
+            "description": "primary, secondary or internal (R-001 Change 5). No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "doc_type",
+            "type": "string",
+            "description": "Kind of document, from the R-001 Change 5 list (webpage, service_terms, rulebook, contract_spec, consultation, decision, dataset, statute, other). No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "version_or_date",
+            "type": "string",
+            "description": "Version or publication date: an ISO 8601 date (YYYY, YYYY-MM or YYYY-MM-DD), optionally followed by a version in brackets, e.g. 2026-08-25 (v4.2).",
+            "constraints": {"pattern": "[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?( \\(.+\\))?"}
+          },
+          {
+            "name": "accessed_date",
+            "type": "date",
+            "description": "Date the source was last read.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "archive_url",
+            "type": "string",
+            "description": "Archived copy, for example a Wayback Machine snapshot.",
+            "format": "uri"
+          },
+          {"name": "notes", "type": "string", "description": "Free-text notes."},
+          {
+            "name": "reuse_terms",
+            "type": "string",
+            "description": "Reuse or licence terms found for the source, in the project's own words. Blank: not yet checked (R-019)."
+          }
+        ],
+        "primaryKey": ["source_id"],
+        "foreignKeys": []
+      }
+    },
+    {
+      "name": "citations",
+      "path": "CITATIONS.csv",
+      "type": "table",
+      "title": "Citations (field-level provenance)",
+      "description": "One row per source that supports, contradicts or gives context for one field of one record (R-001 Change 5; field-level, decided in R-001 Question 5). table_name names a resource in this package; record_key is the value of that resource's primary key; field_name is one of its columns, or * for the whole record. This reference cannot be declared as a foreign key, because it points at many tables: scripts/validate.py checks it (rule X14) and the SQLite build must check it too. The source_id columns of the lookup tables and of mechanism_org_role record the main source of the whole record and are not repeated here. A blank cell with no citation means no source has been recorded: look at the record's record_status.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "citation_id",
+            "type": "string",
+            "description": "Permanent citation ID: CIT- plus 6 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "CIT-[0-9]{6}"}
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "description": "Resource name of the cited table, as in datapackage.json (e.g. mechanism, technical, sub_market, lk_platform).",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "record_key",
+            "type": "string",
+            "description": "Primary key value of the cited record: an ID such as MEC-0001, or a code in a lookup table.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Column of the cited table, as in its current header (snake_case since Phase 3; the Phase 3 apply rewrote older names), or * for the whole record (R-001 Question 5).",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "The cited source (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "locator",
+            "type": "string",
+            "description": "Where in the source: page, section, paragraph, figure or table. PDF pages are given as PDF page numbers."
+          },
+          {
+            "name": "support",
+            "type": "string",
+            "description": "Whether the source supports, contradicts or only gives context. Code from LK_CITATION_SUPPORT.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "description": "How well this source alone justifies the stored value. Code from LK_CONFIDENCE. A record's overall confidence is derived from its citations, not stored (R-023).",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "quote_or_note",
+            "type": "string",
+            "description": "A short note, or a very short extract, saying what the source says. Written in the project's own words wherever possible, because the dataset is to be published."
+          }
+        ],
+        "primaryKey": ["citation_id"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["support"], "reference": {"resource": "lk_citation_support", "fields": ["code"]}},
+          {"fields": ["confidence"], "reference": {"resource": "lk_confidence", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "change_log",
+      "path": "CHANGE_LOG.csv",
+      "type": "table",
+      "title": "Change log",
+      "description": "One row per changed cell, record or table, giving the audit trail of what changed, why and who approved it (R-001 Change 8). Rows migrated from research/change_log.csv (R-023) have one row per ID: a grouped row with ';'-joined IDs became several rows that share legacy_log_row. Rows for a whole table, column or schema change leave record_key blank. table_name and field_name are as they were on the date of the change, so they can name tables or columns that no longer exist. Only applied changes are written here today; pending and rejected proposals live in research/proposals/.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "change_id",
+            "type": "string",
+            "description": "Permanent change ID: CHG- plus 6 digits (R-001 Change 1a).",
+            "constraints": {"required": true, "unique": true, "pattern": "CHG-[0-9]{6}"}
+          },
+          {
+            "name": "backlog_item",
+            "type": "string",
+            "description": "Backlog item that made the change, e.g. R-021.",
+            "constraints": {"required": true, "pattern": "R-[0-9]{3}"}
+          },
+          {
+            "name": "proposal_file",
+            "type": "string",
+            "description": "Path of the approved proposal, relative to the repository root."
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "description": "Resource name as it was when the change was made (key_data, dispatch and participants survive only here). A rename_table row maps an old name to the new one.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "record_key",
+            "type": "string",
+            "description": "Primary key of the changed record, in the current ID format. Blank for a change to a whole table, column or schema. For rename_id it is the new ID."
+          },
+          {
+            "name": "field_name",
+            "type": "string",
+            "description": "Changed column, as named on the date of the change. Blank for a record, table or schema change."
+          },
+          {
+            "name": "change_type",
+            "type": "string",
+            "description": "Kind of change. Code from LK_CHANGE_TYPE.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "old_value",
+            "type": "string",
+            "description": "Value before the change, as text. (absent) where there was none."
+          },
+          {"name": "new_value", "type": "string", "description": "Value after the change, as text."},
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the change, where the reason names exactly one source in SOURCES. Citations, not this column, record what supports a value.",
+            "constraints": {"pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "reason",
+            "type": "string",
+            "description": "Why the change was made, as recorded when it was applied.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Workflow state. Code from LK_CHANGE_STATUS.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "reviewer",
+            "type": "string",
+            "description": "Who decided the change: a role or name, as the project owner chooses to publish it."
+          },
+          {
+            "name": "decided_date",
+            "type": "date",
+            "description": "Date the reviewer approved or rejected the change."
+          },
+          {"name": "applied_date", "type": "date", "description": "Date the change was applied to CSV/."},
+          {
+            "name": "legacy_log_row",
+            "type": "integer",
+            "description": "For rows migrated from research/change_log.csv: its 1-based data row number as at 2026-11-23. Rows that share a number came from one grouped row.",
+            "constraints": {"minimum": 1}
+          }
+        ],
+        "primaryKey": ["change_id"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["change_type"], "reference": {"resource": "lk_change_type", "fields": ["code"]}},
+          {"fields": ["status"], "reference": {"resource": "lk_change_status", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "lk_aggregation_level",
+      "path": "LK_AGGREGATION_LEVEL.csv",
+      "type": "table",
+      "title": "Lookup: aggregation level",
+      "description": "Levels at which units may be aggregated; used by participants Aggregation. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_auction_type",
+      "path": "LK_AUCTION_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: auction type",
+      "description": "Auction formats; used by market_info Auction Type. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_category",
+      "path": "LK_CATEGORY.csv",
+      "type": "table",
+      "title": "Lookup: category",
+      "description": "Purposes a mechanism can serve; used by key_data Category. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_change_status",
+      "path": "LK_CHANGE_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: change status",
+      "description": "Where a change stands in the proposal workflow. Used by change_log.status (R-001 Change 8).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_change_type",
+      "path": "LK_CHANGE_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: change type",
+      "description": "The kind of change recorded. Used by change_log.change_type.. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_citation_support",
+      "path": "LK_CITATION_SUPPORT.csv",
+      "type": "table",
+      "title": "Lookup: citation support",
+      "description": "Whether a citation backs, contradicts or only gives context for the value. Used by citations.support.. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_commodity",
+      "path": "LK_COMMODITY.csv",
+      "type": "table",
+      "title": "Lookup: commodity",
+      "description": "Physical quantities; used by key_data Commodity. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_confidence",
+      "path": "LK_CONFIDENCE.csv",
+      "type": "table",
+      "title": "Lookup: confidence",
+      "description": "How well one citation justifies the stored value. Used by citations.confidence (R-001 Change 7).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_contract_length_band",
+      "path": "LK_CONTRACT_LENGTH_BAND.csv",
+      "type": "table",
+      "title": "Lookup: contract length band",
+      "description": "Bands of contract length; used by key_data Contract Length Band. The range of each band is given as two ISO 8601 durations. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "min_duration_exclusive",
+            "type": "duration",
+            "description": "Lower end of the band (exclusive), as an ISO 8601 duration, e.g. P7D.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "max_duration_inclusive",
+            "type": "duration",
+            "description": "Upper end of the band (inclusive), as an ISO 8601 duration, e.g. P1M. Blank for the open-ended top band (gt_year)."
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_direction",
+      "path": "LK_DIRECTION.csv",
+      "type": "table",
+      "title": "Lookup: direction",
+      "description": "Directions of action; used by key_data Direction. not_applicable is a code here, not a missing value. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_dispatcher",
+      "path": "LK_DISPATCHER.csv",
+      "type": "table",
+      "title": "Lookup: dispatcher",
+      "description": "Who instructs a provider; used by dispatch Dispatcher. operator means the organisation holding the operator role in mechanism_org_role. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_dso_product_variant",
+      "path": "LK_DSO_PRODUCT_VARIANT.csv",
+      "type": "table",
+      "title": "Lookup: DSO product variant",
+      "description": "DSO flexibility product variants: the Elexon FMR-PD standard variants, the legacy ENA products and non-standard products; used by key_data Standard Variant. The parameter columns follow FMR-PD Table 3. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "external_code",
+            "type": "string",
+            "description": "The code used by the source, e.g. SA OU-15 (FMR-PD) or Sustain (ENA).",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "product_code",
+            "type": "string",
+            "description": "The FMR-PD standard product (code from LK_DSO_STANDARD_PRODUCT). Filled only when product_fit is standard (checked by scripts/validate.py).",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "product_fit",
+            "type": "string",
+            "description": "standard, legacy or non_standard. No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "payment_structure",
+            "type": "string",
+            "description": "What is paid for, e.g. utilisation_only or availability_and_utilisation. No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "availability_refinement",
+            "type": "string",
+            "description": "Whether, and how far ahead, the DNO can refine the availability it bought, e.g. week_ahead. No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "max_response_time_min",
+            "type": "string",
+            "description": "Longest allowed response time, in minutes, or not_applicable. Text for now because it mixes numbers and a code. Target: integer (Phase 3; see the R-010 missing-value decision).",
+            "constraints": {"required": true, "pattern": "([0-9]+|not_applicable)"}
+          },
+          {
+            "name": "utilisation_instruction_timing",
+            "type": "string",
+            "description": "When utilisation is instructed or confirmed, e.g. real_time. No lookup table yet.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "nearest_product_code",
+            "type": "string",
+            "description": "For legacy and non-standard products only: the nearest FMR-PD standard product (code from LK_DSO_STANDARD_PRODUCT).",
+            "constraints": {"pattern": "[a-z][a-z0-9_]*"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {
+            "fields": ["product_code"],
+            "reference": {"resource": "lk_dso_standard_product", "fields": ["code"]}
+          },
+          {
+            "fields": ["nearest_product_code"],
+            "reference": {"resource": "lk_dso_standard_product", "fields": ["code"]}
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_dso_standard_product",
+      "path": "LK_DSO_STANDARD_PRODUCT.csv",
+      "type": "table",
+      "title": "Lookup: DSO standard product",
+      "description": "The five Elexon FMR-PD standard DSO flexibility products; used by LK_DSO_PRODUCT_VARIANT. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "external_code",
+            "type": "string",
+            "description": "The FMR-PD product code, e.g. SA+OU.",
+            "constraints": {"required": true, "unique": true}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_market_objective",
+      "path": "LK_MARKET_OBJECTIVE.csv",
+      "type": "table",
+      "title": "Lookup: market objective",
+      "description": "What a market clearing process optimises; used by market_info Market Objective. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_market_structure",
+      "path": "LK_MARKET_STRUCTURE.csv",
+      "type": "table",
+      "title": "Lookup: market structure",
+      "description": "Who trades with whom; used by market_info Market Structure. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_mechanism_class",
+      "path": "LK_MECHANISM_CLASS.csv",
+      "type": "table",
+      "title": "Lookup: mechanism class",
+      "description": "Kinds of mechanism; used by key_data Mechanism Class. Classes for charges, taxes and certificate schemes are added as rows when R-002 and R-003 draft those mechanisms. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "has_market_info",
+            "type": "string",
+            "description": "yes if mechanisms of this class may have a MARKET_INFO row (R-001 Change 13). Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "has_technical",
+            "type": "string",
+            "description": "yes if mechanisms of this class may have a TECHNICAL row (R-001 Change 13). Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "has_instrument_info",
+            "type": "string",
+            "description": "yes if mechanisms of this class may have a INSTRUMENT_INFO row (R-001 Change 13). Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "has_scheme_info",
+            "type": "string",
+            "description": "yes if mechanisms of this class may have a SCHEME_INFO row (R-001 Change 13). Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "has_charge_info",
+            "type": "string",
+            "description": "yes if mechanisms of this class may have a CHARGE_INFO row (R-001 Change 13). Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["has_market_info"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["has_technical"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["has_instrument_info"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["has_scheme_info"], "reference": {"resource": "lk_yesno", "fields": ["code"]}},
+          {"fields": ["has_charge_info"], "reference": {"resource": "lk_yesno", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "lk_org_role",
+      "path": "LK_ORG_ROLE.csv",
+      "type": "table",
+      "title": "Lookup: organisation role",
+      "description": "Roles an organisation can hold for a mechanism; used by mechanism_org_role role. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_org_type",
+      "path": "LK_ORG_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: organisation type",
+      "description": "Kinds of organisation; used by organisations org_type. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_platform",
+      "path": "LK_PLATFORM.csv",
+      "type": "table",
+      "title": "Lookup: platform",
+      "description": "Named trading and dispatch systems; used by mechanism_org_role platform_code. operator_org_id is the organisation that runs the system. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "operator_org_id",
+            "type": "string",
+            "description": "Organisation that runs the system (ORG- ID).",
+            "constraints": {"required": true, "pattern": "ORG-[0-9]{4}"}
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Official page for the system, if one was found.",
+            "format": "uri"
+          },
+          {"name": "notes", "type": "string", "description": "Free-text notes."}
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["operator_org_id"], "reference": {"resource": "organisations", "fields": ["org_id"]}}
+        ]
+      }
+    },
+    {
+      "name": "lk_pricing_rule",
+      "path": "LK_PRICING_RULE.csv",
+      "type": "table",
+      "title": "Lookup: pricing rule",
+      "description": "Rules that set the price paid; used by market_info Pricing Structure. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_record_status",
+      "path": "LK_RECORD_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: record status",
+      "description": "Review state of a record. Used by the record_status column of the eight curated tables (R-001 Change 8).. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_status",
+      "path": "LK_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: status",
+      "description": "Lifecycle states; used by key_data Status. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_yesno",
+      "path": "LK_YESNO.csv",
+      "type": "table",
+      "title": "Lookup: yes/no",
+      "description": "Answers for yes/no attributes, following R-001 Change 7: yes, no, not_applicable (researched, does not apply) and unknown (researched, no authoritative source). A blank cell means not yet researched. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_sub_market_type",
+      "path": "LK_SUB_MARKET_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: sub market type",
+      "description": "Kinds of SUB_MARKET row. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_frequency",
+      "path": "LK_FREQUENCY.csv",
+      "type": "table",
+      "title": "Lookup: frequency",
+      "description": "How often procurement, allocation or trading happens. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_order_type",
+      "path": "LK_ORDER_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: order type",
+      "description": "Order types accepted by exchange auctions and procurement platforms (ORDER_TYPES). Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_participant_type",
+      "path": "LK_PARTICIPANT_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: participant type",
+      "description": "Kinds of participant (ELIGIBILITY). Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_participation_role",
+      "path": "LK_PARTICIPATION_ROLE.csv",
+      "type": "table",
+      "title": "Lookup: participation role",
+      "description": "Whether an ELIGIBILITY row says who may take part or who must pay. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_dispatch_method",
+      "path": "LK_DISPATCH_METHOD.csv",
+      "type": "table",
+      "title": "Lookup: dispatch method",
+      "description": "How delivery is triggered (TECHNICAL dispatch_method). Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_unit",
+      "path": "LK_UNIT.csv",
+      "type": "table",
+      "title": "Lookup: unit",
+      "description": "Units of measure for values and prices, written ASCII-safe (GBP, not the pound sign). Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_parameter",
+      "path": "LK_PARAMETER.csv",
+      "type": "table",
+      "title": "Lookup: parameter",
+      "description": "What a PARAMETER_VALUES row measures. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_value_status",
+      "path": "LK_VALUE_STATUS.csv",
+      "type": "table",
+      "title": "Lookup: value status",
+      "description": "Publication status of a PARAMETER_VALUES row. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_jurisdiction",
+      "path": "LK_JURISDICTION.csv",
+      "type": "table",
+      "title": "Lookup: jurisdiction",
+      "description": "Where a mechanism applies (R-001 Question 7). Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_relationship_type",
+      "path": "LK_RELATIONSHIP_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: relationship type",
+      "description": "Types of MECHANISM_RELATIONSHIP link, with the label read from the other side and whether the link is symmetric. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          },
+          {
+            "name": "inverse_label",
+            "type": "string",
+            "description": "Label read from the to-mechanism's side.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "symmetric",
+            "type": "string",
+            "description": "yes: the link means the same in both directions and is stored once. Code from LK_YESNO.",
+            "constraints": {"required": true, "pattern": "[a-z][a-z0-9_]*"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [
+          {"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}},
+          {"fields": ["symmetric"], "reference": {"resource": "lk_yesno", "fields": ["code"]}}
+        ]
+      }
+    },
+    {
+      "name": "lk_instrument_type",
+      "path": "LK_INSTRUMENT_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: instrument type",
+      "description": "Kinds of traded instrument (INSTRUMENT_INFO). Codes to be added by R-059/R-024. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_load_shape",
+      "path": "LK_LOAD_SHAPE.csv",
+      "type": "table",
+      "title": "Lookup: load shape",
+      "description": "Delivery shapes of traded contracts (INSTRUMENT_INFO). Codes to be added by R-059/R-024. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_settlement_type",
+      "path": "LK_SETTLEMENT_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: settlement type",
+      "description": "Physical or cash settlement of instruments (R-001 Change 6). Codes to be added by R-024. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_allocation_method",
+      "path": "LK_ALLOCATION_METHOD.csv",
+      "type": "table",
+      "title": "Lookup: allocation method",
+      "description": "How a scheme awards contracts or support (SCHEME_INFO). Codes to be added by R-059. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_price_basis",
+      "path": "LK_PRICE_BASIS.csv",
+      "type": "table",
+      "title": "Lookup: price basis",
+      "description": "What a scheme price or payment is based on (SCHEME_INFO). Codes to be added by R-059. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_indexation",
+      "path": "LK_INDEXATION.csv",
+      "type": "table",
+      "title": "Lookup: indexation",
+      "description": "Price indices used to uprate payments (SCHEME_INFO). Codes to be added by R-059. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_industry_code",
+      "path": "LK_INDUSTRY_CODE.csv",
+      "type": "table",
+      "title": "Lookup: industry code",
+      "description": "GB industry codes holding charging methodologies (CHARGE_INFO). Codes to be added by R-059. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    },
+    {
+      "name": "lk_tariff_period",
+      "path": "LK_TARIFF_PERIOD.csv",
+      "type": "table",
+      "title": "Lookup: tariff period",
+      "description": "Periods for which a charge rate is set (CHARGE_INFO). Codes to be added by R-059. Lookup table (R-001 Change 6): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {"delimiter": ",", "lineTerminator": "\r\n", "quoteChar": "\"", "doubleQuote": true, "header": true},
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [""],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {"required": true, "unique": true, "pattern": "[a-z][a-z0-9_]*"}
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {"required": true, "unique": true}
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {"required": true}
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {"required": true, "pattern": "SRC-[0-9]{4}"}
+          }
+        ],
+        "primaryKey": ["code"],
+        "foreignKeys": [{"fields": ["source_id"], "reference": {"resource": "sources", "fields": ["source_id"]}}]
+      }
+    }
+  ]
+}

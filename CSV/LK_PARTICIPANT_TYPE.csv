@@ -5,3 +5,4 @@ generation,Generation,Assets that export electricity to the system.,SRC-0042
 demand,Demand,"Assets or sites that import electricity from the system, including demand-side response.",SRC-0042
 storage,Storage,"Assets that import, store and later export electricity, such as batteries.",SRC-0042
 supplier,Supplier,A licensed electricity supplier.,SRC-0042
+bsc_party,BSC Party,"A party to the Balancing and Settlement Code, of any market role.",SRC-0115

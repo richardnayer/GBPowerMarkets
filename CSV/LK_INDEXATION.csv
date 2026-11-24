@@ -1,1 +1,3 @@
 ﻿code,label,definition,source_id
+cpi,Consumer Prices Index,Prices or payments are uprated by changes in the UK Consumer Prices Index (CPI).,SRC-0087
+cpih,CPIH,"Prices or payments are uprated by changes in CPIH, the Consumer Prices Index including owner occupiers' housing costs.",SRC-0089

@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+max_block_size,Maximum block order size,The largest quantity one block order may have.,SRC-0042
+max_parent_child_generations,Maximum parent-child generations,The most levels a chain of linked parent and child orders may have.,SRC-0042
+max_children_per_parent,Maximum children per parent,The most child orders one parent order may have.,SRC-0042
+max_parents_per_child,Maximum parents per child,The most parent orders one child order may have.,SRC-0042

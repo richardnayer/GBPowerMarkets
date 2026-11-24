@@ -1,1 +1,5 @@
 ﻿code,label,definition,source_id
+cusc,Connection and Use of System Code,"The industry code that sets the transmission charging methodologies, including TNUoS and BSUoS, and is changed by modification proposals that Ofgem approves.",SRC-0098
+dcusa,Distribution Connection and Use of System Agreement,The multi-party agreement that holds the distribution charging methodologies and the rules for connecting to and using distribution networks.,SRC-0113
+bsc,Balancing and Settlement Code,The code that governs electricity balancing and settlement in Great Britain and the recovery of Elexon's costs from BSC Parties.,SRC-0115
+none,No industry code,Researched: the charge is set under legislation or a licence condition and not under an industry code.,SRC-0101

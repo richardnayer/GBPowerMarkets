@@ -3,3 +3,24 @@ max_block_size,Maximum block order size,The largest quantity one block order may
 max_parent_child_generations,Maximum parent-child generations,The most levels a chain of linked parent and child orders may have.,SRC-0042
 max_children_per_parent,Maximum children per parent,The most child orders one parent order may have.,SRC-0042
 max_parents_per_child,Maximum parents per child,The most parent orders one child order may have.,SRC-0042
+strike_price,Strike price,"The price per MWh a CfD generator is guaranteed, as set in the contract or in the allocation round result. Qualify by technology or zone.",SRC-0095
+capacity_awarded,Capacity awarded,Generation or storage capacity that won contracts or support in a round.,SRC-0063
+clearing_price,Clearing price,The price at which an auction cleared and that every winner receives.,SRC-0071
+capacity_procured,Capacity procured,Capacity that was awarded agreements in an auction.,SRC-0071
+target_capacity,Target capacity,"The capacity the government sets as the aim for an auction, before the auction runs.",SRC-0068
+price_cap,Price cap,The highest price an auction may clear at.,SRC-0068
+multi_year_capex_threshold,Capital spend threshold for a multi-year agreement,The minimum capital spend per kW that a Capacity Market unit must show to qualify for an agreement of a given multi-year length.,SRC-0068
+capacity_limit,Capacity limit,"The largest installed capacity that may take part in a scheme, in the stated unit.",SRC-0080
+projects_selected,Projects selected,"The number of projects chosen, or minded to be chosen, in a round or window.",SRC-0090
+rate,Rate,"A published tariff or charge rate. Qualify by fuel, customer group or zone; the unit gives the basis.",SRC-0099
+interim_levy_rate,Interim levy rate,"The rate per MWh of supplier demand that suppliers pay for a quarter towards a scheme, set by the counterparty ahead of the quarter.",SRC-0104
+operational_cost_levy_rate,Operational costs levy rate,The rate per MWh that suppliers pay towards the running costs of a scheme body.,SRC-0112
+total_reserve_amount,Total reserve amount,"The credit cover, in money, that the counterparty requires suppliers to lodge as a whole for a period.",SRC-0104
+budget,Budget,The sum the charging body sets itself to recover in the period.,SRC-0112
+total_revenue,Total revenue,"The total sum a charge is set to recover in the period, in the stated unit. Qualify by the part of the charge it covers.",SRC-0098
+average_tariff,Average tariff,"The average of a charge's tariffs across zones or users, as published by the charging body. Qualify by user group.",SRC-0098
+demand_residual_tariff,Demand residual tariff,A fixed charge per site per day that recovers the part of network revenue not tied to location. Qualify by band.,SRC-0098
+obligation_level,Obligation level,The number of certificates a supplier must present per MWh of electricity supplied in an obligation period.,SRC-0074
+buy_out_price,Buy-out price,"The price a supplier pays for each certificate it is short of, instead of presenting it.",SRC-0075
+mutualisation_threshold,Mutualisation threshold,The level of shortfall in buy-out payments above which the cost of a supplier default is shared among all suppliers.,SRC-0075
+government_funded_share,Government-funded share,The share of a scheme's cost that the government pays instead of bill payers.,SRC-0111

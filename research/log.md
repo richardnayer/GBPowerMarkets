@@ -16,6 +16,18 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-064 · Apply the R-002/R-003 drafts
+**Outcome:** done (pending main-session review). Nothing committed.
+**Summary:**
+- **Drafts adjusted** to the human's 13 decisions through `research/drafts/R-059/build_r059.py` (still regenerable): MEC-0032 `planned` with commodity blank; the 5 placeholder, 6 DUoS and 1 CM supplier charge operator rows dropped with their citations (role IDs not renumbered); the AR8 values held (4 administrative strike prices, the Clean Industry Bonus budget, `allocation_method` and `indexation` of MEC-0031, the three lookup codes `sealed_bid`, `administrative_strike_price`, `clean_industry_bonus_budget`) and SRC-0066 dropped (nothing else cited it); `investment_support` definition widened (an edit to LK_CATEGORY); `tax_authority` org type for HMRC; jurisdiction CCL `uk`, UK ETS `gb`, CPS `gb`. The charge commodity `not_applicable`, RO date 2017-04-01 with both sources and CPS `live` without closure were already as drafted.
+- **Apply.** `scripts/apply_r064.py` (dry run, SHA-256 backup in `research/backups/2026-11-24-pre-r064/`, refuses a second run, restores the backup on a failed check). Rows added: 25 MECHANISM, 8 SUB_MARKET, 13 SCHEME_INFO, 15 CHARGE_INFO, 17 ELIGIBILITY, 74 PARAMETER_VALUES, 44 MECHANISM_ORG_ROLE, 10 MECHANISM_RELATIONSHIP, 3 ORGANISATIONS, 57 SOURCES, 511 CITATIONS, 52 lookup rows; 23 cell edits; CHANGE_LOG +853. No existing non-blank value changed except the edits.
+- **Schema (decision 12).** SUB_MARKET already had `delivery_start_date` and `delivery_end_date` (R-056), so no column was added; their descriptions now say the delivery status is derived. `v_sub_market` gains `Delivery Status` (not started / ongoing / ended from today's date, blank without dates). No draft fact gave a delivery period, so no date was filled.
+- **Checks.** `validate.py` 0 errors, 26 warnings (7 new X13 for mechanisms left without an operator, 12 new X7 publisher names, 7 old); `build_sqlite.py` builds (59 tables, 19 views); `test_validate_r058.py` passes; a second run is refused.
+**Proposal:** research/proposals/2026-11-24-R-059-convert-r002-r003-drafts.md ("Applied" note added)
+**Sources consulted:** none new (repository files only).
+**Open questions for human:** none blocking. See the report for the HM Treasury roles (MOR-000298 and MOR-000300 stay provisional).
+**Suggested new backlog items:** R-081 (update the researcher agent's Data section); R-045, R-051, R-054 extended with what was held.
+
 ## 2026-11-24 · R-059 · After the restructure (convert R-002/R-003, views, re-plan)
 **Outcome:** done (pending main-session review and the human's decisions). Nothing applied to `CSV/`; nothing committed.
 **Summary:**

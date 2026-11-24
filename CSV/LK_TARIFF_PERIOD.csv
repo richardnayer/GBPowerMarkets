@@ -1,1 +1,6 @@
 ﻿code,label,definition,source_id
+delivery_year,Capacity Market delivery year,A period of one year from 1 October to 30 September.,SRC-0067
+financial_year,Financial year,A period of one year from 1 April to 31 March.,SRC-0098
+half_year,Half year,Two fixed periods a year: April to September and October to March.,SRC-0099
+calendar_quarter,Calendar quarter,"A period of three months starting 1 January, 1 April, 1 July or 1 October.",SRC-0104
+calendar_year,Calendar year,A period of one year from 1 January to 31 December.,SRC-0108

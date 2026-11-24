@@ -79,7 +79,7 @@ def scheme_info_r002(cit):
 
     notes_src = {
         'MEC-0029': ('SRC-0067', 'delivery year description', 'high', 'Delivery year runs 1 October to 30 September.'),
-        'MEC-0031': ('SRC-0066', 'Indexation', 'medium', 'Secondary source (law firm summary) for the AR8 base-year rule.'),
+        'MEC-0031': ('SRC-0065', 'AR7 and AR7a section', 'medium', 'Contract lengths for AR7; annual rounds from AR5 are in allocation_frequency.'),
         'MEC-0032': ('SRC-0090', 'Next steps', 'high', 'Benchmark term, minded-to list and funding route.'),
         'MEC-0113': ('SRC-0086', 'collection page', 'high', 'Term runs from commissioning; directed by the Secretary of State.'),
         'MEC-0114': ('SRC-0084', 'Part 2, s.19', 'high', 'Revenue collection by levy on suppliers.'),
@@ -103,14 +103,12 @@ def scheme_info_r002(cit):
     add('MEC-0031', {
         'legal_basis': ('Energy Act 2013 Part 2 Chapter 2 (ss.6-26); Contracts for Difference (Allocation) '
                         'Regulations 2014 (SI 2014/2011)', 'F-001'),
-        'allocation_method': ('sealed_bid', 'F-003'),
         'allocation_frequency': ('annual', 'F-004'),
         'min_agreement_length': ('P15Y', 'F-005'),
-        'max_agreement_length': ('P20Y', 'F-005'),
-        'indexation': ('cpi', 'F-014')},
-        'Allocation method as described for AR8 (secondary source). Annual rounds from AR5. AR8 base-year rule: '
-        'the base-year CPI reverts to the October CPI of the year before the base year. Contract length 15 or 20 '
-        'years by technology (AR7). Funded by the CfD supplier obligation levy (relationship).')
+        'max_agreement_length': ('P20Y', 'F-005')},
+        'Annual rounds from AR5. Contract length 15 or 20 years by technology (AR7). Allocation method and '
+        'indexation not recorded: the only source read was a law-firm summary of AR8, held until the primary '
+        'allocation framework is read (R-045). Funded by the CfD supplier obligation levy (relationship).')
     add('MEC-0032', {
         'legal_basis': ('Ofgem regime implemented through special licence conditions; award by Ofgem decision', 'F-067'),
         'allocation_method': ('application_window', 'F-071'),
@@ -209,12 +207,8 @@ def parameter_values_r002(cit):
     a(par('MEC-0031', 'AR7', 'capacity_awarded', 'offshore wind', '8.4', 'gw', '', '', '', '2026-01-14', 'final', 'F-011'))
     for q, v in (('solar', '4.9'), ('onshore wind', '1.3'), ('tidal stream', '0.0209')):
         a(par('MEC-0031', 'AR7a', 'capacity_awarded', q, v, 'gw', '', '', '', '2026-02-10', 'final', 'F-012'))
-    for q, v in (('offshore wind', '113'), ('floating offshore wind (FLOW, ODOW)', '271'),
-                 ('solar', '75'), ('onshore wind', '92')):
-        a(par('MEC-0031', 'AR8', 'administrative_strike_price', q, v, 'gbp_per_mwh', '2024', '', '', '2026-07-06',
-              'final', 'F-013', 'From a law-firm summary; check against the Allocation Framework (R-045).'))
-    a(par('MEC-0031', 'AR8', 'clean_industry_bonus_budget', '', '515', 'gbp_million', '', '', '', '2026-07-18',
-          'final', 'F-015', 'From a law-firm summary; check against the Clean Industry Bonus guidance (R-045).'))
+    # AR8 administrative strike prices and the Clean Industry Bonus budget are held (human decision 2026-11-24):
+    # their only source was a law-firm summary. R-045 adds them from the primary allocation framework.
     # Capacity Market
     dy = {'2026/27': ('2026-10-01', '2027-09-30'), '2027/28': ('2027-10-01', '2028-09-30'),
           '2029/30': ('2029-10-01', '2030-09-30'), '2030/31': ('2030-10-01', '2031-09-30')}
@@ -265,6 +259,8 @@ def roles_r002():
     for r in rows:
         r = dict(r)
         r['role_id'] = MOR2[r['role_id']]
+        if r['role_id'] in DROP_MOR:      # placeholder operator rows (human decision 2026-11-24)
+            continue
         r['sub_market_id'] = 'SUB-000000' if False else ''
         r['record_status'] = RS
         out.append(r)
@@ -272,7 +268,7 @@ def roles_r002():
 
 
 def sources_r002():
-    rows = rd(os.path.join(D2, 'SOURCES_additions.csv'))
+    rows = [r for r in rd(os.path.join(D2, 'SOURCES_additions.csv')) if r['source_id'] != 'SRC-0066']
     for r in rows:
         if r['source_id'] == 'SRC-0075':
             r['notes'] += (' Also gives the buy-out prices GBP 67.06 (2025-26) and GBP 64.73 (2024-25) and the '

@@ -1,0 +1,204 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000001,mechanism,MEC-0067,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000002,mechanism,MEC-0068,standard_variant,SRC-0011,"PDF p.6, p.15 (OU_15)",supports,high,Variant taken from the DNO's own product list.
+CIT-000003,mechanism,MEC-0069,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000004,mechanism,MEC-0070,standard_variant,SRC-0011,"PDF p.6, p.15 (SAOU_DA)",supports,high,Variant taken from the DNO's own product list.
+CIT-000005,mechanism,MEC-0071,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000006,mechanism,MEC-0072,standard_variant,SRC-0011,PDF p.15,supports,high,Variant taken from the DNO's own product list.
+CIT-000007,mechanism,MEC-0073,standard_variant,SRC-0011,PDF p.15,supports,high,Variant taken from the DNO's own product list.
+CIT-000008,mechanism,MEC-0074,standard_variant,SRC-0011,PDF p.6; code SU_LV not found (R-008),supports,medium,The code SU_LV was not found in the NGED statement (R-008).
+CIT-000009,mechanism,MEC-0075,standard_variant,SRC-0012,"Figure 2, PDF p.16 (Sub-Market 1)",supports,high,Variant taken from the DNO's own product list.
+CIT-000010,mechanism,MEC-0077,standard_variant,SRC-0012,"PDF p.11, p.16 (Sub-Market 3)",supports,high,Variant taken from the DNO's own product list.
+CIT-000011,mechanism,MEC-0078,standard_variant,SRC-0012,PDF p.16 (Sub-Market 4),supports,high,Variant taken from the DNO's own product list.
+CIT-000012,mechanism,MEC-0079,standard_variant,SRC-0012,PDF p.16 (Sub-Market 5),supports,high,Variant taken from the DNO's own product list.
+CIT-000013,mechanism,MEC-0080,standard_variant,SRC-0012,"PDF p.3 fn 1, p.9, p.16 (Sub-Market 6)",supports,high,Variant taken from the DNO's own product list.
+CIT-000014,mechanism,MEC-0081,standard_variant,SRC-0012,PDF p.16 (Sub-Market 7),supports,high,Variant taken from the DNO's own product list.
+CIT-000015,mechanism,MEC-0082,standard_variant,SRC-0012,"PDF p.14 Table 7, p.21 (Sub-Market 8)",supports,high,Variant taken from the DNO's own product list.
+CIT-000016,mechanism,MEC-0083,standard_variant,SRC-0012,"PDF p.14, p.21; flagged as window/duplicate of MEC-0082",supports,medium,Flagged in R-008 as a window or duplicate of MEC-0082; the variant is the same as MEC-0082.
+CIT-000017,mechanism,MEC-0084,standard_variant,SRC-0012,"PDF p.14, p.21; flagged as window/duplicate of MEC-0082",supports,medium,Flagged in R-008 as a window or duplicate of MEC-0082; the variant is the same as MEC-0082.
+CIT-000018,mechanism,MEC-0085,standard_variant,SRC-0044,PDF p.6,supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000019,mechanism,MEC-0086,standard_variant,SRC-0045,Section 6.1 and Table 1; also SRC-0044 PDF p.6; standard variant since FLX CP003 (SRC-0030),supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000020,mechanism,MEC-0087,standard_variant,SRC-0044,PDF p.6-7,supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000021,mechanism,MEC-0088,standard_variant,SRC-0045,Table 2 (LV SU month ahead),supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000022,mechanism,MEC-0089,standard_variant,SRC-0013,PDF p.8,supports,medium,SPEN OU-15 is not in its 2026/27 product list (R-008).
+CIT-000023,mechanism,MEC-0090,standard_variant,SRC-0013,PDF p.8,supports,medium,SPEN OU-15 is not in its 2026/27 product list (R-008).
+CIT-000024,mechanism,MEC-0091,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000025,mechanism,MEC-0092,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000026,mechanism,MEC-0093,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000027,mechanism,MEC-0094,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000028,mechanism,MEC-0095,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000029,mechanism,MEC-0096,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000030,mechanism,MEC-0097,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000031,mechanism,MEC-0098,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000032,mechanism,MEC-0099,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000033,mechanism,MEC-0100,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000034,mechanism,MEC-0101,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000035,mechanism,MEC-0102,standard_variant,SRC-0014,PDF p.11,supports,high,Variant taken from the DNO's own product list.
+CIT-000036,mechanism,MEC-0103,standard_variant,SRC-0014,PDF p.11; FMR-PD Table 5 VA OU-2 (SRC-0026),supports,high,Variant taken from the DNO's own product list.
+CIT-000037,mechanism,MEC-0104,standard_variant,SRC-0015,PDF p.6,supports,medium,SSEN describes the 2-minute OU as procured throughout the year; the long-term label is inferred (R-008).
+CIT-000038,mechanism,MEC-0105,standard_variant,SRC-0015,"PDF p.4, p.6",supports,high,Variant taken from the DNO's own product list.
+CIT-000039,mechanism,MEC-0106,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000040,mechanism,MEC-0107,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000041,mechanism,MEC-0108,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000042,mechanism,MEC-0109,standard_variant,SRC-0015,"PDF p.4, p.6",supports,high,Variant taken from the DNO's own product list.
+CIT-000043,mechanism,MEC-0110,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000044,mechanism,MEC-0111,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000045,mechanism,MEC-0112,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000046,mechanism,MEC-0067,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000047,mechanism,MEC-0069,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000048,mechanism,MEC-0071,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000049,mechanism,MEC-0086,standard_variant,SRC-0044,PDF p.6,supports,medium,The 2025/26 NPg statement describes the same month-ahead HV tender.
+CIT-000050,mechanism,MEC-0086,standard_variant,SRC-0030,,supports,high,FLX CP003 made the SA OU-WA variant a standard variant.
+CIT-000051,mechanism,MEC-0103,standard_variant,SRC-0026,Table 5,supports,high,FMR-PD defines the variant VA OU-2. The stored name omits the word Utilisation (R-011).
+CIT-000052,organisations,ORG-0011,notes,SRC-0004,Appendix 2: Notice of Designation,supports,high,Ofgem designated Nord Pool Spot AS as a GB NEMO in December 2015; the notice gives its Norwegian company number.
+CIT-000053,organisations,ORG-0003,notes,SRC-0018,,supports,high,"Elexon acts as the flexibility market facilitator, appointed by Ofgem."
+CIT-000054,mechanism_org_role,MOR-000049,org_id,SRC-0052,s.27(6),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000055,mechanism_org_role,MOR-000054,org_id,SRC-0052,s.27(6),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000056,mechanism_org_role,MOR-000059,org_id,SRC-0052,s.8(3),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000057,mechanism_org_role,MOR-000224,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000058,mechanism_org_role,MOR-000227,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000059,mechanism_org_role,MOR-000230,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000060,mechanism_org_role,MOR-000233,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000061,mechanism_org_role,MOR-000236,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000062,mechanism_org_role,MOR-000239,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000063,market_info,MEC-0064,notes,SRC-0054,PDF p.4-5,context,low,"Describes EUPHEMIA in general. It does not mention GB or the SEM-GB auctions, so the claim in Notes is unconfirmed (R-026)."
+CIT-000064,market_info,MEC-0065,notes,SRC-0054,PDF p.4-5,context,low,"Describes EUPHEMIA in general. It does not mention GB or the SEM-GB auctions, so the claim in Notes is unconfirmed (R-026)."
+CIT-000065,technical,MEC-0010,aggregation_level,SRC-0048,PDF p.29,supports,medium,Assets in one Auction Unit must share a GSP Group; NESO may require the same grid supply point.
+CIT-000066,technical,MEC-0011,aggregation_level,SRC-0048,PDF p.29,supports,medium,Assets in one Auction Unit must share a GSP Group; NESO may require the same grid supply point.
+CIT-000067,mechanism,MEC-0022,category,SRC-0033,,supports,medium,"Stability Markets buy inertia and short-circuit level, not voltage support, so the category is stability."
+CIT-000068,mechanism,MEC-0023,category,SRC-0033,,supports,medium,"Stability Markets buy inertia and short-circuit level, not voltage support, so the category is stability."
+CIT-000069,mechanism,MEC-0022,commodity,SRC-0033,,supports,high,Stability Markets buy inertia and short-circuit level.
+CIT-000070,mechanism,MEC-0023,commodity,SRC-0033,,supports,high,Stability Markets buy inertia and short-circuit level.
+CIT-000071,mechanism,MEC-0023,status,SRC-0033,,contradicts,low,"NESO launched its first long-term (Y-4) stability tender in 2025, so planned may be out of date (R-006)."
+CIT-000072,mechanism,MEC-0019,status,SRC-0036,,contradicts,low,NESO says the Demand Flexibility Service replaces the Local Constraint Market from 7 October 2026 (R-006).
+CIT-000073,mechanism,MEC-0028,category,SRC-0036,,context,low,"DFS replaces the Local Constraint Market from 7 October 2026, so thermal_constraint may also apply."
+CIT-000074,mechanism,MEC-0029,mechanism_class,SRC-0022,,supports,medium,"The Capacity Market is a capacity payment scheme, not a forward contract (re-typed from Forwards)."
+CIT-000075,mechanism,MEC-0030,mechanism_class,SRC-0022,,supports,medium,"The Capacity Market is a capacity payment scheme, not a forward contract (re-typed from Forwards)."
+CIT-000076,mechanism,MEC-0029,category,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity.
+CIT-000077,mechanism,MEC-0030,category,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity.
+CIT-000078,mechanism,MEC-0029,commodity,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity (value filled where the original was blank).
+CIT-000079,mechanism,MEC-0030,commodity,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity (value filled where the original was blank).
+CIT-000080,mechanism,MEC-0031,mechanism_class,SRC-0021,,supports,medium,CfD is a government revenue support scheme (re-typed from Forwards).
+CIT-000081,mechanism,MEC-0031,category,SRC-0021,,supports,medium,CfD is a government revenue support scheme.
+CIT-000082,mechanism,MEC-0031,commodity,SRC-0021,,supports,medium,CfD generators are paid per unit of electricity produced (value filled where the original was blank).
+CIT-000083,mechanism,MEC-0032,mechanism_class,SRC-0023,,supports,medium,The LDES cap and floor is a regulated revenue support regime (re-typed from Forwards).
+CIT-000084,mechanism,MEC-0032,category,SRC-0023,,supports,medium,The LDES cap and floor regime supports investment in storage.
+CIT-000085,mechanism,MEC-0035,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000086,mechanism,MEC-0036,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000087,mechanism,MEC-0037,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000088,mechanism,MEC-0038,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000089,mechanism,MEC-0039,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000090,mechanism,MEC-0035,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000091,mechanism,MEC-0036,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000092,mechanism,MEC-0037,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000093,mechanism,MEC-0038,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000094,mechanism,MEC-0039,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000095,mechanism,MEC-0040,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000096,mechanism,MEC-0041,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000097,mechanism,MEC-0042,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000098,mechanism,MEC-0043,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000099,mechanism,MEC-0044,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000100,mechanism,MEC-0045,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000101,mechanism,MEC-0046,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000102,mechanism,MEC-0047,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000103,mechanism,MEC-0048,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000104,mechanism,MEC-0049,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000105,mechanism,MEC-0050,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000106,mechanism,MEC-0051,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000107,mechanism,MEC-0052,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000108,mechanism,MEC-0053,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000109,mechanism,MEC-0054,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000110,mechanism,MEC-0055,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000111,mechanism,MEC-0056,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000112,mechanism,MEC-0034,commodity,SRC-0041,para 2.13,supports,medium,Ofgem: OTC financial trades have no physical delivery and hedge spot prices; the commodity is recorded as active power.
+CIT-000113,market_info,MEC-0001,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000114,market_info,MEC-0002,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000115,market_info,MEC-0003,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000116,market_info,MEC-0004,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000117,market_info,MEC-0005,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000118,market_info,MEC-0006,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000119,market_info,MEC-0010,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000120,market_info,MEC-0011,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000121,market_info,MEC-0001,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000122,market_info,MEC-0002,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000123,market_info,MEC-0003,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000124,market_info,MEC-0004,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000125,market_info,MEC-0005,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000126,market_info,MEC-0006,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000127,market_info,MEC-0010,pricing_rule,SRC-0048,para 13.2 (PDF p.12),supports,high,Each contract takes the Market Clearing Price.
+CIT-000128,market_info,MEC-0011,pricing_rule,SRC-0048,para 13.2 (PDF p.12),supports,high,Each contract takes the Market Clearing Price.
+CIT-000129,market_info,MEC-0009,pricing_rule,SRC-0050,para 9.1,supports,high,One Market Clearing Price per EFA block.
+CIT-000130,market_info,MEC-0061,pricing_rule,SRC-0055,PDF p.15,supports,medium,"In continuous trading each trade takes the price of the order already in the book (a correction from pay-as-clear, see R-020)."
+CIT-000131,market_info,MEC-0001,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000132,market_info,MEC-0002,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000133,market_info,MEC-0003,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000134,market_info,MEC-0004,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000135,market_info,MEC-0005,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000136,market_info,MEC-0006,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000137,market_info,MEC-0010,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000138,market_info,MEC-0011,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000139,market_info,MEC-0009,auction_type,SRC-0050,paras 7-9,supports,high,A NESO buy order and provider sell orders are cleared together.
+CIT-000140,market_info,MEC-0001,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000141,market_info,MEC-0002,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000142,market_info,MEC-0003,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000143,market_info,MEC-0004,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000144,market_info,MEC-0005,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000145,market_info,MEC-0006,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000146,market_info,MEC-0010,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000147,market_info,MEC-0011,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000148,market_info,MEC-0009,market_structure,SRC-0046,PDF p.4 (glossary),supports,medium,NESO is the only buyer in the EAC rules; whether Static FFR is run on the EAC is unconfirmed (R-027).
+CIT-000149,market_info,MEC-0001,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000150,market_info,MEC-0002,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000151,market_info,MEC-0003,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000152,market_info,MEC-0004,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000153,market_info,MEC-0005,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000154,market_info,MEC-0006,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000155,market_info,MEC-0010,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000156,market_info,MEC-0011,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000157,market_info,MEC-0001,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000158,market_info,MEC-0002,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000159,market_info,MEC-0003,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000160,market_info,MEC-0004,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000161,market_info,MEC-0005,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000162,market_info,MEC-0006,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000163,market_info,MEC-0010,market_objective,SRC-0048,para 10.1.1 (PDF p.9),supports,high,Matching maximises market welfare.
+CIT-000164,market_info,MEC-0011,market_objective,SRC-0048,para 10.1.1 (PDF p.9),supports,high,Matching maximises market welfare.
+CIT-000165,market_info,MEC-0009,market_objective,SRC-0050,para 9.2.1,supports,high,Total auction surplus is maximised.
+CIT-000166,technical,MEC-0010,dispatcher,SRC-0049,"PDF p.5, p.13",supports,high,NESO issues the Balancing Mechanism instructions.
+CIT-000167,technical,MEC-0011,dispatcher,SRC-0049,"PDF p.5, p.13",supports,high,NESO issues the Balancing Mechanism instructions.
+CIT-000168,technical,MEC-0033,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000169,technical,MEC-0057,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000170,technical,MEC-0058,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000171,technical,MEC-0059,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000172,technical,MEC-0060,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000173,technical,MEC-0061,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000174,technical,MEC-0062,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000175,technical,MEC-0063,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000176,technical,MEC-0064,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000177,technical,MEC-0065,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000178,technical,MEC-0066,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000179,technical,MEC-0001,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000180,technical,MEC-0002,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000181,technical,MEC-0003,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000182,technical,MEC-0004,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000183,technical,MEC-0005,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000184,technical,MEC-0006,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000185,technical,MEC-0009,aggregation_level,SRC-0050,PDF p.22,supports,medium,A unit is a collection of assets with no stated location limit; national is a judgement.
+CIT-000186,market_info,MEC-0001,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000187,market_info,MEC-0002,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000188,market_info,MEC-0003,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000189,market_info,MEC-0004,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000190,market_info,MEC-0005,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000191,market_info,MEC-0006,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000192,market_info,MEC-0010,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000193,market_info,MEC-0011,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000194,market_info,MEC-0007,co_optimised,SRC-0039,,context,low,"EAC co-optimises response and reserve, but the page does not list MFR or Static FFR. The value may be a copy-down (R-027)."
+CIT-000195,market_info,MEC-0009,co_optimised,SRC-0039,,context,low,"EAC co-optimises response and reserve, but the page does not list MFR or Static FFR. The value may be a copy-down (R-027)."
+CIT-000196,eligibility,ELG-000006,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000197,eligibility,ELG-000012,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000198,eligibility,ELG-000018,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000199,eligibility,ELG-000024,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000200,eligibility,ELG-000030,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000201,eligibility,ELG-000036,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000202,mechanism,MEC-0064,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.
+CIT-000203,mechanism,MEC-0065,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.

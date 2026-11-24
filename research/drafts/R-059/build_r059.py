@@ -66,7 +66,10 @@ NOT_PLACED = {   # fact id -> (status, where / why)
     'F-065': ('note', 'scheme_info.notes of the interconnector regime (review frequency)'),
     'F-066': ('note', 'scheme_info.notes of the interconnector regime (funding route unread, low); no relationship until R-003/R-047 reads it'),
     'F-076': ('note', 'scheme_info.notes of H2P: a supplier levy is only possible, so no funded_by row'),
-    'F-014': ('placed', 'scheme_info.indexation = cpi; the AR8 base-year rule is in scheme_info.notes'),
+    'F-003': ('held', 'AR8 allocation method (sealed bid): only source is a law-firm summary; held until R-045 (decision 2026-11-24)'),
+    'F-013': ('held', 'AR8 administrative strike prices: only source is a law-firm summary; held until R-045 (decision 2026-11-24)'),
+    'F-014': ('held', 'CfD indexation and the AR8 base-year rule: only source is a law-firm summary; held until R-045 (decision 2026-11-24)'),
+    'F-015': ('held', 'AR8 Clean Industry Bonus budget: only source is a law-firm summary; held until R-045 (decision 2026-11-24)'),
     'F-080': ('note', 'scheme_info.notes of WCfD (first round late 2027, contracts from 2028)'),
     'F-045': ('placed', 'parameter_values on the RO supplier obligation (MEC-0131), once, not on the scheme (R-056 fit)'),
     'F-046': ('placed', 'parameter_values on the RO supplier obligation (MEC-0131), once, not on the scheme (R-056 fit)'),
@@ -116,8 +119,14 @@ def main():
     ORG3_ = r3.organisations_r003()
     SRC_3 = r3.sources_r003()
     lookup_citations(c3, lk3)
-    for rr in REL3:
-        pass
+    c3.add('lk_org_type', 'tax_authority', 'definition', src=remap3('SRC-0109'), loc='HMRC guidance page',
+           conf='medium', note='HMRC publishes the rates and guidance for the levy it collects; the type was added by '
+           'a project owner decision of 2026-11-24.')
+    c3.add('organisations', 'ORG-0038', 'org_type', src=remap3('SRC-0109'), loc='HMRC guidance page', conf='medium',
+           note='Project owner decision 2026-11-24: HMRC is typed tax_authority.')
+    # the decisions of 2026-11-24 drop some role rows: drop their citations too
+    for c in (c2, c3):
+        c.rows = [x for x in c.rows if not (x['table_name'] == 'mechanism_org_role' and x['record_key'] in DROP_MOR)]
     # parameter value IDs: R-002 first, then R-003
     n = PAR0
     for p in P2 + P3:
