@@ -32,7 +32,7 @@ What it does
   4. Creates the views described in VIEWS below (names start with v_; helper views start with vh_).
   5. Writes every v_* view to build/views/<view>.csv (UTF-8 with BOM, CRLF), for Excel users.
 
-Views (see the R-018 proposal for column lists and sample output; rebuilt for the Phase 3 structure, R-057; Phase 4 added, R-058)
+Views (see the R-018 proposal for column lists and sample output; rebuilt for the Phase 3 structure, R-057; Phase 4 added, R-058; subtype views R-059)
   v_mechanism       one row per active (not deprecated) mechanism: codes replaced by lookup labels, plus the
                     operator or delivery body, market platform and dispatch platform names taken from
                     MECHANISM_ORG_ROLE, and the number of sub-markets
@@ -48,6 +48,8 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
   v_mechanism_relationship  one row per MECHANISM_RELATIONSHIP row in each direction (2 rows per stored row):
                     the reading from the first mechanism ('is co-optimised with') and the inverse reading from
                     the second ('is the underlying of'), using LK_RELATIONSHIP_TYPE label and inverse_label (R-058)
+  v_scheme_info, v_charge_info, v_instrument_info   the Phase 4 subtype tables, one row per mechanism that has one,
+                    with the mechanism name and lookup labels (R-059). Empty until R-059 / R-024 fill them
   v_dso_variant     one row per active DSO flexibility family row that has a standard variant, with product labels
   v_organisation    one row per organisation, with type label, parent and predecessor names
   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
@@ -461,6 +463,16 @@ LEFT JOIN lk_contract_length_band b ON b.code = s.contract_length_band"""
                                    + 'JOIN sources s ON s.source_id = p.source_id\n'
                                    + '\n'.join(joins) + '\nORDER BY p.parameter_value_id')
 
+    # v_scheme_info, v_charge_info, v_instrument_info: the Phase 4 subtype tables with the mechanism name and
+    # labels in place of codes (R-059). They hold no rows until R-059 / R-024 fill them, and still build.
+    for vname, table, alias in (('v_scheme_info', 'scheme_info', 'si'), ('v_charge_info', 'charge_info', 'ci'),
+                                ('v_instrument_info', 'instrument_info', 'ii')):
+        items, joins = lab.columns(table, alias, skip=('mechanism_id',))
+        views[vname] = (f'SELECT {alias}.mechanism_id AS "Mechanism ID", k.name AS "Market Name",\n  '
+                        + ',\n  '.join(items) + f'\nFROM {table} {alias}\n'
+                        + f'JOIN mechanism k ON k.mechanism_id = {alias}.mechanism_id\n'
+                        + '\n'.join(joins) + f'\nORDER BY {alias}.mechanism_id')
+
     # v_dso_variant: one row per active DSO family row that has a standard variant
     views['v_dso_variant'] = """
 SELECT k.mechanism_id AS "ID", k.name AS "Market Name", a.operators AS "Operators",
@@ -671,7 +683,10 @@ def build(csv_dir, out_path, export_dir=None, log=print):
                             ('v_mechanism_all', len(mech)),
                             ('v_mechanism_full', sum(1 for r in mech if r['record_status'] != 'deprecated')),
                             ('v_sub_market', len(tables['sub_market'].records)),
-                            ('v_mechanism_relationship', 2 * len(tables['mechanism_relationship'].records))):
+                            ('v_mechanism_relationship', 2 * len(tables['mechanism_relationship'].records)),
+                            ('v_scheme_info', len(tables['scheme_info'].records)),
+                            ('v_charge_info', len(tables['charge_info'].records)),
+                            ('v_instrument_info', len(tables['instrument_info'].records))):
             nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
             if nv != want:
                 raise BuildError(f'{vname} has {nv} rows but {want} were expected: '

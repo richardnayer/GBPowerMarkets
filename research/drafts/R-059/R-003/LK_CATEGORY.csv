@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+network_cost_recovery,Network cost recovery,"Recovering the cost of electricity networks, including schemes that spread distribution costs across a wider base of customers.",SRC-0098
+balancing_cost_recovery,Balancing cost recovery,"Recovering the cost of balancing supply and demand in real time and of running the central balancing and settlement arrangements, as distinct from the cost of the network assets.",SRC-0099

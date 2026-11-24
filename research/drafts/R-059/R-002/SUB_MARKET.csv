@@ -1,0 +1,9 @@
+﻿sub_market_id,mechanism_id,sub_market_type,name,external_code,legacy_mechanism_id,contract_length_band,min_contract_length,max_contract_length,procurement_lead_time,procurement_frequency,delivery_start_date,delivery_end_date,status,status_as_of,notes,record_status,last_verified_date,last_verified_by
+SUB-000066,MEC-0031,allocation_round,Allocation Round 7,AR7,,,P15Y,P20Y,,,,,closed,2026-11-23,"Offshore wind, floating offshore wind and other technologies; results announced on 14 January 2026. Agreements run 15 or 20 years by technology; the split was not given.",proposed,,
+SUB-000067,MEC-0031,allocation_round,Allocation Round 7a,AR7a,,,,,,,,,closed,2026-11-23,"Onshore wind, solar and tidal stream; results announced on 10 February 2026. Agreement length not read.",proposed,,
+SUB-000068,MEC-0031,allocation_round,Allocation Round 8,AR8,,,,,,,,,planned,2026-11-23,Allocation framework published on 6 July 2026. Application and results dates not read (R-045).,proposed,,
+SUB-000069,MEC-0032,allocation_round,Window 1,,,,,,,,,,planned,2026-11-23,Application window opened on 8 April 2025; 16 projects minded-to on 26 June 2026. No final decision found.,proposed,,
+SUB-000070,MEC-0120,allocation_round,Pilot (Nemo Link),,,,,,,,,,,,Pilot application under the cap and floor regime.,proposed,,
+SUB-000071,MEC-0120,allocation_round,Window 1,,,,,,,,,,,,,proposed,,
+SUB-000072,MEC-0120,allocation_round,Window 2,,,,,,,,,,,,,proposed,,
+SUB-000073,MEC-0120,allocation_round,Window 3,,,,,,,,,,,,Licence changes decided on 8 October 2026.,proposed,,

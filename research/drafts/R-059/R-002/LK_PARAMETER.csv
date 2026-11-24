@@ -1,0 +1,12 @@
+﻿code,label,definition,source_id
+strike_price,Strike price,"The price per MWh a CfD generator is guaranteed, as set in the contract or in the allocation round result. Qualify by technology or zone.",SRC-0095
+administrative_strike_price,Administrative strike price,The highest strike price the government will accept in an allocation round for a technology. Bids above it are rejected.,SRC-0066
+capacity_awarded,Capacity awarded,Generation or storage capacity that won contracts or support in a round.,SRC-0063
+clean_industry_bonus_budget,Clean Industry Bonus budget,Money set aside for the CfD Clean Industry Bonus in an allocation round.,SRC-0066
+clearing_price,Clearing price,The price at which an auction cleared and that every winner receives.,SRC-0071
+capacity_procured,Capacity procured,Capacity that was awarded agreements in an auction.,SRC-0071
+target_capacity,Target capacity,"The capacity the government sets as the aim for an auction, before the auction runs.",SRC-0068
+price_cap,Price cap,The highest price an auction may clear at.,SRC-0068
+multi_year_capex_threshold,Capital spend threshold for a multi-year agreement,The minimum capital spend per kW that a Capacity Market unit must show to qualify for an agreement of a given multi-year length.,SRC-0068
+capacity_limit,Capacity limit,"The largest installed capacity that may take part in a scheme, in the stated unit.",SRC-0080
+projects_selected,Projects selected,"The number of projects chosen, or minded to be chosen, in a round or window.",SRC-0090

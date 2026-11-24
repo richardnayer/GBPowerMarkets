@@ -1,0 +1,313 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000418,mechanism,MEC-0123,name,SRC-0098,title page,supports,high,The report is titled Final TNUoS Tariffs and uses the name Transmission Network Use of System charges.
+CIT-000419,mechanism,MEC-0123,status,SRC-0098,p.6,supports,high,Final tariffs for 2026/27 took effect 1 April 2026.
+CIT-000420,mechanism,MEC-0123,notes,SRC-0098,p.6; p.25; p.46-47,supports,high,GBP 7.61bn recovered from generation (zonal) and demand (locational plus a residual per site per day).
+CIT-000421,mechanism,MEC-0123,mechanism_class,SRC-0098,see Market Name citation,supports,medium,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000422,mechanism,MEC-0123,category,SRC-0098,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000423,mechanism,MEC-0123,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000424,mechanism,MEC-0123,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000425,mechanism,MEC-0124,name,SRC-0113,document index,supports,high,DCUSA Schedules 16-18 hold the distribution charging methodologies.
+CIT-000426,mechanism,MEC-0124,status,SRC-0114,page text,supports,low,Ofgem treats DUoS as current and under review. Status live is an inference (R-051).
+CIT-000427,mechanism,MEC-0124,notes,SRC-0113,document index,supports,low,Methodologies are in DCUSA schedules; DNO role rows are provisional.
+CIT-000428,mechanism,MEC-0124,mechanism_class,SRC-0113,see Market Name citation,supports,medium,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000429,mechanism,MEC-0124,category,SRC-0113,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000430,mechanism,MEC-0124,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000431,mechanism,MEC-0124,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000432,mechanism,MEC-0125,name,SRC-0099,title page,supports,high,BSUoS = Balancing Services Use of System.
+CIT-000433,mechanism,MEC-0125,status,SRC-0099,p.2,supports,high,Fixed Tariffs 7 and 8 apply April 2026 to March 2027.
+CIT-000434,mechanism,MEC-0125,notes,SRC-0099,p.10; p.5; Table 2 p.15,supports,high,Final demand only since April 2023 (CMP308); fixed tariff method; costs include balancing and internal costs.
+CIT-000435,mechanism,MEC-0125,mechanism_class,SRC-0099,see Market Name citation,supports,medium,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000436,mechanism,MEC-0125,category,SRC-0099,see Market Name citation,supports,medium,Category balancing_cost_recovery: the purpose the source gives for the charge.
+CIT-000437,mechanism,MEC-0125,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000438,mechanism,MEC-0125,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000439,mechanism,MEC-0126,name,SRC-0115,page title,supports,high,"Page is titled BSC Costs and Charges; the row name is descriptive, not an official scheme name."
+CIT-000440,mechanism,MEC-0126,status,SRC-0115,last modified 2025-12-01,supports,high,Page describes the current arrangements.
+CIT-000441,mechanism,MEC-0126,notes,SRC-0115,page text,supports,high,Funding Shares and Main/SVA Specified Charges under BSC Section D.
+CIT-000442,mechanism,MEC-0126,mechanism_class,SRC-0115,see Market Name citation,supports,medium,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000443,mechanism,MEC-0126,category,SRC-0115,see Market Name citation,supports,medium,Category balancing_cost_recovery: the purpose the source gives for the charge.
+CIT-000444,mechanism,MEC-0126,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000445,mechanism,MEC-0126,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000446,mechanism,MEC-0127,name,SRC-0105,"Part 2, Chapter 2",supports,high,Regulations provide for the supplier obligation and the interim levy rate; the name is descriptive.
+CIT-000447,mechanism,MEC-0127,status,SRC-0104,Q1 2027 bulletin,supports,high,Rate set for 1 Jan-31 Mar 2027.
+CIT-000448,mechanism,MEC-0127,notes,SRC-0104,Q4 2026 bulletin,supports,high,Q4 2026 rate cut from GBP 5.529 to 0.000/MWh from 5 November 2026.
+CIT-000449,mechanism,MEC-0127,mechanism_class,SRC-0105,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000450,mechanism,MEC-0127,category,SRC-0105,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000451,mechanism,MEC-0127,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000452,mechanism,MEC-0127,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000453,mechanism,MEC-0128,name,SRC-0112,levy table,supports,high,The LCCC CfD operational costs levy.
+CIT-000454,mechanism,MEC-0128,status,SRC-0112,timing section,supports,high,Levy takes effect 1 April 2026 for 2026/27.
+CIT-000455,mechanism,MEC-0128,notes,SRC-0112,levy table,supports,high,"Charged to suppliers; budget GBP 38,274k."
+CIT-000456,mechanism,MEC-0128,mechanism_class,SRC-0112,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000457,mechanism,MEC-0128,category,SRC-0112,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000458,mechanism,MEC-0128,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000459,mechanism,MEC-0128,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000460,mechanism,MEC-0129,name,SRC-0106,"Part 3, reg 6",supports,high,Regulation 6 is headed capacity market supplier charge.
+CIT-000461,mechanism,MEC-0129,status,SRC-0119,page text,supports,high,Monthly schedules for 2026/27 issued by end of July 2026.
+CIT-000462,mechanism,MEC-0129,notes,SRC-0119,page text,supports,high,"Based on demand 4pm-7pm on working days Nov-Feb, net of EII exemptions."
+CIT-000463,mechanism,MEC-0129,mechanism_class,SRC-0106,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000464,mechanism,MEC-0129,category,SRC-0106,see Market Name citation,supports,medium,Category capacity_adequacy: the purpose the source gives for the charge.
+CIT-000465,mechanism,MEC-0129,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000466,mechanism,MEC-0129,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000467,mechanism,MEC-0130,name,SRC-0106,"Part 3, reg 9",supports,high,Regulation 9 is headed settlement costs levy.
+CIT-000468,mechanism,MEC-0130,status,SRC-0112,ESC levy,supports,high,Budget GBP 9.112m for 2026/27.
+CIT-000469,mechanism,MEC-0130,notes,SRC-0112,ESC levy,supports,high,Funds the ESC.
+CIT-000470,mechanism,MEC-0130,mechanism_class,SRC-0106,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000471,mechanism,MEC-0130,category,SRC-0106,see Market Name citation,supports,medium,Category capacity_adequacy: the purpose the source gives for the charge.
+CIT-000472,mechanism,MEC-0130,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000473,mechanism,MEC-0130,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000474,mechanism,MEC-0131,name,SRC-0075,page text,supports,high,Suppliers pay the buy-out price for each ROC not presented; the name is descriptive.
+CIT-000475,mechanism,MEC-0131,status,SRC-0074,page text,supports,high,Obligation level published for 2026-27.
+CIT-000476,mechanism,MEC-0131,notes,SRC-0111,PDF p.1,supports,high,Government funds 75% of domestic RO costs from April 2026 to 2028-29.
+CIT-000477,mechanism,MEC-0131,mechanism_class,SRC-0075,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000478,mechanism,MEC-0131,category,SRC-0075,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000479,mechanism,MEC-0131,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000480,mechanism,MEC-0131,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000481,mechanism,MEC-0132,name,SRC-0116,page title,supports,high,Ofgem reports on Feed-in Tariff levelisation by quarter; the name is descriptive.
+CIT-000482,mechanism,MEC-0132,status,SRC-0116,page text,supports,high,Levelisation report for April-June 2026 published 31 August 2026.
+CIT-000483,mechanism,MEC-0132,notes,SRC-0116,page text,supports,low,Mechanism described from general knowledge; the spreadsheet was not opened (low confidence).
+CIT-000484,mechanism,MEC-0132,mechanism_class,SRC-0116,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000485,mechanism,MEC-0132,category,SRC-0116,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000486,mechanism,MEC-0132,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000487,mechanism,MEC-0132,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000488,mechanism,MEC-0133,name,SRC-0112,levy table,supports,high,The Nuclear RAB operational costs levy has its own rate; the interim levy rate is in SRC-0103.
+CIT-000489,mechanism,MEC-0133,status,SRC-0103,item 7,supports,high,Nuclear RAB interim levy rates confirmed through Q1 2026.
+CIT-000490,mechanism,MEC-0133,notes,SRC-0112,legislation list,supports,high,Nuclear RAB (Revenue Collection) Regulations 2023.
+CIT-000491,mechanism,MEC-0133,mechanism_class,SRC-0112,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000492,mechanism,MEC-0133,category,SRC-0112,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000493,mechanism,MEC-0133,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000494,mechanism,MEC-0133,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000495,mechanism,MEC-0134,name,SRC-0101,title page,supports,high,Charging statement for the AAHEDC scheme.
+CIT-000496,mechanism,MEC-0134,status,SRC-0101,Schedule 1,supports,high,2026/27 tariff 0.044269 p/kWh.
+CIT-000497,mechanism,MEC-0134,notes,SRC-0101,"paras 1.1-1.7, 3.1",supports,high,Energy Act 2004; licence condition F8; suppliers liable.
+CIT-000498,mechanism,MEC-0134,mechanism_class,SRC-0101,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000499,mechanism,MEC-0134,category,SRC-0101,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000500,mechanism,MEC-0134,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000501,mechanism,MEC-0134,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000502,mechanism,MEC-0135,name,SRC-0109,page title,supports,high,Climate Change Levy rates guidance.
+CIT-000503,mechanism,MEC-0135,status,SRC-0109,rates table,supports,high,Rates set for each year to 2028.
+CIT-000504,mechanism,MEC-0135,notes,SRC-0109,rates table; exemption note,supports,high,Domestic and charity non-business supplies outside the rates; CCA holders get a 92% discount on electricity.
+CIT-000505,mechanism,MEC-0135,mechanism_class,SRC-0109,see Market Name citation,supports,medium,Classed tax because of how the charge is set and who pays it (lookup definition).
+CIT-000506,mechanism,MEC-0135,category,SRC-0109,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000507,mechanism,MEC-0135,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000508,mechanism,MEC-0135,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000509,mechanism,MEC-0136,name,SRC-0109,Carbon Price Support section,supports,high,Page lists Carbon Price Support rates.
+CIT-000510,mechanism,MEC-0136,status,SRC-0109,Carbon Price Support section,supports,high,Rates listed to 31 March 2028.
+CIT-000511,mechanism,MEC-0136,notes,SRC-0117,not opened,supports,low,Press-reported removal from April 2028; primary text unread. Low confidence.
+CIT-000512,mechanism,MEC-0136,mechanism_class,SRC-0109,see Market Name citation,supports,medium,Classed tax because of how the charge is set and who pays it (lookup definition).
+CIT-000513,mechanism,MEC-0136,category,SRC-0109,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000514,mechanism,MEC-0136,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000515,mechanism,MEC-0136,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000516,mechanism,MEC-0137,name,SRC-0108,What is the UK ETS?,supports,high,The page uses the name UK Emissions Trading Scheme (UK ETS).
+CIT-000517,mechanism,MEC-0137,status,SRC-0108,What is the UK ETS?,supports,high,Scheme operating; maritime added from 1 July 2026.
+CIT-000518,mechanism,MEC-0137,commodity,SRC-0108,How do ETS work?,supports,high,One allowance equals one tonne of CO2e.
+CIT-000519,mechanism,MEC-0137,mechanism_class,SRC-0108,see Market Name citation,supports,medium,Classed emissions_trading because of how the charge is set and who pays it (lookup definition).
+CIT-000520,mechanism,MEC-0137,category,SRC-0108,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000521,mechanism,MEC-0137,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000522,mechanism_org_role,MOR-000269,role,SRC-0098,see source note,supports,high,Calculates and publishes the TNUoS tariffs under CUSC para 14.29 and bills users.
+CIT-000523,mechanism_org_role,MOR-000270,role,SRC-0098,see source note,supports,high,"Approves CUSC modifications that change the methodology (CMP463 approved for 1 April 2026, report p.9)."
+CIT-000524,mechanism_org_role,MOR-000271,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000525,mechanism_org_role,MOR-000272,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000526,mechanism_org_role,MOR-000273,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000527,mechanism_org_role,MOR-000274,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000528,mechanism_org_role,MOR-000275,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000529,mechanism_org_role,MOR-000276,role,SRC-0113,see source note,supports,low,Provisional: each DNO group sets and bills DUoS in its own area under the DCUSA methodologies (SRC-0113 names Schedules 16-18 but does not list the parties). Verify against each DNO charging statement (R-051).
+CIT-000530,mechanism_org_role,MOR-000277,role,SRC-0114,see source note,supports,high,Ofgem is reviewing DUoS reform and has granted derogations on residuals.
+CIT-000531,mechanism_org_role,MOR-000278,role,SRC-0099,see source note,supports,high,Publishes the fixed BSUoS tariffs and runs the tariff-setting process.
+CIT-000532,mechanism_org_role,MOR-000279,role,SRC-0099,see source note,supports,high,Approved CMP408/CMP415 in October 2024 (report p.5).
+CIT-000533,mechanism_org_role,MOR-000280,role,SRC-0115,see source note,supports,high,Elexon recovers its costs and its agents' costs from BSC Parties under BSC Section D.
+CIT-000534,mechanism_org_role,MOR-000281,role,SRC-0104,see source note,supports,high,"LCCC determines the interim levy rate and total reserve amount (SI 2014/2014 regs 6 and 10, per SRC-0103)."
+CIT-000535,mechanism_org_role,MOR-000282,role,SRC-0112,see source note,supports,high,The supplier obligation regulations are DESNZ policy; DESNZ responded on the levy budgets.
+CIT-000536,mechanism_org_role,MOR-000283,role,SRC-0112,see source note,supports,high,LCCC sets the operational costs levy rate from its budget (reg 23 of SI 2014/2014).
+CIT-000537,mechanism_org_role,MOR-000284,role,SRC-0112,see source note,supports,high,DESNZ consulted on and decided the LCCC budget.
+CIT-000538,mechanism_org_role,MOR-000285,role,SRC-0106,see source note,supports,low,Provisional: Part 3 of SI 2014/3354 (contents read) creates the charge; the Electricity Settlements Company is the settlement body. EMRS calculates each supplier's monthly schedule (SRC-0119). Verify the body that invoices (R-051).
+CIT-000539,mechanism_org_role,MOR-000286,role,SRC-0119,see source note,supports,high,EMRS issues each supplier a schedule of monthly charges and credit cover.
+CIT-000540,mechanism_org_role,MOR-000287,role,SRC-0112,see source note,supports,high,DESNZ owns the Capacity Market regulations and the ESC budget decision.
+CIT-000541,mechanism_org_role,MOR-000288,role,SRC-0112,see source note,supports,high,The levy funds the ESC budget (reg 9 of SI 2014/3354).
+CIT-000542,mechanism_org_role,MOR-000289,role,SRC-0112,see source note,supports,high,DESNZ consulted on and decided the ESC budget.
+CIT-000543,mechanism_org_role,MOR-000290,role,SRC-0074,see source note,supports,high,Ofgem administers the Renewables Obligation and publishes the buy-out price (SRC-0075).
+CIT-000544,mechanism_org_role,MOR-000291,role,SRC-0074,see source note,supports,high,DESNZ sets the obligation level under the Renewables Obligation Order 2015.
+CIT-000545,mechanism_org_role,MOR-000292,role,SRC-0116,see source note,supports,high,Ofgem publishes the levelisation reports for the Feed-in Tariff scheme.
+CIT-000546,mechanism_org_role,MOR-000293,role,SRC-0103,see source note,supports,high,LCCC determines the Nuclear RAB interim levy rate (Nuclear RAB (Revenue Collection) Regulations 2023 reg 5).
+CIT-000547,mechanism_org_role,MOR-000294,role,SRC-0112,see source note,supports,high,DESNZ decided the Nuclear RAB operational costs levy budget.
+CIT-000548,mechanism_org_role,MOR-000295,role,SRC-0101,see source note,supports,high,NESO sets the tariff under licence condition F8 and collects it from suppliers.
+CIT-000549,mechanism_org_role,MOR-000296,role,SRC-0101,see source note,supports,high,NESO reports to Ofgem under condition F8 Part D (statement para 1.7).
+CIT-000550,mechanism_org_role,MOR-000297,role,SRC-0109,see source note,supports,high,HMRC publishes the rates and collects the levy (the supplier charges the customer).
+CIT-000551,mechanism_org_role,MOR-000298,role,SRC-0110,see source note,supports,low,"Rates are fixed in Finance Acts; the 2028 changes are legislated in Finance Bill 2026-27. Publisher of SRC-0110 not confirmed, so this row is provisional."
+CIT-000552,mechanism_org_role,MOR-000299,role,SRC-0109,see source note,supports,high,HMRC page lists the CPS rates and who is liable.
+CIT-000553,mechanism_org_role,MOR-000300,role,SRC-0117,see source note,supports,low,Provisional: the source naming the Treasury was not opened.
+CIT-000554,mechanism_org_role,MOR-000301,role,SRC-0108,see source note,supports,high,"The UK ETS Authority runs the scheme (members: UK, Scottish and Welsh governments and DAERA)."
+CIT-000555,organisations,ORG-0038,name,SRC-0109,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000556,organisations,ORG-0039,name,SRC-0117,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000557,organisations,ORG-0040,name,SRC-0108,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000558,lk_mechanism_class,network_charge,definition,SRC-0098,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000559,lk_mechanism_class,system_charge,definition,SRC-0099,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000560,lk_mechanism_class,policy_levy,definition,SRC-0112,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000561,lk_mechanism_class,tax,definition,SRC-0109,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000562,lk_mechanism_class,emissions_trading,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000563,lk_category,network_cost_recovery,definition,SRC-0098,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000564,lk_category,balancing_cost_recovery,definition,SRC-0099,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000565,lk_category,decarbonisation,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000566,lk_commodity,emissions_allowance,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000567,lk_commodity,not_applicable,definition,SRC-0042,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000568,lk_org_type,statutory_authority,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000569,mechanism,MEC-0123,jurisdiction,SRC-0098,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000570,mechanism,MEC-0123,status_as_of,SRC-0098,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000571,mechanism,MEC-0124,jurisdiction,SRC-0113,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000572,mechanism,MEC-0124,status_as_of,SRC-0113,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000573,mechanism,MEC-0125,jurisdiction,SRC-0099,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000574,mechanism,MEC-0125,status_as_of,SRC-0099,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000575,mechanism,MEC-0126,jurisdiction,SRC-0115,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000576,mechanism,MEC-0126,status_as_of,SRC-0115,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000577,mechanism,MEC-0127,jurisdiction,SRC-0105,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000578,mechanism,MEC-0127,status_as_of,SRC-0105,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000579,mechanism,MEC-0128,jurisdiction,SRC-0112,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000580,mechanism,MEC-0128,status_as_of,SRC-0112,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000581,mechanism,MEC-0129,jurisdiction,SRC-0106,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000582,mechanism,MEC-0129,status_as_of,SRC-0106,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000583,mechanism,MEC-0130,jurisdiction,SRC-0106,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000584,mechanism,MEC-0130,status_as_of,SRC-0106,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000585,mechanism,MEC-0131,jurisdiction,SRC-0075,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000586,mechanism,MEC-0131,status_as_of,SRC-0075,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000587,mechanism,MEC-0132,jurisdiction,SRC-0116,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000588,mechanism,MEC-0132,status_as_of,SRC-0116,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000589,mechanism,MEC-0133,jurisdiction,SRC-0112,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000590,mechanism,MEC-0133,status_as_of,SRC-0112,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000591,mechanism,MEC-0134,jurisdiction,SRC-0101,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000592,mechanism,MEC-0134,status_as_of,SRC-0101,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000593,mechanism,MEC-0135,jurisdiction,SRC-0109,,supports,low,"Judgement: UK-wide tax or scheme, following the R-056 seed; not read from the source."
+CIT-000594,mechanism,MEC-0135,status_as_of,SRC-0109,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000595,mechanism,MEC-0136,jurisdiction,SRC-0109,,supports,low,"Judgement: UK-wide tax or scheme, following the R-056 seed; not read from the source."
+CIT-000596,mechanism,MEC-0136,status_as_of,SRC-0109,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000597,mechanism,MEC-0137,jurisdiction,SRC-0108,,supports,low,"Judgement: UK-wide tax or scheme, following the R-056 seed; not read from the source."
+CIT-000598,mechanism,MEC-0137,status_as_of,SRC-0108,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000599,charge_info,MEC-0123,governing_code,SRC-0098,p.6,supports,high,Stated by the source: governing code.
+CIT-000600,charge_info,MEC-0123,governing_code_section,SRC-0098,p.6,supports,high,Stated by the source: governing code.
+CIT-000601,charge_info,MEC-0123,charging_basis,SRC-0098,p.23-25; p.46,supports,high,Stated by the source: charging basis.
+CIT-000602,charge_info,MEC-0123,charging_unit,SRC-0098,p.23-25; p.46,supports,high,Stated by the source: charging basis.
+CIT-000603,charge_info,MEC-0123,tariff_period,SRC-0098,p.6,supports,high,Stated by the source: tariff period.
+CIT-000604,charge_info,MEC-0123,locational,SRC-0098,p.46; p.25,supports,high,Stated by the source: locational.
+CIT-000605,charge_info,MEC-0123,zone_basis,SRC-0098,p.47; Appendix H,supports,medium,Stated by the source: zone basis.
+CIT-000606,charge_info,MEC-0123,single_published_rate,SRC-0098,p.46; p.25,supports,high,Stated by the source: locational.
+CIT-000607,charge_info,MEC-0123,exemptions_summary,SRC-0098,p.28; p.26,supports,medium,Stated by the source: exemptions.
+CIT-000608,charge_info,MEC-0123,notes,SRC-0098,,supports,low,Stated by the source: rate history.
+CIT-000609,charge_info,MEC-0124,governing_code,SRC-0113,document index,supports,high,Stated by the source: governing code.
+CIT-000610,charge_info,MEC-0124,governing_code_section,SRC-0113,document index,supports,high,Stated by the source: governing code.
+CIT-000611,charge_info,MEC-0124,locational,SRC-0114,,supports,low,Stated by the source: locational.
+CIT-000612,charge_info,MEC-0124,zone_basis,SRC-0114,,supports,low,Stated by the source: locational.
+CIT-000613,charge_info,MEC-0124,notes,SRC-0114,page text,supports,high,Stated by the source: reform status.
+CIT-000614,charge_info,MEC-0125,governing_code,SRC-0099,p.5; Appendix C,supports,medium,Stated by the source: governing code.
+CIT-000615,charge_info,MEC-0125,charging_basis,SRC-0099,p.5,supports,high,Stated by the source: charging basis.
+CIT-000616,charge_info,MEC-0125,charging_unit,SRC-0099,p.5,supports,high,Stated by the source: charging basis.
+CIT-000617,charge_info,MEC-0125,tariff_period,SRC-0099,p.2,supports,high,Stated by the source: tariff period.
+CIT-000618,charge_info,MEC-0125,locational,SRC-0099,p.7-10,supports,medium,Stated by the source: locational.
+CIT-000619,charge_info,MEC-0125,single_published_rate,SRC-0099,Table 2 p.15,supports,high,Stated by the source: rate.
+CIT-000620,charge_info,MEC-0125,notes,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000621,charge_info,MEC-0126,governing_code,SRC-0115,page text,supports,high,Stated by the source: governing code.
+CIT-000622,charge_info,MEC-0126,governing_code_section,SRC-0115,page text,supports,high,Stated by the source: governing code.
+CIT-000623,charge_info,MEC-0126,charging_basis,SRC-0115,page text,supports,high,Stated by the source: charging basis.
+CIT-000624,charge_info,MEC-0126,notes,SRC-0115,page text,supports,medium,Stated by the source: tariff period.
+CIT-000625,charge_info,MEC-0127,legal_basis,SRC-0105,Part 2; SRC-0103 notes 1-2,supports,high,Stated by the source: legal basis.
+CIT-000626,charge_info,MEC-0127,governing_code,SRC-0105,Part 2; SRC-0103 notes 1-2,supports,high,Stated by the source: legal basis.
+CIT-000627,charge_info,MEC-0127,charging_basis,SRC-0103,item 3-4,supports,high,Stated by the source: charging basis.
+CIT-000628,charge_info,MEC-0127,charging_unit,SRC-0103,item 3-4,supports,high,Stated by the source: charging basis.
+CIT-000629,charge_info,MEC-0127,tariff_period,SRC-0104,page text,supports,high,Stated by the source: tariff period.
+CIT-000630,charge_info,MEC-0127,single_published_rate,SRC-0104,Q1 2027 bulletin,supports,high,Stated by the source: rate ilr.
+CIT-000631,charge_info,MEC-0127,notes,SRC-0119,,supports,low,Stated by the source: exemptions.
+CIT-000632,charge_info,MEC-0128,legal_basis,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000633,charge_info,MEC-0128,governing_code,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000634,charge_info,MEC-0128,charging_basis,SRC-0112,levy table,supports,high,Stated by the source: charging basis.
+CIT-000635,charge_info,MEC-0128,charging_unit,SRC-0112,levy table,supports,high,Stated by the source: charging basis.
+CIT-000636,charge_info,MEC-0128,single_published_rate,SRC-0112,levy table,supports,high,Stated by the source: rate.
+CIT-000637,charge_info,MEC-0129,legal_basis,SRC-0106,Part 3,supports,high,Stated by the source: legal basis.
+CIT-000638,charge_info,MEC-0129,governing_code,SRC-0106,Part 3,supports,high,Stated by the source: legal basis.
+CIT-000639,charge_info,MEC-0129,charging_basis,SRC-0119,page text,supports,high,Stated by the source: charging basis.
+CIT-000640,charge_info,MEC-0129,tariff_period,SRC-0119,page text,supports,medium,Stated by the source: tariff period.
+CIT-000641,charge_info,MEC-0129,single_published_rate,SRC-0119,page text,supports,high,Stated by the source: rate.
+CIT-000642,charge_info,MEC-0129,exemptions_summary,SRC-0119,page text,supports,high,Stated by the source: exemptions.
+CIT-000643,charge_info,MEC-0129,notes,SRC-0119,page text,supports,high,Stated by the source: rate.
+CIT-000644,charge_info,MEC-0130,legal_basis,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000645,charge_info,MEC-0130,governing_code,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000646,charge_info,MEC-0130,notes,SRC-0112,ESC levy,supports,high,Stated by the source: rate budget.
+CIT-000647,charge_info,MEC-0131,legal_basis,SRC-0074,page text,supports,high,Stated by the source: legal basis.
+CIT-000648,charge_info,MEC-0131,governing_code,SRC-0074,page text,supports,high,Stated by the source: legal basis.
+CIT-000649,charge_info,MEC-0131,charging_basis,SRC-0075,page text,supports,high,Stated by the source: charging basis.
+CIT-000650,charge_info,MEC-0131,charging_unit,SRC-0074,page text,supports,high,Stated by the source: rate obligation level.
+CIT-000651,charge_info,MEC-0131,tariff_period,SRC-0074,page text,supports,medium,Stated by the source: tariff period.
+CIT-000652,charge_info,MEC-0131,single_published_rate,SRC-0074,page text,supports,high,Stated by the source: rate obligation level.
+CIT-000653,charge_info,MEC-0131,notes,SRC-0075,who is liable,supports,high,Stated by the source: charged party.
+CIT-000654,charge_info,MEC-0132,legal_basis,SRC-0116,,supports,low,Stated by the source: legal basis.
+CIT-000655,charge_info,MEC-0132,governing_code,SRC-0116,,supports,low,Stated by the source: legal basis.
+CIT-000656,charge_info,MEC-0132,tariff_period,SRC-0116,page text,supports,medium,Stated by the source: tariff period.
+CIT-000657,charge_info,MEC-0132,notes,SRC-0116,,supports,low,Stated by the source: rate history.
+CIT-000658,charge_info,MEC-0133,legal_basis,SRC-0112,Legislation; SRC-0103 note 7,supports,high,Stated by the source: legal basis.
+CIT-000659,charge_info,MEC-0133,governing_code,SRC-0112,Legislation; SRC-0103 note 7,supports,high,Stated by the source: legal basis.
+CIT-000660,charge_info,MEC-0133,charging_unit,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000661,charge_info,MEC-0133,single_published_rate,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000662,charge_info,MEC-0133,notes,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000663,charge_info,MEC-0134,legal_basis,SRC-0101,"paras 1.1, 1.7",supports,high,Stated by the source: legal basis.
+CIT-000664,charge_info,MEC-0134,governing_code,SRC-0101,paras 1.3-1.4,supports,high,Stated by the source: governing code.
+CIT-000665,charge_info,MEC-0134,charging_basis,SRC-0101,para 3.2,supports,high,Stated by the source: charging basis.
+CIT-000666,charge_info,MEC-0134,charging_unit,SRC-0101,Schedule 1,supports,high,Stated by the source: rate.
+CIT-000667,charge_info,MEC-0134,tariff_period,SRC-0102,p.1; SRC-0118,supports,high,Stated by the source: tariff period.
+CIT-000668,charge_info,MEC-0134,locational,SRC-0101,para 1.2,supports,high,Stated by the source: locational.
+CIT-000669,charge_info,MEC-0134,single_published_rate,SRC-0101,Schedule 1,supports,high,Stated by the source: rate.
+CIT-000670,charge_info,MEC-0134,notes,SRC-0101,para 1.2,supports,high,Stated by the source: funds scheme.
+CIT-000671,charge_info,MEC-0134,tariff_period,SRC-0118,NESO AAHEDC page,supports,medium,Rates are published by 15 July and invoiced quarterly in arrears; the NESO page also lists the charging statement.
+CIT-000672,charge_info,MEC-0135,legal_basis,SRC-0110,legislation note,supports,medium,Stated by the source: legal basis.
+CIT-000673,charge_info,MEC-0135,governing_code,SRC-0110,legislation note,supports,medium,Stated by the source: legal basis.
+CIT-000674,charge_info,MEC-0135,charging_basis,SRC-0109,rates table,supports,high,Stated by the source: charging basis.
+CIT-000675,charge_info,MEC-0135,charging_unit,SRC-0109,rates table,supports,high,Stated by the source: charging basis.
+CIT-000676,charge_info,MEC-0135,tariff_period,SRC-0109,rates table,supports,high,Stated by the source: rate.
+CIT-000677,charge_info,MEC-0135,locational,SRC-0109,rates table,supports,medium,Stated by the source: locational.
+CIT-000678,charge_info,MEC-0135,single_published_rate,SRC-0109,rates table,supports,high,Stated by the source: rate.
+CIT-000679,charge_info,MEC-0135,exemptions_summary,SRC-0109,rates table,supports,high,Stated by the source: exemptions.
+CIT-000680,charge_info,MEC-0135,notes,SRC-0109,liability note,supports,high,Stated by the source: charging body.
+CIT-000681,charge_info,MEC-0136,legal_basis,SRC-0109,,supports,low,Stated by the source: legal basis.
+CIT-000682,charge_info,MEC-0136,governing_code,SRC-0109,,supports,low,Stated by the source: legal basis.
+CIT-000683,charge_info,MEC-0136,charging_basis,SRC-0109,CPS table,supports,high,Stated by the source: charging basis.
+CIT-000684,charge_info,MEC-0136,charging_unit,SRC-0109,CPS table,supports,high,Stated by the source: rate gas.
+CIT-000685,charge_info,MEC-0136,single_published_rate,SRC-0109,CPS table,supports,high,Stated by the source: rate gas.
+CIT-000686,charge_info,MEC-0136,notes,SRC-0117,not opened,supports,low,Stated by the source: removal.
+CIT-000687,charge_info,MEC-0137,legal_basis,SRC-0107,Part 2; art 27,supports,high,Stated by the source: legal basis.
+CIT-000688,charge_info,MEC-0137,governing_code,SRC-0107,Part 2; art 27,supports,high,Stated by the source: legal basis.
+CIT-000689,charge_info,MEC-0137,charging_basis,SRC-0108,policy overview,supports,high,Stated by the source: charging basis.
+CIT-000690,charge_info,MEC-0137,tariff_period,SRC-0108,policy overview,supports,medium,Stated by the source: tariff period.
+CIT-000691,charge_info,MEC-0137,notes,SRC-0108,policy overview,supports,medium,Stated by the source: tariff period.
+CIT-000692,eligibility,ELG-000046,applies,SRC-0098,p.46; p.23,supports,high,Stated by the source: charged party.
+CIT-000693,eligibility,ELG-000047,applies,SRC-0098,p.46; p.23,supports,high,Stated by the source: charged party.
+CIT-000694,eligibility,ELG-000048,applies,SRC-0114,,supports,low,Stated by the source: charged party.
+CIT-000695,eligibility,ELG-000049,applies,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000696,eligibility,ELG-000050,applies,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000697,eligibility,ELG-000051,applies,SRC-0115,page text,supports,high,Stated by the source: charged party.
+CIT-000698,eligibility,ELG-000052,applies,SRC-0112,who pays,supports,high,Stated by the source: charged party.
+CIT-000699,eligibility,ELG-000053,applies,SRC-0112,who pays,supports,high,Stated by the source: charged party.
+CIT-000700,eligibility,ELG-000054,applies,SRC-0119,page text,supports,high,Stated by the source: charged party.
+CIT-000701,eligibility,ELG-000055,applies,SRC-0112,ESC levy,supports,high,Stated by the source: charged party.
+CIT-000702,eligibility,ELG-000056,applies,SRC-0075,who is liable,supports,high,Stated by the source: charged party.
+CIT-000703,eligibility,ELG-000057,applies,SRC-0116,,supports,low,Stated by the source: charged party.
+CIT-000704,eligibility,ELG-000058,applies,SRC-0112,levy table,supports,high,Stated by the source: charged party.
+CIT-000705,eligibility,ELG-000059,applies,SRC-0101,para 3.1,supports,high,Stated by the source: charged party.
+CIT-000706,eligibility,ELG-000060,applies,SRC-0109,exemption note,supports,high,Stated by the source: charged party.
+CIT-000707,eligibility,ELG-000061,applies,SRC-0109,liability note,supports,high,Stated by the source: charged party.
+CIT-000708,eligibility,ELG-000062,applies,SRC-0108,What is the UK ETS?,supports,high,Stated by the source: charged party.
+CIT-000709,lk_industry_code,cusc,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000710,lk_industry_code,dcusa,definition,SRC-0113,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000711,lk_industry_code,bsc,definition,SRC-0115,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000712,lk_industry_code,none,definition,SRC-0101,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000713,lk_tariff_period,financial_year,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000714,lk_tariff_period,half_year,definition,SRC-0099,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000715,lk_tariff_period,calendar_quarter,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000716,lk_tariff_period,calendar_year,definition,SRC-0108,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000717,lk_participant_type,bsc_party,definition,SRC-0115,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000718,lk_parameter,rate,definition,SRC-0099,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000719,lk_parameter,interim_levy_rate,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000720,lk_parameter,operational_cost_levy_rate,definition,SRC-0112,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000721,lk_parameter,total_reserve_amount,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000722,lk_parameter,budget,definition,SRC-0112,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000723,lk_parameter,total_revenue,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000724,lk_parameter,average_tariff,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000725,lk_parameter,demand_residual_tariff,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000726,lk_parameter,obligation_level,definition,SRC-0074,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000727,lk_parameter,buy_out_price,definition,SRC-0075,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000728,lk_parameter,mutualisation_threshold,definition,SRC-0075,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000729,lk_parameter,government_funded_share,definition,SRC-0111,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.

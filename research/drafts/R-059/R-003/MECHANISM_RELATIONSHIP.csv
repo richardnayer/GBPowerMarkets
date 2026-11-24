@@ -1,0 +1,11 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0033,MEC-0031,MEC-0127,funded_by,,,SRC-0095,Energy Act 2013 s.9: suppliers pay the counterparty through the supplier obligation.,proposed,,
+REL-0034,MEC-0031,MEC-0128,funded_by,,,SRC-0112,The operational costs levy pays for LCCC to run the CfD scheme.,proposed,,
+REL-0035,MEC-0113,MEC-0127,funded_by,,,SRC-0095,"Inference (medium): Hinkley Point C is a CfD under the Energy Act 2013, so the supplier obligation applies; the GOV.UK collection page does not describe the funding.",proposed,,
+REL-0036,MEC-0114,MEC-0133,funded_by,,,SRC-0084,Nuclear Energy (Financing) Act 2022 s.19: levy on electricity suppliers.,proposed,,
+REL-0037,MEC-0116,MEC-0131,funded_by,,,SRC-0072,The buy-out fund is recycled to suppliers and the cost passes to bills.,proposed,,
+REL-0038,MEC-0117,MEC-0132,funded_by,,,SRC-0078,Levelisation across licensed suppliers by market share.,proposed,,
+REL-0039,MEC-0032,MEC-0125,funded_by,2025-09-23,,SRC-0089,"Ofgem decision section 8: floor top-ups are collected through BSUoS, with NESO as payment intermediary.",proposed,,
+REL-0040,MEC-0122,MEC-0127,funded_by,,,SRC-0094,Proposal only: the consultation says the scheme would be funded through the supplier obligation.,proposed,,
+REL-0041,MEC-0029,MEC-0129,funded_by,,,SRC-0119,Suppliers pay the monthly supplier charge to fund Capacity Market payments.,proposed,,
+REL-0042,MEC-0029,MEC-0130,funded_by,,,SRC-0112,The settlement costs levy pays for the Electricity Settlements Company to run the Capacity Market.,proposed,,

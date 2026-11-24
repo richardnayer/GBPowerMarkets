@@ -1,0 +1,215 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000204,mechanism,MEC-0113,name,SRC-0086,"collection page, strike price and term paragraph",supports,high,Name as used by the source.
+CIT-000205,mechanism,MEC-0113,mechanism_class,SRC-0086,"collection page, strike price and term paragraph",supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000206,mechanism,MEC-0113,category,SRC-0086,"collection page, strike price and term paragraph",supports,medium,Judgement against the lookup definition.
+CIT-000207,mechanism,MEC-0113,status,SRC-0086,"collection page, strike price and term paragraph",supports,high,Status as read on 2026-11-23.
+CIT-000208,mechanism,MEC-0113,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000209,mechanism,MEC-0114,name,SRC-0085,page text,supports,high,Name as used by the source.
+CIT-000210,mechanism,MEC-0114,mechanism_class,SRC-0085,page text,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000211,mechanism,MEC-0114,category,SRC-0085,page text,supports,medium,Judgement against the lookup definition.
+CIT-000212,mechanism,MEC-0114,status,SRC-0085,page text,supports,high,Status as read on 2026-11-23.
+CIT-000213,mechanism,MEC-0114,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000214,mechanism,MEC-0115,name,SRC-0087,"Business model summary, Term length and Parties",supports,high,Name as used by the source.
+CIT-000215,mechanism,MEC-0115,mechanism_class,SRC-0087,"Business model summary, Term length and Parties",supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000216,mechanism,MEC-0115,category,SRC-0087,"Business model summary, Term length and Parties",supports,medium,Judgement against the lookup definition.
+CIT-000217,mechanism,MEC-0115,status,SRC-0087,"Business model summary, Term length and Parties",supports,high,Status as read on 2026-11-23.
+CIT-000218,mechanism,MEC-0115,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000219,mechanism,MEC-0116,name,SRC-0072,scheme page,supports,high,Name as used by the source.
+CIT-000220,mechanism,MEC-0116,mechanism_class,SRC-0072,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000221,mechanism,MEC-0116,category,SRC-0072,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000222,mechanism,MEC-0116,status,SRC-0072,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000223,mechanism,MEC-0116,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000224,mechanism,MEC-0117,name,SRC-0078,scheme page,supports,high,Name as used by the source.
+CIT-000225,mechanism,MEC-0117,mechanism_class,SRC-0078,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000226,mechanism,MEC-0117,category,SRC-0078,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000227,mechanism,MEC-0117,status,SRC-0078,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000228,mechanism,MEC-0117,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000229,mechanism,MEC-0118,name,SRC-0080,scheme page,supports,high,Name as used by the source.
+CIT-000230,mechanism,MEC-0118,mechanism_class,SRC-0080,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000231,mechanism,MEC-0118,category,SRC-0080,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000232,mechanism,MEC-0118,status,SRC-0080,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000233,mechanism,MEC-0118,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000234,mechanism,MEC-0119,name,SRC-0082,scheme page,supports,high,Name as used by the source.
+CIT-000235,mechanism,MEC-0119,mechanism_class,SRC-0082,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000236,mechanism,MEC-0119,category,SRC-0082,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000237,mechanism,MEC-0119,status,SRC-0082,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000238,mechanism,MEC-0119,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000239,mechanism,MEC-0120,name,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,high,Name as used by the source.
+CIT-000240,mechanism,MEC-0120,mechanism_class,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000241,mechanism,MEC-0120,category,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,medium,Judgement against the lookup definition.
+CIT-000242,mechanism,MEC-0120,status,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,high,Status as read on 2026-11-23.
+CIT-000243,mechanism,MEC-0120,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000244,mechanism,MEC-0121,name,SRC-0093,page text,supports,high,Name as used by the source.
+CIT-000245,mechanism,MEC-0121,mechanism_class,SRC-0093,page text,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000246,mechanism,MEC-0121,category,SRC-0093,page text,supports,medium,Judgement against the lookup definition.
+CIT-000247,mechanism,MEC-0121,status,SRC-0093,page text,supports,high,Status as read on 2026-11-23.
+CIT-000248,mechanism,MEC-0121,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000249,mechanism,MEC-0122,name,SRC-0094,consultation summary,supports,high,Name as used by the source.
+CIT-000250,mechanism,MEC-0122,mechanism_class,SRC-0094,consultation summary,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000251,mechanism,MEC-0122,category,SRC-0094,consultation summary,supports,medium,Judgement against the lookup definition.
+CIT-000252,mechanism,MEC-0122,status,SRC-0094,consultation summary,supports,high,Status as read on 2026-11-23.
+CIT-000253,mechanism,MEC-0122,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000254,mechanism,MEC-0116,notes,SRC-0076,Closure and exit years,supports,high,"Closure 31 March 2017, grace periods to 31 March 2019, exits 2027-2037."
+CIT-000255,mechanism,MEC-0116,notes,SRC-0077,Consultation page,supports,high,Fixed price certificate consultation published 3 November 2026.
+CIT-000256,mechanism,MEC-0117,notes,SRC-0078,Closure paragraph,supports,high,Closed to new applicants from 1 April 2019.
+CIT-000257,mechanism,MEC-0118,notes,SRC-0081,Art. 3,supports,high,5 MW limit; payment duty is in licence conditions.
+CIT-000258,mechanism,MEC-0114,notes,SRC-0084,"ss.16, 19",supports,high,Designation and supplier obligation.
+CIT-000259,mechanism,MEC-0115,notes,SRC-0088,Press release,supports,high,Contracts signed 10 December 2024.
+CIT-000260,mechanism,MEC-0120,notes,SRC-0097,Consultation list,supports,high,8 October 2026 licence modification decision.
+CIT-000261,mechanism,MEC-0113,notes,SRC-0086,strike price and term,supports,high,35 years from commissioning.
+CIT-000262,mechanism_org_role,MOR-000246,*,SRC-0086,see notes,supports,high,Government collection; Secretary of State directed LCCC to offer the CfD.
+CIT-000263,mechanism_org_role,MOR-000247,*,SRC-0086,see notes,supports,high,Named as the body directed to offer the CfD.
+CIT-000264,mechanism_org_role,MOR-000248,*,SRC-0086,see notes,supports,high,Administers the contract; recorded as operator so each mechanism has one (validator X13).
+CIT-000265,mechanism_org_role,MOR-000249,*,SRC-0084,see notes,supports,high,Secretary of State designates the revenue collection counterparty (s.16) and the nuclear company.
+CIT-000266,mechanism_org_role,MOR-000250,*,SRC-0085,see notes,supports,high,Counterparty for the revenue collection contracts.
+CIT-000267,mechanism_org_role,MOR-000251,*,SRC-0085,see notes,supports,high,Administers the levy; recorded as operator for X13.
+CIT-000268,mechanism_org_role,MOR-000252,*,SRC-0084,see notes,supports,high,The Authority enforces requirements under the revenue regulations (s.22).
+CIT-000269,mechanism_org_role,MOR-000253,*,SRC-0087,see notes,supports,high,"Business model published by BEIS, now DESNZ."
+CIT-000270,mechanism_org_role,MOR-000254,*,SRC-0087,see notes,supports,high,DPA counterparty.
+CIT-000271,mechanism_org_role,MOR-000255,*,SRC-0087,see notes,supports,high,Administers the contract; recorded as operator for X13.
+CIT-000272,mechanism_org_role,MOR-000256,*,SRC-0072,see notes,supports,high,"Accredits stations, issues ROCs and runs the buy-out fund."
+CIT-000273,mechanism_org_role,MOR-000257,*,SRC-0074,see notes,supports,high,Secretary of State sets the obligation level through DESNZ.
+CIT-000274,mechanism_org_role,MOR-000258,*,SRC-0078,see notes,supports,high,Runs the central FIT register and levelisation.
+CIT-000275,mechanism_org_role,MOR-000259,*,SRC-0078,see notes,supports,high,DESNZ sets policy and tariff rates.
+CIT-000276,mechanism_org_role,MOR-000260,*,SRC-0080,see notes,supports,high,Publishes SEG licensee list and guidance; the Order gives it these duties (SRC-0081).
+CIT-000277,mechanism_org_role,MOR-000261,*,SRC-0082,see notes,supports,high,Administers REGO for GB.
+CIT-000278,mechanism_org_role,MOR-000262,*,SRC-0082,see notes,supports,high,Ofgem acts on behalf of DESNZ.
+CIT-000279,mechanism_org_role,MOR-000263,*,SRC-0092,see notes,supports,high,Sets and applies the regime.
+CIT-000280,mechanism_org_role,MOR-000264,*,SRC-0093,see notes,supports,high,Publisher of the factsheet. Operating body not yet named.
+CIT-000281,mechanism_org_role,MOR-000265,*,SRC-0093,see notes,supports,high,Placeholder so X13 passes; replace when a delivery body or counterparty is designated (D6).
+CIT-000282,mechanism_org_role,MOR-000266,*,SRC-0094,see notes,supports,high,Consultation owner (the Scottish Government is also involved; not recorded).
+CIT-000283,mechanism_org_role,MOR-000267,*,SRC-0094,see notes,supports,high,Placeholder for X13; the consultation proposes a delivery body and a counterparty not yet named (D6).
+CIT-000284,mechanism_org_role,MOR-000268,*,SRC-0089,see notes,supports,high,Central intermediary under Ofgem decision: collects BSUoS from suppliers and pays floor top-ups (section 8). Licence conditions still being finalised.
+CIT-000285,lk_mechanism_class,certificate_scheme,definition,SRC-0072,scheme page,supports,high,ROCs issued per MWh; suppliers present or pay buy-out.
+CIT-000286,lk_mechanism_class,certificate_scheme,definition,SRC-0082,scheme page,supports,high,One REGO per MWh; proof of origin.
+CIT-000287,lk_category,decarbonisation,definition,SRC-0082,scheme page,supports,high,REGO supports fuel mix disclosure.
+CIT-000288,mechanism,MEC-0113,jurisdiction,SRC-0086,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000289,mechanism,MEC-0113,status_as_of,SRC-0086,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000290,mechanism,MEC-0114,jurisdiction,SRC-0085,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000291,mechanism,MEC-0114,status_as_of,SRC-0085,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000292,mechanism,MEC-0115,jurisdiction,SRC-0087,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000293,mechanism,MEC-0115,status_as_of,SRC-0087,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000294,mechanism,MEC-0116,jurisdiction,SRC-0072,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000295,mechanism,MEC-0116,status_as_of,SRC-0072,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000296,mechanism,MEC-0117,jurisdiction,SRC-0078,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000297,mechanism,MEC-0117,status_as_of,SRC-0078,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000298,mechanism,MEC-0118,jurisdiction,SRC-0080,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000299,mechanism,MEC-0118,status_as_of,SRC-0080,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000300,mechanism,MEC-0119,jurisdiction,SRC-0082,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000301,mechanism,MEC-0119,status_as_of,SRC-0082,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000302,mechanism,MEC-0120,jurisdiction,SRC-0092,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000303,mechanism,MEC-0120,status_as_of,SRC-0092,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000304,mechanism,MEC-0121,jurisdiction,SRC-0093,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000305,mechanism,MEC-0121,status_as_of,SRC-0093,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000306,mechanism,MEC-0122,jurisdiction,SRC-0094,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000307,mechanism,MEC-0122,status_as_of,SRC-0094,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000308,mechanism,MEC-0116,closed_to_new_entrants_from,SRC-0072,scheme page,supports,high,"Ofgem gives 1 April 2017; DESNZ (SRC-0076) says 31 March 2017, with grace periods to 31 March 2019."
+CIT-000309,mechanism,MEC-0116,closed_to_new_entrants_from,SRC-0076,page,supports,high,DESNZ words the closure as 31 March 2017.
+CIT-000310,mechanism,MEC-0117,closed_to_new_entrants_from,SRC-0078,first paragraph,supports,high,Stated by the source: closure to new applicants.
+CIT-000311,mechanism,MEC-0116,notes,SRC-0077,page,supports,high,Consultation from 3 November 2026 on fixed price certificates.
+CIT-000312,mechanism,MEC-0114,notes,SRC-0085,page text,supports,high,Final investment decision on 22 July 2025.
+CIT-000313,mechanism,MEC-0115,notes,SRC-0088,page text,supports,high,Net Zero Teesside Power contract signed 10 December 2024.
+CIT-000314,mechanism,MEC-0029,direction,SRC-0042,LK_DIRECTION,supports,high,A capacity payment has no up/down delivery direction (project convention).
+CIT-000315,mechanism,MEC-0031,direction,SRC-0042,LK_DIRECTION,supports,high,A CfD has no up/down delivery direction (project convention).
+CIT-000316,mechanism,MEC-0032,direction,SRC-0042,LK_DIRECTION,supports,high,A cap and floor has no up/down delivery direction (project convention).
+CIT-000317,mechanism,MEC-0031,notes,SRC-0065,NESO role section,supports,high,"NESO runs the CfD allocation as delivery body; rounds AR7, AR7a and AR8 are named by the source pages."
+CIT-000318,mechanism,MEC-0032,status,SRC-0090,press release,supports,high,Only a minded-to list of 16 Window 1 projects exists; no award is final.
+CIT-000319,mechanism,MEC-0032,status,SRC-0096,Window 1 timeline,supports,medium,The decision page gives no final decision.
+CIT-000320,mechanism,MEC-0032,commodity,SRC-0089,financial framework,supports,low,Storage projects earn revenue from energy and balancing services; the decision does not name a commodity.
+CIT-000321,mechanism,MEC-0032,notes,SRC-0089,"paras 2.2, 2.42-2.43, section 8",supports,high,"Cap and floor with CPIH indexation, funded through BSUoS."
+CIT-000322,sub_market,SUB-000001,min_contract_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000323,sub_market,SUB-000001,max_contract_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000324,sub_market,SUB-000001,procurement_lead_time,SRC-0068,parameter table,supports,high,T-1 means a one-year lead time (the delivery year starts one year after the auction).
+CIT-000325,sub_market,SUB-000002,status,SRC-0070,Section 4,supports,high,T-4 for delivery year 2029/30 ran in March 2026.
+CIT-000326,sub_market,SUB-000002,max_contract_length,SRC-0068,table; SRC-0069 for 2030/31,supports,high,Stated by the source: contract length.
+CIT-000327,sub_market,SUB-000002,procurement_lead_time,SRC-0068,parameter table,supports,high,T-4 means a four-year lead time.
+CIT-000328,sub_market,SUB-000066,name,SRC-0063,results page,supports,high,Round or window name as used by the source.
+CIT-000329,sub_market,SUB-000066,status,SRC-0063,results page,supports,high,Status read from the source on 2026-11-23.
+CIT-000330,sub_market,SUB-000067,name,SRC-0064,results page,supports,high,Round or window name as used by the source.
+CIT-000331,sub_market,SUB-000067,status,SRC-0064,results page,supports,high,Status read from the source on 2026-11-23.
+CIT-000332,sub_market,SUB-000068,name,SRC-0062,collection page,supports,high,Round or window name as used by the source.
+CIT-000333,sub_market,SUB-000068,status,SRC-0062,collection page,supports,medium,Status read from the source on 2026-11-23.
+CIT-000334,sub_market,SUB-000069,name,SRC-0096,timeline,supports,high,Round or window name as used by the source.
+CIT-000335,sub_market,SUB-000069,status,SRC-0096,timeline,supports,medium,Status read from the source on 2026-11-23.
+CIT-000336,sub_market,SUB-000070,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000337,sub_market,SUB-000071,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000338,sub_market,SUB-000072,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000339,sub_market,SUB-000073,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000340,sub_market,SUB-000066,min_contract_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000341,sub_market,SUB-000066,max_contract_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000342,scheme_info,MEC-0029,legal_basis,SRC-0051,"reg 2, reg 24",supports,high,Stated by the source: legal basis.
+CIT-000343,scheme_info,MEC-0029,allocation_method,SRC-0070,"CM Rules 5.5.9, Appendix A",supports,high,Stated by the source: allocation method.
+CIT-000344,scheme_info,MEC-0029,min_agreement_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000345,scheme_info,MEC-0029,max_agreement_length,SRC-0068,table; SRC-0069 for 2030/31,supports,high,Stated by the source: contract length.
+CIT-000346,scheme_info,MEC-0029,notes,SRC-0067,delivery year description,supports,high,Delivery year runs 1 October to 30 September.
+CIT-000347,scheme_info,MEC-0031,legal_basis,SRC-0095,"s.6, s.13; SRC-0053 reg 2",supports,high,Stated by the source: legal basis.
+CIT-000348,scheme_info,MEC-0031,allocation_method,SRC-0066,Sealed bids,supports,medium,Stated by the source: allocation method.
+CIT-000349,scheme_info,MEC-0031,allocation_frequency,SRC-0021,collection page,supports,high,Stated by the source: allocation frequency.
+CIT-000350,scheme_info,MEC-0031,min_agreement_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000351,scheme_info,MEC-0031,max_agreement_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000352,scheme_info,MEC-0031,indexation,SRC-0066,Indexation,supports,medium,Stated by the source: indexation.
+CIT-000353,scheme_info,MEC-0031,notes,SRC-0066,Indexation,supports,medium,Secondary source (law firm summary) for the AR8 base-year rule.
+CIT-000354,scheme_info,MEC-0032,legal_basis,SRC-0091,Introduction,supports,medium,Stated by the source: legal basis.
+CIT-000355,scheme_info,MEC-0032,allocation_method,SRC-0096,timeline,supports,high,Stated by the source: allocation method.
+CIT-000356,scheme_info,MEC-0032,allocation_frequency,SRC-0090,Next steps,supports,high,Stated by the source: allocation frequency.
+CIT-000357,scheme_info,MEC-0032,min_agreement_length,SRC-0089,para 2.2,supports,high,Stated by the source: contract length.
+CIT-000358,scheme_info,MEC-0032,indexation,SRC-0089,paras 2.42-2.43,supports,high,Stated by the source: indexation.
+CIT-000359,scheme_info,MEC-0032,notes,SRC-0090,Next steps,supports,high,"Benchmark term, minded-to list and funding route."
+CIT-000360,scheme_info,MEC-0113,allocation_method,SRC-0086,collection page,supports,high,Stated by the source: counterparty.
+CIT-000361,scheme_info,MEC-0113,min_agreement_length,SRC-0086,collection page,supports,high,Stated by the source: contract length.
+CIT-000362,scheme_info,MEC-0113,max_agreement_length,SRC-0086,collection page,supports,high,Stated by the source: contract length.
+CIT-000363,scheme_info,MEC-0113,notes,SRC-0086,collection page,supports,high,Term runs from commissioning; directed by the Secretary of State.
+CIT-000364,scheme_info,MEC-0114,legal_basis,SRC-0084,Part 2,supports,high,Stated by the source: legal basis.
+CIT-000365,scheme_info,MEC-0114,notes,SRC-0084,"Part 2, s.19",supports,high,Revenue collection by levy on suppliers.
+CIT-000366,scheme_info,MEC-0115,legal_basis,SRC-0087,Energy Act 2013 and eligibility,supports,high,Stated by the source: legal basis.
+CIT-000367,scheme_info,MEC-0115,allocation_method,SRC-0087,Energy Act 2013 and eligibility,supports,medium,Stated by the source: allocation method.
+CIT-000368,scheme_info,MEC-0115,min_agreement_length,SRC-0087,Term length,supports,high,Stated by the source: contract length.
+CIT-000369,scheme_info,MEC-0115,max_agreement_length,SRC-0087,Term length,supports,high,Stated by the source: contract length.
+CIT-000370,scheme_info,MEC-0115,indexation,SRC-0087,Availability Payment table,supports,high,Stated by the source: indexation.
+CIT-000371,scheme_info,MEC-0115,notes,SRC-0087,Energy Act 2013 and eligibility,supports,medium,Business model summary of November 2022; the process may have changed.
+CIT-000372,scheme_info,MEC-0116,legal_basis,SRC-0073,"Parts 2, 8",supports,high,Stated by the source: legal basis.
+CIT-000373,scheme_info,MEC-0116,indexation,SRC-0075,indexation basis,supports,high,Stated by the source: indexation.
+CIT-000374,scheme_info,MEC-0116,notes,SRC-0076,page,supports,high,Generators leave the scheme between 2027 and 2037.
+CIT-000375,scheme_info,MEC-0117,legal_basis,SRC-0079,contents,supports,high,Stated by the source: legal basis.
+CIT-000376,scheme_info,MEC-0117,min_agreement_length,SRC-0078,End date of payments paragraph,supports,high,Stated by the source: contract length.
+CIT-000377,scheme_info,MEC-0117,max_agreement_length,SRC-0078,End date of payments paragraph,supports,high,Stated by the source: contract length.
+CIT-000378,scheme_info,MEC-0117,notes,SRC-0078,first paragraph,supports,high,Closure to new applicants and payment lengths.
+CIT-000379,scheme_info,MEC-0118,legal_basis,SRC-0081,Explanatory note,supports,high,Stated by the source: legal basis.
+CIT-000380,scheme_info,MEC-0118,price_basis,SRC-0080,Tariff rules,supports,high,Stated by the source: price basis.
+CIT-000381,scheme_info,MEC-0118,eligibility_summary,SRC-0080,page,supports,high,Stated by the source: capacity limit.
+CIT-000382,scheme_info,MEC-0118,notes,SRC-0080,page,supports,medium,The absence of a levy is inferred.
+CIT-000383,scheme_info,MEC-0119,legal_basis,SRC-0083,Part 2,supports,medium,Stated by the source: legal basis.
+CIT-000384,scheme_info,MEC-0119,allocation_method,SRC-0082,page,supports,high,Stated by the source: allocation method.
+CIT-000385,scheme_info,MEC-0119,notes,SRC-0082,page,supports,high,One certificate per MWh of eligible output.
+CIT-000386,scheme_info,MEC-0120,legal_basis,SRC-0092,Overview,supports,medium,Stated by the source: legal basis.
+CIT-000387,scheme_info,MEC-0120,allocation_method,SRC-0092,Scope of the handbook,supports,high,Stated by the source: allocation method.
+CIT-000388,scheme_info,MEC-0120,min_agreement_length,SRC-0092,Overview (p.8),supports,high,Stated by the source: contract length.
+CIT-000389,scheme_info,MEC-0120,max_agreement_length,SRC-0092,Overview (p.8),supports,high,Stated by the source: contract length.
+CIT-000390,scheme_info,MEC-0120,notes,SRC-0092,Overview,supports,high,Review frequency; the funding route was not read in full.
+CIT-000391,scheme_info,MEC-0121,legal_basis,SRC-0093,Legislative powers,supports,high,Stated by the source: legal basis.
+CIT-000392,scheme_info,MEC-0121,allocation_method,SRC-0093,Allocation,supports,high,Stated by the source: allocation method.
+CIT-000393,scheme_info,MEC-0121,notes,SRC-0093,Levy,supports,high,"Possible supplier levy, modelled on the CfD levy."
+CIT-000394,scheme_info,MEC-0122,min_agreement_length,SRC-0094,summary,supports,high,Stated by the source: contract length.
+CIT-000395,scheme_info,MEC-0122,max_agreement_length,SRC-0094,summary,supports,high,Stated by the source: contract length.
+CIT-000396,scheme_info,MEC-0122,notes,SRC-0094,summary,supports,high,Proposal in a consultation; nothing is decided.
+CIT-000397,lk_allocation_method,sealed_bid,definition,SRC-0066,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000398,lk_allocation_method,descending_clock_auction,definition,SRC-0070,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000399,lk_allocation_method,application_window,definition,SRC-0096,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000400,lk_allocation_method,ministerial_direction,definition,SRC-0086,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000401,lk_allocation_method,issued_on_application,definition,SRC-0082,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000402,lk_allocation_method,allocation_then_negotiation,definition,SRC-0093,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000403,lk_indexation,cpi,definition,SRC-0087,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000404,lk_indexation,cpih,definition,SRC-0089,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000405,lk_price_basis,supplier_set,definition,SRC-0080,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000406,lk_tariff_period,delivery_year,definition,SRC-0067,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000407,lk_parameter,strike_price,definition,SRC-0095,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000408,lk_parameter,administrative_strike_price,definition,SRC-0066,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000409,lk_parameter,capacity_awarded,definition,SRC-0063,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000410,lk_parameter,clean_industry_bonus_budget,definition,SRC-0066,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000411,lk_parameter,clearing_price,definition,SRC-0071,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000412,lk_parameter,capacity_procured,definition,SRC-0071,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000413,lk_parameter,target_capacity,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000414,lk_parameter,price_cap,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000415,lk_parameter,multi_year_capex_threshold,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000416,lk_parameter,capacity_limit,definition,SRC-0080,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000417,lk_parameter,projects_selected,definition,SRC-0090,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.

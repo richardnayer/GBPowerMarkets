@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+supplier_set,Set by each supplier,"The scheme sets no price. Each obliged supplier sets the rate it pays, subject only to a rule such as ""above zero"".",SRC-0080

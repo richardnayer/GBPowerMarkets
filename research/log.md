@@ -16,6 +16,19 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-059 · After the restructure (convert R-002/R-003, views, re-plan)
+**Outcome:** done (pending main-session review and the human's decisions). Nothing applied to `CSV/`; nothing committed.
+**Summary:**
+- **Conversion.** The R-002 and R-003 drafts are rebuilt for the 59-table structure in `research/drafts/R-059/R-002/` and `R-003/` (generator `build_r059.py`; ID map `ID_MAP.csv`; where each of the 208 old facts went: `FACT_PLACEMENT.csv`). R-002 keeps MEC-0113..0122 and SRC-0062..0097; R-003 becomes MEC-0123..0137, SRC-0098..0119 (two sources merged into R-002's SRC-0074/0075 because the URLs are identical), ORG-0038..0040. Contents: 25 MECHANISM rows (with `jurisdiction`, `status_as_of`, `closed_to_new_entrants_from` for RO and FIT) and 23 cell edits to MEC-0029/0031/0032 and the CM sub-markets; 8 SUB_MARKET rows (CfD AR7, AR7a, AR8; LDES Window 1; interconnector windows); 13 SCHEME_INFO and 15 CHARGE_INFO rows; 79 PARAMETER_VALUES; 17 `charged_party` ELIGIBILITY rows; 10 `funded_by` relationships; 56 role rows; 58 sources; 526 citations (CIT-000204..000729); new lookup codes (6 mechanism classes, 3 categories, 2 commodities, 23 parameters and codes in the five empty Phase 4 lookups, each with a definition and source).
+- **Test.** `apply_r059_test.py` applies both drafts to `build/scratch_r059/` (refuses `CSV/`): `validate.py --package` gives 0 errors, 20 warnings (8 known and 12 new X7 publisher-name warnings); `build_sqlite.py --csv-dir ... --no-export` builds (59 tables, 19 views). `CSV/` still gives 0 errors and 8 warnings.
+- **Views.** `scripts/build_sqlite.py` gains `v_scheme_info`, `v_charge_info`, `v_instrument_info` (row counts checked; they build while empty). R-035 reduced.
+- **Decisions.** The proposal lists which R-002 and R-003 decisions the structure settles (D1, D3, R-003 D3, D5, D8, D9) and which remain (R-002 D2, D4-D9; R-003 D1, D2, D4, D6, D7), plus 10 new points raised by the conversion.
+- **Backlog.** Re-planned for the "fill the database" phase with a "How to fill the database" note. R-059 done; R-005, R-013, R-016, R-011 closed or folded; old table and column names rewritten; new items R-064..R-080 (apply, coverage report, CfD and CM histories, per-DNO DSO details, citation backfill, instrument details, NESO contract lengths and rates).
+**Proposal:** research/proposals/2026-11-24-R-059-convert-r002-r003-drafts.md
+**Sources consulted:** none new (the facts and sources are those read in R-002 and R-003; repository files only).
+**Open questions for human:** the decisions listed in the proposal ("Decisions still for the human" and "New points").
+**Suggested new backlog items:** R-064..R-080 (added).
+
 ## 2026-11-24 · R-058 · Apply R-001 Phase 4 (per R-056)
 **Outcome:** done (pending main-session review). Nothing committed.
 **Summary:**

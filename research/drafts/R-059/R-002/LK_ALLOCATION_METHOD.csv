@@ -1,0 +1,7 @@
+﻿code,label,definition,source_id
+sealed_bid,Sealed-bid allocation round,Applicants submit one sealed bid each; a delivery body clears the bids against a budget and issues contracts to the successful bids.,SRC-0066
+descending_clock_auction,Descending clock auction,A multi-round auction in which the price falls round by round until supply no longer exceeds the amount procured; all winners get the clearing price.,SRC-0070
+application_window,Application window,"The regulator opens a window for applications, assesses eligible projects against published criteria and decides who is awarded support. There is no price auction.",SRC-0096
+ministerial_direction,Ministerial direction,"The Secretary of State directs the counterparty to offer a contract to a named project, outside a competitive allocation round.",SRC-0086
+issued_on_application,Issued on application,"Certificates or entitlements are issued to any eligible applicant on request, in proportion to its qualifying output, with no limit on the number issued.",SRC-0082
+allocation_then_negotiation,"Allocation round, then negotiation","A round selects projects, and the terms of a bilateral contract are then negotiated with each of them.",SRC-0093

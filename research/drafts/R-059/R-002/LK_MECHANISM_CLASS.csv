@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id,has_market_info,has_technical,has_instrument_info,has_scheme_info,has_charge_info
+certificate_scheme,Certificate scheme,A scheme in which one certificate is issued for each MWh of qualifying electricity. Certificates either carry value that obliged suppliers must present or pay for (the Renewables Obligation) or serve as proof of origin (REGOs).,SRC-0072,no,no,no,yes,no

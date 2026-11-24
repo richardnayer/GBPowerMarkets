@@ -1,0 +1,24 @@
+﻿table_name,record_key,column,old_value,new_value,source_id,reason
+mechanism,MEC-0029,direction,,not_applicable,SRC-0042,A capacity payment has no up/down delivery direction (LK_DIRECTION definition).
+mechanism,MEC-0029,status_as_of,,2026-11-23,SRC-0070,Status checked on the date the sources were read.
+mechanism,MEC-0029,record_status,draft,proposed,SRC-0070,New sourced facts (J4).
+mechanism,MEC-0031,direction,,not_applicable,SRC-0042,A CfD has no up/down delivery direction.
+mechanism,MEC-0031,status_as_of,,2026-11-23,SRC-0065,Status checked on the date the sources were read.
+mechanism,MEC-0031,notes,,"One row for the whole scheme. Allocation rounds are sub-markets (AR7, AR7a and AR8 so far; AR1 to AR6 are not yet added). Agreements run 15 or 20 years by technology (SCHEME_INFO). NESO is delivery body, LCCC counterparty.",SRC-0065,Notes was blank.
+mechanism,MEC-0031,record_status,draft,proposed,SRC-0065,New sourced facts (J4).
+mechanism,MEC-0032,status,live,planned,SRC-0090,Only a minded-to list of 16 Window 1 projects exists (26 June 2026); no cap and floor award is final (SRC-0091).
+mechanism,MEC-0032,status_as_of,,2026-11-23,SRC-0090,Status checked on the date the sources were read.
+mechanism,MEC-0032,direction,,not_applicable,SRC-0042,A cap and floor has no up/down delivery direction.
+mechanism,MEC-0032,commodity,,active_power,SRC-0089,Storage projects earn revenue from energy and balancing services; low confidence (R-002 D5).
+mechanism,MEC-0032,notes,,"Ofgem regime: revenue cap and floor, indexed to CPIH; floor top-ups funded through BSUoS with NESO as payment intermediary. Window 1 final decisions expected later in 2026.",SRC-0089,Notes was blank.
+mechanism,MEC-0032,record_status,draft,proposed,SRC-0089,New sourced facts (J4).
+sub_market,SUB-000001,min_contract_length,,P1Y,SRC-0068,T-1 awards one-year agreements only.
+sub_market,SUB-000001,max_contract_length,,P1Y,SRC-0068,As above.
+sub_market,SUB-000001,procurement_lead_time,,P1Y,SRC-0068,T-1: held one year before the delivery year.
+sub_market,SUB-000001,status_as_of,,2026-11-23,SRC-0071,Checked on the date the sources were read.
+sub_market,SUB-000001,record_status,draft,proposed,SRC-0068,New sourced facts (J4).
+sub_market,SUB-000002,status,,live,SRC-0070,T-4 for delivery year 2029/30 ran on 10 March 2026; parameters for 2030/31 were set in July 2026 (SRC-0069).
+sub_market,SUB-000002,status_as_of,,2026-11-23,SRC-0070,Checked on the date the sources were read.
+sub_market,SUB-000002,max_contract_length,,P15Y,SRC-0068,"T-4 offers 3, 9 and 15-year agreements by capital spend; the shortest length (one year, existing capacity) was not read."
+sub_market,SUB-000002,procurement_lead_time,,P4Y,SRC-0068,T-4: held four years before the delivery year.
+sub_market,SUB-000002,record_status,draft,proposed,SRC-0070,New sourced facts (J4).
