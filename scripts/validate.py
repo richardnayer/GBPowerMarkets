@@ -32,10 +32,13 @@ What is checked
         field (SQLite needs this for the R-018 build); types are supported
     P2  every *.csv file in the package folder is declared as a resource
   Cross-table rules that a Table Schema cannot express (project rules; see the R-010 proposal)
-    X1  the six mechanism files have the same IDs in the same order
-    X2  Market Name in each child mechanism file matches key_data for the same ID
-    X3  key_data Standard Variant is filled only when Mechanism Class is dso_flexibility (error);
-        a dso_flexibility row without one is a warning
+    X1  a row of a 1:1 subtype table (market_info, technical, instrument_info, scheme_info,
+        charge_info) belongs to a mechanism whose class allows that table (error: LK_MECHANISM_CLASS
+        has_<table> = yes; until Phase 4 adds those columns, a built-in map is used); a subtype or
+        description row of a deprecated mechanism should itself be deprecated (warning)
+    X2  (retired in R-057: child tables no longer copy the mechanism name)
+    X3  mechanism.standard_variant is filled only when mechanism_class is dso_flexibility (error);
+        a live dso_flexibility row without one is a warning (deprecated rows are skipped)
     X4  lk_dso_product_variant: a standard variant has product_code and no nearest_product_code;
         a legacy or non-standard product has nearest_product_code and no product_code
     X5  lk_contract_length_band: min_duration_exclusive < max_duration_inclusive (error); the bands
@@ -47,15 +50,17 @@ What is checked
     X8  sources: reuse_terms is blank for a non-internal source (warning)
     X9  every source is referenced by at least one foreign key, including citations.source_id
         (error since R-055; a source nothing points at has no purpose in the package)
-    X10 every MEC-/ORG-/SRC- (4 digits) and MOR-/CIT-/CHG- (6 digits) ID mentioned in a text cell
+    X10 every MEC-/ORG-/SRC-/REL- (4 digits) and MOR-/CIT-/CHG-/SUB-/PAR-/ORD-/ELG- (6 digits) ID
+        mentioned in a text cell
         (not a key column) exists (warning). Skipped: the free-text columns old_value, new_value and
         reason of change_log (they keep historical text verbatim), and the record_key columns of
         citations and change_log (checked by X14 and X18)
     X11 a live mechanism has a current role (no valid_to) held by a former name, i.e. an
-        organisation with valid_to set (warning)
+        organisation with valid_to set (warning; deprecated role rows are skipped)
     X12 mechanism_org_role: only platform roles name a platform; a platform row's org_id is that
         platform's operator_org_id (R-020 D4); valid_from <= valid_to
-    X13 every mechanism except otc_bilateral has an operator or delivery_body row (warning)
+    X13 every live (not deprecated) mechanism except otc_bilateral has an operator or delivery_body
+        row that is not deprecated (warning)
     X14 citations: table_name is a table of the package, record_key is a primary-key value of that
         table, and field_name is one of its columns or * for the whole record (error). A polymorphic
         reference cannot be a foreign key, so this rule stands in for one (R-023 D1)
@@ -66,9 +71,23 @@ What is checked
         non-blank value, unless the row has a source_id (error). For other records the coverage is
         reported as a count under the table list (information; R-042 will extend it)
     X18 change_log: an applied row has applied_date; record_key is blank only for add_table,
-        add_column, rename_column, drop_column, schema_change and annotation rows (an annotation can
-        describe a whole table or group); record_key of a set_value or add_record row is a
-        primary-key value of its table (error if the table exists, warning if it no longer does)
+        add_column, rename_column, drop_column, schema_change, annotation, rename_table, drop_table
+        and move_value rows; record_key of a set_value or add_record row is a primary-key value of
+        its table (error if the table exists). The table name is followed through rename_table rows.
+        Rows about a dropped table, or about a record that a later drop_record row removed, are
+        counted as information; rows about a table that is gone with no rename or drop row are warned
+    X19 merge pointer: mechanism.merged_into_mechanism_id is set only on a deprecated row and points
+        at a different, non-deprecated mechanism (error)
+    X20 sub_market: belongs to a non-deprecated mechanism; legacy_mechanism_id is that mechanism or
+        was merged into it; min_contract_length <= max_contract_length and delivery_start_date <=
+        delivery_end_date (error); lengths inside the contract_length_band (warning)
+    X21 parameter_values: sub_market_id and order_type_id belong to the row's mechanism; valid_from
+        <= valid_to (error)
+    X22 mechanism_relationship (Phase 4): no self-link; a symmetric type is stored once with from <
+        to; no duplicate (error); a link to a deprecated mechanism (warning)
+    X23 mechanism_org_role.sub_market_id belongs to the row's mechanism (error)
+    X24 eligibility is unique on (mechanism, participant_type, participation_role) and order_types on
+        (mechanism, order_type) (error)
   The report ends with the next free ID for each prefixed table.
 
 Import use (for example by the R-018 SQLite build):
@@ -95,12 +114,20 @@ BOM = b'\xef\xbb\xbf'
 REQUIRE_BOM = True            # project convention (R-001 Question 6): every CSV starts with a BOM
 SUPPORTED_TYPES = {'string', 'integer', 'number', 'boolean', 'date', 'time', 'datetime', 'year',
                    'duration', 'list', 'any'}
-MECHANISM_CHILDREN = ['market_info', 'technical', 'dispatch', 'participants', 'description']
-ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC)-[0-9]{4}|(?:MOR|CIT|CHG)-[0-9]{6})\b')
+ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC|REL)-[0-9]{4}|(?:MOR|CIT|CHG|SUB|PAR|ORD|ELG)-[0-9]{6})\b')
 # X10: free-text columns that keep historical text verbatim, and polymorphic key columns checked by X14/X18
 X10_SKIP = {'change_log': {'old_value', 'new_value', 'reason', 'record_key'}, 'citations': {'record_key'}}
 RECORD_COLUMNS = ('record_status', 'last_verified_date', 'last_verified_by')
-NO_RECORD_KEY_OK = {'add_table', 'add_column', 'rename_column', 'drop_column', 'schema_change', 'annotation'}
+NO_RECORD_KEY_OK = {'add_table', 'add_column', 'rename_column', 'drop_column', 'schema_change', 'annotation',
+                    'rename_table', 'drop_table', 'move_value'}
+# X1: the 1:1 subtype tables, and (until Phase 4 adds has_* columns to lk_mechanism_class) which classes use them
+SUBTYPES = ['market_info', 'technical', 'instrument_info', 'scheme_info', 'charge_info']
+SUBTYPE_FALLBACK = {
+    'market_info': {'exchange_auction', 'exchange_continuous', 'so_ancillary_service', 'balancing_mechanism',
+                    'dso_flexibility'},
+    'technical': {'exchange_auction', 'exchange_continuous', 'exchange_derivative', 'otc_bilateral',
+                  'so_ancillary_service', 'balancing_mechanism', 'dso_flexibility'},
+}
 
 
 # --------------------------------------------------------------------------------------------
@@ -670,74 +697,160 @@ def check_primary_and_foreign_keys(tables, report):
 
 
 # --------------------------------------------------------------------------------------------
-# Cross-table rules (X1-X18)
+# Cross-table rules (X1-X24)
 # --------------------------------------------------------------------------------------------
 def cross_table_rules(tables, report):
     def ok(n):
         return n in tables and tables[n].ok
     scope = 'cross-table rules'
 
-    # X1, X2: the mechanism files line up with key_data
-    if ok('key_data'):
-        kd = tables['key_data']
-        kd_ids = [r['ID'] for r in kd.records]
-        kd_names = {r['ID']: r['Market Name'] for r in kd.records}
-        for child in MECHANISM_CHILDREN:
-            if not ok(child):
+    if ok('mechanism'):
+        mech = {r['mechanism_id']: r for r in tables['mechanism'].records}
+        dep = {k for k, r in mech.items() if r.get('record_status') == 'deprecated'}
+
+        # X1 a subtype row exists only for a class that uses that subtype (R-001 Change 13). X2 is retired:
+        # child tables no longer copy the mechanism name.
+        allowed = {}
+        if ok('lk_mechanism_class') and 'has_market_info' in tables['lk_mechanism_class'].header:
+            for st in SUBTYPES:
+                allowed[st] = {r['code'] for r in tables['lk_mechanism_class'].records
+                               if r.get('has_' + st) == 'yes'}
+        else:
+            allowed = SUBTYPE_FALLBACK
+        for st in SUBTYPES + ['description']:
+            if not ok(st):
                 continue
-            ids = [r['ID'] for r in tables[child].records]
-            if ids != kd_ids:
-                missing = [x for x in kd_ids if x not in set(ids)]
-                extra = [x for x in ids if x not in set(kd_ids)]
-                first = next((i for i, (a, b) in enumerate(zip(kd_ids, ids)) if a != b), None)
-                detail = []
-                if missing:
-                    detail.append(f'missing {missing[:10]}')
-                if extra:
-                    detail.append(f'not in key_data {extra[:10]}')
-                if not missing and not extra and first is not None:
-                    detail.append(f'order differs from row {first + 1} ({ids[first]} vs {kd_ids[first]})')
-                if len(ids) != len(kd_ids):
-                    detail.append(f'{len(ids)} rows vs {len(kd_ids)}')
-                report.error(scope, 'X1 mechanism IDs', f'{child}: IDs differ from key_data ('
-                             + '; '.join(detail) + ')')
-            for r in tables[child].records:
-                if r['ID'] in kd_names and r.get('Market Name') != kd_names[r['ID']]:
-                    report.error(scope, 'X2 market name', f'{child} {r["ID"]}: '
-                                 f'{r.get("Market Name")!r} differs from key_data '
-                                 f'{kd_names[r["ID"]]!r}')
+            for r in tables[st].records:
+                m = r['mechanism_id']
+                cls = mech.get(m, {}).get('mechanism_class')
+                if st in allowed and m in mech and cls not in allowed[st]:
+                    report.error(scope, 'X1 subtype', f'{st} {m}: mechanism class {cls!r} does not use {st}')
+                if m in dep and r.get('record_status') != 'deprecated':
+                    report.warn(scope, 'X1 subtype', f'{st} {m}: the mechanism is deprecated but this row is not')
 
-        # X3 Standard Variant only on dso_flexibility rows
-        for r in kd.records:
-            cls, var = r.get('Mechanism Class', ''), r.get('Standard Variant', '')
+        # X3 standard_variant only on dso_flexibility rows
+        for k, r in mech.items():
+            cls, var = r.get('mechanism_class', ''), r.get('standard_variant', '')
             if var and cls != 'dso_flexibility':
-                report.error(scope, 'X3 standard variant', f'key_data {r["ID"]}: Standard Variant '
-                             f'{var!r} is set but Mechanism Class is {cls!r} (only dso_flexibility '
+                report.error(scope, 'X3 standard variant', f'mechanism {k}: standard_variant '
+                             f'{var!r} is set but mechanism_class is {cls!r} (only dso_flexibility '
                              'rows may have one)')
-            elif cls == 'dso_flexibility' and not var:
-                report.warn(scope, 'X3 standard variant', f'key_data {r["ID"]}: dso_flexibility row '
-                            'has no Standard Variant (on hold, or not yet researched?)')
+            elif cls == 'dso_flexibility' and not var and k not in dep:
+                report.warn(scope, 'X3 standard variant', f'mechanism {k}: dso_flexibility row '
+                            'has no standard_variant (on hold, or not yet researched?)')
 
-        # X11 live mechanism with a current role held by a former name (roles live in
-        # mechanism_org_role since R-025; key_data no longer has Market Operator)
-        if ok('organisations') and ok('mechanism_org_role'):
-            ended = {o['org_id']: o['valid_to'] for o in tables['organisations'].records
-                     if o.get('valid_to')}
-            live = {r['ID'] for r in kd.records if r.get('Status') == 'live'}
-            for m in tables['mechanism_org_role'].records:
-                if m['mechanism_id'] in live and not m.get('valid_to') and m['org_id'] in ended:
-                    report.warn(scope, 'X11 former name', f'mechanism_org_role {m["role_id"]}: live '
-                                f'mechanism {m["mechanism_id"]} has a current {m["role"]} role held by '
-                                f'{m["org_id"]}, a former name (valid_to {ended[m["org_id"]]})')
-
-        # X13 every mechanism except OTC trading has an operator or delivery body
+        # X11 live mechanism with a current role held by a former name; X13 every live mechanism except
+        # OTC trading has an operator or delivery body (deprecated role rows and mechanisms are skipped)
         if ok('mechanism_org_role'):
-            runs = {m['mechanism_id'] for m in tables['mechanism_org_role'].records
-                    if m['role'] in ('operator', 'delivery_body')}
-            for r in kd.records:
-                if r['ID'] not in runs and r.get('Mechanism Class') != 'otc_bilateral':
-                    report.warn(scope, 'X13 no operator', f'key_data {r["ID"]}: no operator or '
+            roles = [m for m in tables['mechanism_org_role'].records if m.get('record_status') != 'deprecated']
+            if ok('organisations'):
+                ended = {o['org_id']: o['valid_to'] for o in tables['organisations'].records
+                         if o.get('valid_to')}
+                live = {k for k, r in mech.items() if r.get('status') == 'live'}
+                for m in roles:
+                    if m['mechanism_id'] in live and not m.get('valid_to') and m['org_id'] in ended:
+                        report.warn(scope, 'X11 former name', f'mechanism_org_role {m["role_id"]}: live '
+                                    f'mechanism {m["mechanism_id"]} has a current {m["role"]} role held by '
+                                    f'{m["org_id"]}, a former name (valid_to {ended[m["org_id"]]})')
+            runs = {m['mechanism_id'] for m in roles if m['role'] in ('operator', 'delivery_body')}
+            for k, r in mech.items():
+                if k not in dep and k not in runs and r.get('mechanism_class') != 'otc_bilateral':
+                    report.warn(scope, 'X13 no operator', f'mechanism {k}: no operator or '
                                 'delivery_body row in mechanism_org_role')
+            # X23 a role scoped to a sub-market names a sub-market of the same mechanism
+            if ok('sub_market'):
+                subm = {s['sub_market_id']: s['mechanism_id'] for s in tables['sub_market'].records}
+                for m in tables['mechanism_org_role'].records:
+                    if m.get('sub_market_id') and subm.get(m['sub_market_id']) != m['mechanism_id']:
+                        report.error(scope, 'X23 role sub-market', f'{m["role_id"]}: {m["sub_market_id"]} is '
+                                     f'not a sub-market of {m["mechanism_id"]}')
+
+        # X19 merge pointer
+        nopointer = 0
+        for k, r in mech.items():
+            t = r.get('merged_into_mechanism_id', '')
+            if t:
+                if k not in dep:
+                    report.error(scope, 'X19 merge', f'{k}: merged_into_mechanism_id is set but record_status '
+                                 f'is {r.get("record_status")!r}')
+                if t == k or t in dep or t not in mech:
+                    report.error(scope, 'X19 merge', f'{k}: merged_into_mechanism_id {t} is itself, '
+                                 'deprecated or missing')
+            elif k in dep:
+                nopointer += 1
+        report.infos.append(f'X19: {len(dep)} deprecated mechanisms, {nopointer} without a merge pointer')
+
+        # X20 sub_market
+        if ok('sub_market'):
+            bands = {}
+            if ok('lk_contract_length_band'):
+                for b in tables['lk_contract_length_band'].records:
+                    bands[b['code']] = (b['min_duration_exclusive'], b['max_duration_inclusive'])
+            for s in tables['sub_market'].records:
+                sid, m, lg = s['sub_market_id'], s['mechanism_id'], s.get('legacy_mechanism_id', '')
+                if m in dep and s.get('record_status') != 'deprecated':
+                    report.error(scope, 'X20 sub-market', f'{sid}: belongs to deprecated mechanism {m}')
+                if lg and lg != m and mech.get(lg, {}).get('merged_into_mechanism_id') != m:
+                    report.error(scope, 'X20 sub-market', f'{sid}: legacy_mechanism_id {lg} was not merged into {m}')
+                lo, hi = s.get('min_contract_length', ''), s.get('max_contract_length', '')
+                if lo and hi and duration_seconds(lo) > duration_seconds(hi):
+                    report.error(scope, 'X20 sub-market', f'{sid}: min_contract_length {lo} is after max {hi}')
+                if (s.get('delivery_start_date') and s.get('delivery_end_date')
+                        and s['delivery_start_date'] > s['delivery_end_date']):
+                    report.error(scope, 'X20 sub-market', f'{sid}: delivery dates out of order')
+                b = bands.get(s.get('contract_length_band', ''))
+                if b and lo and hi:
+                    bmin = duration_seconds(b[0])
+                    bmax = duration_seconds(b[1]) if b[1] else float('inf')
+                    if not (duration_seconds(lo) > bmin and duration_seconds(hi) <= bmax):
+                        report.warn(scope, 'X20 sub-market', f'{sid}: {lo}..{hi} is outside band '
+                                    f'{s["contract_length_band"]}')
+
+        # X21 parameter_values
+        if ok('parameter_values'):
+            subm = ({s['sub_market_id']: s['mechanism_id'] for s in tables['sub_market'].records}
+                    if ok('sub_market') else {})
+            ordm = ({o['order_type_id']: o['mechanism_id'] for o in tables['order_types'].records}
+                    if ok('order_types') else {})
+            for p in tables['parameter_values'].records:
+                pid, m = p['parameter_value_id'], p['mechanism_id']
+                if p['sub_market_id'] and subm.get(p['sub_market_id']) != m:
+                    report.error(scope, 'X21 parameter', f'{pid}: {p["sub_market_id"]} is not a sub-market of {m}')
+                if p['order_type_id'] and ordm.get(p['order_type_id']) != m:
+                    report.error(scope, 'X21 parameter', f'{pid}: {p["order_type_id"]} is not an order type of {m}')
+                if p['valid_from'] and p['valid_to'] and p['valid_from'] > p['valid_to']:
+                    report.error(scope, 'X21 parameter', f'{pid}: valid_from is after valid_to')
+
+        # X22 relationships (Phase 4 table; skipped while it does not exist)
+        if ok('mechanism_relationship'):
+            sym = ({r['code'] for r in tables['lk_relationship_type'].records if r.get('symmetric') == 'yes'}
+                   if ok('lk_relationship_type') else set())
+            seen = set()
+            for r in tables['mechanism_relationship'].records:
+                rid, a, b, t = r['relationship_id'], r['from_mechanism_id'], r['to_mechanism_id'], r['relationship_type']
+                if a == b:
+                    report.error(scope, 'X22 relationship', f'{rid}: links {a} to itself')
+                if t in sym and not a < b:
+                    report.error(scope, 'X22 relationship', f'{rid}: symmetric {t} must be stored with from < to')
+                k = (a, b, t) if t not in sym else (min(a, b), max(a, b), t)
+                if k in seen:
+                    report.error(scope, 'X22 relationship', f'{rid}: duplicate {k}')
+                seen.add(k)
+                if (a in dep or b in dep) and r.get('record_status') != 'deprecated':
+                    report.warn(scope, 'X22 relationship', f'{rid}: links a deprecated mechanism')
+                if r.get('valid_from') and r.get('valid_to') and r['valid_from'] > r['valid_to']:
+                    report.error(scope, 'X22 relationship', f'{rid}: valid_from is after valid_to')
+
+        # X24 uniqueness of the long tables
+        for name, cols in (('eligibility', ('mechanism_id', 'participant_type', 'participation_role')),
+                           ('order_types', ('mechanism_id', 'order_type'))):
+            if ok(name):
+                c = Counter(tuple(r[x] for x in cols) for r in tables[name].records)
+                for k, n in c.items():
+                    if n > 1:
+                        report.error(scope, 'X24 unique', f'{name}: {k} appears {n} times')
+    else:
+        report.error(scope, 'X1 mechanism', 'the package has no readable mechanism table')
 
     # X12 mechanism_org_role: platform rows and dates
     if ok('mechanism_org_role'):
@@ -922,8 +1035,6 @@ def rules_x14_x18(tables, report, scope):
         pk = pk_fields(t.resource)
         has_src = 'source_id' in t.header
         skip = set(pk) | set(RECORD_COLUMNS) | {'source_id'}
-        if name in MECHANISM_CHILDREN:
-            skip.add('Market Name')          # a copy of key_data's name (X2)
         cells = cited = 0
         for i, r in enumerate(t.records):
             key = t.key_of(i)
@@ -949,21 +1060,42 @@ def rules_x14_x18(tables, report, scope):
             report.infos.append(f'X17 citation coverage, {name}: {cited} of {cells} non-blank values '
                                 f'({100 * cited // cells}%) have a supports citation or a record source_id')
 
-    # X18 change_log
+    # X18 change_log. Historical rows keep the table names of their day (R-023), so the table name is
+    # followed through rename_table rows; rows about a dropped table, or a record a later drop_record
+    # row removed, are resolved by the log itself and only counted.
     if ok('change_log'):
-        for r in tables['change_log'].records:
+        rows = tables['change_log'].records
+        renamed = {r['old_value']: r['new_value'] for r in rows if r['change_type'] == 'rename_table'}
+        dropped_tables = {r['old_value'] for r in rows if r['change_type'] == 'drop_table'}
+        dropped_recs = {(r['table_name'], r['record_key']) for r in rows if r['change_type'] == 'drop_record'}
+        resolved_by_log = Counter()
+        for r in rows:
             cid, ct, rk, tn = r['change_id'], r['change_type'], r.get('record_key', ''), r['table_name']
             if r['status'] == 'applied' and not r.get('applied_date'):
                 report.error(scope, 'X18 change log', f'{cid}: status applied but applied_date is blank')
             if not rk and ct not in NO_RECORD_KEY_OK:
                 report.error(scope, 'X18 change log', f'{cid}: record_key is blank on a {ct} row (only '
                              + ', '.join(sorted(NO_RECORD_KEY_OK)) + ' rows may leave it blank)')
-            if rk and ct in ('set_value', 'add_record') and (tn not in keys or rk not in keys[tn]):
-                if tn in tables and tables[tn].ok and tn in keys:
-                    report.error(scope, 'X18 change log', f'{cid}: record_key {rk!r} is not a key of {tn}')
-                else:
-                    report.warn(scope, 'X18 change log', f'{cid}: table {tn!r} no longer exists, so '
-                                f'record_key {rk!r} cannot be checked')
+            if not (rk and ct in ('set_value', 'add_record')):
+                continue
+            cur, seen = tn, set()
+            while cur in renamed and cur not in seen:
+                seen.add(cur)
+                cur = renamed[cur]
+            if (tn, rk) in dropped_recs or (cur, rk) in dropped_recs:
+                resolved_by_log['record dropped later (drop_record)'] += 1
+            elif tn in dropped_tables:
+                resolved_by_log[f'table {tn} dropped (drop_table)'] += 1
+            elif cur in keys and rk in keys[cur]:
+                if cur != tn:
+                    resolved_by_log[f'table {tn} renamed to {cur}'] += 1
+            elif cur in keys:
+                report.error(scope, 'X18 change log', f'{cid}: record_key {rk!r} is not a key of {cur}')
+            else:
+                report.warn(scope, 'X18 change log', f'{cid}: table {tn!r} is not in the package and has no '
+                            'rename_table or drop_table row')
+        for k, n in sorted(resolved_by_log.items()):
+            report.infos.append(f'X18 change log: {n} historical rows resolved via the log ({k})')
 
 
 def next_free_ids(tables):
@@ -1006,7 +1138,7 @@ def validate(source, package_relpath, max_shown=20):
         tables[t.name] = t
         report.notes[t.name] = f'{res.get("path", "")}: {len(t.records)} rows'
     check_primary_and_foreign_keys(tables, report)
-    report.notes['cross-table rules'] = 'X1-X18'
+    report.notes['cross-table rules'] = 'X1-X24'
     cross_table_rules(tables, report)
     ids = next_free_ids(tables)
     if ids:

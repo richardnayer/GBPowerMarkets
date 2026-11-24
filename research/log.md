@@ -16,6 +16,19 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-057 · Apply R-001 Phase 3 (per R-056)
+**Outcome:** done (pending main-session review). Nothing committed.
+**Summary:**
+- **Apply.** `scripts/apply_r057.py` imports the build stage of `research/drafts/R-056/migrate_r056.py` and builds Phase 3 in `build/scratch_r057/`. It checks the result, backs up 12 files (SHA-256 confirmed) to `research/backups/2026-11-24-pre-r057/`, writes `CSV/`, removes KEY_DATA, DISPATCH and PARTICIPANTS, and re-checks. It has `--dry-run` and refuses a second run (tested).
+- **Result.** 45 resources. Row counts match `EXPECTED_ROW_COUNTS.csv` (after_phase3): MECHANISM 112 (36 deprecated), MARKET_INFO 19, TECHNICAL 46, DESCRIPTION 7, SUB_MARKET 65, ORDER_TYPES 17, ELIGIBILITY 45, PARAMETER_VALUES 16, MECHANISM_ORG_ROLE 245 (81 deprecated), CITATIONS 201 (321 cells re-pointed), CHANGE_LOG 2,673 (1,295 new). No non-blank old value is lost.
+- **Validator.** `scripts/validate.py` now has X1 (rewritten), X3, X10, X11, X13, X18 (adapted) and X19-X24 (new); X2 is retired. X22 and the `has_*` form of X1 are written but only testable once Phase 4 exists (tested on the R-056 Phase 4 scratch package). `scripts/test_validate_r057.py` mutation-tests them (28 mutations, all caught). 0 errors, 8 warnings (X7 publisher names).
+- **Build.** `scripts/build_sqlite.py` views rewritten for the new structure, with `v_sub_market` (derived contract-length flags), `v_mechanism_all`, `v_eligibility`, `v_parameter_values`, and a `missing_value_codes` table. It builds (45 tables, 11 exported views).
+- **Instructions.** The Data section of `.claude/agents/gb-markets-researcher.md` describes the Phase 3 tables, snake_case headers and `deprecated` rows.
+**Proposal:** research/proposals/2026-11-24-R-056-phase3-4-design-and-migration-spec.md ("Applied (Phase 3)" note added)
+**Sources consulted:** none (repository files only).
+**Open questions for human:** none.
+**Suggested new backlog items:** none. R-059 notes updated (the views are done; `v_relationship` and Phase 4 instructions remain).
+
 ## 2026-11-24 · R-056 (settles R-022) · R-001 Phases 3 and 4: detailed design and migration spec
 **Outcome:** done (pending main-session review). `CSV/` and `scripts/` untouched; nothing committed.
 **Summary:**

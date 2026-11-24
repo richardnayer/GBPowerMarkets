@@ -17,7 +17,7 @@ Exit status: 0 = built, 1 = the data failed validation or loading (nothing is le
 What it does
   1. Runs the validator (scripts/validate.py, imported) on the CSV folder. Any error stops the build,
      with the validator's report. Warnings are shown as a count only.
-  2. Creates one table per datapackage resource, named after the resource (key_data, market_info, ...),
+  2. Creates one table per datapackage resource, named after the resource (mechanism, market_info, ...),
      with the CSV header names as column names (double-quoted), and
         string, date, time, datetime, duration, any -> TEXT   integer, year, boolean -> INTEGER
         number -> REAL   required -> NOT NULL   unique -> UNIQUE   primaryKey -> PRIMARY KEY
@@ -32,20 +32,27 @@ What it does
   4. Creates the views described in VIEWS below (names start with v_; helper views start with vh_).
   5. Writes every v_* view to build/views/<view>.csv (UTF-8 with BOM, CRLF), for Excel users.
 
-Views (see the R-018 proposal for column lists and sample output)
-  v_mechanism       one row per mechanism: codes replaced by lookup labels, plus the operator or delivery
-                    body, market platform and dispatch platform names taken from MECHANISM_ORG_ROLE
-  v_mechanism_full  one row per mechanism: all columns of the six mechanism files side by side
-                    (codes shown as labels)
-  v_mechanism_role  one row per MECHANISM_ORG_ROLE row, with names, labels and the source title
-  v_dso_variant     one row per DSO flexibility mechanism that has a standard variant, with product labels
+Views (see the R-018 proposal for column lists and sample output; rebuilt for the Phase 3 structure, R-057)
+  v_mechanism       one row per active (not deprecated) mechanism: codes replaced by lookup labels, plus the
+                    operator or delivery body, market platform and dispatch platform names taken from
+                    MECHANISM_ORG_ROLE, and the number of sub-markets
+  v_mechanism_all   as v_mechanism but also the deprecated rows, with the merge pointer (merged into)
+  v_mechanism_full  one row per active mechanism: MECHANISM with its optional MARKET_INFO, TECHNICAL and
+                    DESCRIPTION rows side by side (blank when the mechanism has none), eligibility as text
+  v_mechanism_role  one row per MECHANISM_ORG_ROLE row (deprecated duplicates included, with their status),
+                    with names, labels and the source title
+  v_sub_market      one row per SUB_MARKET row, with the family name, labels and the contract-length flags
+                    (day, week, month, year, multi-year) derived from min/max_contract_length, or from the band
+                    when those are blank (R-022). Durations are read as PnY, PnM, PnW or PnD (365, 30, 7, 1 days)
+  v_eligibility, v_parameter_values   the long tables with names and labels
+  v_dso_variant     one row per active DSO flexibility family row that has a standard variant, with product labels
   v_organisation    one row per organisation, with type label, parent and predecessor names
   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
   v_citation        one row per CITATIONS row, with the source title, URL and reuse terms and, when the
                     cited record belongs to a mechanism, the mechanism ID and name (R-055)
 
-v_citation reaches the mechanism through the cited table: the six mechanism files on ID,
-mechanism_org_role on mechanism_id. Citations of other tables (organisations, lookups) show the
+v_citation reaches the mechanism through the cited table: mechanism, market_info, technical, description,
+sub_market, order_types, eligibility, parameter_values and mechanism_org_role (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
 mechanism blank. The wider view v_all_citations (which would also union the record-level source_id
 columns, R-023 proposal) is not built yet.
 
@@ -55,7 +62,8 @@ v_mechanism_role shows every role, current or not.
 
 Import use: build(csv_dir, out_path, export_dir) returns the path, or raises BuildError.
 
-Besides one table per resource, the database has a build_info table: build time, git commit, whether
+Besides one table per resource, the database has a missing_value_codes table (the not_applicable / unknown codes
+of numeric columns, stored as NULL in the data tables) and a build_info table: build time, git commit, whether
 CSV/ had uncommitted changes, and row counts (R-018 D5, human decision 2026-11-23).
 """
 
@@ -187,7 +195,10 @@ def sql_value(field, raw, typed):
     return raw
 
 
-def load_tables(con, pkg, tables, order):
+def load_tables(con, pkg, tables, order, codes=None):
+    """Insert every row. A labelled missing value (for example not_applicable in a numeric column) is stored as
+    NULL, because a STRICT REAL column cannot hold the text; when `codes` is a list, (table, key, field, code)
+    is appended for each, and the build keeps them in the missing_value_codes table."""
     by_name = {r['name']: r for r in pkg['resources']}
     for name in order:
         res, tab = by_name[name], tables[name]
@@ -195,6 +206,11 @@ def load_tables(con, pkg, tables, order):
         sql = (f'INSERT INTO {q(name)} (' + ', '.join(q(f['name']) for f in fields) + ') VALUES ('
                + ', '.join('?' * len(fields)) + ')')
         for i, (rec, typed) in enumerate(zip(tab.records, tab.typed)):
+            if codes is not None:
+                for f in fields:
+                    raw = rec[f['name']]
+                    if raw != '' and raw in V.missing_values({}, f):
+                        codes.append((name, tab.key_of(i), f['name'], raw))
             try:
                 vals = [sql_value(f, rec[f['name']], typed.get(f['name'])) for f in fields]
             except ValueError as e:
@@ -282,7 +298,7 @@ class Labelled:
             name = f['name']
             if name in skip:
                 continue
-            out = q(rename.get(name, name))
+            out = q(rename.get(name, pretty(name)))
             if name in lk:
                 self.n += 1
                 a = f'lk{self.n}'
@@ -297,18 +313,34 @@ CURRENT = ("(r.valid_from IS NULL OR r.valid_from <= date('now')) "
            "AND (r.valid_to IS NULL OR r.valid_to >= date('now'))")
 
 
+def pretty(name):
+    """snake_case column name -> display name for the views (mechanism_id -> Mechanism ID)."""
+    special = {'id': 'ID', 'mw': 'MW', 'pu': 'pu', 'bmu': 'BMU', 'dso': 'DSO', 'iso': 'ISO'}
+    return ' '.join(special.get(w, w.capitalize()) for w in name.split('_'))
+
+
+def dur_days(col):
+    """SQL expression: an ISO 8601 duration of the form PnY, PnM, PnW or PnD as days (365, 30, 7, 1 per
+    unit); NULL for a blank or any other form. Used only for the derived contract-length flags (R-022)."""
+    return (f"(CASE WHEN {col} GLOB 'P[0-9]*[YMWD]' AND substr({col}, 2, length({col}) - 2) NOT GLOB '*[^0-9]*' "
+            f"THEN CAST(substr({col}, 2, length({col}) - 2) AS INTEGER) * "
+            f"CASE substr({col}, -1) WHEN 'Y' THEN 365 WHEN 'M' THEN 30 WHEN 'W' THEN 7 ELSE 1 END END)")
+
+
 def view_sql(pkg):
     lab = Labelled(pkg)
     views = OrderedDict()
+    ACTIVE = "k.record_status <> 'deprecated'"
 
     # helper: one row per mechanism, role and distinct name, for current roles only. Platform roles show
-    # the platform's label when the row names one, otherwise the organisation name.
+    # the platform's label when the row names one, otherwise the organisation name. Deprecated role rows
+    # (duplicates of a family row's role after a merge, R-057) are left out.
     views['vh_current_role_names'] = f"""
 SELECT DISTINCT r.mechanism_id, r.role, COALESCE(p.label, o.name) AS shown
 FROM mechanism_org_role r
 JOIN organisations o ON o.org_id = r.org_id
 LEFT JOIN lk_platform p ON p.code = r.platform_code
-WHERE {CURRENT}
+WHERE r.record_status <> 'deprecated' AND {CURRENT}
 ORDER BY r.mechanism_id, r.role, shown"""
     views['vh_mechanism_roles'] = f"""
 SELECT mechanism_id,
@@ -324,49 +356,110 @@ SELECT mechanism_id,
 FROM vh_current_role_names
 GROUP BY mechanism_id"""
 
-    # v_mechanism
-    items, joins = lab.columns('key_data', 'k', skip=('Notes',))
-    items += ['a.operator_or_delivery_body AS "Operator or Delivery Body"',
-              'a.operators AS "Operators"', 'a.delivery_bodies AS "Delivery Bodies"',
-              'a.policy_owners AS "Policy Owners"',
-              'a.market_platforms AS "Market Platforms"', 'a.dispatch_platforms AS "Dispatch Platforms"',
-              'k."Notes" AS "Notes"']
-    views['v_mechanism'] = ('SELECT ' + ',\n  '.join(items) + '\nFROM key_data k\n' + '\n'.join(joins)
-                            + '\nLEFT JOIN vh_mechanism_roles a ON a.mechanism_id = k."ID"\nORDER BY k."ID"')
+    # v_mechanism (active rows) and v_mechanism_all (also the deprecated rows, with the merge pointer)
+    ren = {'mechanism_id': 'ID', 'name': 'Market Name'}
+    for vname, where, pointer in (('v_mechanism', f'WHERE {ACTIVE}', False), ('v_mechanism_all', '', True)):
+        items, joins = lab.columns('mechanism', 'k', skip=('notes', 'merged_into_mechanism_id'), rename=ren)
+        if pointer:
+            items += ['k.merged_into_mechanism_id AS "Merged Into ID"', 'mg.name AS "Merged Into Name"']
+        items += ['a.operator_or_delivery_body AS "Operator or Delivery Body"',
+                  'a.operators AS "Operators"', 'a.delivery_bodies AS "Delivery Bodies"',
+                  'a.policy_owners AS "Policy Owners"',
+                  'a.market_platforms AS "Market Platforms"', 'a.dispatch_platforms AS "Dispatch Platforms"',
+                  '(SELECT COUNT(*) FROM sub_market s WHERE s.mechanism_id = k.mechanism_id) AS "Sub-Markets"',
+                  'k.notes AS "Notes"']
+        sql = ('SELECT ' + ',\n  '.join(items) + '\nFROM mechanism k\n' + '\n'.join(joins)
+               + '\nLEFT JOIN vh_mechanism_roles a ON a.mechanism_id = k.mechanism_id')
+        if pointer:
+            sql += '\nLEFT JOIN mechanism mg ON mg.mechanism_id = k.merged_into_mechanism_id'
+        views[vname] = sql + (f'\n{where}' if where else '') + '\nORDER BY k.mechanism_id'
 
-    # v_mechanism_full
-    items, joins = lab.columns('key_data', 'k', rename={'Notes': 'Notes'})
+    # v_mechanism_full: active mechanisms with the optional subtype rows side by side (blank where the
+    # mechanism has no such row), and the participants that may take part as a list
+    items, joins = lab.columns('mechanism', 'k', rename=dict(ren, notes='Notes'),
+                               skip=('merged_into_mechanism_id',))
     for table, alias, label in (('market_info', 'm', 'Market Info'), ('technical', 't', 'Technical'),
-                                ('dispatch', 'd', 'Dispatch'), ('participants', 'p', 'Participants'),
                                 ('description', 's', 'Description')):
-        i, j = lab.columns(table, alias, skip=('ID', 'Market Name'),
-                           rename={'Notes': f'{label} Notes'})
+        i, j = lab.columns(table, alias, skip=('mechanism_id', 'record_status', 'last_verified_date',
+                                               'last_verified_by'),
+                           rename={'notes': f'{label} Notes'})
         items += i
         joins += j
-    from_ = ('FROM key_data k\n'
-             + ''.join(f'JOIN {t} {a} ON {a}."ID" = k."ID"\n'
-                       for t, a in (('market_info', 'm'), ('technical', 't'), ('dispatch', 'd'),
-                                    ('participants', 'p'), ('description', 's'))))
-    views['v_mechanism_full'] = ('SELECT ' + ',\n  '.join(items) + '\n' + from_ + '\n'.join(joins)
-                                 + '\nORDER BY k."ID"')
+    items.append("(SELECT group_concat(lp.label || ' (' || lr.label || '): ' || ly.label, '; ') "
+                 "FROM eligibility e JOIN lk_participant_type lp ON lp.code = e.participant_type "
+                 "JOIN lk_participation_role lr ON lr.code = e.participation_role "
+                 "JOIN lk_yesno ly ON ly.code = e.applies WHERE e.mechanism_id = k.mechanism_id) AS \"Eligibility\"")
+    items.append('(SELECT COUNT(*) FROM order_types o WHERE o.mechanism_id = k.mechanism_id) AS "Order Types"')
+    views['v_mechanism_full'] = ('SELECT ' + ',\n  '.join(items) + '\nFROM mechanism k\n'
+                                 + 'LEFT JOIN market_info m ON m.mechanism_id = k.mechanism_id\n'
+                                 + 'LEFT JOIN technical t ON t.mechanism_id = k.mechanism_id\n'
+                                 + 'LEFT JOIN description s ON s.mechanism_id = k.mechanism_id\n'
+                                 + '\n'.join(joins) + f'\nWHERE {ACTIVE}\nORDER BY k.mechanism_id')
 
     # v_mechanism_role
     views['v_mechanism_role'] = """
-SELECT r.role_id AS "Role ID", r.mechanism_id AS "ID", k."Market Name" AS "Market Name",
+SELECT r.role_id AS "Role ID", r.mechanism_id AS "ID", k.name AS "Market Name",
+  r.sub_market_id AS "Sub-Market ID", sm.name AS "Sub-Market",
   r.org_id AS "Organisation ID", o.name AS "Organisation", lr.label AS "Role",
   p.label AS "Platform", r.valid_from AS "Valid From", r.valid_to AS "Valid To",
+  r.record_status AS "Record Status",
   r.source_id AS "Source ID", s.title AS "Source Title", s.url AS "Source URL", r.notes AS "Notes"
 FROM mechanism_org_role r
-JOIN key_data k ON k."ID" = r.mechanism_id
+JOIN mechanism k ON k.mechanism_id = r.mechanism_id
+LEFT JOIN sub_market sm ON sm.sub_market_id = r.sub_market_id
 JOIN organisations o ON o.org_id = r.org_id
 JOIN lk_org_role lr ON lr.code = r.role
 LEFT JOIN lk_platform p ON p.code = r.platform_code
 JOIN sources s ON s.source_id = r.source_id
 ORDER BY r.role_id"""
 
-    # v_dso_variant
+    # v_sub_market (R-022): one row per sub-market with the family name, labels, and contract-length
+    # flags derived (never stored) from min/max_contract_length or, when those are blank, the band.
+    lo, hi = dur_days('s.min_contract_length'), dur_days('s.max_contract_length')
+    blo, bhi = dur_days('b.min_duration_exclusive'), dur_days('b.max_duration_inclusive')
+    views['vh_sub_market_range'] = f"""
+SELECT s.sub_market_id,
+  CASE WHEN {lo} IS NOT NULL AND {hi} IS NOT NULL THEN 'lengths' WHEN b.code IS NOT NULL THEN 'band' END AS basis,
+  CASE WHEN {lo} IS NOT NULL AND {hi} IS NOT NULL THEN {lo} ELSE {blo} END AS lo_days,
+  CASE WHEN {lo} IS NOT NULL AND {hi} IS NOT NULL THEN 0 ELSE 1 END AS lo_exclusive,
+  CASE WHEN {lo} IS NOT NULL AND {hi} IS NOT NULL THEN {hi} ELSE {bhi} END AS hi_days,
+  CASE WHEN {lo} IS NOT NULL AND {hi} IS NOT NULL THEN 0 WHEN b.code IS NOT NULL AND b.max_duration_inclusive IS NULL THEN 1 ELSE 0 END AS open_ended
+FROM sub_market s
+LEFT JOIN lk_contract_length_band b ON b.code = s.contract_length_band"""
+
+    def flag(day):
+        return (f"CASE WHEN g.basis IS NULL THEN NULL WHEN (g.lo_days < {day} OR (g.lo_exclusive = 0 AND g.lo_days = {day})) "
+                f"AND (g.open_ended = 1 OR g.hi_days >= {day}) THEN 'yes' ELSE 'no' END")
+    items, joins = lab.columns('sub_market', 's', skip=('mechanism_id', 'name', 'legacy_mechanism_id', 'notes',
+                                                         'sub_market_id'),
+                               rename={'status': 'Sub-Market Status'})
+    items = (['s.sub_market_id AS "Sub-Market ID"', 's.mechanism_id AS "Mechanism ID"', 'k.name AS "Market Name"',
+              's.name AS "Sub-Market"', 's.legacy_mechanism_id AS "Legacy Mechanism ID"'] + items
+             + [f'{flag(1)} AS "Day Contracts"', f'{flag(7)} AS "Week Contracts"',
+                f'{flag(30)} AS "Month Contracts"', f'{flag(365)} AS "Year Contracts"',
+                "CASE WHEN g.basis IS NULL THEN NULL WHEN g.open_ended = 1 OR g.hi_days > 365 THEN 'yes' "
+                "ELSE 'no' END AS \"Multi-Year Contracts\"",
+                'g.basis AS "Contract Length Basis"', 's.notes AS "Notes"'])
+    views['v_sub_market'] = ('SELECT ' + ',\n  '.join(items) + '\nFROM sub_market s\n'
+                             + 'JOIN mechanism k ON k.mechanism_id = s.mechanism_id\n'
+                             + 'JOIN vh_sub_market_range g ON g.sub_market_id = s.sub_market_id\n'
+                             + '\n'.join(joins) + '\nORDER BY s.sub_market_id')
+
+    # v_eligibility, v_parameter_values
+    items, joins = lab.columns('eligibility', 'e', skip=('mechanism_id',))
+    views['v_eligibility'] = ('SELECT e.mechanism_id AS "Mechanism ID", k.name AS "Market Name",\n  '
+                              + ',\n  '.join(items) + '\nFROM eligibility e\nJOIN mechanism k ON k.mechanism_id = e.mechanism_id\n'
+                              + '\n'.join(joins) + '\nORDER BY e.eligibility_id')
+    items, joins = lab.columns('parameter_values', 'p', skip=('mechanism_id', 'source_id'))
+    views['v_parameter_values'] = ('SELECT p.mechanism_id AS "Mechanism ID", k.name AS "Market Name",\n  '
+                                   + ',\n  '.join(items) + ',\n  p.source_id AS "Source ID", s.title AS "Source Title"'
+                                   + '\nFROM parameter_values p\nJOIN mechanism k ON k.mechanism_id = p.mechanism_id\n'
+                                   + 'JOIN sources s ON s.source_id = p.source_id\n'
+                                   + '\n'.join(joins) + '\nORDER BY p.parameter_value_id')
+
+    # v_dso_variant: one row per active DSO family row that has a standard variant
     views['v_dso_variant'] = """
-SELECT k."ID" AS "ID", k."Market Name" AS "Market Name", a.operators AS "Operators",
+SELECT k.mechanism_id AS "ID", k.name AS "Market Name", a.operators AS "Operators",
   v.label AS "Standard Variant", v.external_code AS "Variant Code",
   COALESCE(sp.label, np.label) AS "Product",
   CASE WHEN v.product_code IS NOT NULL THEN 'standard' ELSE 'nearest product only' END AS "Product Basis",
@@ -374,13 +467,15 @@ SELECT k."ID" AS "ID", k."Market Name" AS "Market Name", a.operators AS "Operato
   v.availability_refinement AS "Availability Refinement",
   v.max_response_time_min AS "Max Response Time [min]",
   v.utilisation_instruction_timing AS "Utilisation Instruction Timing",
-  v.definition AS "Variant Definition", v.source_id AS "Variant Source ID"
-FROM key_data k
-JOIN lk_dso_product_variant v ON v.code = k."Standard Variant"
+  v.definition AS "Variant Definition", v.source_id AS "Variant Source ID",
+  (SELECT COUNT(*) FROM sub_market s WHERE s.mechanism_id = k.mechanism_id) AS "Sub-Markets"
+FROM mechanism k
+JOIN lk_dso_product_variant v ON v.code = k.standard_variant
 LEFT JOIN lk_dso_standard_product sp ON sp.code = v.product_code
 LEFT JOIN lk_dso_standard_product np ON np.code = v.nearest_product_code
-LEFT JOIN vh_mechanism_roles a ON a.mechanism_id = k."ID"
-ORDER BY k."ID" """
+LEFT JOIN vh_mechanism_roles a ON a.mechanism_id = k.mechanism_id
+WHERE k.record_status <> 'deprecated'
+ORDER BY k.mechanism_id"""
 
     # v_organisation
     views['v_organisation'] = """
@@ -388,7 +483,7 @@ SELECT o.org_id AS "Organisation ID", o.name AS "Name", o.short_name AS "Short N
   t.label AS "Organisation Type", par.name AS "Parent", pre.name AS "Predecessor",
   o.valid_from AS "Valid From", o.valid_to AS "Valid To", o.registry_id AS "Registry ID",
   o.url AS "URL", (SELECT COUNT(DISTINCT r.mechanism_id) FROM mechanism_org_role r
-                   WHERE r.org_id = o.org_id) AS "Mechanisms With a Role",
+                   WHERE r.org_id = o.org_id AND r.record_status <> 'deprecated') AS "Mechanisms With a Role",
   s.title AS "Source Title", o.notes AS "Notes"
 FROM organisations o
 JOIN lk_org_type t ON t.code = o.org_type
@@ -401,22 +496,28 @@ ORDER BY o.org_id"""
     views['v_platform'] = """
 SELECT p.code AS "Platform Code", p.label AS "Platform", o.name AS "Operator", p.url AS "URL",
   (SELECT COUNT(*) FROM mechanism_org_role r WHERE r.platform_code = p.code
-     AND r.role = 'market_platform') AS "Mechanisms (Market Platform)",
+     AND r.role = 'market_platform' AND r.record_status <> 'deprecated') AS "Mechanisms (Market Platform)",
   (SELECT COUNT(*) FROM mechanism_org_role r WHERE r.platform_code = p.code
-     AND r.role = 'dispatch_platform') AS "Mechanisms (Dispatch Platform)",
+     AND r.role = 'dispatch_platform' AND r.record_status <> 'deprecated') AS "Mechanisms (Dispatch Platform)",
   p.definition AS "Definition", p.notes AS "Notes"
 FROM lk_platform p
 JOIN organisations o ON o.org_id = p.operator_org_id
 ORDER BY p.code"""
 
-    # helper: which mechanism a cited record belongs to (the six mechanism files and the role rows)
-    views['vh_record_mechanism'] = '\nUNION ALL\n'.join(
-        f"SELECT '{t}' AS table_name, \"ID\" AS record_key, \"ID\" AS mechanism_id FROM {t}"
-        for t in ('key_data', 'market_info', 'technical', 'dispatch', 'participants', 'description')
-    ) + "\nUNION ALL\nSELECT 'mechanism_org_role', role_id, mechanism_id FROM mechanism_org_role"
+    # helper: which mechanism a cited record belongs to (every table that carries a mechanism_id)
+    views['vh_record_mechanism'] = ("SELECT 'mechanism' AS table_name, mechanism_id AS record_key, mechanism_id FROM mechanism\n"
+                                    + '\n'.join(f"UNION ALL\nSELECT '{t}', {pk}, mechanism_id FROM {t}"
+                                                for t, pk in (('market_info', 'mechanism_id'),
+                                                              ('technical', 'mechanism_id'),
+                                                              ('description', 'mechanism_id'),
+                                                              ('sub_market', 'sub_market_id'),
+                                                              ('order_types', 'order_type_id'),
+                                                              ('eligibility', 'eligibility_id'),
+                                                              ('parameter_values', 'parameter_value_id'),
+                                                              ('mechanism_org_role', 'role_id'))))
     views['v_citation'] = """
 SELECT c.citation_id AS "Citation ID", c.table_name AS "Table", c.record_key AS "Record",
-  m.mechanism_id AS "Mechanism ID", k."Market Name" AS "Market Name", c.field_name AS "Field",
+  m.mechanism_id AS "Mechanism ID", k.name AS "Market Name", c.field_name AS "Field",
   cs.label AS "Support", cf.label AS "Confidence", c.source_id AS "Source ID", s.title AS "Source Title",
   s.url AS "Source URL", c.locator AS "Locator", c.quote_or_note AS "Note",
   s.reuse_terms AS "Source Reuse Terms"
@@ -425,7 +526,7 @@ JOIN sources s ON s.source_id = c.source_id
 JOIN lk_citation_support cs ON cs.code = c.support
 JOIN lk_confidence cf ON cf.code = c.confidence
 LEFT JOIN vh_record_mechanism m ON m.table_name = c.table_name AND m.record_key = c.record_key
-LEFT JOIN key_data k ON k."ID" = m.mechanism_id
+LEFT JOIN mechanism k ON k.mechanism_id = m.mechanism_id
 ORDER BY c.citation_id"""
     return views
 
@@ -511,10 +612,15 @@ def build(csv_dir, out_path, export_dir=None, log=print):
         con.execute('PRAGMA defer_foreign_keys = ON')
         for name in order:
             con.execute(create_table_sql(by_name[name], strict))
-        load_tables(con, pkg, tables, order)
+        codes = []
+        load_tables(con, pkg, tables, order, codes)
         check_foreign_keys(con, pkg, tables)
         check_citation_targets(con, pkg)
         con.execute('COMMIT')
+        con.execute('CREATE TABLE missing_value_codes (table_name TEXT NOT NULL, record_key TEXT NOT NULL, '
+                    'field_name TEXT NOT NULL, code TEXT NOT NULL, PRIMARY KEY (table_name, record_key, field_name))'
+                    + (' STRICT' if strict else ''))
+        con.executemany('INSERT INTO missing_value_codes VALUES (?, ?, ?, ?)', codes)
         for res in pkg['resources']:
             for fields, _, _ in fk_list(res):
                 con.execute(f'CREATE INDEX {q("idx_" + res["name"] + "_" + "_".join(fields))} '
@@ -532,10 +638,15 @@ def build(csv_dir, out_path, export_dir=None, log=print):
             if n != len(tables[res['name']].records):
                 raise BuildError(f'{res["name"]}: {n} rows loaded but the CSV has '
                                  f'{len(tables[res["name"]].records)}')
-        nv = con.execute("SELECT COUNT(*) FROM v_mechanism").fetchone()[0]
-        if nv != len(tables['key_data'].records):
-            raise BuildError(f'v_mechanism has {nv} rows but key_data has {len(tables["key_data"].records)}: '
-                             f'a join is dropping or repeating mechanisms')
+        mech = tables['mechanism'].records
+        for vname, want in (('v_mechanism', sum(1 for r in mech if r['record_status'] != 'deprecated')),
+                            ('v_mechanism_all', len(mech)),
+                            ('v_mechanism_full', sum(1 for r in mech if r['record_status'] != 'deprecated')),
+                            ('v_sub_market', len(tables['sub_market'].records))):
+            nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
+            if nv != want:
+                raise BuildError(f'{vname} has {nv} rows but {want} were expected: '
+                                 f'a join is dropping or repeating rows')
         write_build_info(con, pkg, csv_dir, strict)
         con.execute('PRAGMA user_version = 1')
         names = None

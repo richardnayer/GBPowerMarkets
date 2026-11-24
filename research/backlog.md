@@ -13,7 +13,6 @@ Humans can add, reorder or remove items at any time.
 
 ## Open
 
-- [ ] **P1 · R-057 · Apply R-001 Phase 3,** per R-056, after main-session review. _Spec: proposal sections 3 and 6. First copy the rule changes from `research/drafts/R-056/validate_end_state.py` into `scripts/validate.py` (X1, X2, X3, X10, X11, X13, X18, and X19-X24). Then run `migrate_r056.py build` with the output pointed at `CSV/` (after a backup), or port it to `scripts/apply_r057.py`. Expected result: 45 resources and 1,295 CHANGE_LOG rows. Do not run `build_sqlite.py` until its views are rewritten (R-059), unless the views change in the same commit._
 - [ ] **P1 · R-058 · Apply R-001 Phase 4,** per R-056, after main-session review. _Spec: proposal section 5. Expected result: 59 resources, 32 relationships, `jurisdiction` on all 112 mechanisms, and 177 CHANGE_LOG rows._
 - [ ] **P1 · R-059 · After the restructure.**
   - Update the SQLite views (R-035), the validator and the researcher's instructions.
@@ -21,8 +20,7 @@ Humans can add, reorder or remove items at any time.
   - Re-plan the backlog for detailed research to fill the database.
   - _From R-056:_
     - Use `research/drafts/R-056/PHASE4_FACTS_FIT.csv` to place each fact, and add the lookup codes it lists.
-    - Rewrite the views in proposal section 6 (including the derived contract-length flags, R-022).
-    - Keep the numeric `not_applicable`/`unknown` codes in the SQLite build.
+    - _Done in R-057:_ the Phase 3 views (`v_mechanism`, `v_mechanism_all`, `v_mechanism_full`, `v_mechanism_role`, `v_sub_market` with the derived contract-length flags, `v_eligibility`, `v_parameter_values`, `v_dso_variant`, `v_citation`), the `missing_value_codes` table, and the researcher instructions for Phase 3. Still to do after R-058: `v_relationship` (both directions, using `inverse_label`), `vh_record_mechanism` for the Phase 4 tables, and the researcher instructions for the Phase 4 tables.
 
 - [ ] **P3 · R-032 · Lookups for the remaining coded columns, and the publisher foreign key.** R-010 D5/D6.
   - Draft sourced lookups for SOURCES `source_type` and `doc_type`, and for the LK_DSO_PRODUCT_VARIANT columns `product_fit`, `payment_structure`, `availability_refinement` and `utilisation_instruction_timing` (FMR-PD Table 3).
@@ -76,6 +74,10 @@ Humans can add, reorder or remove items at any time.
 
 ## Done
 
+- [x] **P1 · R-057 · Apply R-001 Phase 3,** per R-056. _Done 2026-11-24 (pending main-session review; not committed)._
+  - _`scripts/apply_r057.py` (imports the build stage of `research/drafts/R-056/migrate_r056.py`) turned KEY_DATA into MECHANISM and added SUB_MARKET, ORDER_TYPES, ELIGIBILITY and PARAMETER_VALUES plus 9 lookups. It merged DISPATCH into TECHNICAL, slimmed MARKET_INFO and DESCRIPTION, and removed KEY_DATA, DISPATCH and PARTICIPANTS. Backups are in `research/backups/2026-11-24-pre-r057/`._
+  - _Result: 45 resources, CHANGE_LOG 1,378 → 2,673 (CHG-001379..002673), 36 deprecated mechanisms, 81 deprecated role rows. `scripts/validate.py` (X1, X3, X10, X11, X13, X18 changed; X2 retired; X19-X24 added; mutation-tested by `scripts/test_validate_r057.py`) gives 0 errors and 8 warnings (the known X7 publisher names). `scripts/build_sqlite.py` builds on the new structure._
+  - _Phase 4 (R-058) and the R-002/R-003 drafts are not applied._
 - [x] **P1 · R-056 · (opus) · R-001 Phases 3 and 4: detailed design and migration spec.** _Done 2026-11-24 (pending main-session review)._
   - _Proposal: `research/proposals/2026-11-24-R-056-phase3-4-design-and-migration-spec.md`. The spec, mapping tables, lookups, end-state `datapackage.json`, reference script and tests are in `research/drafts/R-056/`._
   - _Design: KEY_DATA becomes MECHANISM. 46 DSO rows become 25 families, plus CM (1) and EEX (3). 36 rows are deprecated with a merge pointer, and 65 SUB_MARKET rows are created. ORDER_TYPES, ELIGIBILITY and PARAMETER_VALUES are added in Phase 3. DISPATCH is merged into TECHNICAL. Phase 4 adds the subtypes, 32 relationships and `jurisdiction`._

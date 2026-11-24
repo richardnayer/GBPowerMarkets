@@ -366,3 +366,12 @@ defaults, because none of them loses data:
 - J10: the relationship code is `has_underlying`.
 
 R-057 applies Phase 3, and R-058 applies Phase 4. The human may revisit any of these.
+
+## Applied (Phase 3)
+
+Applied on 2026-11-24 by R-057 (`scripts/apply_r057.py`, which reuses the build stage of `migrate_r056.py`). Phase 4 (R-058) is not applied.
+- **Result.** 45 resources; CHANGE_LOG 2,673 rows (CHG-001379..002673 added); row counts match `EXPECTED_ROW_COUNTS.csv` (after_phase3); no non-blank old value is lost.
+- **Backup.** `research/backups/2026-11-24-pre-r057/` holds the 12 changed or removed files, with `SHA256SUMS.txt`.
+- **Validator.** `scripts/validate.py` carries the section 6 rules (X1, X3, X10, X11, X13, X18 adapted; X2 retired; X19-X24 added). The Phase 4-only checks (X22, and X1's `has_*` form) are in place and skip while their tables are missing. 0 errors, 8 warnings. Mutation tests: `scripts/test_validate_r057.py`.
+- **Build.** `scripts/build_sqlite.py` views are rewritten (section 6 build list, except `v_relationship` and the Phase 4 `vh_record_mechanism` tables, which wait for R-058/R-059) and it keeps the numeric missing-value codes in `missing_value_codes`.
+- **Differences from the draft wrapper.** None in the rule logic. The datapackage.json is written with the repository's formatter (LF, as before), not the draft's indent=1.

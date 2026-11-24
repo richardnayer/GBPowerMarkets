@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+automatic_frequency,Automatic (frequency-sensitive),The provider responds automatically to measured system frequency; no instruction is sent.,SRC-0042
+operator_instruction,Operator instruction,"The operator sends an instruction to deliver, for example a Bid-Offer Acceptance or an instruction through a dispatch platform.",SRC-0042
+self_dispatch,Self-dispatch,The participant sets its own output to meet the position it has traded.,SRC-0042
+not_applicable,Not applicable,"Nothing is physically dispatched, for example a cash-settled contract.",SRC-0042
