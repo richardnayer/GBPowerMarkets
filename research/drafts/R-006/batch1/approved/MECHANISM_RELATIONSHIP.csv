@@ -1,0 +1,2 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0043,MEC-0028,MEC-0019,replaces,2026-10-07,,SRC-0160,NESO page: from 7 October 2026 DFS replaces the Local Constraint Market for constraint management actions. Same date caveat as the MEC-0019 closed milestone.,proposed,,

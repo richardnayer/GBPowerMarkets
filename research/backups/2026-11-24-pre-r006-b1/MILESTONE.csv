@@ -1,0 +1,5 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000001,MEC-0114,,final_investment_decision,2025-07-22,day,actual,SRC-0085,"Sizewell C, the first project under the nuclear RAB model. Was a sentence in mechanism.notes (CIT-000307).",proposed,,
+MIL-000002,MEC-0115,,first_contract_signed,2024-12-10,day,actual,SRC-0088,"Net Zero Teesside Power. Was a sentence in mechanism.notes (CIT-000259, CIT-000308).",proposed,,
+MIL-000003,MEC-0016,,auction_held,2026-03-30,day,actual,SRC-0148,"Last STOR day-ahead auction, for the operational day 31 March 2026 05:00 to 1 April 2026 05:00. NESO has stopped buying STOR; Slow Reserve replaces it.",proposed,,
+MIL-000004,MEC-0017,,closed,2026-04-17,day,planned,SRC-0149,"OFR scheduled to cease at 23:00 (NESO page; originally due December 2025, extended to support the transition); replaced by Quick Reserve. The page states the scheduled time; the cessation itself was not independently confirmed. date_status planned (human decision 2026-11-24) until a source confirms the closure.",proposed,,

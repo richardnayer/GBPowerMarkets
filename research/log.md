@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-004 batch 2 and R-006 batch 1 applied (main session)
+**Outcome:** done.
+**Summary:** The human approved both runs as recommended. New generic apply step `scripts/apply_research.py` (approved-drafts folder: `<TABLE>.csv` appends and `<TABLE>_edits.csv` cell edits; backup, validation, rollback, CHANGE_LOG). R-004 batch 2: 5 reserve summaries, OFR closure milestone kept `planned` and its summary in the present tense. R-006 batch 1: MEC-0021 `shelved`, MEC-0022 `live`, MEC-0020/0023 `planned` with `status_as_of`; MEC-0019 LCM stays `live` (switch to DFS unconfirmed, recorded as planned). Validator 0 errors, 10 warnings.
+**Proposal:** research/proposals/2026-11-24-R-004-description-batch2.md; research/proposals/2026-11-24-R-006-status-batch1.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-24 · R-006 batch 1 · Status of MEC-0018..0023
 **Outcome:** done, pending review (CSV/ untouched).
 **Summary:** Checked the six doubtful NESO mechanisms against NESO pages read on 2026-11-24. Proposed: MEC-0019 LCM `closed` (DFS replaces it from 7 Oct 2026; medium, sources still in future tense), MEC-0021 `shelved` (new LK_STATUS code; NESO will not implement a D-1 reactive market, revisit 2027 at the earliest), MEC-0022 `live` (contracts awarded Nov 2024 and Feb 2026), MEC-0020 and MEC-0023 stay `planned`, MEC-0018 left blank (page does not state status). Drafted SRC-0160..0167, CIT-000850..000865, MIL-000007..000011, REL-0043 (DFS replaces LCM). Scratch validation 0 errors (9 warnings; new X25 on the planned LCM closure date, now past); SQLite builds.

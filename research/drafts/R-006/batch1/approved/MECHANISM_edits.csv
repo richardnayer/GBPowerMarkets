@@ -1,0 +1,7 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0020,status_as_of,,2026-11-24
+MEC-0021,status,planned,shelved
+MEC-0021,status_as_of,,2026-11-24
+MEC-0022,status,planned,live
+MEC-0022,status_as_of,,2026-11-24
+MEC-0023,status_as_of,,2026-11-24

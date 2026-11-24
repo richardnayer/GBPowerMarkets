@@ -4,3 +4,4 @@ planned,Planned,"Announced by the operator and in design or implementation, but 
 trial,Trial,Running as a time-limited trial or innovation project.,SRC-0042
 suspended,Suspended,Temporarily not procuring or not operating; the operator expects to resume it.,SRC-0042
 closed,Closed,Permanently ended or replaced. The record is kept for history.,SRC-0042
+shelved,Shelved,"Designed or assessed but not implemented: the operator has decided not to proceed for now, and may revisit the decision. Differs from planned (going ahead) and suspended (running before, expected to resume).",SRC-0162

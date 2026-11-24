@@ -46,3 +46,7 @@ All sources are NESO web pages; their terms reserve IP, so the summaries are par
 - R-006 batch 2: STOR and OFR statuses (see 1 and 2); MEC-0018 status.
 - Read the Reserve Service Terms and Procurement Rules (Balancing Reserve) for contract length, service windows, gate closure and a start date; read the MW Dispatch Service Terms for direction, size and payment.
 - Add `replaces` relationships (Slow Reserve to STOR, Quick Reserve to OFR) once the family IDs are checked.
+
+## Applied
+
+Approved by the human on 2026-11-24 with two changes: the OFR closure milestone (MIL-000004) is `planned`, not `actual`, and the MEC-0017 summary is in the present tense, until a source confirms the closure. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch2/approved/` (backup `research/backups/2026-11-24-pre-r004-b2/`, CHANGE_LOG +18). STOR goes to `closed` in R-006 batch 2.

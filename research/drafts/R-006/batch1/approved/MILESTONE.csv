@@ -1,0 +1,6 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000007,MEC-0019,,closed,2026-10-07,day,planned,SRC-0160,"NESO stops procuring constraint actions through the Local Constraint Market when DFS takes over (replacement from 7 October 2026). The source is in the future tense, so date_status is planned until a post-date source confirms it.",proposed,,
+MIL-000008,MEC-0022,,launched,2023-10-03,day,actual,SRC-0163,"Invitation to tender for round 1, the first tender of the Y-1 stability market.",proposed,,
+MIL-000009,MEC-0022,,results_published,2024-11-22,day,actual,SRC-0165,"Round 1 awards: five contracts, 5 GVA.s, delivery October 2025 to September 2026.",proposed,,
+MIL-000010,MEC-0022,,results_published,2026-02-24,day,actual,SRC-0163,"Round 2 awards: five contracts to four providers, 7.3 GVA.s, delivery October 2026 to September 2027.",proposed,,
+MIL-000011,MEC-0023,,launched,2025-07-18,day,actual,SRC-0164,"Invitation to tender launch notice for the first long-term (Y-4) stability tender, for services from 2029.",proposed,,
