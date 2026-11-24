@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-004 batch 1 · DESCRIPTION summaries for NESO frequency response (MEC-0001..0009)
+**Outcome:** done (pending main-session review). Nothing in `CSV/` changed; nothing committed.
+**Summary:** Drafted 9 `proposed` DESCRIPTION rows (own-words summaries), 2 new SOURCES rows (SRC-0120 NESO Dynamic Services page, SRC-0121 NESO MFR/CFR page, with reuse terms) and 17 CITATIONS rows (CIT-000715..000731); also used SRC-0047, SRC-0050 and SRC-0038. Scratch test (`build/scratch_r004_b1/`): `validate.py --package` 0 errors, 26 warnings (unchanged). Contradictions found (not changed): MEC-0007 auction-style MARKET_INFO versus an obligation-based service; 30-minute market period versus four-hour EFA blocks; unconfirmed Static FFR gate closure.
+**Proposal:** research/proposals/2026-11-24-R-004-description-batch1.md
+**Sources consulted:** https://neso.energy/industry-information/balancing-services/Frequency-Response-Services/Dynamic-Regulation ; https://neso.energy/industry-information/balancing-services/Frequency-Response-Services/Mandatory-Frequency-Response ; https://www.neso.energy/document/378246/download ; https://www.neso.energy/document/384306/download ; https://www.neso.energy/document/382376/download
+**Open questions for human:** what "market period" means in MARKET_INFO (traded block or settlement period).
+**Suggested new backlog items:** R-087 (added).
+
+## 2026-11-24 · R-066 · Coverage and gap report
+**Outcome:** done (pending main-session review). Nothing committed.
+**Summary:** Wrote `scripts/coverage_report.py` (stdlib only, about 1 s; reuses `validate.py`'s reader). It counts non-deprecated mechanisms only (101), prints per-table and per-column filled, blank, `not_applicable` and cited counts with confidence, and writes `build/coverage/gaps.csv`, `columns.csv` and `mechanisms.csv`. First run: 5,079 filled and 3,406 blank cells; 68% of filled cells cited (the NESO-style `mechanism`, `market_info` and `technical` tables 14-29%); 98 of 101 mechanisms have no summary, 73 no `status_as_of`, 25 DSO families no variant details, 14 no citation row. Added a "Find gaps first" line to the backlog note, moved R-066 to Done, and pointed R-074 at `gaps.csv`. No `CSV/` change.
+**Proposal:** research/proposals/2026-11-24-R-066-coverage-and-gap-report.md (headline numbers, top gaps, suggested re-ordering; not applied)
+**Sources consulted:** none (repository files only).
+**Open questions for human:** approve or reject the suggested backlog re-ordering (move R-006 batches 2-3 up to P1; widen R-074..R-077 to fill missing NESO `technical` and `market_info` rows).
+**Suggested new backlog items:** R-085 (counterparty roles and first rates for the R-064 schemes), R-086 (coverage `--check` mode and sources profile).
+
+---
+
 ## 2026-11-24 · R-081 and R-054 note · Drop two HM Treasury role rows; update the researcher instructions
 **Outcome:** done (pending main-session review). Nothing committed.
 **Summary:**
