@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+actual,Actual,"The event happened on this date, according to the source.",SRC-0129
+planned,Planned,The source gives this date for a future event that has been decided or announced.,SRC-0129
+proposed,Proposed,The date is in a consultation or minded-to proposal and has not been decided.,SRC-0129

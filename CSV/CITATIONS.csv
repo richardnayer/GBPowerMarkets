@@ -735,3 +735,5 @@ CIT-000803,organisations,ORG-0044,org_type,SRC-0143,definitions list; parties pa
 CIT-000804,organisations,ORG-0044,registry_id,SRC-0144,search result,supports,high,"Company number 05812381, incorporated 10 May 2006."
 CIT-000805,organisations,ORG-0044,registry_id,SRC-0143,definitions list,supports,medium,Same registered number 5812381 in the 2008 draft agreement.
 CIT-000806,organisations,ORG-0044,notes,SRC-0146,whole letter,supports,high,ElectraLink is the DCUSA Secretariat designated by Ofgem in 2024.
+CIT-000732,mechanism,MEC-0010,*,SRC-0128,page text,context,high,NESO Quick Reserve page: describes Positive Quick Reserve and lists its current rules and terms. Moved from description.useful_references (R-089).
+CIT-000733,mechanism,MEC-0011,*,SRC-0128,page text,context,high,NESO Quick Reserve page: describes Negative Quick Reserve and lists its current rules and terms. Moved from description.useful_references (R-089).

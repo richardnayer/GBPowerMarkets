@@ -6,3 +6,5 @@ settles_via,settles via,"Delivery or payment under the first mechanism is instru
 co_optimised_with,is co-optimised with,"The two mechanisms are cleared together in one optimisation, so that the result of each depends on the other.",SRC-0042,is co-optimised with,yes
 replaces,replaces,The first mechanism took over the role of the second.,SRC-0042,is replaced by,no
 coupled_with,is coupled with,The two markets are cleared jointly across a border or between platforms.,SRC-0042,is coupled with,yes
+part_of,is part of,"The first mechanism is one component of the second, wider scheme, with its own rules or venue; for example the allowance auctions of an emissions trading scheme.",SRC-0129,has part,no
+price_derived_from,takes its price from,"The price of the first mechanism is calculated from prices or accepted actions in the second; for example an imbalance price from Balancing Mechanism bids and offers, or a contract's reference price from day-ahead auction prices.",SRC-0129,sets the price of,no

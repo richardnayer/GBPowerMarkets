@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+european,European,The option can be exercised only at its expiry.,SRC-0124
+not_applicable,Not applicable,"Researched: the instrument is not an option (for example a futures or forward contract), so it has no exercise style.",SRC-0129

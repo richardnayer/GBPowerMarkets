@@ -1,0 +1,8 @@
+﻿code,label,definition,source_id,inverse_label,symmetric
+variant_of,is a variant of,"The first mechanism is a version of the second, differing in one parameter such as direction or lead time.",SRC-0042,has variant,no
+has_underlying,has underlying,The first mechanism (for example an option) is written on the second (for example a futures contract).,SRC-0042,is the underlying of,no
+funded_by,is funded by,"The costs of the first mechanism are recovered through the second, for example a scheme funded by a supplier levy.",SRC-0042,funds,no
+settles_via,settles via,"Delivery or payment under the first mechanism is instructed or settled through the second, for example a service utilised through the Balancing Mechanism.",SRC-0042,settles,no
+co_optimised_with,is co-optimised with,"The two mechanisms are cleared together in one optimisation, so that the result of each depends on the other.",SRC-0042,is co-optimised with,yes
+replaces,replaces,The first mechanism took over the role of the second.,SRC-0042,is replaced by,no
+coupled_with,is coupled with,The two markets are cleared jointly across a border or between platforms.,SRC-0042,is coupled with,yes

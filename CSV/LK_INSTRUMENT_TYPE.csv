@@ -1,1 +1,4 @@
 ﻿code,label,definition,source_id
+future,Futures contract,"A standard contract listed on an exchange to buy or sell electricity over a stated later delivery period at the traded price. It is cleared by a clearing house, and open positions are marked to market every day.",SRC-0125
+option,Option,"A contract that its holder may exercise at expiry into an underlying contract (for ICE UK base electricity options, one lot of the matching futures contract). Options in the money are exercised automatically unless abandoned; the rest expire worthless.",SRC-0124
+forward,Forward contract,"A contract agreed now to deliver electricity over a later period, such as a month or a quarter, traded directly between two parties or through a broker rather than on an exchange.",SRC-0041

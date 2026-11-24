@@ -1,1 +1,3 @@
 ﻿code,label,definition,source_id
+physical,Physical delivery,Settled by delivering the electricity. In GB the traded volume is moved between the two parties' energy accounts by Energy Contract Volume Notifications to central settlement.,SRC-0010
+financial,Financial (cash) settlement,Settled in money with no physical delivery; the contract works as a hedge against spot prices.,SRC-0041

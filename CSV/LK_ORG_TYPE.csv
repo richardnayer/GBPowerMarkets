@@ -16,3 +16,4 @@ registry,Public registry,"A public body that keeps an official register and make
 official_publisher,Official publisher,A government body that is the official archive or publisher of legislation and other state records.,SRC-0141
 contractual_body,Contractual body,A body formed by contract among member organisations to coordinate common tasks; it has no legal personality of its own.,SRC-0142
 code_company,Code company,The company that is named as a party to an industry code agreement and carries its legal framework. It is not necessarily the body that provides the code secretariat.,SRC-0143
+clearing_house,Clearing house (CCP),"A company that acts as a central counterparty: it interposes itself between the parties to contracts traded on one or more markets, becoming buyer to every seller and seller to every buyer.",SRC-0123

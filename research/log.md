@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-032 and R-090 · Lookups and publisher key; R-089 structure applied (main session)
+**Outcome:** done.
+**Summary:** The human approved R-032 (D5: UK Parliament dropped for now, so SRC-0117 has a blank publisher, which `validate.py` X7 now warns on) and all 16 R-089 decisions. Applied with `scripts/apply_r032.py` and `scripts/apply_r090.py`, with backups. The package has 73 resources: MILESTONE, technology, zone, trading-period, clearing-algorithm and instrument lookups and columns, and validator rules X25-X27. Validator 0 errors, 8 warnings. The researcher agent's Data section and the "How to fill" note describe the new structure. Part A now has R-035 and R-086 left.
+**Proposal:** research/proposals/2026-11-24-R-032-lookups-and-publisher-fk.md; research/proposals/2026-11-24-R-089-structure-completeness.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-24 · R-089 · Structure completeness check before research
 **Outcome:** done as a draft (pending human decisions D1-D16). Nothing in `CSV/`, `scripts/` or git changed.
 **Summary:** Walked every open Part B item and the R-066 coverage report and found 13 gaps (D1-D13) plus 3 rules (D14-D16). Recommended structure: a `MILESTONE` table (MIL- IDs, date precision and status; seeded with the Sizewell C FID and the first DPA contract); `LK_TECHNOLOGY` (15 CfD technology types, AR7 framework) and `parameter_values.technology` (9 MEC-0031 rows re-mapped); `parameter_values.zone` with header-only `LK_ZONE`; `sub_market.direction`; `payment_unit` split into availability and utilisation units; seeded instrument type, load shape and settlement type lookups, `exercise_style`, and a `clearing_house` role and org type; new classes `allowance_auction` (UK ETS auctions) and `imbalance_settlement` (cash-out) with relationship types `part_of` and `price_derived_from`; `market_info.clearing_algorithm` (euphemia seeded, nothing filled); `description.useful_references` dropped (the readable NESO page became SRC-0128). No new column for DSO instruction timing (it comes from the variant) or for MVAr limits (PARAMETER_VALUES). Scratch test (`build/scratch_r089/`): unchanged validator 0 errors, 29 warnings (3 new X7 publisher names); draft validator with X25-X27 the same; SQLite builds 67 tables, 20 views with the draft build; 20 of 20 mutation tests pass.

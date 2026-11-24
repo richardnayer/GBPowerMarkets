@@ -47,14 +47,18 @@ SUBTYPES = ['market_info', 'technical', 'instrument_info', 'scheme_info', 'charg
 OPTIONAL = {'notes', 'useful_references', 'external_code', 'legacy_mechanism_id', 'acronym',
             'merged_into_mechanism_id', 'closed_to_new_entrants_from', 'valid_from', 'valid_to',
             'sub_market_id', 'order_type_id', 'platform_code', 'qualifier', 'as_of_date',
-            'delivery_start_date', 'delivery_end_date', 'standard_variant'}
+            'delivery_start_date', 'delivery_end_date', 'standard_variant',
+            # R-089 columns that apply only to some rows (R-090)
+            'technology', 'zone', 'direction', 'clearing_algorithm', 'exercise_style',
+            'utilisation_payment_unit', 'milestone_id'}
 # Tables with a mechanism_id column (or its equivalent) that scope them to a mechanism.
 MECH_COLUMN = {'mechanism': 'mechanism_id', 'sub_market': 'mechanism_id', 'market_info': 'mechanism_id',
                'technical': 'mechanism_id', 'description': 'mechanism_id',
                'instrument_info': 'mechanism_id', 'scheme_info': 'mechanism_id',
                'charge_info': 'mechanism_id', 'eligibility': 'mechanism_id',
                'order_types': 'mechanism_id', 'parameter_values': 'mechanism_id',
-               'mechanism_relationship': 'from_mechanism_id', 'mechanism_org_role': 'mechanism_id'}
+               'mechanism_relationship': 'from_mechanism_id', 'mechanism_org_role': 'mechanism_id',
+               'milestone': 'mechanism_id'}
 WHOLE_TABLES = ['organisations', 'sources']
 # Classes that should carry dated values / sub-markets, for the "expected rows" gaps.
 PARAM_CLASSES = {'revenue_support_scheme', 'capacity_mechanism', 'network_charge', 'system_charge',

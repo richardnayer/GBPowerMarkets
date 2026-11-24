@@ -172,3 +172,7 @@ MIL-000003, SRC-0130 (R-089 range to SRC-0139), CIT-000734 (R-089 range to CIT-0
 - [NESO Quick Reserve page](https://www.neso.energy/industry-information/balancing-services/reserve-services/quick-reserve)
 - [Ofgem Call for Input: Power Market Liquidity](https://www.ofgem.gov.uk/sites/default/files/2023-12/Call%20for%20Input%20-%20Power%20Market%20Liquidity.pdf) (SRC-0041, re-read p.11)
 - [ICE Clear Europe](https://www.ice.com/clear-europe) (read; it does not describe the CCP function, so UK EMIR is used instead)
+
+## Applied
+
+The human approved all recommendations (D1-D16) on 2026-11-24. Applied the same day by R-090 with `scripts/apply_r090.py` (backup `research/backups/2026-11-24-pre-r090/`), which runs `research/drafts/R-089/apply_r089_test.py` on a scratch copy of `CSV/` (after R-032), sets the publisher of SRC-0123 and SRC-0127 to ORG-0042 and leaves SRC-0129 blank. `validate_r089.patch` and `build_sqlite_r089.patch` applied to `scripts/`; the mutation tests are `scripts/test_validate_r089.py` (20 of 20 pass). 73 resources; CHANGE_LOG +111 (CHG-003814..003924). Validator 0 errors, 8 warnings; SQLite builds 73 tables and 20 views. A check against the backup confirmed no value was lost: the only edits are the 9 technology moves and the dropped `useful_references` column (4 empty DESCRIPTION rows dropped, their values in CHANGE_LOG).
