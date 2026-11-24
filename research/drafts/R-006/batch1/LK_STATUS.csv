@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+shelved,Shelved,"Designed or assessed but not implemented: the operator has decided not to proceed for now, and may revisit the decision. Differs from planned (going ahead) and suspended (running before, expected to resume).",SRC-0162

@@ -44,7 +44,7 @@ _Human decision 2026-11-24: complete all database structuring (Part A) before re
 
 - [ ] **P1 · R-004 · Fill DESCRIPTION summaries.** `DESCRIPTION.csv` has 7 rows for about 76 active mechanisms (a row exists only when there is a value). Draft `summary_paragraph` (2-4 sentences, own words, cited) for about 10 mechanisms per run, creating `proposed` DESCRIPTION rows. Batches; mark each when done:
   - [x] batch 1: NESO frequency response, MEC-0001..0009 _(approved and applied 2026-11-24 with `scripts/apply_r004_b1.py`: DESCRIPTION +9, SOURCES +2, CITATIONS +17, CHANGE_LOG +28; backup `research/backups/2026-11-24-pre-r004-b1/`; proposal research/proposals/2026-11-24-R-004-description-batch1.md)_
-  - [ ] batch 2: NESO reserve, MEC-0014..0018 (MEC-0010..0013 already have rows)
+  - [x] batch 2: NESO reserve, MEC-0014..0018 (MEC-0010..0013 already have rows) _(drafted 2026-11-24, pending review: DESCRIPTION +5, SOURCES +4, CITATIONS +7, MILESTONE +2; proposal research/proposals/2026-11-24-R-004-description-batch2.md; STOR and OFR status contradictions go to R-006)_
   - [ ] batch 3: NESO constraints, voltage, stability, restoration, MEC-0019..0028
   - [ ] batch 4: Balancing Mechanism and OTC, MEC-0026, 0033, 0034, and exchange auctions and continuous, MEC-0057..0066 (MEC-0062 and 0063 have rows)
   - [ ] batch 5: futures, MEC-0036..0056 (families only; MEC-0035 has a row)
@@ -53,7 +53,7 @@ _Human decision 2026-11-24: complete all database structuring (Part A) before re
   - [ ] batch 8: DSO families, MEC-0091..0111
   - [ ] batch 9: charges, levies and taxes, MEC-0123..0137 (after R-064)
 - [ ] **P1 · R-006 · Verify status and `status_as_of`.** Check each mechanism's `status` against a primary source and record `status_as_of` (the date you read it). Batches; mark each when done:
-  - [ ] batch 1, the doubtful ones: MEC-0019 LCM (NESO says the Demand Flexibility Service replaces it from 7 Oct 2026); MEC-0021 short-term reactive market (not mentioned on NESO's reactive power page); MEC-0022 and MEC-0023 stability markets (NESO launched its first long-term tender in 2025, so MEC-0023 may not be `planned`); MEC-0018 (blank status); MEC-0020
+  - [x] batch 1 _(drafted 2026-11-24, pending review; proposal research/proposals/2026-11-24-R-006-status-batch1.md, drafts research/drafts/R-006/batch1/; MEC-0019 closed, 0021 shelved (new code), 0022 live, 0020 and 0023 planned confirmed, 0018 left blank; leads in the proposal)_, the doubtful ones: MEC-0019 LCM (NESO says the Demand Flexibility Service replaces it from 7 Oct 2026); MEC-0021 short-term reactive market (not mentioned on NESO's reactive power page); MEC-0022 and MEC-0023 stability markets (NESO launched its first long-term tender in 2025, so MEC-0023 may not be `planned`); MEC-0018 (blank status); MEC-0020
   - [ ] batch 2: the other NESO services, MEC-0001..0017 and MEC-0024..0028
   - [ ] batch 3: exchanges, auctions and futures, MEC-0033..0066 (including whether the N2EX and 30-minute auctions still run)
   - [ ] batch 4: DSO families (the doubtful statuses listed in R-008 Change 6), done inside R-068..R-073 where possible

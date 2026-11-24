@@ -16,6 +16,26 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-006 batch 1 · Status of MEC-0018..0023
+**Outcome:** done, pending review (CSV/ untouched).
+**Summary:** Checked the six doubtful NESO mechanisms against NESO pages read on 2026-11-24. Proposed: MEC-0019 LCM `closed` (DFS replaces it from 7 Oct 2026; medium, sources still in future tense), MEC-0021 `shelved` (new LK_STATUS code; NESO will not implement a D-1 reactive market, revisit 2027 at the earliest), MEC-0022 `live` (contracts awarded Nov 2024 and Feb 2026), MEC-0020 and MEC-0023 stay `planned`, MEC-0018 left blank (page does not state status). Drafted SRC-0160..0167, CIT-000850..000865, MIL-000007..000011, REL-0043 (DFS replaces LCM). Scratch validation 0 errors (9 warnings; new X25 on the planned LCM closure date, now past); SQLite builds.
+**Proposal:** research/proposals/2026-11-24-R-006-status-batch1.md (drafts in research/drafts/R-006/batch1/)
+**Sources consulted:** NESO pages on LCM, DFS, reactive power (market, short-term D-1), stability market (Y-1, long-term 2029 tender), news 22 Nov 2024, Constraints Collaboration Project, Megawatt Dispatch (URLs in the proposal)
+**Open questions for human:** accept `closed` for LCM now or wait for a post-7-Oct source; accept new code `shelved`; MEC-0023 `planned` vs `live`.
+**Suggested new backlog items:** none (leads for MEC-0018 go-live date and DFC go-live date are in the proposal; fold into R-076)
+
+---
+
+## 2026-11-24 · R-004 batch 2 · DESCRIPTION summaries, NESO reserve (MEC-0014..0018)
+**Outcome:** done, pending review (CSV/ untouched).
+**Summary:** Drafted 5 `proposed` DESCRIPTION rows, 4 SOURCES (SRC-0147..0150, NESO pages), 7 CITATIONS (CIT-000807..000813) and 2 MILESTONE rows (MIL-000003 last STOR auction 2026-03-30; MIL-000004 OFR cessation 2026-04-17). Scratch validation 0 errors, SQLite builds. Found that STOR and OFR are still `live` in MECHANISM though NESO says both have ended (for R-006), and MW Dispatch status and direction are not confirmed by the page.
+**Proposal:** research/proposals/2026-11-24-R-004-description-batch2.md
+**Sources consulted:** NESO pages: balancing-reserve, short-term-operating-reserve-stor, fast-reserve, megawatt-dispatch (neso.energy/industry-information/balancing-services/...)
+**Open questions for human:** none
+**Suggested new backlog items:** none (follow-ups are in the proposal; add `replaces` relationships and read the Balancing Reserve and MW Dispatch Service Terms)
+
+---
+
 ## 2026-11-24 · R-035 · Extend the SQLite views
 **Outcome:** done, pending review (tooling only; CSV/ untouched).
 **Summary:** `scripts/build_sqlite.py` now has `v_all_citations` (field citations plus record-level `source_id` rows from five tables), `v_current_parameter_values`, SCHEME_INFO and CHARGE_INFO columns in `v_mechanism_full`, and lookup labels in `v_dso_variant`. R-089 coded columns show labels through the shared lookup join. Builds from empty tables; the build now checks the `v_all_citations` row count.
