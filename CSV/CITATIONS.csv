@@ -532,9 +532,7 @@ CIT-000530,mechanism_org_role,MOR-000294,role,SRC-0112,see source note,supports,
 CIT-000531,mechanism_org_role,MOR-000295,role,SRC-0101,see source note,supports,high,NESO sets the tariff under licence condition F8 and collects it from suppliers.
 CIT-000532,mechanism_org_role,MOR-000296,role,SRC-0101,see source note,supports,high,NESO reports to Ofgem under condition F8 Part D (statement para 1.7).
 CIT-000533,mechanism_org_role,MOR-000297,role,SRC-0109,see source note,supports,high,HMRC publishes the rates and collects the levy (the supplier charges the customer).
-CIT-000534,mechanism_org_role,MOR-000298,role,SRC-0110,see source note,supports,low,"Rates are fixed in Finance Acts; the 2028 changes are legislated in Finance Bill 2026-27. Publisher of SRC-0110 not confirmed, so this row is provisional."
 CIT-000535,mechanism_org_role,MOR-000299,role,SRC-0109,see source note,supports,high,HMRC page lists the CPS rates and who is liable.
-CIT-000536,mechanism_org_role,MOR-000300,role,SRC-0117,see source note,supports,low,Provisional: the source naming the Treasury was not opened.
 CIT-000537,mechanism_org_role,MOR-000301,role,SRC-0108,see source note,supports,high,"The UK ETS Authority runs the scheme (members: UK, Scottish and Welsh governments and DAERA)."
 CIT-000538,organisations,ORG-0038,name,SRC-0109,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
 CIT-000539,organisations,ORG-0039,name,SRC-0117,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
