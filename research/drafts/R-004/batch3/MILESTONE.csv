@@ -1,0 +1,3 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000025,MEC-0019,,launched,2023-12-01,month,actual,SRC-0036,LCM service went live in December 2023 after trials through 2023.,proposed,,
+MIL-000026,MEC-0025,,launched,2019-01-01,month,actual,SRC-0191,"Start of the Distributed ReStart innovation project (it ended in October 2023, so the project is not an ongoing service).",proposed,,
