@@ -37,8 +37,8 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
                     operator or delivery body, market platform and dispatch platform names taken from
                     MECHANISM_ORG_ROLE, and the number of sub-markets
   v_mechanism_all   as v_mechanism but also the deprecated rows, with the merge pointer (merged into)
-  v_mechanism_full  one row per active mechanism: MECHANISM with its optional MARKET_INFO, TECHNICAL and
-                    DESCRIPTION rows side by side (blank when the mechanism has none), eligibility as text
+  v_mechanism_full  one row per active mechanism: MECHANISM with its optional MARKET_INFO, TECHNICAL,
+                    DESCRIPTION, SCHEME_INFO and CHARGE_INFO rows side by side (blank when the mechanism has none), eligibility as text
   v_mechanism_role  one row per MECHANISM_ORG_ROLE row (deprecated duplicates included, with their status),
                     with names, labels and the source title
   v_sub_market      one row per SUB_MARKET row, with the family name, labels and the contract-length flags
@@ -53,6 +53,10 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
   v_scheme_info, v_charge_info, v_instrument_info   the Phase 4 subtype tables, one row per mechanism that has one,
                     with the mechanism name and lookup labels (R-059). Empty until R-059 / R-024 fill them
   v_dso_variant     one row per active DSO flexibility family row that has a standard variant, with product labels
+                    (product fit, payment structure, availability refinement and instruction timing as labels, R-035)
+  v_current_parameter_values  the latest value of each series (mechanism, parameter, qualifier, technology, zone,
+                    sub-market, order type) with valid_from not in the future (R-035)
+  v_all_citations   v_citation plus one row per record-level source_id (R-035)
   v_organisation    one row per organisation, with type label, parent and predecessor names
   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
   v_milestone       one row per MILESTONE row, with the mechanism and sub-market names and labels (R-089)
@@ -62,8 +66,9 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
 v_citation reaches the mechanism through the cited table: mechanism, market_info, technical, description,
 sub_market, order_types, eligibility, parameter_values, mechanism_org_role, instrument_info, scheme_info,
 charge_info, milestone and mechanism_relationship (cited through its from-mechanism) (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
-mechanism blank. The wider view v_all_citations (which would also union the record-level source_id
-columns, R-023 proposal) is not built yet.
+mechanism blank. v_all_citations (R-035) unions these with the
+record-level source_id columns of parameter_values, mechanism_relationship, mechanism_org_role, organisations and
+milestone (Origin = 'field citation' or 'record source').
 
 Several organisations in one role: v_mechanism joins their names with '; ', each name once, in
 alphabetical order. Only current roles are shown there (valid_to blank or not yet reached);
@@ -399,6 +404,13 @@ GROUP BY mechanism_id"""
                            rename={'notes': f'{label} Notes'})
         items += i
         joins += j
+    # R-035: the Phase 4 subtype tables (scheme_info, charge_info) side by side; blank for other mechanisms
+    for table, alias, label in (('scheme_info', 'si', 'Scheme'), ('charge_info', 'ci', 'Charge')):
+        i, j = lab.columns(table, alias, skip=('mechanism_id', 'record_status', 'last_verified_date',
+                                               'last_verified_by'),
+                           rename={'notes': f'{label} Notes', 'legal_basis': f'{label} Legal Basis'})
+        items += i
+        joins += j
     items.append("(SELECT group_concat(lp.label || ' (' || lr.label || '): ' || ly.label, '; ') "
                  "FROM eligibility e JOIN lk_participant_type lp ON lp.code = e.participant_type "
                  "JOIN lk_participation_role lr ON lr.code = e.participation_role "
@@ -408,6 +420,8 @@ GROUP BY mechanism_id"""
                                  + 'LEFT JOIN market_info m ON m.mechanism_id = k.mechanism_id\n'
                                  + 'LEFT JOIN technical t ON t.mechanism_id = k.mechanism_id\n'
                                  + 'LEFT JOIN description s ON s.mechanism_id = k.mechanism_id\n'
+                                 + 'LEFT JOIN scheme_info si ON si.mechanism_id = k.mechanism_id\n'
+                                 + 'LEFT JOIN charge_info ci ON ci.mechanism_id = k.mechanism_id\n'
                                  + '\n'.join(joins) + f'\nWHERE {ACTIVE}\nORDER BY k.mechanism_id')
 
     # v_mechanism_role
@@ -478,6 +492,28 @@ LEFT JOIN lk_contract_length_band b ON b.code = s.contract_length_band"""
                                    + 'JOIN sources s ON s.source_id = p.source_id\n'
                                    + '\n'.join(joins) + '\nORDER BY p.parameter_value_id')
 
+    # v_current_parameter_values (R-035): the latest value of each series. A series is one mechanism, parameter,
+    # qualifier, technology, zone, sub-market and order type; its latest row is the one with the greatest
+    # valid_from that is not in the future (a blank valid_from ranks last). Ties all show (rank 1). Deprecated rows
+    # are left out. "In Force" says whether valid_to has passed. Labels as in v_parameter_values.
+    items, joins = lab.columns('parameter_values', 'p', skip=('mechanism_id', 'source_id', 'record_status',
+                                                              'last_verified_date', 'last_verified_by'))
+    views['vh_parameter_series_rank'] = """
+SELECT parameter_value_id,
+  RANK() OVER (PARTITION BY mechanism_id, parameter, COALESCE(qualifier, ''), COALESCE(technology, ''),
+                            COALESCE(zone, ''), COALESCE(sub_market_id, ''), COALESCE(order_type_id, '')
+               ORDER BY valid_from IS NULL, valid_from DESC) AS series_rank
+FROM parameter_values
+WHERE record_status <> 'deprecated' AND (valid_from IS NULL OR valid_from <= date('now'))"""
+    views['v_current_parameter_values'] = (
+        'SELECT p.mechanism_id AS "Mechanism ID", k.name AS "Market Name",\n  ' + ',\n  '.join(items)
+        + ",\n  CASE WHEN p.valid_to IS NULL OR p.valid_to >= date('now') THEN 'yes' ELSE 'no' END AS \"In Force\","
+        + '\n  p.record_status AS "Record Status", p.source_id AS "Source ID", s.title AS "Source Title"'
+        + '\nFROM parameter_values p\nJOIN vh_parameter_series_rank rk ON rk.parameter_value_id = p.parameter_value_id'
+        + ' AND rk.series_rank = 1\nJOIN mechanism k ON k.mechanism_id = p.mechanism_id\n'
+        + 'JOIN sources s ON s.source_id = p.source_id\n' + '\n'.join(joins)
+        + '\nORDER BY p.mechanism_id, p.parameter, p.parameter_value_id')
+
     # v_scheme_info, v_charge_info, v_instrument_info: the Phase 4 subtype tables with the mechanism name and
     # labels in place of codes (R-059). They hold no rows until R-059 / R-024 fill them, and still build.
     for vname, table, alias in (('v_scheme_info', 'scheme_info', 'si'), ('v_charge_info', 'charge_info', 'ci'),
@@ -494,16 +530,20 @@ SELECT k.mechanism_id AS "ID", k.name AS "Market Name", a.operators AS "Operator
   v.label AS "Standard Variant", v.external_code AS "Variant Code",
   COALESCE(sp.label, np.label) AS "Product",
   CASE WHEN v.product_code IS NOT NULL THEN 'standard' ELSE 'nearest product only' END AS "Product Basis",
-  v.product_fit AS "Product Fit", v.payment_structure AS "Payment Structure",
-  v.availability_refinement AS "Availability Refinement",
+  pf.label AS "Product Fit", ps.label AS "Payment Structure",
+  ar.label AS "Availability Refinement",
   v.max_response_time_min AS "Max Response Time [min]",
-  v.utilisation_instruction_timing AS "Utilisation Instruction Timing",
+  ut.label AS "Utilisation Instruction Timing",
   v.definition AS "Variant Definition", v.source_id AS "Variant Source ID",
   (SELECT COUNT(*) FROM sub_market s WHERE s.mechanism_id = k.mechanism_id) AS "Sub-Markets"
 FROM mechanism k
 JOIN lk_dso_product_variant v ON v.code = k.standard_variant
 LEFT JOIN lk_dso_standard_product sp ON sp.code = v.product_code
 LEFT JOIN lk_dso_standard_product np ON np.code = v.nearest_product_code
+LEFT JOIN lk_product_fit pf ON pf.code = v.product_fit
+LEFT JOIN lk_payment_structure ps ON ps.code = v.payment_structure
+LEFT JOIN lk_availability_refinement ar ON ar.code = v.availability_refinement
+LEFT JOIN lk_utilisation_instruction_timing ut ON ut.code = v.utilisation_instruction_timing
 LEFT JOIN vh_mechanism_roles a ON a.mechanism_id = k.mechanism_id
 WHERE k.record_status <> 'deprecated'
 ORDER BY k.mechanism_id"""
@@ -593,6 +633,31 @@ JOIN lk_confidence cf ON cf.code = c.confidence
 LEFT JOIN vh_record_mechanism m ON m.table_name = c.table_name AND m.record_key = c.record_key
 LEFT JOIN mechanism k ON k.mechanism_id = m.mechanism_id
 ORDER BY c.citation_id"""
+    # v_all_citations (R-035): every field-level CITATIONS row plus one row for each record-level source_id
+    # (PARAMETER_VALUES, MECHANISM_RELATIONSHIP, MECHANISM_ORG_ROLE, ORGANISATIONS, MILESTONE). Record-level rows
+    # have Origin 'record source', Field 'source_id' and blank Support, Confidence, Locator and Note (the record
+    # carries no such detail). The mechanism comes from vh_record_mechanism (blank for organisations).
+    rec_parts = []
+    for t, pk in (('parameter_values', 'parameter_value_id'), ('mechanism_relationship', 'relationship_id'),
+                  ('mechanism_org_role', 'role_id'), ('organisations', 'org_id'), ('milestone', 'milestone_id')):
+        rec_parts.append(f"SELECT '{t}' AS table_name, {pk} AS record_key, 'source_id' AS field_name, source_id,"
+                         f" 'record source' AS origin, NULL AS citation_id, NULL AS support, NULL AS confidence,"
+                         f" NULL AS locator, NULL AS note FROM {t} WHERE source_id IS NOT NULL")
+    views['vh_all_citation_rows'] = ("SELECT table_name, record_key, field_name, source_id, 'field citation' AS origin,"
+                                     " citation_id, support, confidence, locator, quote_or_note AS note FROM citations\n"
+                                     "UNION ALL\n" + '\nUNION ALL\n'.join(rec_parts))
+    views['v_all_citations'] = """
+SELECT a.origin AS "Origin", a.citation_id AS "Citation ID", a.table_name AS "Table", a.record_key AS "Record",
+  m.mechanism_id AS "Mechanism ID", k.name AS "Market Name", a.field_name AS "Field",
+  cs.label AS "Support", cf.label AS "Confidence", a.source_id AS "Source ID", s.title AS "Source Title",
+  s.url AS "Source URL", a.locator AS "Locator", a.note AS "Note", s.reuse_terms AS "Source Reuse Terms"
+FROM vh_all_citation_rows a
+JOIN sources s ON s.source_id = a.source_id
+LEFT JOIN lk_citation_support cs ON cs.code = a.support
+LEFT JOIN lk_confidence cf ON cf.code = a.confidence
+LEFT JOIN vh_record_mechanism m ON m.table_name = a.table_name AND m.record_key = a.record_key
+LEFT JOIN mechanism k ON k.mechanism_id = m.mechanism_id
+ORDER BY a.table_name, a.record_key, a.field_name, a.origin, a.citation_id"""
     return views
 
 
@@ -712,7 +777,11 @@ def build(csv_dir, out_path, export_dir=None, log=print):
                             ('v_scheme_info', len(tables['scheme_info'].records)),
                             ('v_charge_info', len(tables['charge_info'].records)),
                             ('v_instrument_info', len(tables['instrument_info'].records)),
-                            ('v_milestone', len(tables['milestone'].records))):
+                            ('v_milestone', len(tables['milestone'].records)),
+                            ('v_all_citations', len(tables['citations'].records)
+                             + sum(len(tables[t].records) for t in ('parameter_values', 'mechanism_relationship',
+                                                                     'mechanism_org_role', 'organisations',
+                                                                     'milestone')))):
             nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
             if nv != want:
                 raise BuildError(f'{vname} has {nv} rows but {want} were expected: '

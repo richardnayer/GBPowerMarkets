@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-035 · Extend the SQLite views
+**Outcome:** done, pending review (tooling only; CSV/ untouched).
+**Summary:** `scripts/build_sqlite.py` now has `v_all_citations` (field citations plus record-level `source_id` rows from five tables), `v_current_parameter_values`, SCHEME_INFO and CHARGE_INFO columns in `v_mechanism_full`, and lookup labels in `v_dso_variant`. R-089 coded columns show labels through the shared lookup join. Builds from empty tables; the build now checks the `v_all_citations` row count.
+**Proposal:** none (tooling)
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
+---
+
+## 2026-11-24 · R-086 · Coverage report: release check and sources
+**Outcome:** done, pending review.
+**Summary:** `scripts/coverage_report.py` gains `--check` (12 configurable thresholds, `--thresholds FILE.json`, exit 1 on a miss) and a SOURCES/MILESTONE profile. Today 8 of 12 checks fail, as expected. The 73-resource package loads fine. CSV/ untouched.
+**Proposal:** research/proposals/2026-11-24-R-086-coverage-release-check.md
+**Sources consulted:** none (tooling)
+**Open questions for human:** default thresholds (see proposal); whether `archive_url` is a release requirement.
+**Suggested new backlog items:** none
+
 ## 2026-11-24 · R-032 and R-090 · Lookups and publisher key; R-089 structure applied (main session)
 **Outcome:** done.
 **Summary:** The human approved R-032 (D5: UK Parliament dropped for now, so SRC-0117 has a blank publisher, which `validate.py` X7 now warns on) and all 16 R-089 decisions. Applied with `scripts/apply_r032.py` and `scripts/apply_r090.py`, with backups. The package has 73 resources: MILESTONE, technology, zone, trading-period, clearing-algorithm and instrument lookups and columns, and validator rules X25-X27. Validator 0 errors, 8 warnings. The researcher agent's Data section and the "How to fill" note describe the new structure. Part A now has R-035 and R-086 left.
