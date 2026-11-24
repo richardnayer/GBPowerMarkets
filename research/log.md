@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-006 batch 2 · status and `status_as_of`, NESO services (MEC-0001..0017, 0024..0028)
+**Outcome:** partial, pending review (CSV/ untouched; dry-run passes, validator 0 errors).
+**Summary:** 20 mechanisms get `status_as_of` 2026-11-24; MEC-0016 STOR and MEC-0025 Distributed ReStart (a project that ended Oct 2023) go to `closed`; MEC-0017 OFR stays `live` with no date (closure still in the future tense); MEC-0024 ESRE untouched. Drafted SRC-0168..0173, CIT-000866..000909, MIL-000012..000018, REL-0044..0047 (SR replaces STOR, QR replaces OFR).
+**Proposal:** research/proposals/2026-11-24-R-006-status-batch2.md
+**Sources consulted:** NESO pages for dynamic services, MFR, SFFR, quick, slow, balancing reserve, STOR, fast reserve, Distributed ReStart, restoration services, BM, trading, DFS
+**Open questions for human:** see the proposal (8 questions: MEC-0025 closed, MFR live, unread Slow Reserve go-live notice PDF, STOR milestone date, undated replaces rows, OFR, ESRE, Trading restriction notice).
+**Suggested new backlog items:** none
+
+## 2026-11-24 · R-004 batch 3 · DESCRIPTION summaries, NESO constraint, voltage, stability, restoration (MEC-0019..0028)
+**Outcome:** partial, pending review (CSV/ untouched).
+**Summary:** Drafted 8 `proposed` DESCRIPTION rows (MEC-0019..0023, 0025, 0027, 0028), 3 SOURCES (SRC-0190..0192), 14 CITATIONS (CIT-000930..000943) and 2 MILESTONE rows (MIL-000025..000026). MEC-0024 held back (no NESO page uses the name "Electricity System Restoration Events"); MEC-0026 belongs to batch 4. Found that MEC-0025 Distributed ReStart was a project (Jan 2019 to Oct 2023) though `live`. Dry-run of apply_research.py passes (validator 0 errors, 10 warnings).
+**Proposal:** research/proposals/2026-11-24-R-004-description-batch3.md
+**Sources consulted:** NESO pages: demand-flexibility-service, local-constraint-market, constraints-collaboration-project, reactive-power-market, stability-market pages, restoration-services, electricity-system-restoration-standard, trading, about/our-projects/distributed-restart
+**Open questions for human:** what is MEC-0024 ESRE meant to be; MEC-0025 status (project, not a service).
+**Suggested new backlog items:** none
+
+---
+
 ## 2026-11-24 · R-004 batch 2 and R-006 batch 1 applied (main session)
 **Outcome:** done.
 **Summary:** The human approved both runs as recommended. New generic apply step `scripts/apply_research.py` (approved-drafts folder: `<TABLE>.csv` appends and `<TABLE>_edits.csv` cell edits; backup, validation, rollback, CHANGE_LOG). R-004 batch 2: 5 reserve summaries, OFR closure milestone kept `planned` and its summary in the present tense. R-006 batch 1: MEC-0021 `shelved`, MEC-0022 `live`, MEC-0020/0023 `planned` with `status_as_of`; MEC-0019 LCM stays `live` (switch to DFS unconfirmed, recorded as planned). Validator 0 errors, 10 warnings.

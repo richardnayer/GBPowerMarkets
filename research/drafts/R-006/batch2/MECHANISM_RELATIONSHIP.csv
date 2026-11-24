@@ -1,0 +1,5 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0044,MEC-0012,MEC-0016,replaces,,,SRC-0148,NESO STOR page: the service has been replaced by Slow Reserve. Valid_from left blank (no source date for the replacement).,proposed,,
+REL-0045,MEC-0013,MEC-0016,replaces,,,SRC-0148,As REL-0044 (Slow Reserve covers both directions).,proposed,,
+REL-0046,MEC-0010,MEC-0017,replaces,,,SRC-0149,NESO fast reserve page: OFR has now been replaced by Quick Reserve. Valid_from left blank.,proposed,,
+REL-0047,MEC-0011,MEC-0017,replaces,,,SRC-0149,As REL-0046.,proposed,,

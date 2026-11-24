@@ -1,0 +1,8 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000012,MEC-0010,,launched,2024-11-19,day,actual,SRC-0128,"Phase one of Quick Reserve went live on the EAC platform (Phase 2, with more participants, followed later).",proposed,,
+MIL-000013,MEC-0011,,launched,2024-11-19,day,actual,SRC-0128,Phase one of Quick Reserve went live on the EAC platform.,proposed,,
+MIL-000014,MEC-0012,,launched,2026-03-31,day,actual,SRC-0170,Slow Reserve go-live date set by NESO notice of 16 March 2026 (first co-optimised auction 31 March 2026). Date taken from a summary of the notice; check at review.,proposed,,
+MIL-000015,MEC-0013,,launched,2026-03-31,day,actual,SRC-0170,Slow Reserve go-live date set by NESO notice of 16 March 2026. Date taken from a summary of the notice; check at review.,proposed,,
+MIL-000016,MEC-0016,,closed,2026-04-01,day,actual,SRC-0148,Last STOR auction held 30 March 2026 for the operational day ending 05:00 on 1 April 2026; NESO has ceased all STOR procurement.,proposed,,
+MIL-000017,MEC-0025,,launched,2019-01-01,month,actual,SRC-0171,Distributed ReStart project start (January 2019).,proposed,,
+MIL-000018,MEC-0025,,closed,2023-10-01,month,actual,SRC-0171,"Distributed ReStart project ended (October 2023, closedown report published).",proposed,,

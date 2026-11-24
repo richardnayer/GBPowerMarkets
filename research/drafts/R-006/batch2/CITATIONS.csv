@@ -1,0 +1,45 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000866,mechanism,MEC-0001,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000867,mechanism,MEC-0002,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000868,mechanism,MEC-0003,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000869,mechanism,MEC-0004,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000870,mechanism,MEC-0005,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000871,mechanism,MEC-0006,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000872,mechanism,MEC-0007,status,SRC-0121,Whole page,supports,medium,"Page describes MFR as an ongoing obligation (providers submit capabilities at prequalification; 2026-27 frequency response volumes listed). It does not name LFSM or FSM and does not use the word live, so medium."
+CIT-000873,mechanism,MEC-0008,status,SRC-0121,Whole page,supports,medium,"Page describes MFR as an ongoing obligation (providers submit capabilities at prequalification; 2026-27 frequency response volumes listed). It does not name LFSM or FSM and does not use the word live, so medium."
+CIT-000874,mechanism,MEC-0009,status,SRC-0168,Whole page,supports,high,SFFR is procured through a daily tender process; procurement rules and service terms effective 31 July 2026; no closure mentioned.
+CIT-000875,mechanism,MEC-0010,status,SRC-0128,Phase 1 section,supports,high,Phase one of Quick Reserve went live on the EAC platform on 19 November 2024; Procurement Rules v4 effective 31 March 2026 listed. Phase 2 go-live date not stated on the page.
+CIT-000876,mechanism,MEC-0011,status,SRC-0128,Phase 1 section,supports,high,Phase one of Quick Reserve went live on the EAC platform on 19 November 2024; Procurement Rules v4 effective 31 March 2026 listed. Phase 2 go-live date not stated on the page.
+CIT-000877,mechanism,MEC-0012,status,SRC-0169,Whole page,supports,medium,Ofgem approved the service terms and procurement rules on 9 October 2025; go-live notice and transition plan published; March 2026 pre-go-live webinars; linked-window guidance issued. The page text does not state the go-live date.
+CIT-000878,mechanism,MEC-0012,status,SRC-0148,Replacement notice,supports,high,"The STOR page says STOR has been replaced by Slow Reserve, so Slow Reserve is running."
+CIT-000879,mechanism,MEC-0013,status,SRC-0169,Whole page,supports,medium,Ofgem approved the service terms and procurement rules on 9 October 2025; go-live notice and transition plan published; March 2026 pre-go-live webinars; linked-window guidance issued. The page text does not state the go-live date.
+CIT-000880,mechanism,MEC-0013,status,SRC-0148,Replacement notice,supports,high,"The STOR page says STOR has been replaced by Slow Reserve, so Slow Reserve is running."
+CIT-000881,mechanism,MEC-0014,status,SRC-0147,Whole page,supports,medium,"Page describes Balancing Reserve in the present tense (day-ahead procurement of regulating reserve, existing providers section, procurement rules v3 effective 31 March 2026). No go-live or last-auction date given."
+CIT-000882,mechanism,MEC-0015,status,SRC-0147,Whole page,supports,medium,"Page describes Balancing Reserve in the present tense (day-ahead procurement of regulating reserve, existing providers section, procurement rules v3 effective 31 March 2026). No go-live or last-auction date given."
+CIT-000883,mechanism,MEC-0016,status,SRC-0148,Notice at top of page,supports,high,NESO has now ceased all procurement of STOR; last auction 30 March 2026 for the operational day 31 March 05:00 to 1 April 05:00; the service has been replaced by Slow Reserve. Contradicts the old value live.
+CIT-000884,mechanism,MEC-0017,status,SRC-0149,Closure notice,context,high,"Page still gives the closure in the future tense (will cease at 23:00 on Friday 17 April 2026) although the date has passed, and says OFR has been replaced by Quick Reserve. No source confirms the closure happened, so live is kept and status_as_of left blank."
+CIT-000885,mechanism,MEC-0025,status,SRC-0171,Project summary,supports,medium,"Project ran January 2019 to October 2023 and met all agreed objectives; a closedown report is published. This is a completed innovation project, not an operating market, so live contradicts the source. Learnings feed the restoration tenders (SRC-0172)."
+CIT-000886,mechanism,MEC-0025,status,SRC-0172,Distributed ReStart section,context,medium,Restoration tenders incorporate Distributed ReStart learnings; the restoration tenders themselves are a separate service.
+CIT-000887,mechanism,MEC-0026,status,SRC-0037,Whole page,supports,medium,"Page describes the Balancing Mechanism as a continuously open market with bids, offers and instructions issued 24/7, in the present tense. The page is undated."
+CIT-000888,mechanism,MEC-0027,status,SRC-0173,Whole page,supports,medium,"Page lists upcoming and historic trades and says new trade data is pulled every ten minutes. A notice of an interconnector trading restriction for NESO (14 May 2026; scope not read) is shown, so activity may be limited."
+CIT-000889,mechanism,MEC-0028,status,SRC-0160,Whole page,supports,high,DFS became year-round on 27 Nov 2024 and was expanded on 9 April 2026; DFS Market Information Report of August 2026 and Participation Guidance v18 (10 Aug 2026) are listed. From 7 Oct 2026 it also procures constraint management actions.
+CIT-000890,mechanism,MEC-0001,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000891,mechanism,MEC-0002,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000892,mechanism,MEC-0003,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000893,mechanism,MEC-0004,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000894,mechanism,MEC-0005,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000895,mechanism,MEC-0006,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000896,mechanism,MEC-0007,status_as_of,SRC-0121,Whole page,supports,high,Date the page was read.
+CIT-000897,mechanism,MEC-0008,status_as_of,SRC-0121,Whole page,supports,high,Date the page was read.
+CIT-000898,mechanism,MEC-0009,status_as_of,SRC-0168,Whole page,supports,high,Date the page was read.
+CIT-000899,mechanism,MEC-0010,status_as_of,SRC-0128,Whole page,supports,high,Date the page was read.
+CIT-000900,mechanism,MEC-0011,status_as_of,SRC-0128,Whole page,supports,high,Date the page was read.
+CIT-000901,mechanism,MEC-0012,status_as_of,SRC-0169,Whole page,supports,high,Date the page was read.
+CIT-000902,mechanism,MEC-0013,status_as_of,SRC-0169,Whole page,supports,high,Date the page was read.
+CIT-000903,mechanism,MEC-0014,status_as_of,SRC-0147,Whole page,supports,high,Date the page was read.
+CIT-000904,mechanism,MEC-0015,status_as_of,SRC-0147,Whole page,supports,high,Date the page was read.
+CIT-000905,mechanism,MEC-0016,status_as_of,SRC-0148,Whole page,supports,high,Date the page was read.
+CIT-000906,mechanism,MEC-0025,status_as_of,SRC-0171,Whole page,supports,high,Date the page was read.
+CIT-000907,mechanism,MEC-0026,status_as_of,SRC-0037,Whole page,supports,high,Date the page was read.
+CIT-000908,mechanism,MEC-0027,status_as_of,SRC-0173,Whole page,supports,high,Date the page was read.
+CIT-000909,mechanism,MEC-0028,status_as_of,SRC-0160,Whole page,supports,high,Date the page was read.
