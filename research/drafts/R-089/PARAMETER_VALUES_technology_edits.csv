@@ -1,0 +1,10 @@
+﻿parameter_value_id,old_qualifier,technology,new_qualifier
+PAR-000017,"offshore wind, England and Wales",offshore_wind,England and Wales
+PAR-000018,"offshore wind, Scotland",offshore_wind,Scotland
+PAR-000019,floating offshore wind,floating_offshore_wind,
+PAR-000020,onshore wind,onshore_wind,
+PAR-000021,solar,solar_pv,
+PAR-000022,offshore wind,offshore_wind,
+PAR-000023,solar,solar_pv,
+PAR-000024,onshore wind,onshore_wind,
+PAR-000025,tidal stream,tidal_stream,

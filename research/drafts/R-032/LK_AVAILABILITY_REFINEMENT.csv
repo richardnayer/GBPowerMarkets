@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+not_allowed,Not allowed,"The DNO cannot refine the availability it bought after trade, so availability payments are fixed at trade (FMR-PD Table 3).",SRC-0026
+week_ahead,Week ahead,"The DNO can refine the availability it needs up to a week before delivery (FMR-PD Table 3, Variable Availability products with 2 min, 15 min and day-ahead utilisation).",SRC-0026
+month_ahead,Month ahead,"The DNO can refine the availability it needs up to a month before delivery (FMR-PD Table 3, Variable Availability + Operational Utilisation week-ahead variant).",SRC-0026
+not_applicable,Not applicable,"No availability is bought (utilisation-only standard products), or FMR-PD defines no value because the product is legacy or non-standard.",SRC-0026

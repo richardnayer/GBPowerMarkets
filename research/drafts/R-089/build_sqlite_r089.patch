@@ -1,0 +1,69 @@
+--- a/scripts/build_sqlite.py
++++ b/scripts/build_sqlite.py
+@@ -55,12 +55,13 @@
+   v_dso_variant     one row per active DSO flexibility family row that has a standard variant, with product labels
+   v_organisation    one row per organisation, with type label, parent and predecessor names
+   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
++  v_milestone       one row per MILESTONE row, with the mechanism and sub-market names and labels (R-089)
+   v_citation        one row per CITATIONS row, with the source title, URL and reuse terms and, when the
+                     cited record belongs to a mechanism, the mechanism ID and name (R-055)
+ 
+ v_citation reaches the mechanism through the cited table: mechanism, market_info, technical, description,
+ sub_market, order_types, eligibility, parameter_values, mechanism_org_role, instrument_info, scheme_info,
+-charge_info and mechanism_relationship (cited through its from-mechanism) (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
++charge_info, milestone and mechanism_relationship (cited through its from-mechanism) (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
+ mechanism blank. The wider view v_all_citations (which would also union the record-level source_id
+ columns, R-023 proposal) is not built yet.
+ 
+@@ -360,7 +361,8 @@
+   group_concat(CASE WHEN role = 'settlement_agent' THEN shown END, '{SEP}') AS settlement_agents,
+   group_concat(CASE WHEN role = 'regulator' THEN shown END, '{SEP}') AS regulators,
+   group_concat(CASE WHEN role = 'market_platform' THEN shown END, '{SEP}') AS market_platforms,
+-  group_concat(CASE WHEN role = 'dispatch_platform' THEN shown END, '{SEP}') AS dispatch_platforms
++  group_concat(CASE WHEN role = 'dispatch_platform' THEN shown END, '{SEP}') AS dispatch_platforms,
++  group_concat(CASE WHEN role = 'clearing_house' THEN shown END, '{SEP}') AS clearing_houses
+ FROM vh_current_role_names
+ GROUP BY mechanism_id"""
+ 
+@@ -374,6 +376,7 @@
+                   'a.operators AS "Operators"', 'a.delivery_bodies AS "Delivery Bodies"',
+                   'a.policy_owners AS "Policy Owners"',
+                   'a.market_platforms AS "Market Platforms"', 'a.dispatch_platforms AS "Dispatch Platforms"',
++                  'a.clearing_houses AS "Clearing Houses"',
+                   '(SELECT COUNT(*) FROM sub_market s WHERE s.mechanism_id = k.mechanism_id) AS "Sub-Markets"',
+                   'k.notes AS "Notes"']
+         sql = ('SELECT ' + ',\n  '.join(items) + '\nFROM mechanism k\n' + '\n'.join(joins)
+@@ -542,6 +545,7 @@
+                                                               ('instrument_info', 'mechanism_id'),
+                                                               ('scheme_info', 'mechanism_id'),
+                                                               ('charge_info', 'mechanism_id'),
++                                                              ('milestone', 'milestone_id'),
+                                                               ('mechanism_org_role', 'role_id'))))
+     views['vh_record_mechanism'] += ("\nUNION ALL\nSELECT 'mechanism_relationship', relationship_id, "
+                                      "from_mechanism_id FROM mechanism_relationship")
+@@ -564,6 +568,15 @@
+         + '\nUNION ALL\nSELECT ' + rel_cols.format(a='o', b='f', lbl='t.inverse_label', d="'inverse'") + '\n'
+         + rel_from.format(a='o', b='f', fa='to_mechanism_id', fb='from_mechanism_id')
+         + '\nORDER BY 2, 4, 5, 1')
++    # v_milestone (R-089 D1): dated events with names and labels, oldest first per mechanism
++    items, joins = lab.columns('milestone', 'ms', skip=('mechanism_id', 'sub_market_id', 'source_id'))
++    views['v_milestone'] = ('SELECT ms.mechanism_id AS "Mechanism ID", k.name AS "Market Name",\n  '
++                            'ms.sub_market_id AS "Sub-Market ID", sm.name AS "Sub-Market",\n  '
++                            + ',\n  '.join(items) + ',\n  ms.source_id AS "Source ID", s.title AS "Source Title"'
++                            + '\nFROM milestone ms\nJOIN mechanism k ON k.mechanism_id = ms.mechanism_id\n'
++                            + 'LEFT JOIN sub_market sm ON sm.sub_market_id = ms.sub_market_id\n'
++                            + 'JOIN sources s ON s.source_id = ms.source_id\n'
++                            + '\n'.join(joins) + '\nORDER BY ms.mechanism_id, ms.milestone_date, ms.milestone_id')
+     views['v_citation'] = """
+ SELECT c.citation_id AS "Citation ID", c.table_name AS "Table", c.record_key AS "Record",
+   m.mechanism_id AS "Mechanism ID", k.name AS "Market Name", c.field_name AS "Field",
+@@ -695,7 +708,8 @@
+                             ('v_mechanism_relationship', 2 * len(tables['mechanism_relationship'].records)),
+                             ('v_scheme_info', len(tables['scheme_info'].records)),
+                             ('v_charge_info', len(tables['charge_info'].records)),
+-                            ('v_instrument_info', len(tables['instrument_info'].records))):
++                            ('v_instrument_info', len(tables['instrument_info'].records)),
++                            ('v_milestone', len(tables['milestone'].records))):
+             nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
+             if nv != want:
+                 raise BuildError(f'{vname} has {nv} rows but {want} were expected: '

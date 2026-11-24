@@ -1,0 +1,10 @@
+﻿code,label,definition,source_id
+webpage,Web page,"An ordinary web page or HTML section of a site, not a stand-alone document.",SRC-0042
+service_terms,Service terms,"Contract terms a provider signs to deliver a service, such as a framework agreement or service specification.",SRC-0042
+rulebook,Rulebook,"Rules that bind participants in a market or code: a code, rule set or market rules.",SRC-0042
+contract_spec,Contract specification,"An exchange or clearing house specification of a tradable contract (size, tick, delivery, settlement).",SRC-0042
+consultation,Consultation,A published consultation or call for evidence.,SRC-0042
+decision,Decision,"A published decision, designation, direction or response to a consultation by a regulator, department or other authority.",SRC-0042
+dataset,Dataset,"A data file, register or data portal page whose main content is data.",SRC-0042
+statute,Statute,"An Act, Statutory Instrument or other legislation.",SRC-0042
+other,Other,"A document that fits none of the other types, for example a report, guidance document, presentation, factsheet or notice.",SRC-0042

@@ -1,0 +1,20 @@
+﻿source_id,field_name,old_value,new_value,reason
+SRC-0002,publisher,Companies House,ORG-0041,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0051,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0052,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0053,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0073,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0079,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0081,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0083,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0084,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0095,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0105,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0106,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0107,publisher,legislation.gov.uk (The National Archives),ORG-0042,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0054,publisher,NEMO Committee,ORG-0043,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0055,publisher,NEMO Committee,ORG-0043,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0113,publisher,DCUSA,ORG-0044,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0117,publisher,UK Parliament,ORG-0045,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0042,publisher,This project,,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources
+SRC-0061,publisher,This project,,R-032 D1: publisher is a strict foreign key to ORGANISATIONS; blank only for internal sources

@@ -1,0 +1,6 @@
+﻿code,label,definition,source_id
+at_trade,At trade,"The utilisation is fixed when the trade is agreed, so no later instruction is needed (FMR-PD Table 3: Scheduled Utilisation and Peak Reduction).",SRC-0026
+real_time,Real time,"The DNO instructs utilisation in real time, and the provider must respond within the variant maximum response time (FMR-PD Table 3).",SRC-0026
+operational_day_ahead,"Operational, day ahead","The DNO confirms utilisation operationally the day before delivery (FMR-PD Table 3, day-ahead variants).",SRC-0026
+operational_week_ahead,"Operational, week ahead","The DNO confirms utilisation operationally the week before delivery (FMR-PD Table 3, week-ahead variants).",SRC-0026
+not_applicable,Not applicable,"FMR-PD defines no value for this product, because it is a legacy or non-standard product outside Table 3.",SRC-0026

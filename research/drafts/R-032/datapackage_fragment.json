@@ -1,0 +1,592 @@
+{
+  "new_resources": [
+    {
+      "name": "lk_source_type",
+      "path": "LK_SOURCE_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: source type",
+      "description": "How close a source is to the fact it supports: primary, secondary or internal. Used by sources source_type. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_doc_type",
+      "path": "LK_DOC_TYPE.csv",
+      "type": "table",
+      "title": "Lookup: document type",
+      "description": "Kind of document a source is. Used by sources doc_type. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_product_fit",
+      "path": "LK_PRODUCT_FIT.csv",
+      "type": "table",
+      "title": "Lookup: DSO product fit",
+      "description": "Whether a DSO product is an FMR-PD standard product, a legacy ENA product or a non-standard DNO product. Used by lk_dso_product_variant product_fit. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_payment_structure",
+      "path": "LK_PAYMENT_STRUCTURE.csv",
+      "type": "table",
+      "title": "Lookup: DSO payment structure",
+      "description": "What the DNO pays for under a DSO product (FMR-PD Table 2). Used by lk_dso_product_variant payment_structure. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_availability_refinement",
+      "path": "LK_AVAILABILITY_REFINEMENT.csv",
+      "type": "table",
+      "title": "Lookup: DSO availability refinement",
+      "description": "Whether, and how far ahead, the DNO can refine the availability it bought (FMR-PD Table 3). Used by lk_dso_product_variant availability_refinement. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "lk_utilisation_instruction_timing",
+      "path": "LK_UTILISATION_INSTRUCTION_TIMING.csv",
+      "type": "table",
+      "title": "Lookup: DSO utilisation instruction timing",
+      "description": "When the DNO instructs or confirms utilisation (FMR-PD Table 3). Used by lk_dso_product_variant utilisation_instruction_timing. Lookup table (R-001 Change 6, R-032): columns code, label, definition, source_id. To add a value, add a row with a sourced definition.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "fieldsMatch": "exact",
+        "missingValues": [
+          ""
+        ],
+        "fields": [
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Code stored in the data: lower-case snake_case. Never reused for a different meaning.",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "[a-z][a-z0-9_]*"
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Readable label for display.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition in the project's own words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "description": "Source for the definition (SRC- ID).",
+            "constraints": {
+              "required": true,
+              "pattern": "SRC-[0-9]{4}"
+            }
+          }
+        ],
+        "primaryKey": [
+          "code"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "source_id"
+            ],
+            "reference": {
+              "resource": "sources",
+              "fields": [
+                "source_id"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "changed_fields": [
+    {
+      "resource": "sources",
+      "field": "source_type",
+      "description": "primary, secondary or internal (R-001 Change 5). Code from LK_SOURCE_TYPE."
+    },
+    {
+      "resource": "sources",
+      "field": "doc_type",
+      "description": "Kind of document. Code from LK_DOC_TYPE."
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "field": "product_fit",
+      "description": "standard, legacy or non_standard. Code from LK_PRODUCT_FIT."
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "field": "payment_structure",
+      "description": "What is paid for, e.g. utilisation_only or availability_and_utilisation. Code from LK_PAYMENT_STRUCTURE."
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "field": "availability_refinement",
+      "description": "Whether, and how far ahead, the DNO can refine the availability it bought, e.g. week_ahead. Code from LK_AVAILABILITY_REFINEMENT."
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "field": "utilisation_instruction_timing",
+      "description": "When utilisation is instructed or confirmed, e.g. real_time. Code from LK_UTILISATION_INSTRUCTION_TIMING."
+    },
+    {
+      "resource": "sources",
+      "field": "publisher",
+      "description": "Publisher of the source: an ORG- ID in ORGANISATIONS (strict foreign key since R-032). Blank only when source_type is internal (checked by scripts/validate.py).",
+      "constraints": {
+        "pattern": "ORG-[0-9]{4}"
+      }
+    }
+  ],
+  "new_foreign_keys": [
+    {
+      "resource": "sources",
+      "fields": [
+        "source_type"
+      ],
+      "reference": {
+        "resource": "lk_source_type",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "sources",
+      "fields": [
+        "doc_type"
+      ],
+      "reference": {
+        "resource": "lk_doc_type",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "fields": [
+        "product_fit"
+      ],
+      "reference": {
+        "resource": "lk_product_fit",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "fields": [
+        "payment_structure"
+      ],
+      "reference": {
+        "resource": "lk_payment_structure",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "fields": [
+        "availability_refinement"
+      ],
+      "reference": {
+        "resource": "lk_availability_refinement",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "lk_dso_product_variant",
+      "fields": [
+        "utilisation_instruction_timing"
+      ],
+      "reference": {
+        "resource": "lk_utilisation_instruction_timing",
+        "fields": [
+          "code"
+        ]
+      }
+    },
+    {
+      "resource": "sources",
+      "fields": [
+        "publisher"
+      ],
+      "reference": {
+        "resource": "organisations",
+        "fields": [
+          "org_id"
+        ]
+      }
+    }
+  ]
+}

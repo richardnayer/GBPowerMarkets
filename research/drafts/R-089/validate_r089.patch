@@ -1,0 +1,97 @@
+--- a/scripts/validate.py
++++ b/scripts/validate.py
+@@ -50,7 +50,7 @@
+     X8  sources: reuse_terms is blank for a non-internal source (warning)
+     X9  every source is referenced by at least one foreign key, including citations.source_id
+         (error since R-055; a source nothing points at has no purpose in the package)
+-    X10 every MEC-/ORG-/SRC-/REL- (4 digits) and MOR-/CIT-/CHG-/SUB-/PAR-/ORD-/ELG- (6 digits) ID
++    X10 every MEC-/ORG-/SRC-/REL- (4 digits) and MOR-/CIT-/CHG-/SUB-/PAR-/ORD-/ELG-/MIL- (6 digits) ID
+         mentioned in a text cell
+         (not a key column) exists (warning). Skipped: the free-text columns old_value, new_value and
+         reason of change_log (they keep historical text verbatim), and the record_key columns of
+@@ -88,6 +88,12 @@
+     X23 mechanism_org_role.sub_market_id belongs to the row's mechanism (error)
+     X24 eligibility is unique on (mechanism, participant_type, participation_role) and order_types on
+         (mechanism, order_type) (error)
++    X25 milestone (R-089 D1): the mechanism is not deprecated and sub_market_id belongs to it; a month or
++        year precision date is the first day of its month or year (error); an actual date in the future,
++        or a planned or proposed date in the past, is a warning (check the source again)
++    X26 sub_market.direction (R-089 D4): equals the family's direction unless that is both or blank (error)
++    X27 market_info payment units (R-089 D5): availability_payment_unit only when availability_payment is
++        yes, utilisation_payment_unit only when utilisation_payment is yes (warning)
+   The report ends with the next free ID for each prefixed table.
+ 
+ Import use (for example by the R-018 SQLite build):
+@@ -114,7 +120,7 @@
+ REQUIRE_BOM = True            # project convention (R-001 Question 6): every CSV starts with a BOM
+ SUPPORTED_TYPES = {'string', 'integer', 'number', 'boolean', 'date', 'time', 'datetime', 'year',
+                    'duration', 'list', 'any'}
+-ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC|REL)-[0-9]{4}|(?:MOR|CIT|CHG|SUB|PAR|ORD|ELG)-[0-9]{6})\b')
++ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC|REL)-[0-9]{4}|(?:MOR|CIT|CHG|SUB|PAR|ORD|ELG|MIL)-[0-9]{6})\b')
+ # X10: free-text columns that keep historical text verbatim, and polymorphic key columns checked by X14/X18
+ X10_SKIP = {'change_log': {'old_value', 'new_value', 'reason', 'record_key'}, 'citations': {'record_key'}}
+ RECORD_COLUMNS = ('record_status', 'last_verified_date', 'last_verified_by')
+@@ -691,7 +697,7 @@
+ 
+ 
+ # --------------------------------------------------------------------------------------------
+-# Cross-table rules (X1-X24)
++# Cross-table rules (X1-X27)
+ # --------------------------------------------------------------------------------------------
+ def cross_table_rules(tables, report):
+     def ok(n):
+@@ -845,6 +851,45 @@
+                 for k, n in c.items():
+                     if n > 1:
+                         report.error(scope, 'X24 unique', f'{name}: {k} appears {n} times')
++
++        # X25 milestones (R-089 D1)
++        if ok('milestone'):
++            subm = ({s['sub_market_id']: s['mechanism_id'] for s in tables['sub_market'].records}
++                    if ok('sub_market') else {})
++            today = datetime.date.today().isoformat()
++            for r in tables['milestone'].records:
++                mid, m, d = r['milestone_id'], r['mechanism_id'], r.get('milestone_date', '')
++                if m in dep and r.get('record_status') != 'deprecated':
++                    report.error(scope, 'X25 milestone', f'{mid}: belongs to deprecated mechanism {m}')
++                if r.get('sub_market_id') and subm.get(r['sub_market_id']) != m:
++                    report.error(scope, 'X25 milestone', f'{mid}: {r["sub_market_id"]} is not a sub-market of {m}')
++                prec = r.get('date_precision')
++                if d and ((prec == 'month' and not d.endswith('-01')) or (prec == 'year' and not d.endswith('-01-01'))):
++                    report.error(scope, 'X25 milestone', f'{mid}: a {prec} precision date must be the first day '
++                                 f'of its {prec} (is {d})')
++                st = r.get('date_status')
++                if d and st == 'actual' and d > today:
++                    report.warn(scope, 'X25 milestone', f'{mid}: actual date {d} is in the future')
++                if d and st in ('planned', 'proposed') and d < today:
++                    report.warn(scope, 'X25 milestone', f'{mid}: {st} date {d} has passed; check whether it happened')
++
++        # X26 sub-market direction (R-089 D4)
++        if ok('sub_market'):
++            for s in tables['sub_market'].records:
++                fam = mech.get(s['mechanism_id'], {}).get('direction', '')
++                sd = s.get('direction', '')
++                if sd and fam and fam != 'both' and sd != fam:
++                    report.error(scope, 'X26 sub-market direction', f'{s["sub_market_id"]}: direction {sd} '
++                                 f'differs from its family {s["mechanism_id"]} ({fam})')
++
++        # X27 payment units follow the payment flags (R-089 D5)
++        if ok('market_info'):
++            for r in tables['market_info'].records:
++                for kind in ('availability', 'utilisation'):
++                    if r.get(f'{kind}_payment_unit') and r.get(f'{kind}_payment') != 'yes':
++                        report.warn(scope, 'X27 payment unit', f'market_info {r["mechanism_id"]}: '
++                                    f'{kind}_payment_unit is set but {kind}_payment is '
++                                    f'{r.get(f"{kind}_payment") or "blank"}')
+     else:
+         report.error(scope, 'X1 mechanism', 'the package has no readable mechanism table')
+ 
+@@ -1134,7 +1179,7 @@
+         tables[t.name] = t
+         report.notes[t.name] = f'{res.get("path", "")}: {len(t.records)} rows'
+     check_primary_and_foreign_keys(tables, report)
+-    report.notes['cross-table rules'] = 'X1-X24'
++    report.notes['cross-table rules'] = 'X1-X27'
+     cross_table_rules(tables, report)
+     ids = next_free_ids(tables)
+     if ids:

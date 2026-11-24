@@ -1,0 +1,9 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000800,organisations,ORG-0041,org_type,SRC-0140,page text,supports,high,Companies House registers company information and makes it public; it is an executive agency.
+CIT-000801,organisations,ORG-0042,org_type,SRC-0141,About Us section,supports,high,The National Archives is the official archive and publisher for the UK government and manages legislation.gov.uk.
+CIT-000802,organisations,ORG-0043,org_type,SRC-0142,section on the All NEMO Committee,supports,high,"Contractual decision-making body without legal personality, formed by NEMO representatives."
+CIT-000803,organisations,ORG-0044,org_type,SRC-0143,definitions list; parties page; accession deed form,supports,medium,"DCUSA Ltd is a named party to the agreement, separate from the distributors and suppliers; the text is a 2008 draft."
+CIT-000804,organisations,ORG-0044,registry_id,SRC-0144,search result,supports,high,"Company number 05812381, incorporated 10 May 2006."
+CIT-000805,organisations,ORG-0044,registry_id,SRC-0143,definitions list,supports,medium,Same registered number 5812381 in the 2008 draft agreement.
+CIT-000806,organisations,ORG-0044,notes,SRC-0146,whole letter,supports,high,ElectraLink is the DCUSA Secretariat designated by Ofgem in 2024.
+CIT-000807,organisations,ORG-0045,org_type,SRC-0145,page not opened (HTTP 403),supports,low,"Parliament is the Commons, the Lords and the monarch; wording from a search extract, so only partly verified."

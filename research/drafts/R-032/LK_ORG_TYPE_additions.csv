@@ -1,0 +1,6 @@
+﻿code,label,definition,source_id
+registry,Public registry,"A public body that keeps an official register and makes it available to the public, for example the register of companies.",SRC-0140
+official_publisher,Official publisher,A government body that is the official archive or publisher of legislation and other state records.,SRC-0141
+contractual_body,Contractual body,A body formed by contract among member organisations to coordinate common tasks; it has no legal personality of its own.,SRC-0142
+code_company,Code company,The company that is named as a party to an industry code agreement and carries its legal framework. It is not necessarily the body that provides the code secretariat.,SRC-0143
+legislature,Legislature,"A law-making assembly and its administration, which also publishes its proceedings and statements.",SRC-0145

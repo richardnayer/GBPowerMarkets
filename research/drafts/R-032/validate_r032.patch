@@ -1,0 +1,27 @@
+--- scripts/validate.py	2026-11-24 08:29:53.975636800 +0000
++++ research/drafts/R-032/validate_r032.py	2026-11-24 15:09:43.322781900 +0000
+@@ -45,8 +45,9 @@
+         should join up without gaps or overlaps (warning)
+     X6  organisations: valid_from <= valid_to; no row is its own parent or predecessor, and the
+         chains have no loops; a predecessor's valid_to is before its successor's valid_from
+-    X7  sources: url is an absolute http(s) URL unless source_type is internal; a publisher written
+-        as an ORG- ID must exist (a publisher given as a plain name is a warning)
++    X7  sources: url is an absolute http(s) URL unless source_type is internal; the publisher is an
++        ORG- ID that exists in organisations (error; a plain name is no longer accepted, R-032).
++        It may be blank only when source_type is internal
+     X8  sources: reuse_terms is blank for a non-internal source (warning)
+     X9  every source is referenced by at least one foreign key, including citations.source_id
+         (error since R-055; a source nothing points at has no purpose in the package)
+@@ -940,7 +941,11 @@
+                 if org_ids is not None and pub not in org_ids:
+                     report.error(scope, 'X7 sources', f'{sid}: publisher {pub} is not in organisations')
+             elif pub:
+-                report.warn(scope, 'X7 sources', f'{sid}: publisher {pub!r} is a name, not an ORG- ID')
++                report.error(scope, 'X7 sources', f'{sid}: publisher {pub!r} is a name, not an ORG- ID '
++                             '(R-032: publisher is a foreign key to organisations)')
++            elif not internal:
++                report.error(scope, 'X7 sources', f'{sid}: publisher is blank; only an internal source '
++                             'may have no publisher')
+             if not internal and not s.get('reuse_terms'):
+                 report.warn(scope, 'X8 reuse terms', f'{sid}: reuse_terms is blank (R-019)')
+ 

@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+clearing_house,Clearing house,"Acts as central counterparty for trades in the contract: it stands between the two parties, becoming buyer to every seller and seller to every buyer, and works out the positions and the collateral needed to cover them.",SRC-0123

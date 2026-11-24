@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+day,Day,The source gives the exact day.,SRC-0129
+month,Month,The source gives only the month; the date is stored as the first day of that month.,SRC-0129
+year,Year,"The source gives only the year (for example ""late 2027""); the date is stored as 1 January of that year.",SRC-0129

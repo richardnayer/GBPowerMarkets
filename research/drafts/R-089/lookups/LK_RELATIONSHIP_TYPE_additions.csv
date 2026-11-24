@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id,inverse_label,symmetric
+part_of,is part of,"The first mechanism is one component of the second, wider scheme, with its own rules or venue; for example the allowance auctions of an emissions trading scheme.",SRC-0129,has part,no
+price_derived_from,takes its price from,"The price of the first mechanism is calculated from prices or accepted actions in the second; for example an imbalance price from Balancing Mechanism bids and offers, or a contract's reference price from day-ahead auction prices.",SRC-0129,sets the price of,no

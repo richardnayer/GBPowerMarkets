@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id,has_market_info,has_technical,has_instrument_info,has_scheme_info,has_charge_info
+imbalance_settlement,Imbalance settlement (cash-out),"Settles each party's imbalance: the difference between its contracted volume and its metered production or consumption in each half-hour settlement period is paid or charged at a single imbalance (cash-out) price, which reflects the prices of the balancing actions the system operator accepts.",SRC-0126,yes,no,no,no,yes
+allowance_auction,Allowance auction,"The primary sale of new emissions allowances by a scheme's authority: an appointed auctioneer sells allowances on an auction platform, to a published calendar, at an auction clearing price set by the bids.",SRC-0127,yes,no,no,no,no

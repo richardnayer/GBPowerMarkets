@@ -1,0 +1,14 @@
+--- scripts/build_sqlite.py	2026-11-24 13:09:31.830285000 +0000
++++ research/drafts/R-032/build_sqlite_r032.py	2026-11-24 15:10:40.820245800 +0000
+@@ -150,7 +150,10 @@
+     while pending:
+         ready = [n for n in pending if deps[n] <= done]
+         if not ready:
+-            raise BuildError('circular foreign keys between tables: ' + ', '.join(pending))
++            # R-032: sources.publisher -> organisations and organisations.source_id -> sources form a cycle.
++            # Rows load with defer_foreign_keys=ON and PRAGMA foreign_key_check runs afterwards, so the order
++            # inside a cycle does not matter: load the table with the fewest unmet parents first.
++            ready = [min(pending, key=lambda n: len(deps[n] - done))]
+         for n in ready:
+             order.append(n)
+             done.add(n)

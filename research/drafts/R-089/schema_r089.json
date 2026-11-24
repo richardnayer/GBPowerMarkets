@@ -1,0 +1,372 @@
+{
+ "new_lookups": [
+  "LK_TECHNOLOGY",
+  "LK_ZONE",
+  "LK_EXERCISE_STYLE",
+  "LK_CLEARING_ALGORITHM",
+  "LK_MILESTONE_TYPE",
+  "LK_DATE_PRECISION",
+  "LK_DATE_STATUS"
+ ],
+ "lookup_desc": {
+  "LK_TECHNOLOGY": [
+   "Lookup: technology",
+   "Generating or storage technologies that qualify a PARAMETER_VALUES row (R-063, R-089 D2), e.g. a CfD strike price per technology type. Seeded from the CfD allocation framework technology types; other vocabularies (for example Capacity Market technology classes) are added as rows with their own source."
+  ],
+  "LK_ZONE": [
+   "Lookup: zone",
+   "Geographic zones that qualify a PARAMETER_VALUES row (R-089 D3): for example TNUoS generation and demand zones, DNO licence areas, or the nations of GB. Header only: research adds each zone with its source, naming the zone system in the code (e.g. tnuos_gen_zone_01)."
+  ],
+  "LK_EXERCISE_STYLE": [
+   "Lookup: option exercise style",
+   "When an option can be exercised (INSTRUMENT_INFO exercise_style; R-089 D7)."
+  ],
+  "LK_CLEARING_ALGORITHM": [
+   "Lookup: clearing algorithm",
+   "Named algorithms that clear an auction market (MARKET_INFO clearing_algorithm; R-026, R-089 D10). A code's definition says what the algorithm is; whether a GB market uses it is a cited MARKET_INFO value."
+  ],
+  "LK_MILESTONE_TYPE": [
+   "Lookup: milestone type",
+   "Kinds of dated event in the life of a mechanism or sub-market (MILESTONE; R-062, R-089 D1)."
+  ],
+  "LK_DATE_PRECISION": [
+   "Lookup: date precision",
+   "How precisely a source gives a MILESTONE date (R-089 D1)."
+  ],
+  "LK_DATE_STATUS": [
+   "Lookup: date status",
+   "Whether a MILESTONE date is an event that happened, a decided future date, or a proposal (R-089 D1)."
+  ]
+ },
+ "new_tables": [
+  {
+   "name": "milestone",
+   "path": "MILESTONE.csv",
+   "type": "table",
+   "title": "Milestones",
+   "description": "Dated events in the life of a mechanism or one of its sub-markets (R-062, R-089 D1): launch, first delivery, closure, final investment decision, first contract, application windows, auctions and results. One row per event, with its own source. Lifecycle state stays in mechanism.status (with status_as_of) and closure to new entrants in mechanism.closed_to_new_entrants_from; delivery periods stay on SUB_MARKET.",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\r\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "fieldsMatch": "exact",
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "milestone_id",
+      "type": "string",
+      "description": "Permanent ID (R-001 Change 1a): MIL- plus 6 digits.",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "MIL-[0-9]{6}"
+      }
+     },
+     {
+      "name": "mechanism_id",
+      "type": "string",
+      "description": "The mechanism (MEC- ID); never a deprecated one.",
+      "constraints": {
+       "required": true,
+       "pattern": "MEC-[0-9]{4}"
+      }
+     },
+     {
+      "name": "sub_market_id",
+      "type": "string",
+      "description": "If the event belongs to one sub-market (e.g. the application window of CfD AR7): that SUB_MARKET row, which must belong to mechanism_id. Blank = the whole mechanism.",
+      "constraints": {
+       "pattern": "SUB-[0-9]{6}"
+      }
+     },
+     {
+      "name": "milestone_type",
+      "type": "string",
+      "description": "What happened. Code from LK_MILESTONE_TYPE.",
+      "constraints": {
+       "required": true,
+       "pattern": "[a-z][a-z0-9_]*"
+      }
+     },
+     {
+      "name": "milestone_date",
+      "type": "date",
+      "description": "Date of the event. With date_precision month or year, the first day of the month or year (validator X25).",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "date_precision",
+      "type": "string",
+      "description": "How precisely the source gives the date: day, month or year. Code from LK_DATE_PRECISION.",
+      "constraints": {
+       "required": true,
+       "pattern": "[a-z][a-z0-9_]*"
+      }
+     },
+     {
+      "name": "date_status",
+      "type": "string",
+      "description": "actual (happened), planned (a decided future date) or proposed (in a consultation). Code from LK_DATE_STATUS.",
+      "constraints": {
+       "required": true,
+       "pattern": "[a-z][a-z0-9_]*"
+      }
+     },
+     {
+      "name": "source_id",
+      "type": "string",
+      "description": "Source for the event and its date (SRC- ID). Further sources are CITATIONS rows.",
+      "constraints": {
+       "required": true,
+       "pattern": "SRC-[0-9]{4}"
+      }
+     },
+     {
+      "name": "notes",
+      "type": "string",
+      "description": "Free text. Never the only home of a sourced fact."
+     }
+    ],
+    "primaryKey": [
+     "milestone_id"
+    ],
+    "foreignKeys": [
+     {
+      "fields": [
+       "mechanism_id"
+      ],
+      "reference": {
+       "resource": "mechanism",
+       "fields": [
+        "mechanism_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "sub_market_id"
+      ],
+      "reference": {
+       "resource": "sub_market",
+       "fields": [
+        "sub_market_id"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "milestone_type"
+      ],
+      "reference": {
+       "resource": "lk_milestone_type",
+       "fields": [
+        "code"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "date_precision"
+      ],
+      "reference": {
+       "resource": "lk_date_precision",
+       "fields": [
+        "code"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "date_status"
+      ],
+      "reference": {
+       "resource": "lk_date_status",
+       "fields": [
+        "code"
+       ]
+      }
+     },
+     {
+      "fields": [
+       "source_id"
+      ],
+      "reference": {
+       "resource": "sources",
+       "fields": [
+        "source_id"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "add_fields": [
+  {
+   "resource": "parameter_values",
+   "after": "qualifier",
+   "field": {
+    "name": "technology",
+    "type": "string",
+    "description": "Technology the value is for (R-063, R-089 D2), e.g. a CfD strike price per technology type. Blank when the value is not specific to a technology. Code from LK_TECHNOLOGY. qualifier keeps any other scope in words.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "technology"
+    ],
+    "reference": {
+     "resource": "lk_technology",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  },
+  {
+   "resource": "parameter_values",
+   "after": "technology",
+   "field": {
+    "name": "zone",
+    "type": "string",
+    "description": "Zone the value is for (R-089 D3), e.g. a TNUoS generation zone or a DNO licence area. Blank when the value is not specific to a zone. Code from LK_ZONE.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "zone"
+    ],
+    "reference": {
+     "resource": "lk_zone",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  },
+  {
+   "resource": "sub_market",
+   "after": "name",
+   "field": {
+    "name": "direction",
+    "type": "string",
+    "description": "Direction of this sub-market where it differs within the family (R-089 D4), e.g. a DSO sub-market for demand turn-up only. Blank = as the family row. Must equal the family direction unless that is both (validator X26). Code from LK_DIRECTION.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "direction"
+    ],
+    "reference": {
+     "resource": "lk_direction",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  },
+  {
+   "resource": "market_info",
+   "after": "payment_unit",
+   "field": {
+    "name": "utilisation_payment_unit",
+    "type": "string",
+    "description": "Unit of the utilisation price (R-089 D5), e.g. gbp_per_mwh. Filled only when utilisation_payment is yes (validator X27). Code from LK_UNIT.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "utilisation_payment_unit"
+    ],
+    "reference": {
+     "resource": "lk_unit",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  },
+  {
+   "resource": "market_info",
+   "after": "market_objective",
+   "field": {
+    "name": "clearing_algorithm",
+    "type": "string",
+    "description": "Named algorithm that clears the market, where a primary source names it (R-026, R-089 D10). Blank = not researched. Code from LK_CLEARING_ALGORITHM.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "clearing_algorithm"
+    ],
+    "reference": {
+     "resource": "lk_clearing_algorithm",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  },
+  {
+   "resource": "instrument_info",
+   "after": "instrument_type",
+   "field": {
+    "name": "exercise_style",
+    "type": "string",
+    "description": "For an option: when it can be exercised (R-089 D7); not_applicable for a futures or forward contract. Code from LK_EXERCISE_STYLE.",
+    "constraints": {
+     "pattern": "[a-z][a-z0-9_]*"
+    }
+   },
+   "fk": {
+    "fields": [
+     "exercise_style"
+    ],
+    "reference": {
+     "resource": "lk_exercise_style",
+     "fields": [
+      "code"
+     ]
+    }
+   }
+  }
+ ],
+ "rename_fields": [
+  {
+   "resource": "market_info",
+   "old": "payment_unit",
+   "new": "availability_payment_unit",
+   "description": "Unit of the availability price (R-089 D5; was payment_unit, whose values were all availability units), e.g. gbp_per_mw_h. Filled only when availability_payment is yes (validator X27). Code from LK_UNIT."
+  }
+ ],
+ "drop_fields": [
+  {
+   "resource": "description",
+   "field": "useful_references"
+  }
+ ],
+ "resource_descriptions": {
+  "description": "Optional 1:1 table of summaries (R-004). A row exists only if it holds a value. Reference URLs are SOURCES rows cited in CITATIONS (useful_references dropped by R-089 D12)."
+ }
+}
