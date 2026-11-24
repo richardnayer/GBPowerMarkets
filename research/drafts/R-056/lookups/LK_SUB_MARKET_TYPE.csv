@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+dso_sub_market,DSO sub-market,"One distribution system operator procuring one product in one time period, as Elexon defines a sub-market in the Flexibility Market Rules (FMR-SMD). Usually one line of a DNO procurement statement.",SRC-0027
+auction_window,Auction window,"A recurring auction of a scheme with its own lead time and rules, held on a regular cycle, for example the Capacity Market T-1 and T-4 auctions.",SRC-0042
+allocation_round,Allocation round,"One numbered allocation round of a scheme, with its own budget, rules and results, for example CfD Allocation Round 7.",SRC-0042
+contract_tenor,Contract tenor,"One delivery-period length listed for an exchange product family, for example the month, quarter or year contracts of a futures product.",SRC-0042

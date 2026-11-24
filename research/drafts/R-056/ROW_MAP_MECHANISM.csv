@@ -1,0 +1,113 @@
+﻿old_id,old_name,mechanism_class,operator_org_id,standard_variant,phase3_action,new_name,merged_into_mechanism_id,new_record_status,sub_market_type,sub_market_name
+MEC-0001,Dynamic Containment High,so_ancillary_service,ORG-0001,,keep,Dynamic Containment High,,draft,,
+MEC-0002,Dynamic Containment Low,so_ancillary_service,ORG-0001,,keep,Dynamic Containment Low,,draft,,
+MEC-0003,Dynamic Moderation High,so_ancillary_service,ORG-0001,,keep,Dynamic Moderation High,,draft,,
+MEC-0004,Dynamic Moderation Low,so_ancillary_service,ORG-0001,,keep,Dynamic Moderation Low,,draft,,
+MEC-0005,Dynamic Regulation High,so_ancillary_service,ORG-0001,,keep,Dynamic Regulation High,,draft,,
+MEC-0006,Dynamic Regulation Low,so_ancillary_service,ORG-0001,,keep,Dynamic Regulation Low,,draft,,
+MEC-0007,Mandatory Frequency Response: Limited Frequency Sensitive Mode,so_ancillary_service,ORG-0001,,keep,Mandatory Frequency Response: Limited Frequency Sensitive Mode,,draft,,
+MEC-0008,Mandatory Frequency Response: Frequency Sensitive Mode,so_ancillary_service,ORG-0001,,keep,Mandatory Frequency Response: Frequency Sensitive Mode,,draft,,
+MEC-0009,Static Firm Frequency Response,so_ancillary_service,ORG-0001,,keep,Static Firm Frequency Response,,draft,,
+MEC-0010,Positive Quick Reserve,so_ancillary_service,ORG-0001,,keep,Positive Quick Reserve,,draft,,
+MEC-0011,Negative Quick Reserve,so_ancillary_service,ORG-0001,,keep,Negative Quick Reserve,,draft,,
+MEC-0012,Positive Slow Reserve,so_ancillary_service,ORG-0001,,keep,Positive Slow Reserve,,draft,,
+MEC-0013,Negative Slow Reserve,so_ancillary_service,ORG-0001,,keep,Negative Slow Reserve,,draft,,
+MEC-0014,Positive Balancing Reserve,so_ancillary_service,ORG-0001,,keep,Positive Balancing Reserve,,draft,,
+MEC-0015,Negative Balancing Reserve,so_ancillary_service,ORG-0001,,keep,Negative Balancing Reserve,,draft,,
+MEC-0016,Short-Term Operating Reserve,so_ancillary_service,ORG-0001,,keep,Short-Term Operating Reserve,,draft,,
+MEC-0017,Optional Fast Reserve,so_ancillary_service,ORG-0001,,keep,Optional Fast Reserve,,draft,,
+MEC-0018,Megawatt Dispatch,so_ancillary_service,ORG-0001,,keep,Megawatt Dispatch,,draft,,
+MEC-0019,Local Constraint Management,so_ancillary_service,ORG-0001,,keep,Local Constraint Management,,draft,,
+MEC-0020,Demand for Constraint,so_ancillary_service,ORG-0001,,keep,Demand for Constraint,,draft,,
+MEC-0021,Short Term (D-1) Reactive Power Market,so_ancillary_service,ORG-0001,,keep,Short Term (D-1) Reactive Power Market,,draft,,
+MEC-0022,Mid Term (Y-1) Stability Market,so_ancillary_service,ORG-0001,,keep,Mid Term (Y-1) Stability Market,,draft,,
+MEC-0023,Long Term (Y-4) Stability Market,so_ancillary_service,ORG-0001,,keep,Long Term (Y-4) Stability Market,,draft,,
+MEC-0024,Electricity System Restoration Events,so_ancillary_service,ORG-0001,,keep,Electricity System Restoration Events,,draft,,
+MEC-0025,Distributed ReStart,so_ancillary_service,ORG-0001,,keep,Distributed ReStart,,draft,,
+MEC-0026,Bids & Offers,balancing_mechanism,ORG-0001,,keep,Bids & Offers,,draft,,
+MEC-0027,Trading,so_ancillary_service,ORG-0001,,keep,Trading,,draft,,
+MEC-0028,Demand Flexibility Service,so_ancillary_service,ORG-0001,,keep,Demand Flexibility Service,,draft,,
+MEC-0029,Capacity Market (T-1),capacity_mechanism,,,family_row,Capacity Market,,draft,auction_window,T-1 auction
+MEC-0030,Capacity Market (T-4),capacity_mechanism,,,merge,Capacity Market (T-4),MEC-0029,deprecated,auction_window,T-4 auction
+MEC-0031,CfD Allocation Rounds,revenue_support_scheme,,,rename,Contracts for Difference,,draft,,
+MEC-0032,LDES Cap & Floor,revenue_support_scheme,ORG-0008,,keep,LDES Cap & Floor,,draft,,
+MEC-0033,Over the Counter: Physical,otc_bilateral,,,keep,Over the Counter: Physical,,draft,,
+MEC-0034,Over the Counter: Financial,otc_bilateral,,,keep,Over the Counter: Financial,,draft,,
+MEC-0035,UK Base Electricity 1x Season Options,exchange_derivative,ORG-0013,,keep,UK Base Electricity 1x Season Options,,draft,,
+MEC-0036,UK Base Electricity Future (Gregorian),exchange_derivative,ORG-0013,,keep,UK Base Electricity Future (Gregorian),,draft,,
+MEC-0037,UK Base Electricity Options,exchange_derivative,ORG-0013,,keep,UK Base Electricity Options,,draft,,
+MEC-0038,UK Peak Electricity Future (Gregorian),exchange_derivative,ORG-0013,,keep,UK Peak Electricity Future (Gregorian),,draft,,
+MEC-0039,UK Spark Spread,exchange_derivative,ORG-0013,,keep,UK Spark Spread,,draft,,
+MEC-0040,EEX GB Power Base Day Futures,exchange_derivative,ORG-0012,,family_row,EEX GB Power Base Futures,,draft,contract_tenor,Day
+MEC-0041,EEX GB Power Base Weekend Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Weekend Futures,MEC-0040,deprecated,contract_tenor,Weekend
+MEC-0042,EEX GB Power Base Week Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Week Futures,MEC-0040,deprecated,contract_tenor,Week
+MEC-0043,EEX GB Power Base Month Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Month Futures,MEC-0040,deprecated,contract_tenor,Month
+MEC-0044,EEX GB Power Base Quarter Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Quarter Futures,MEC-0040,deprecated,contract_tenor,Quarter
+MEC-0045,EEX GB Power Base Season Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Season Futures,MEC-0040,deprecated,contract_tenor,Season
+MEC-0046,EEX GB Power Base Year Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Base Year Futures,MEC-0040,deprecated,contract_tenor,Year
+MEC-0047,EEX GB Power Peak Day Futures,exchange_derivative,ORG-0012,,family_row,EEX GB Power Peak Futures,,draft,contract_tenor,Day
+MEC-0048,EEX GB Power Peak Weekend Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Weekend Futures,MEC-0047,deprecated,contract_tenor,Weekend
+MEC-0049,EEX GB Power Peak Week Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Week Futures,MEC-0047,deprecated,contract_tenor,Week
+MEC-0050,EEX GB Power Peak Month Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Month Futures,MEC-0047,deprecated,contract_tenor,Month
+MEC-0051,EEX GB Power Peak Quarter Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Quarter Futures,MEC-0047,deprecated,contract_tenor,Quarter
+MEC-0052,EEX GB Power Peak Season Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Season Futures,MEC-0047,deprecated,contract_tenor,Season
+MEC-0053,EEX GB Power Peak Year Futures,exchange_derivative,ORG-0012,,merge,EEX GB Power Peak Year Futures,MEC-0047,deprecated,contract_tenor,Year
+MEC-0054,EEX GB TB2 Power Month Futures,exchange_derivative,ORG-0012,,family_row,EEX GB TB2 Power Futures,,draft,contract_tenor,Month
+MEC-0055,EEX GB TB2 Power Quarter Futures,exchange_derivative,ORG-0012,,merge,EEX GB TB2 Power Quarter Futures,MEC-0054,deprecated,contract_tenor,Quarter
+MEC-0056,EEX GB TB2 Power Year Futures,exchange_derivative,ORG-0012,,merge,EEX GB TB2 Power Year Futures,MEC-0054,deprecated,contract_tenor,Year
+MEC-0057,GB Intraday 1 Auction,exchange_auction,ORG-0010,,keep,GB Intraday 1 Auction,,draft,,
+MEC-0058,GB Intraday 2 Auction,exchange_auction,ORG-0010,,keep,GB Intraday 2 Auction,,draft,,
+MEC-0059,GB Day Ahead 60 min Auction,exchange_auction,ORG-0010,,keep,GB Day Ahead 60 min Auction,,draft,,
+MEC-0060,GB Day Ahead 30 min Auction,exchange_auction,ORG-0010,,keep,GB Day Ahead 30 min Auction,,draft,,
+MEC-0061,EPEX Continuous Intraday Market,exchange_continuous,ORG-0010,,keep,EPEX Continuous Intraday Market,,draft,,
+MEC-0062,N2EX Day Ahead Auction,exchange_auction,ORG-0011,,keep,N2EX Day Ahead Auction,,draft,,
+MEC-0063,GB Half Hour Auction,exchange_auction,ORG-0011,,keep,GB Half Hour Auction,,draft,,
+MEC-0064,SEM-GB Auction 1,exchange_auction,ORG-0011,,keep,SEM-GB Auction 1,,draft,,
+MEC-0065,SEM-GB Auction 2,exchange_auction,ORG-0011,,keep,SEM-GB Auction 2,,draft,,
+MEC-0066,GB Continuous Intraday Market,exchange_continuous,ORG-0011,,keep,GB Continuous Intraday Market,,draft,,
+MEC-0067,Dynamic LT,dso_flexibility,ORG-0014,legacy_dynamic,family_row,NGED Dynamic (legacy ENA product),,draft,dso_sub_market,Dynamic LT
+MEC-0068,OU15,dso_flexibility,ORG-0014,ou_15,family_row,"NGED Operational Utilisation, 15 min (OU-15)",,draft,dso_sub_market,OU15
+MEC-0069,Restore LT,dso_flexibility,ORG-0014,legacy_restore,family_row,NGED Restore (legacy ENA product),,draft,dso_sub_market,Restore LT
+MEC-0070,SAOU_DA,dso_flexibility,ORG-0014,sa_ou_da,family_row,"NGED Scheduled Availability + Operational Utilisation, day ahead (SA OU-DA)",,draft,dso_sub_market,SAOU_DA
+MEC-0071,Secure LT,dso_flexibility,ORG-0014,legacy_secure,family_row,NGED Secure (legacy ENA product),,draft,dso_sub_market,Secure LT
+MEC-0072,SU_HV (Day Ahead),dso_flexibility,ORG-0014,su,family_row,NGED Scheduled Utilisation (SU),,draft,dso_sub_market,SU_HV (Day Ahead)
+MEC-0073,SU_HV (Week Ahead),dso_flexibility,ORG-0014,su,merge,SU_HV (Week Ahead),MEC-0072,deprecated,dso_sub_market,SU_HV (Week Ahead)
+MEC-0074,SU_LV,dso_flexibility,ORG-0014,su,merge,SU_LV,MEC-0072,deprecated,dso_sub_market,SU_LV
+MEC-0075,1) Reinforcement optimisation LV SU Winter ahead,dso_flexibility,ORG-0016,su,family_row,NPg Scheduled Utilisation (SU),,draft,dso_sub_market,1) Reinforcement optimisation LV SU Winter ahead
+MEC-0076,2) Reinforcement optimisation HV SAOU-WA winter+1 ahead,dso_flexibility,ORG-0016,,merge,2) Reinforcement optimisation HV SAOU-WA winter+1 ahead,MEC-0077,deprecated,dso_sub_market,2) Reinforcement optimisation HV SAOU-WA winter+1 ahead
+MEC-0077,3) Reinforcement optimisation HV SAOU-WA winter+1 ahead,dso_flexibility,ORG-0016,sa_ou_wa,family_row,"NPg Scheduled Availability + Operational Utilisation, week ahead (SA OU-WA)",,draft,dso_sub_market,3) Reinforcement optimisation HV SAOU-WA winter+1 ahead
+MEC-0078,4) Reinforcement optimisation HV SAOU-WA winter ahead,dso_flexibility,ORG-0016,sa_ou_wa,merge,4) Reinforcement optimisation HV SAOU-WA winter ahead,MEC-0077,deprecated,dso_sub_market,4) Reinforcement optimisation HV SAOU-WA winter ahead
+MEC-0079,5) Reinforcement optimisation HV SAOU-WA month ahead,dso_flexibility,ORG-0016,sa_ou_wa,merge,5) Reinforcement optimisation HV SAOU-WA month ahead,MEC-0077,deprecated,dso_sub_market,5) Reinforcement optimisation HV SAOU-WA month ahead
+MEC-0080,6) Reinforcement optimisation HV Flex Advance winter+1 ahead,dso_flexibility,ORG-0016,npg_flexadvance,family_row,NPg FlexAdvance (non-standard),,draft,dso_sub_market,6) Reinforcement optimisation HV Flex Advance winter+1 ahead
+MEC-0081,7) Reinforcement optimisation HV Flex Advance winter ahead,dso_flexibility,ORG-0016,npg_flexadvance,merge,7) Reinforcement optimisation HV Flex Advance winter ahead,MEC-0080,deprecated,dso_sub_market,7) Reinforcement optimisation HV Flex Advance winter ahead
+MEC-0082,8) Planned outages HV SAOU-15,dso_flexibility,ORG-0016,sa_ou_15,family_row,"NPg Scheduled Availability + Operational Utilisation, 15 min (SA OU-15)",,draft,dso_sub_market,8) Planned outages HV SAOU-15
+MEC-0083,9) Planned outages HV SAOU-15,dso_flexibility,ORG-0016,sa_ou_15,merge,9) Planned outages HV SAOU-15,MEC-0082,deprecated,dso_sub_market,9) Planned outages HV SAOU-15
+MEC-0084,10) Planned outages HV SAOU-15,dso_flexibility,ORG-0016,sa_ou_15,merge,10) Planned outages HV SAOU-15,MEC-0082,deprecated,dso_sub_market,10) Planned outages HV SAOU-15
+MEC-0085,All CMZs - SU Winter Ahead,dso_flexibility,ORG-0016,su,merge,All CMZs - SU Winter Ahead,MEC-0075,deprecated,dso_sub_market,All CMZs - SU Winter Ahead
+MEC-0086,HV - SAOU Month Ahead,dso_flexibility,ORG-0016,sa_ou_wa,merge,HV - SAOU Month Ahead,MEC-0077,deprecated,dso_sub_market,HV - SAOU Month Ahead
+MEC-0087,HV - SU Winter Ahead +1,dso_flexibility,ORG-0016,su,merge,HV - SU Winter Ahead +1,MEC-0075,deprecated,dso_sub_market,HV - SU Winter Ahead +1
+MEC-0088,LV - SU Month Ahead,dso_flexibility,ORG-0016,su,merge,LV - SU Month Ahead,MEC-0075,deprecated,dso_sub_market,LV - SU Month Ahead
+MEC-0089,Operational Utilisation - 15 Minutes,dso_flexibility,ORG-0017,ou_15,family_row,"SPEN Operational Utilisation, 15 min (OU-15)",,draft,dso_sub_market,Operational Utilisation - 15 Minutes
+MEC-0090,Operational Utilisation - 15 Minutes,dso_flexibility,ORG-0017,ou_15,merge,Operational Utilisation - 15 Minutes,MEC-0089,deprecated,dso_sub_market,Operational Utilisation - 15 Minutes
+MEC-0091,Scheduled Availability + Operational Utilisation - Day Ahead,dso_flexibility,ORG-0017,sa_ou_da,family_row,"SPEN Scheduled Availability + Operational Utilisation, day ahead (SA OU-DA)",,draft,dso_sub_market,Scheduled Availability + Operational Utilisation - Day Ahead
+MEC-0092,Scheduled Utilisation (SU),dso_flexibility,ORG-0017,su,family_row,SPEN Scheduled Utilisation (SU),,draft,dso_sub_market,Scheduled Utilisation (SU)
+MEC-0093,Scheduled Utilisation (SU),dso_flexibility,ORG-0017,su,merge,Scheduled Utilisation (SU),MEC-0092,deprecated,dso_sub_market,Scheduled Utilisation (SU)
+MEC-0094,Operational Utilisation + 15 mins,dso_flexibility,ORG-0018,ou_15,family_row,"SPENW Operational Utilisation, 15 min (OU-15)",,draft,dso_sub_market,Operational Utilisation + 15 mins
+MEC-0095,Operational Utilisation + 15 mins,dso_flexibility,ORG-0018,ou_15,merge,Operational Utilisation + 15 mins,MEC-0094,deprecated,dso_sub_market,Operational Utilisation + 15 mins
+MEC-0096,Operational Utilisation + 2 mins,dso_flexibility,ORG-0018,ou_2,family_row,"SPENW Operational Utilisation, 2 min (OU-2)",,draft,dso_sub_market,Operational Utilisation + 2 mins
+MEC-0097,Operational Utilisation + 2 mins,dso_flexibility,ORG-0018,ou_2,merge,Operational Utilisation + 2 mins,MEC-0096,deprecated,dso_sub_market,Operational Utilisation + 2 mins
+MEC-0098,Peak Reduction,dso_flexibility,ORG-0018,pr,family_row,SPENW Peak Reduction (PR),,draft,dso_sub_market,Peak Reduction
+MEC-0099,Peak Reduction (PR),dso_flexibility,ORG-0018,pr,merge,Peak Reduction (PR),MEC-0098,deprecated,dso_sub_market,Peak Reduction (PR)
+MEC-0100,Scheduled Utilisation,dso_flexibility,ORG-0018,su,family_row,SPENW Scheduled Utilisation (SU),,draft,dso_sub_market,Scheduled Utilisation
+MEC-0101,Scheduled Utilisation (SU),dso_flexibility,ORG-0018,su,merge,Scheduled Utilisation (SU),MEC-0100,deprecated,dso_sub_market,Scheduled Utilisation (SU)
+MEC-0102,Variable Availability Operational Utilisation + 15 mins,dso_flexibility,ORG-0018,va_ou_15,family_row,"SPENW Variable Availability + Operational Utilisation, 15 min (VA OU-15)",,draft,dso_sub_market,Variable Availability Operational Utilisation + 15 mins
+MEC-0103,Variable Availability Operational + 2 mins,dso_flexibility,ORG-0018,va_ou_2,family_row,"SPENW Variable Availability + Operational Utilisation, 2 min (VA OU-2)",,draft,dso_sub_market,Variable Availability Operational + 2 mins
+MEC-0104,OU Long-Term,dso_flexibility,ORG-0020,ou_2,family_row,"SSEN Operational Utilisation, 2 min (OU-2)",,draft,dso_sub_market,OU Long-Term
+MEC-0105,SAOU Long-Term,dso_flexibility,ORG-0020,sa_ou_da,family_row,"SSEN Scheduled Availability + Operational Utilisation, day ahead (SA OU-DA)",,draft,dso_sub_market,SAOU Long-Term
+MEC-0106,SAOU Month-Ahead,dso_flexibility,ORG-0020,sa_ou_da,merge,SAOU Month-Ahead,MEC-0105,deprecated,dso_sub_market,SAOU Month-Ahead
+MEC-0107,SU Day-Ahead,dso_flexibility,ORG-0020,su,family_row,SSEN Scheduled Utilisation (SU),,draft,dso_sub_market,SU Day-Ahead
+MEC-0108,SU Season-Ahead,dso_flexibility,ORG-0020,su,merge,SU Season-Ahead,MEC-0107,deprecated,dso_sub_market,SU Season-Ahead
+MEC-0109,VAOU Long-Term,dso_flexibility,ORG-0020,va_ou_wa,family_row,"SSEN Variable Availability + Operational Utilisation, week ahead (VA OU-WA)",,draft,dso_sub_market,VAOU Long-Term
+MEC-0110,Scheduled Availability + Operational Utilisation - Day Ahead (Long - Term),dso_flexibility,ORG-0021,sa_ou_da,family_row,"UKPN Scheduled Availability + Operational Utilisation, day ahead (SA OU-DA)",,draft,dso_sub_market,Scheduled Availability + Operational Utilisation - Day Ahead (Long - Term)
+MEC-0111,Scheduled Utilisation (Day Ahead),dso_flexibility,ORG-0021,su,family_row,UKPN Scheduled Utilisation (SU),,draft,dso_sub_market,Scheduled Utilisation (Day Ahead)
+MEC-0112,Scheduled Utilisation (Long-Term),dso_flexibility,ORG-0021,su,merge,Scheduled Utilisation (Long-Term),MEC-0111,deprecated,dso_sub_market,Scheduled Utilisation (Long-Term)

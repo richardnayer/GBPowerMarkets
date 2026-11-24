@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+provider,Provider or trader,"Takes part in the mechanism by offering a service, trading or holding a contract.",SRC-0042
+charged_party,Charged party,"Must pay the charge, levy or tax, or meet the obligation.",SRC-0042

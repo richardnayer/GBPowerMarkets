@@ -1,0 +1,10 @@
+﻿code,has_market_info,has_technical,has_instrument_info,has_scheme_info,has_charge_info
+exchange_auction,yes,yes,no,no,no
+exchange_continuous,yes,yes,no,no,no
+exchange_derivative,no,yes,yes,no,no
+otc_bilateral,no,yes,yes,no,no
+so_ancillary_service,yes,yes,no,no,no
+balancing_mechanism,yes,yes,no,no,no
+dso_flexibility,yes,yes,no,no,no
+capacity_mechanism,no,no,no,yes,no
+revenue_support_scheme,no,no,no,yes,no

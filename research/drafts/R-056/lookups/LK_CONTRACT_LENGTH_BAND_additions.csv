@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id,min_duration_exclusive,max_duration_inclusive
+gt_year,More than 1 year,"The provider's contract lasts more than a year, with no upper limit set by the band (multi-year agreements such as Capacity Market or CfD contracts).",SRC-0042,P1Y,

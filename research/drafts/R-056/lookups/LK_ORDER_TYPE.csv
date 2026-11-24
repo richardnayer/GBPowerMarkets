@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+parent_child,Parent-child orders,Orders linked so that a child order can only be accepted if its parent order is accepted.,SRC-0042
+block,Block orders,"An order for the same quantity over several consecutive delivery periods, accepted or rejected as a whole (or to a minimum share).",SRC-0042

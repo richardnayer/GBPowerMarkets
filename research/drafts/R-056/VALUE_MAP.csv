@@ -1,0 +1,23 @@
+﻿old_table,old_column,old_value,new_table,new_column,new_value,note
+dispatch,Dispatch Type,Auto,technical,dispatch_method,automatic_frequency,
+dispatch,Dispatch Type,BOA/OBP,technical,dispatch_method,operator_instruction,"technical.notes += ""Instructed by Bid-Offer Acceptance or through the Open Balancing Platform (was Dispatch Type BOA/OBP)."""
+dispatch,Dispatch Type,Self,technical,dispatch_method,self_dispatch,
+dispatch,Dispatch Type,N/A,technical,dispatch_method,not_applicable,
+market_info,Payment Unit,GBP/MW/h,market_info,payment_unit,gbp_per_mw_h,
+technical,(5 numeric columns),N/A,technical,"(same, snake_case)",not_applicable,declared as a labelled missing value of the numeric field (R-056 section 3.4)
+market_info,Market Timing,D-0 @ 08:00 GMT,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,0;08:00;GMT,
+market_info,Market Timing,D-1 @ 09:20 GMT,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,-1;09:20;GMT,
+market_info,Market Timing,D-1 @ 09:50 GMT,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,-1;09:50;GMT,
+market_info,Market Timing,D-1 @ 14:00,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,-1;14:00;,
+market_info,Market Timing,D-1 @ 14:30 GMT,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,-1;14:30;GMT,
+market_info,Market Timing,D-1 @ 17:30 GMT,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,-1;17:30;GMT,
+market_info,Period Coverage,00:00 to 24:00,market_info,delivery_window_start;delivery_window_end,00:00;24:00,
+market_info,Period Coverage,12:00 to 24:00,market_info,delivery_window_start;delivery_window_end,12:00;24:00,
+market_info,Market Period [mins],30,market_info,min;max,30;30,
+market_info,Market Period [mins],30 / 60,market_info,min;max,30;60,
+market_info,Market Period [mins],60,market_info,min;max,60;60,
+market_info,Settlement Period [mins],30,market_info,min;max,30;30,
+market_info,Settlement Period [mins],30 / 60,market_info,min;max,30;60,
+market_info,Settlement Period [mins],60,market_info,min;max,60;60,
+market_info,Maximum Block Size,1500 MW,parameter_values,value;unit,1500;mw,
+market_info,Maximum Block Size,500 MW,parameter_values,value;unit,500;mw,

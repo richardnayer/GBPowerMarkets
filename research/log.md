@@ -16,6 +16,26 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-056 (settles R-022) · R-001 Phases 3 and 4: detailed design and migration spec
+**Outcome:** done (pending main-session review). `CSV/` and `scripts/` untouched; nothing committed.
+**Summary:**
+- **Design.**
+  - KEY_DATA becomes MECHANISM and keeps every ID.
+  - The 46 DSO rows become 25 families (R-008). CM T-1/T-4 become 1 family and the 17 EEX rows become 3. Each family reuses its lowest non-anomalous ID. The other 36 rows are `deprecated` with `merged_into_mechanism_id`, and all 65 old rows become SUB_MARKET rows.
+  - MARKET_INFO is slimmed, with new ORDER_TYPES and PARAMETER_VALUES tables. DISPATCH is merged into TECHNICAL, with unit-suffixed snake_case columns; numeric `not_applicable` is a labelled missing value. PARTICIPANTS becomes the long-format ELIGIBILITY.
+  - Phase 4 adds the class-driven subtypes, MECHANISM_RELATIONSHIP (32 seeded rows) and `jurisdiction`.
+  - R-022 is settled: min/max ISO durations on SUB_MARKET, the band kept, yes/no flags derived in a view.
+- **Spec.** Mapping tables, lookups and the end-state `datapackage.json` (the data dictionary) are in `research/drafts/R-056/`. `migrate_r056.py` builds both phases from them.
+- **Tests.**
+  - The proposed rules (`validate_end_state.py`) give 0 errors.
+  - The unchanged validator gives 42 X18 errors, as expected.
+  - SQLite loads with keys enforced, the data-loss check passes, and all 13 mutation tests are caught.
+  - 196 of the 208 R-002/R-003 facts fit the schema.
+**Proposal:** research/proposals/2026-11-24-R-056-phase3-4-design-and-migration-spec.md
+**Sources consulted:** https://datapackage.org/standard/table-schema/ (field-level and labelled `missingValues` in Table Schema v2). Otherwise only repository files and existing SOURCES rows.
+**Open questions for human:** judgement calls J1-J10 in the proposal. The main session decides them under the delegation; none loses data.
+**Suggested new backlog items:** R-060 (NESO OBP platform), R-061 (gate-closure time zones), R-062 (dated milestones), R-063 (technology vocabulary). Notes added to R-040, R-041, R-057, R-058 and R-059.
+
 ## 2026-11-24 · R-055 (with R-043) · Apply R-023, Phase 2 completion
 **Outcome:** done (pending main-session review)
 **Summary:** `scripts/apply_r055.py` (with `--dry-run`, backup, refuse-twice) applied the R-023 drafts: CITATIONS (201 rows), CHANGE_LOG (1,339 migrated rows plus 39 for this apply), 5 lookups, SRC-0061, record columns on 8 tables, 6 PARTICIPANTS notes cleared, schema 27 to 34 resources. `scripts/validate.py` now has X9 as an error, the X10 skip and MOR/CIT/CHG, and X14-X18 (each mutation-tested in a scratch copy). `scripts/build_sqlite.py` loads the new tables, checks citation targets and exports `v_citation`. Validator: 0 errors, 9 warnings; build passes. The agent instructions were updated.

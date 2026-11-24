@@ -1,0 +1,6 @@
+﻿code,label,definition,source_id
+rename_table,Rename table,A table (resource) was renamed. old_value and new_value hold the resource names; later rows use the new name.,SRC-0042
+drop_table,Drop table,A table was removed after its values moved to other tables (see the move_value rows).,SRC-0042
+move_value,Move values,"The values of a column moved unchanged to another table or column, for every record. old_value and new_value give table.column.",SRC-0042
+merge_record,Merge record,A record was merged into another and marked deprecated; new_value is the record it was merged into. The record is kept.,SRC-0042
+drop_record,Drop record,A row of an optional 1:1 table that held no values was not carried over. Nothing is lost: a blank cell meant not yet researched.,SRC-0042

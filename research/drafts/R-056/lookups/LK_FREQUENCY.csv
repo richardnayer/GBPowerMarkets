@@ -1,0 +1,9 @@
+﻿code,label,definition,source_id
+continuous,Continuous,Trading or procurement is open at any time.,SRC-0042
+daily,Daily,Held once per day.,SRC-0042
+weekly,Weekly,Held once per week.,SRC-0042
+monthly,Monthly,Held once per month.,SRC-0042
+quarterly,Quarterly,Held once per quarter.,SRC-0042
+seasonal,Seasonal,"Held once or twice per year, ahead of a season.",SRC-0042
+annual,Annual,Held once per year.,SRC-0042
+ad_hoc,Ad hoc,"Held when the operator identifies a need, with no fixed cycle.",SRC-0042

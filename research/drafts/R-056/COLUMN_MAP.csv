@@ -1,0 +1,89 @@
+﻿old_table,old_column,new_table,new_column,rule,note
+key_data,ID,mechanism,mechanism_id,rename,
+key_data,Market Name,mechanism,name,rename,family rows renamed per ROW_MAP_MECHANISM
+key_data,Mechanism Class,mechanism,mechanism_class,rename,
+key_data,Category,mechanism,category,rename,
+key_data,Acronym,mechanism,acronym,rename,
+key_data,Status,mechanism,status,rename,
+key_data,Commodity,mechanism,commodity,rename,
+key_data,Direction,mechanism,direction,rename,
+key_data,Contract Length Band,sub_market,contract_length_band,to_sub_market,"each filled value is a DSO row, so it moves to that row's SUB_MARKET row (SUB_MARKET_SEED)"
+key_data,Standard Variant,mechanism,standard_variant,rename,
+key_data,Notes,mechanism,notes,rename,
+key_data,record_status,mechanism,record_status,rename,deprecated for merged rows
+key_data,last_verified_date,mechanism,last_verified_date,rename,
+key_data,last_verified_by,mechanism,last_verified_by,rename,
+market_info,ID,market_info,mechanism_id,rename,
+market_info,Market Name,,,drop_copy,copy of the mechanism name (R-001 Change 1)
+market_info,Market Structure,market_info,market_structure,rename,
+market_info,Market Timing,market_info,gate_closure_offset_days;gate_closure_time;gate_closure_time_zone,split:market_timing,"D-1 @ 14:00 -> -1, 14:00, blank; ""GMT"" kept as the IANA name GMT (R-005 to check Europe/London)"
+market_info,Market Period [mins],market_info,min_market_period_minutes;max_market_period_minutes,split:range,"30 -> 30, 30; 30 / 60 -> 30, 60"
+market_info,Period Coverage,market_info,delivery_window_start;delivery_window_end,split:period_coverage,"00:00 to 24:00 -> 00:00, 24:00"
+market_info,Settlement Period [mins],market_info,min_settlement_period_minutes;max_settlement_period_minutes,split:range,as Market Period
+market_info,Auction Type,market_info,auction_type,rename,
+market_info,Pricing Structure,market_info,pricing_rule,rename,
+market_info,Market Objective,market_info,market_objective,rename,
+market_info,Market Co-Optimisation,market_info,co_optimised,rename,
+market_info,Overholding,,,drop_empty,100% blank (Change 9)
+market_info,Availability Payment,market_info,availability_payment,rename,
+market_info,Utilisation Payment,market_info,utilisation_payment,rename,
+market_info,Payment Unit,market_info,payment_unit,convert:unit,GBP/MW/h -> gbp_per_mw_h (LK_UNIT)
+market_info,Parent-Child Orders,order_types,supported,to_order_types,order_type = parent_child
+market_info,Max Parent-Child Generations,parameter_values,value,to_parameter_values,"parameter = max_parent_child_generations, unit count, scoped to the parent_child order type"
+market_info,Max Children per Parent,parameter_values,value,to_parameter_values,"parameter = max_children_per_parent, unit count"
+market_info,Max Parents per Child,parameter_values,value,to_parameter_values,"parameter = max_parents_per_child, unit count"
+market_info,Curve Orders,,,drop_empty,100% blank (Change 9)
+market_info,Block Orders,order_types,supported,to_order_types,order_type = block
+market_info,Maximum Block Size,parameter_values,value,to_parameter_values,"parameter = max_block_size, ""500 MW"" -> 500 with unit mw, scoped to the block order type"
+market_info,Loop Blocks,,,drop_empty,100% blank (Change 9)
+market_info,Curtailable Blocks,,,drop_empty,100% blank (Change 9)
+market_info,Linked Blocks,,,drop_empty,100% blank (Change 9)
+market_info,Exclusive Blocks,,,drop_empty,100% blank (Change 9)
+market_info,Exclusive Links,,,drop_empty,100% blank (Change 9)
+market_info,Notes,market_info,notes,rename,co-optimisation and BM text cleared in Phase 4 (R-041)
+market_info,record_status,market_info,record_status,rename,
+market_info,last_verified_date,market_info,last_verified_date,rename,
+market_info,last_verified_by,market_info,last_verified_by,rename,
+technical,ID,technical,mechanism_id,rename,
+technical,Market Name,,,drop_copy,
+technical,Max. Initiation Time [s],technical,max_initiation_time_s,convert:na,N/A -> not_applicable
+technical,Max Time to Full Delivery [s],technical,max_time_to_full_delivery_s,rename,
+technical,Lag Upper Bound Tolerance [s],technical,lag_upper_bound_tolerance_s,convert:na,N/A -> not_applicable
+technical,Ramp Time Upper Bound [s],technical,ramp_time_upper_bound_s,convert:na,N/A -> not_applicable
+technical,Ramp Rate Lower Bound [pu/s],technical,ramp_rate_lower_bound_pu_per_s,convert:na,N/A -> not_applicable
+technical,Delivery Duration [min],technical,delivery_duration_minutes,rename,
+technical,Minimum Capacity [MW],technical,min_capacity_mw,rename,
+technical,Maximum Capacity [MW],technical,max_capacity_mw,convert:na,N/A -> not_applicable
+technical,Notes,technical,notes,rename,
+technical,record_status,technical,record_status,rename,merged with dispatch/participants: lowest status wins
+technical,last_verified_date,technical,last_verified_date,rename,
+technical,last_verified_by,technical,last_verified_by,rename,
+dispatch,ID,technical,mechanism_id,move,
+dispatch,Market Name,,,drop_copy,
+dispatch,Dispatcher,technical,dispatcher,move,
+dispatch,Dispatch Type,technical,dispatch_method,convert:dispatch_method,Auto -> automatic_frequency; BOA/OBP -> operator_instruction (+ technical.notes); Self -> self_dispatch; N/A -> not_applicable
+dispatch,Pre-Fault,technical,pre_fault,move,
+dispatch,Post-Fault,technical,post_fault,move,
+dispatch,record_status,technical,record_status,move,lowest status wins
+dispatch,last_verified_date,technical,last_verified_date,move,
+dispatch,last_verified_by,technical,last_verified_by,move,
+participants,ID,eligibility,mechanism_id,to_eligibility,
+participants,Market Name,,,drop_copy,
+participants,BMUs,eligibility,applies,to_eligibility,"participant_type bmu, role provider"
+participants,Non-BMUs,eligibility,applies,to_eligibility,participant_type non_bmu
+participants,Generation,eligibility,applies,to_eligibility,participant_type generation
+participants,Demand,eligibility,applies,to_eligibility,participant_type demand
+participants,Storage,eligibility,applies,to_eligibility,participant_type storage
+participants,Suppliers,eligibility,applies,to_eligibility,participant_type supplier
+participants,Aggregation,technical,aggregation_level,move,
+participants,Notes,eligibility,notes,to_eligibility,all blank since R-055
+participants,record_status,eligibility,record_status,to_eligibility,each new row inherits it
+participants,last_verified_date,eligibility,last_verified_date,to_eligibility,
+participants,last_verified_by,eligibility,last_verified_by,to_eligibility,
+description,ID,description,mechanism_id,rename,
+description,Market Name,,,drop_copy,
+description,Summary Paragraph,description,summary_paragraph,rename,
+description,Useful References,description,useful_references,rename,kept until the URLs are read and added to SOURCES/CITATIONS (R-040)
+description,record_status,description,record_status,rename,
+description,last_verified_date,description,last_verified_date,rename,
+description,last_verified_by,description,last_verified_by,rename,
