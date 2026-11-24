@@ -1,0 +1,10 @@
+﻿code,label,definition,source_id
+set_value,Set value,"A cell value was filled, corrected or converted to a code.",SRC-0042
+add_record,Add record,A row was added to an existing table.,SRC-0042
+add_table,Add table,A new table (CSV file) was added.,SRC-0042
+add_column,Add column,A column was added to a table.,SRC-0042
+rename_column,Rename column,A column header was renamed.,SRC-0042
+drop_column,Drop column,A column was removed. Its values moved elsewhere or were retired.,SRC-0042
+rename_id,Rename ID,A record ID was re-issued in a new format (R-001 Change 1a). The old ID is in old_value.,SRC-0042
+schema_change,Schema change,The table descriptor (datapackage.json) changed.,SRC-0042
+annotation,Annotation,A definition or decision was recorded and no value changed.,SRC-0042

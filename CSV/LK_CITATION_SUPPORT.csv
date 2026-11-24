@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+supports,Supports,The cited source backs the stored value.,SRC-0042
+contradicts,Contradicts,The cited source suggests the stored value is wrong or out of date. The value stays until a researcher proposes a correction.,SRC-0042
+context,Context,"The cited source is background for the value. It does not itself state it, or does not cover the case.",SRC-0042

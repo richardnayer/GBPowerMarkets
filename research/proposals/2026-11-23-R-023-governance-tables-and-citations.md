@@ -1,6 +1,6 @@
 # Phase 2 governance tables: CITATIONS, record status and confidence, CHANGE_LOG (with R-033)
 **Backlog item:** R-023 (with R-033, folded in by the human)
-**Status:** approved 2026-11-23, decided by the main session under the human's delegation (2026-11-23, night); see "Decisions" at the end. To be applied as R-055.
+**Status:** applied 2026-11-24 as R-055 (approved 2026-11-23, decided by the main session under the human's delegation (2026-11-23, night); see "Decisions" at the end).
 **Date:** 2026-11-23
 
 Drafts are in `research/drafts/R-023/`. `CSV/` and `scripts/` are untouched. Everything here is flagged `proposed` for human review.
@@ -289,3 +289,13 @@ main session's recommendations as reported to the human, and are open to the hum
   and the five lookups are approved.
 - **D5:** the reviewer appears in published data as the role label `project owner`, not a name. The
   human may change this.
+
+## Applied (2026-11-24, R-055)
+
+Applied with `scripts/apply_r055.py`; backup `research/backups/2026-11-24-pre-r055/` (the 8 tables, SOURCES, `datapackage.json`). Result: 7 tables added, SRC-0061 added, record columns on 8 tables (672 mechanism rows `draft`, 282 ORGANISATIONS and MECHANISM_ORG_ROLE rows `proposed`), 6 PARTICIPANTS notes cleared, schema 27 to 34 resources. CHANGE_LOG has the 1,339 migrated rows plus 39 rows for this apply (`CHG-001340..001378`: 7 `add_table`, 24 `add_column`, 1 `add_record`, 6 `set_value`, 1 `schema_change`). `research/change_log.csv` is frozen.
+
+Validator (R-043): 0 errors, 9 warnings (the 12 in "Summary" minus the 3 X10 warnings, which the new skip rule removes). Differences from the draft design:
+- X18 also lets `annotation` rows leave `record_key` blank. 3 migrated rows (CHG-001167, 001170, 001186) are table-level annotations written that way, so the rule as drafted would have failed on migrated data.
+- X10 also skips the `record_key` columns of `citations` and `change_log` (X14 and X18 check them).
+- X17 reports citation coverage per table as information for records that are not `verified`.
+- The SQLite build exports `v_citation` and checks citation targets; `v_record_mechanism` and `v_all_citations` stay with R-035.

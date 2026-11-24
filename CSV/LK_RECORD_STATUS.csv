@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+draft,Draft,"The record is held from the original dataset or entered without a checked source. Not yet researched against sources, and not ready for human review.",SRC-0042
+proposed,Proposed,A researcher has sourced the record and recorded its citations. It is waiting for a human reviewer to accept it.,SRC-0042
+verified,Verified,A human reviewer has checked the cited sources and accepted the record. last_verified_date and last_verified_by are filled.,SRC-0042
+deprecated,Deprecated,"The record is retired, merged or superseded. It is kept so that its ID is never reused.",SRC-0042

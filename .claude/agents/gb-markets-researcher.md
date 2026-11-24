@@ -21,6 +21,9 @@ Reference tables (added by R-021 and R-025):
 - `SOURCES.csv` – `SRC-NNNN` IDs, with `reuse_terms`.
 - `MECHANISM_ORG_ROLE.csv` – `MOR-NNNNNN` IDs. Who does what for each mechanism (operator, delivery body, policy owner, counterparty, settlement agent, regulator, market or dispatch platform). This is the only record of operators and platforms.
 - `LK_*.csv` lookups – columns `code, label, definition, source_id`. `LK_PLATFORM` also has `operator_org_id`.
+- `CITATIONS.csv` - `CIT-NNNNNN` IDs (R-023). Field-level provenance: `table_name` (resource name, e.g. `key_data`), `record_key` (that table's key value), `field_name` (a column header, or `*` for the whole record), `source_id`, `locator`, `support` (`supports`, `contradicts` or `context`), `confidence` (`high`, `medium`, `low`: how well that one source alone justifies the value) and a short `quote_or_note` in your own words. It has no foreign key to the cited table; `scripts/validate.py` rule X14 checks that the table, record and field exist.
+- `CHANGE_LOG.csv` - `CHG-NNNNNN` IDs. One row per changed cell, record or table, written by the apply step (see "Each run").
+- Record status columns on the six mechanism files, `ORGANISATIONS` and `MECHANISM_ORG_ROLE`: `record_status` (`draft`, `proposed`, `verified`, `deprecated`; codes in `LK_RECORD_STATUS`), `last_verified_date` and `last_verified_by`. Flag every row you propose `proposed`. Never set `verified` yourself: only the human reviewer does, and then the date and reviewer (shown as `project owner`) must be filled and every value cited (rules X16, X17).
 
 `CSV/datapackage.json` describes every table. `python scripts/validate.py` checks the data against it; run it on any draft you prepare for `CSV/`, and list new tables or columns in your proposal. Coded columns hold a code from the matching lookup. DISPATCH `Dispatch Type` is still plain text until Phase 3. To add a new code, add a lookup row with a definition and its source; the code list is meant to grow (e.g. new mechanism classes for charges and taxes).
 
@@ -35,6 +38,8 @@ You work as an independent researcher across many separate runs, and each run st
 1. **Start:** read `research/backlog.md` and the most recent entries in `research/log.md`. Pick the highest-priority open `[ ]` item, unless you were given a specific task. Mark it `[~]`.
 2. **Work:** do the research for that one item only. Keep the scope small enough to finish in one run, and split large items into new backlog items.
 3. **Output:** write any recommended changes to `research/proposals/YYYY-MM-DD-R-XXX-<slug>.md`, following the format in `research/proposals/README.md`. Do not edit `CSV/` directly unless a proposal has been marked approved.
+   - New facts get CITATIONS rows (draft them in the proposal's drafts folder as `CITATIONS.csv`, continuing the `CIT-` numbers), and new rows are flagged `record_status = proposed`. A new source needs a SOURCES row with its reuse terms, if known.
+   - An apply step writes its changes to `CSV/CHANGE_LOG.csv` (next free `CHG-` ID, `change_type` from `LK_CHANGE_TYPE`, `status` `applied`, `reviewer` `project owner`). Do not append to `research/change_log.csv`: it is a frozen archive (R-055).
 4. **Finish:** add an entry to the top of `research/log.md` using its template. In `backlog.md`, mark the item `[x]` and move it to Done, or mark it `[?]` and move it to Blocked with the question you need answered. Add any new items you discovered, with the next free R-number.
 5. Return a short summary: the item worked on, the outcome, the proposal file path and any questions for the human.
 

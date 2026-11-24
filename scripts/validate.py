@@ -45,14 +45,30 @@ What is checked
     X7  sources: url is an absolute http(s) URL unless source_type is internal; a publisher written
         as an ORG- ID must exist (a publisher given as a plain name is a warning)
     X8  sources: reuse_terms is blank for a non-internal source (warning)
-    X9  every source is referenced by at least one foreign key (warning; the message says whether
-        it is mentioned in free text instead)
-    X10 every MEC-/ORG-/SRC- ID mentioned in a text cell (not a key column) exists (warning)
+    X9  every source is referenced by at least one foreign key, including citations.source_id
+        (error since R-055; a source nothing points at has no purpose in the package)
+    X10 every MEC-/ORG-/SRC- (4 digits) and MOR-/CIT-/CHG- (6 digits) ID mentioned in a text cell
+        (not a key column) exists (warning). Skipped: the free-text columns old_value, new_value and
+        reason of change_log (they keep historical text verbatim), and the record_key columns of
+        citations and change_log (checked by X14 and X18)
     X11 a live mechanism has a current role (no valid_to) held by a former name, i.e. an
         organisation with valid_to set (warning)
     X12 mechanism_org_role: only platform roles name a platform; a platform row's org_id is that
         platform's operator_org_id (R-020 D4); valid_from <= valid_to
     X13 every mechanism except otc_bilateral has an operator or delivery_body row (warning)
+    X14 citations: table_name is a table of the package, record_key is a primary-key value of that
+        table, and field_name is one of its columns or * for the whole record (error). A polymorphic
+        reference cannot be a foreign key, so this rule stands in for one (R-023 D1)
+    X15 citations: no two rows with the same table, record, field, source and locator (warning)
+    X16 record columns: last_verified_date and last_verified_by are both filled exactly when
+        record_status is verified (error)
+    X17 a verified record has a supports citation (field-level, or * for the whole record) for every
+        non-blank value, unless the row has a source_id (error). For other records the coverage is
+        reported as a count under the table list (information; R-042 will extend it)
+    X18 change_log: an applied row has applied_date; record_key is blank only for add_table,
+        add_column, rename_column, drop_column, schema_change and annotation rows (an annotation can
+        describe a whole table or group); record_key of a set_value or add_record row is a
+        primary-key value of its table (error if the table exists, warning if it no longer does)
   The report ends with the next free ID for each prefixed table.
 
 Import use (for example by the R-018 SQLite build):
@@ -80,7 +96,11 @@ REQUIRE_BOM = True            # project convention (R-001 Question 6): every CSV
 SUPPORTED_TYPES = {'string', 'integer', 'number', 'boolean', 'date', 'time', 'datetime', 'year',
                    'duration', 'list', 'any'}
 MECHANISM_CHILDREN = ['market_info', 'technical', 'dispatch', 'participants', 'description']
-ID_TOKEN = re.compile(r'\b(MEC|ORG|SRC)-[0-9]{4}\b')
+ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC)-[0-9]{4}|(?:MOR|CIT|CHG)-[0-9]{6})\b')
+# X10: free-text columns that keep historical text verbatim, and polymorphic key columns checked by X14/X18
+X10_SKIP = {'change_log': {'old_value', 'new_value', 'reason', 'record_key'}, 'citations': {'record_key'}}
+RECORD_COLUMNS = ('record_status', 'last_verified_date', 'last_verified_by')
+NO_RECORD_KEY_OK = {'add_table', 'add_column', 'rename_column', 'drop_column', 'schema_change', 'annotation'}
 
 
 # --------------------------------------------------------------------------------------------
@@ -650,7 +670,7 @@ def check_primary_and_foreign_keys(tables, report):
 
 
 # --------------------------------------------------------------------------------------------
-# Cross-table rules (X1-X13)
+# Cross-table rules (X1-X18)
 # --------------------------------------------------------------------------------------------
 def cross_table_rules(tables, report):
     def ok(n):
@@ -815,7 +835,7 @@ def cross_table_rules(tables, report):
             if not internal and not s.get('reuse_terms'):
                 report.warn(scope, 'X8 reuse terms', f'{sid}: reuse_terms is blank (R-019)')
 
-        # X9 every source is referenced by a foreign key
+        # X9 every source is referenced by a foreign key (error since R-055)
         used = set()
         for name, t in tables.items():
             if not t.ok:
@@ -828,24 +848,10 @@ def cross_table_rules(tables, report):
                 for rec in t.records:
                     for k in local:
                         used.update(x for x in rec.get(k, '').split(';') if x)
-        mentioned = defaultdict(set)      # source ID -> 'table.column' cells that mention it
-        for name, t in tables.items():
-            if t.ok:
-                for rec in t.records:
-                    for col, val in rec.items():
-                        for m in re.finditer(r'SRC-[0-9]{4}', val):
-                            if not (name == 'sources' and col == 'source_id'):
-                                mentioned[m.group(0)].add(f'{name}.{col}')
         for s in tables['sources'].records:
-            sid = s['source_id']
-            if sid in used:
-                continue
-            where = sorted(mentioned.get(sid, ()))
-            if where:
-                report.warn(scope, 'X9 unused source', f'{sid}: no foreign key refers to it; it is '
-                            f'mentioned only in free text ({", ".join(where)})')
-            else:
-                report.warn(scope, 'X9 unused source', f'{sid}: nothing in the package refers to it')
+            if s['source_id'] not in used:
+                report.error(scope, 'X9 unused source', f'{s["source_id"]}: no foreign key refers to it '
+                             '(cite it in citations, or point a source_id column at it)')
 
     # X10 ID tokens in text cells resolve
     known = set()
@@ -857,7 +863,7 @@ def cross_table_rules(tables, report):
     for name, t in tables.items():
         if not t.ok:
             continue
-        skip = set(pk_fields(t.resource))           # keys, and foreign keys (checked by F6)
+        skip = set(pk_fields(t.resource)) | X10_SKIP.get(name, set())  # keys; foreign keys (F6) below
         for fk in t.resource.get('schema', {}).get('foreignKeys', []):
             f = fk.get('fields', [])
             skip.update([f] if isinstance(f, str) else f)
@@ -869,6 +875,95 @@ def cross_table_rules(tables, report):
                     if m.group(0) not in known:
                         report.warn(scope, 'X10 dangling ID', f'{name} {t.key_of(i)}, {col!r}: '
                                     f'mentions {m.group(0)}, which does not exist')
+
+    rules_x14_x18(tables, report, scope)
+
+
+def rules_x14_x18(tables, report, scope):
+    """R-023 / R-043: citations, record columns and the change log."""
+    def ok(n):
+        return n in tables and tables[n].ok
+    keys = {}                                   # table -> set of primary-key values (single-column keys)
+    for name, t in tables.items():
+        pk = pk_fields(t.resource)
+        if t.ok and len(pk) == 1:
+            keys[name] = {r.get(pk[0], '') for r in t.records}
+
+    # X14, X15 citations
+    if ok('citations'):
+        seen = {}
+        for r in tables['citations'].records:
+            cid, tn, rk, fn = r['citation_id'], r['table_name'], r['record_key'], r['field_name']
+            if tn not in tables or not tables[tn].ok:
+                report.error(scope, 'X14 citation target', f'{cid}: table_name {tn!r} is not a table of the package')
+            elif tn not in keys:
+                report.error(scope, 'X14 citation target', f'{cid}: table {tn} has no single-column primary key')
+            else:
+                if rk not in keys[tn]:
+                    report.error(scope, 'X14 citation target', f'{cid}: record_key {rk!r} is not a key of {tn}')
+                if fn != '*' and fn not in tables[tn].header:
+                    report.error(scope, 'X14 citation target', f'{cid}: field_name {fn!r} is not a column of {tn}')
+            k = (tn, rk, fn, r['source_id'], r.get('locator', ''))
+            if k in seen:
+                report.warn(scope, 'X15 duplicate citation', f'{cid} repeats {seen[k]} (same table, record, '
+                            'field, source and locator)')
+            else:
+                seen[k] = cid
+
+    # X16, X17 record columns
+    supports = defaultdict(set)                 # (table, record) -> fields with a supports citation
+    if ok('citations'):
+        for r in tables['citations'].records:
+            if r.get('support') == 'supports':
+                supports[(r['table_name'], r['record_key'])].add(r['field_name'])
+    for name, t in tables.items():
+        if not t.ok or 'record_status' not in t.header:
+            continue
+        pk = pk_fields(t.resource)
+        has_src = 'source_id' in t.header
+        skip = set(pk) | set(RECORD_COLUMNS) | {'source_id'}
+        if name in MECHANISM_CHILDREN:
+            skip.add('Market Name')          # a copy of key_data's name (X2)
+        cells = cited = 0
+        for i, r in enumerate(t.records):
+            key = t.key_of(i)
+            verified = r.get('record_status') == 'verified'
+            d, b = r.get('last_verified_date', ''), r.get('last_verified_by', '')
+            if verified and not (d and b):
+                report.error(scope, 'X16 record status', f'{name} {key}: verified, but last_verified_date '
+                             'and last_verified_by are not both filled')
+            if not verified and (d or b):
+                report.error(scope, 'X16 record status', f'{name} {key}: last_verified_date/last_verified_by '
+                             f'are filled but record_status is {r.get("record_status")!r}, not verified')
+            have = supports.get((name, key), set())
+            for col in t.header:
+                if col in skip or not r.get(col, ''):
+                    continue
+                covered = (has_src and bool(r.get('source_id'))) or '*' in have or col in have
+                cells += 1
+                cited += covered
+                if verified and not covered:
+                    report.error(scope, 'X17 verified without citation', f'{name} {key}: {col!r} has a value '
+                                 'but no supports citation and the record has no source_id')
+        if cells:
+            report.infos.append(f'X17 citation coverage, {name}: {cited} of {cells} non-blank values '
+                                f'({100 * cited // cells}%) have a supports citation or a record source_id')
+
+    # X18 change_log
+    if ok('change_log'):
+        for r in tables['change_log'].records:
+            cid, ct, rk, tn = r['change_id'], r['change_type'], r.get('record_key', ''), r['table_name']
+            if r['status'] == 'applied' and not r.get('applied_date'):
+                report.error(scope, 'X18 change log', f'{cid}: status applied but applied_date is blank')
+            if not rk and ct not in NO_RECORD_KEY_OK:
+                report.error(scope, 'X18 change log', f'{cid}: record_key is blank on a {ct} row (only '
+                             + ', '.join(sorted(NO_RECORD_KEY_OK)) + ' rows may leave it blank)')
+            if rk and ct in ('set_value', 'add_record') and (tn not in keys or rk not in keys[tn]):
+                if tn in tables and tables[tn].ok and tn in keys:
+                    report.error(scope, 'X18 change log', f'{cid}: record_key {rk!r} is not a key of {tn}')
+                else:
+                    report.warn(scope, 'X18 change log', f'{cid}: table {tn!r} no longer exists, so '
+                                f'record_key {rk!r} cannot be checked')
 
 
 def next_free_ids(tables):
@@ -911,7 +1006,7 @@ def validate(source, package_relpath, max_shown=20):
         tables[t.name] = t
         report.notes[t.name] = f'{res.get("path", "")}: {len(t.records)} rows'
     check_primary_and_foreign_keys(tables, report)
-    report.notes['cross-table rules'] = 'X1-X13'
+    report.notes['cross-table rules'] = 'X1-X18'
     cross_table_rules(tables, report)
     ids = next_free_ids(tables)
     if ids:

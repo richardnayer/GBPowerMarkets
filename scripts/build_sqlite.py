@@ -25,7 +25,10 @@ What it does
      STRICT tables are used, so SQLite itself rejects a value of the wrong type.
   3. Loads the rows inside one transaction with PRAGMA foreign_keys=ON and defer_foreign_keys=ON,
      in dependency order. A blank cell becomes NULL. Then runs PRAGMA foreign_key_check and fails on
-     any violation, naming the table, the row and the missing parent.
+     any violation, naming the table, the row and the missing parent. CITATIONS rows name their
+     target by table_name + record_key + field_name, which is not a foreign key, so the build checks
+     it itself (the same rule as validator X14): the table exists, the record is in its primary key,
+     and the field is a column of it or *. A failure stops the build.
   4. Creates the views described in VIEWS below (names start with v_; helper views start with vh_).
   5. Writes every v_* view to build/views/<view>.csv (UTF-8 with BOM, CRLF), for Excel users.
 
@@ -38,6 +41,13 @@ Views (see the R-018 proposal for column lists and sample output)
   v_dso_variant     one row per DSO flexibility mechanism that has a standard variant, with product labels
   v_organisation    one row per organisation, with type label, parent and predecessor names
   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
+  v_citation        one row per CITATIONS row, with the source title, URL and reuse terms and, when the
+                    cited record belongs to a mechanism, the mechanism ID and name (R-055)
+
+v_citation reaches the mechanism through the cited table: the six mechanism files on ID,
+mechanism_org_role on mechanism_id. Citations of other tables (organisations, lookups) show the
+mechanism blank. The wider view v_all_citations (which would also union the record-level source_id
+columns, R-023 proposal) is not built yet.
 
 Several organisations in one role: v_mechanism joins their names with '; ', each name once, in
 alphabetical order. Only current roles are shown there (valid_to blank or not yet reached);
@@ -216,6 +226,32 @@ def check_foreign_keys(con, pkg, tables):
     raise BuildError('broken reference(s):\n  ' + '\n  '.join(lines) + more)
 
 
+def check_citation_targets(con, pkg):
+    """CITATIONS names its target by table_name + record_key + field_name (no foreign key is possible).
+    Same rule as validator X14: the table exists and has a single-column key, the record is in it, and
+    the field is one of its columns or '*'."""
+    by_name = {r['name']: r for r in pkg['resources']}
+    if 'citations' not in by_name:
+        return
+    bad = []
+    for cid, tn, rk, fn in con.execute('SELECT citation_id, table_name, record_key, field_name '
+                                       'FROM citations ORDER BY citation_id').fetchall():
+        res = by_name.get(tn)
+        pk = V.pk_fields(res) if res else []
+        if not res:
+            bad.append(f'{cid}: table {tn!r} does not exist')
+        elif len(pk) != 1:
+            bad.append(f'{cid}: table {tn} has no single-column primary key')
+        else:
+            if con.execute(f'SELECT 1 FROM {q(tn)} WHERE {q(pk[0])} = ?', (rk,)).fetchone() is None:
+                bad.append(f'{cid}: record {rk!r} is not in {tn}')
+            if fn != '*' and fn not in [f['name'] for f in res['schema']['fields']]:
+                bad.append(f'{cid}: {fn!r} is not a column of {tn}')
+    if bad:
+        more = f'\n  ... and {len(bad) - 20} more' if len(bad) > 20 else ''
+        raise BuildError('citation(s) with a missing target:\n  ' + '\n  '.join(bad[:20]) + more)
+
+
 def _nth_fk(con, table, fkid):
     rows = con.execute(f'PRAGMA foreign_key_list({q(table)})').fetchall()
     group = [r for r in rows if r[0] == fkid]
@@ -372,6 +408,25 @@ SELECT p.code AS "Platform Code", p.label AS "Platform", o.name AS "Operator", p
 FROM lk_platform p
 JOIN organisations o ON o.org_id = p.operator_org_id
 ORDER BY p.code"""
+
+    # helper: which mechanism a cited record belongs to (the six mechanism files and the role rows)
+    views['vh_record_mechanism'] = '\nUNION ALL\n'.join(
+        f"SELECT '{t}' AS table_name, \"ID\" AS record_key, \"ID\" AS mechanism_id FROM {t}"
+        for t in ('key_data', 'market_info', 'technical', 'dispatch', 'participants', 'description')
+    ) + "\nUNION ALL\nSELECT 'mechanism_org_role', role_id, mechanism_id FROM mechanism_org_role"
+    views['v_citation'] = """
+SELECT c.citation_id AS "Citation ID", c.table_name AS "Table", c.record_key AS "Record",
+  m.mechanism_id AS "Mechanism ID", k."Market Name" AS "Market Name", c.field_name AS "Field",
+  cs.label AS "Support", cf.label AS "Confidence", c.source_id AS "Source ID", s.title AS "Source Title",
+  s.url AS "Source URL", c.locator AS "Locator", c.quote_or_note AS "Note",
+  s.reuse_terms AS "Source Reuse Terms"
+FROM citations c
+JOIN sources s ON s.source_id = c.source_id
+JOIN lk_citation_support cs ON cs.code = c.support
+JOIN lk_confidence cf ON cf.code = c.confidence
+LEFT JOIN vh_record_mechanism m ON m.table_name = c.table_name AND m.record_key = c.record_key
+LEFT JOIN key_data k ON k."ID" = m.mechanism_id
+ORDER BY c.citation_id"""
     return views
 
 
@@ -458,6 +513,7 @@ def build(csv_dir, out_path, export_dir=None, log=print):
             con.execute(create_table_sql(by_name[name], strict))
         load_tables(con, pkg, tables, order)
         check_foreign_keys(con, pkg, tables)
+        check_citation_targets(con, pkg)
         con.execute('COMMIT')
         for res in pkg['resources']:
             for fields, _, _ in fk_list(res):

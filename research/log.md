@@ -16,6 +16,15 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-055 (with R-043) · Apply R-023, Phase 2 completion
+**Outcome:** done (pending main-session review)
+**Summary:** `scripts/apply_r055.py` (with `--dry-run`, backup, refuse-twice) applied the R-023 drafts: CITATIONS (201 rows), CHANGE_LOG (1,339 migrated rows plus 39 for this apply), 5 lookups, SRC-0061, record columns on 8 tables, 6 PARTICIPANTS notes cleared, schema 27 to 34 resources. `scripts/validate.py` now has X9 as an error, the X10 skip and MOR/CIT/CHG, and X14-X18 (each mutation-tested in a scratch copy). `scripts/build_sqlite.py` loads the new tables, checks citation targets and exports `v_citation`. Validator: 0 errors, 9 warnings; build passes. The agent instructions were updated.
+**Note:** `research/change_log.csv` is now a frozen archive. From now on apply steps log to `CSV/CHANGE_LOG.csv`.
+**Proposal:** research/proposals/2026-11-23-R-023-governance-tables-and-citations.md (Applied note)
+**Sources consulted:** none (apply step)
+**Open questions for human:** none new. The X18 rule lets `annotation` rows leave `record_key` blank (see the Applied note).
+**Suggested new backlog items:** none. R-002 and R-003 apply scripts must log to `CSV/CHANGE_LOG.csv`, and start new citations at `CIT-000202` and changes at `CHG-001379`.
+
 ## 2026-11-24 · R-002 · Government power-support mechanisms
 **Outcome:** done (pending review). The run was resumed once after a session closed; nothing had been written before then.
 **Summary:** Inventory of 22 mechanisms. Drafted 10 new core rows (HPC CfD, Nuclear RAB, DPA, RO, FIT, SEG, REGO, interconnector cap and floor live; Hydrogen to Power and Wholesale CfD planned), 23 role rows, 36 sources, the classes `certificate_scheme` and `decarbonisation`, 10 corrections to MEC-0029..0032 (for example MEC-0030 status blank to live, MEC-0032 live to planned), 80 Phase 4 facts and 95 draft citations. Scratch copy `build/scratch_r002/` validates with 0 errors and 48 warnings (X9 and X7 only, plus the known X3). `CSV/` and `scripts/` untouched. SRC-0061 is used by R-023, so sources start at SRC-0062; role IDs use MOR-000500+.
