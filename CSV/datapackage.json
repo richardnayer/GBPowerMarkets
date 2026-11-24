@@ -176,15 +176,15 @@
             "constraints": {"pattern": "[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*"}
           },
           {
-            "name": "min_market_period_minutes",
+            "name": "min_trading_period_minutes",
             "type": "integer",
-            "description": "Shortest delivery period traded, in minutes. Equal to the maximum when the market has one period length.",
+            "description": "Shortest trading period, in minutes: the length of the delivery block that is bid, offered and cleared as one product (for example 240 for a four-hour EFA block, 30 for a half-hourly spot product). Not the settlement period, which has its own columns. Equal to the maximum when the market has one trading period length.",
             "constraints": {"minimum": 0}
           },
           {
-            "name": "max_market_period_minutes",
+            "name": "max_trading_period_minutes",
             "type": "integer",
-            "description": "Longest delivery period traded, in minutes.",
+            "description": "Longest trading period, in minutes (see min_trading_period_minutes).",
             "constraints": {"minimum": 0}
           },
           {

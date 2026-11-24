@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-088 and backlog · Trading period rename; structure before research (main session)
+**Outcome:** done.
+**Summary:** The human approved R-004 batch 1 (applied with `scripts/apply_r004_b1.py`) and decided that the MARKET_INFO period column means the traded block, named `trading_period`: `min/max_market_period_minutes` became `min/max_trading_period_minutes` (`scripts/apply_r088.py`; values unchanged, R-087 corrects them). The human also decided to complete all database structuring before research: the Open list is now Part A (structure: R-089 (opus) completeness check, which absorbs R-062 and R-063; R-032; R-035; R-086) and Part B (research, in the order R-066 suggested, with R-074 widened to draft missing TECHNICAL and MARKET_INFO rows).
+**Proposal:** research/proposals/2026-11-24-R-088-trading-period.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** R-089 (added).
+
 ## 2026-11-24 · R-004 batch 1 · DESCRIPTION summaries for NESO frequency response (MEC-0001..0009)
 **Outcome:** done (pending main-session review). Nothing in `CSV/` changed; nothing committed.
 **Summary:** Drafted 9 `proposed` DESCRIPTION rows (own-words summaries), 2 new SOURCES rows (SRC-0120 NESO Dynamic Services page, SRC-0121 NESO MFR/CFR page, with reuse terms) and 17 CITATIONS rows (CIT-000715..000731); also used SRC-0047, SRC-0050 and SRC-0038. Scratch test (`build/scratch_r004_b1/`): `validate.py --package` 0 errors, 26 warnings (unchanged). Contradictions found (not changed): MEC-0007 auction-style MARKET_INFO versus an obligation-based service; 30-minute market period versus four-hour EFA blocks; unconfirmed Static FFR gate closure.
