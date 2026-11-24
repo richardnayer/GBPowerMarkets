@@ -16,6 +16,17 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-081 and R-054 note · Drop two HM Treasury role rows; update the researcher instructions
+**Outcome:** done (pending main-session review). Nothing committed.
+**Summary:**
+- **Task A.** `scripts/apply_hmt_drop.py` (dry run to `build/scratch_hmt_drop/`, SHA-256 backup in `research/backups/2026-11-24-pre-hmt-drop/`, refuses a second run, restores on a failed check) dropped MOR-000298 (HM Treasury, CCL policy owner) and MOR-000300 (HM Treasury, CPS policy owner) on the human's decision of 2026-11-24 (unsourced, provisional; store only what a source supports). Removed 2 role rows and their 2 CITATIONS rows; CHANGE_LOG +4 `drop_record` rows (CHG-003704..003707, item R-054, `project owner`, decided 2026-11-24). ORG-0039 kept (the validator did not object; it keeps its own citation CIT-000539). A note was added to R-054.
+- **Task B (R-081).** `.claude/agents/gb-markets-researcher.md` updated in place (frontmatter unchanged): new mechanism classes, SCHEME_INFO and CHARGE_INFO as filled (INSTRUMENT_INFO still empty), `not_applicable` charge commodity, org types `statutory_authority` and `tax_authority`, jurisdiction codes with meanings, SUB_MARKET delivery dates and the derived status, and the standing preference to store only primary-source-supported values. The "How to fill the database" note in `research/backlog.md` gained the same rule.
+- **Checks.** `validate.py` 0 errors, 26 warnings (unchanged); `build_sqlite.py` builds (59 tables, 19 views); `test_validate_r058.py` passes; a second run of the script is refused.
+**Proposal:** none (human decision; see R-059 proposal for the original rows)
+**Sources consulted:** none (repository files only).
+**Open questions for human:** none.
+**Suggested new backlog items:** none.
+
 ## 2026-11-24 · R-064 · Apply the R-002/R-003 drafts
 **Outcome:** done (pending main-session review). Nothing committed.
 **Summary:**
