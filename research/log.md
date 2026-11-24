@@ -16,6 +16,19 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-058 · Apply R-001 Phase 4 (per R-056)
+**Outcome:** done (pending main-session review). Nothing committed.
+**Summary:**
+- **Apply.** `scripts/apply_r058.py` builds Phase 4 from the Phase 3 `CSV/` and the R-056 seed and lookup files (not `migrate_r056.py`), checks it in `build/scratch_r058/`, backs up the 6 changed files (SHA-256 confirmed) to `research/backups/2026-11-24-pre-r058/`, writes `CSV/` and re-checks it. It has `--dry-run` and refuses a second run (tested).
+- **Result.** 59 resources, row counts match `EXPECTED_ROW_COUNTS.csv` (after_phase4): MECHANISM_RELATIONSHIP 32, INSTRUMENT_INFO / SCHEME_INFO / CHARGE_INFO 0, CITATIONS 203, CHANGE_LOG 2,850 (177 new). `jurisdiction` on all 112 mechanisms (MEC-0064/0065 `gb_sem`). The 8 co-optimisation / "via BM" notes are cleared and covered by relationship rows. The output is byte-identical to the R-056 reference Phase 4 package; no non-blank cell is lost.
+- **Validator.** X22 and the `has_*` form of X1 are required (no fallback). 0 errors, 8 warnings. `scripts/test_validate_r058.py` (renamed from `test_validate_r057.py`) mutation-tests them against the real `CSV/` (all caught).
+- **Build.** `v_mechanism_relationship` (both directions), `vh_record_mechanism` for the new tables; 59 tables, 12 exported views.
+- **Instructions.** The Data section of `.claude/agents/gb-markets-researcher.md` covers the Phase 4 tables and where facts go.
+**Proposal:** research/proposals/2026-11-24-R-056-phase3-4-design-and-migration-spec.md ("Applied (Phase 4)" note added)
+**Sources consulted:** none (repository files only).
+**Open questions for human:** none.
+**Suggested new backlog items:** none. R-059 notes updated.
+
 ## 2026-11-24 · R-057 · Apply R-001 Phase 3 (per R-056)
 **Outcome:** done (pending main-session review). Nothing committed.
 **Summary:**

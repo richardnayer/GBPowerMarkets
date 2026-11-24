@@ -200,3 +200,5 @@ CIT-000198,eligibility,ELG-000018,applies,SRC-0061,"PARTICIPANTS.csv, column Sup
 CIT-000199,eligibility,ELG-000024,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
 CIT-000200,eligibility,ELG-000030,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
 CIT-000201,eligibility,ELG-000036,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000202,mechanism,MEC-0064,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.
+CIT-000203,mechanism,MEC-0065,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.

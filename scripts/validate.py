@@ -34,7 +34,7 @@ What is checked
   Cross-table rules that a Table Schema cannot express (project rules; see the R-010 proposal)
     X1  a row of a 1:1 subtype table (market_info, technical, instrument_info, scheme_info,
         charge_info) belongs to a mechanism whose class allows that table (error: LK_MECHANISM_CLASS
-        has_<table> = yes; until Phase 4 adds those columns, a built-in map is used); a subtype or
+        has_<table> = yes; the has_* columns are required since Phase 4, R-058); a subtype or
         description row of a deprecated mechanism should itself be deprecated (warning)
     X2  (retired in R-057: child tables no longer copy the mechanism name)
     X3  mechanism.standard_variant is filled only when mechanism_class is dso_flexibility (error);
@@ -83,7 +83,7 @@ What is checked
         delivery_end_date (error); lengths inside the contract_length_band (warning)
     X21 parameter_values: sub_market_id and order_type_id belong to the row's mechanism; valid_from
         <= valid_to (error)
-    X22 mechanism_relationship (Phase 4): no self-link; a symmetric type is stored once with from <
+    X22 mechanism_relationship (required since Phase 4, R-058): no self-link; a symmetric type is stored once with from <
         to; no duplicate (error); a link to a deprecated mechanism (warning)
     X23 mechanism_org_role.sub_market_id belongs to the row's mechanism (error)
     X24 eligibility is unique on (mechanism, participant_type, participation_role) and order_types on
@@ -120,14 +120,8 @@ X10_SKIP = {'change_log': {'old_value', 'new_value', 'reason', 'record_key'}, 'c
 RECORD_COLUMNS = ('record_status', 'last_verified_date', 'last_verified_by')
 NO_RECORD_KEY_OK = {'add_table', 'add_column', 'rename_column', 'drop_column', 'schema_change', 'annotation',
                     'rename_table', 'drop_table', 'move_value'}
-# X1: the 1:1 subtype tables, and (until Phase 4 adds has_* columns to lk_mechanism_class) which classes use them
+# X1: the 1:1 subtype tables; LK_MECHANISM_CLASS has_<table> says which classes use each (Phase 4, R-058)
 SUBTYPES = ['market_info', 'technical', 'instrument_info', 'scheme_info', 'charge_info']
-SUBTYPE_FALLBACK = {
-    'market_info': {'exchange_auction', 'exchange_continuous', 'so_ancillary_service', 'balancing_mechanism',
-                    'dso_flexibility'},
-    'technical': {'exchange_auction', 'exchange_continuous', 'exchange_derivative', 'otc_bilateral',
-                  'so_ancillary_service', 'balancing_mechanism', 'dso_flexibility'},
-}
 
 
 # --------------------------------------------------------------------------------------------
@@ -711,12 +705,12 @@ def cross_table_rules(tables, report):
         # X1 a subtype row exists only for a class that uses that subtype (R-001 Change 13). X2 is retired:
         # child tables no longer copy the mechanism name.
         allowed = {}
-        if ok('lk_mechanism_class') and 'has_market_info' in tables['lk_mechanism_class'].header:
+        if ok('lk_mechanism_class') and all('has_' + st in tables['lk_mechanism_class'].header for st in SUBTYPES):
             for st in SUBTYPES:
                 allowed[st] = {r['code'] for r in tables['lk_mechanism_class'].records
                                if r.get('has_' + st) == 'yes'}
         else:
-            allowed = SUBTYPE_FALLBACK
+            report.error(scope, 'X1 subtype', 'lk_mechanism_class must have the has_<subtype table> columns (Phase 4)')
         for st in SUBTYPES + ['description']:
             if not ok(st):
                 continue
@@ -821,7 +815,9 @@ def cross_table_rules(tables, report):
                 if p['valid_from'] and p['valid_to'] and p['valid_from'] > p['valid_to']:
                     report.error(scope, 'X21 parameter', f'{pid}: valid_from is after valid_to')
 
-        # X22 relationships (Phase 4 table; skipped while it does not exist)
+        # X22 relationships (the Phase 4 table is required)
+        if 'mechanism_relationship' not in tables:
+            report.error(scope, 'X22 relationship', 'the mechanism_relationship table is missing (Phase 4)')
         if ok('mechanism_relationship'):
             sym = ({r['code'] for r in tables['lk_relationship_type'].records if r.get('symmetric') == 'yes'}
                    if ok('lk_relationship_type') else set())

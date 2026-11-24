@@ -1,12 +1,11 @@
-"""R-057: mutation tests for the Phase 3 validator rules (X1, X3, X10, X11, X13, X18-X24).
+"""R-057 + R-058: mutation tests for the validator rules (X1, X3, X10, X11, X13, X14, X18-X24, F-rules).
 
 Copies CSV/ to build/scratch_r057_mut/, changes one cell, runs scripts/validate.py's validate() on the
 copy, and checks that the named rule reports an ERROR (or WARN) and that the unmutated copy has no errors.
-X22 (relationships) and the has_* form of X1 need the Phase 4 tables, so they run against
-build/scratch_r056/phase4 when that scratch package exists (made by migrate_r056.py build), otherwise
-they are reported as skipped.
+Since R-058 the Phase 4 tables are in CSV/, so X22 (relationships), the has_* form of X1 and the
+jurisdiction foreign key are mutation-tested against the real CSV/ (P4 list below).
 
-Run:  python scripts/test_validate_r057.py
+Run:  python scripts/test_validate_r058.py
 """
 import csv
 import io
@@ -124,6 +123,11 @@ P4 = [
     ('X22 relationship', 'ERROR', 'MECHANISM_RELATIONSHIP.csv', 'REL-0001', 'to_mechanism_id', 'MEC-0001'),
     ('X22 relationship', 'WARN', 'MECHANISM_RELATIONSHIP.csv', 'REL-0029', 'to_mechanism_id', 'MEC-0073'),
     ('X1 subtype', 'ERROR', 'MARKET_INFO.csv', 'MEC-0062', 'mechanism_id', 'MEC-0031'),   # via has_market_info
+    ('X1 subtype', 'ERROR', 'LK_MECHANISM_CLASS.csv', 'so_ancillary_service', 'has_market_info', 'no'),
+    ('F6 foreign key', 'ERROR', 'MECHANISM.csv', 'MEC-0001', 'jurisdiction', 'mars'),
+    ('F6 foreign key', 'ERROR', 'MECHANISM_RELATIONSHIP.csv', 'REL-0001', 'relationship_type', 'loves'),
+    ('F4 required', 'ERROR', 'MECHANISM.csv', 'MEC-0001', 'jurisdiction', ''),
+    ('X14 citation target', 'ERROR', 'CITATIONS.csv', 'CIT-000202', 'field_name', 'jurisdictions'),
 ]
 
 
@@ -155,15 +159,8 @@ def main():
         fails += not hit
     for tag, fn in (('X24 unique', dup_eligibility), ('X24 unique', dup_order)):
         fails += not trial(base, 'P3', tag, 'ERROR', fn)
-    p4 = os.path.join(ROOT, 'build', 'scratch_r056', 'phase4')
-    if os.path.isfile(os.path.join(p4, 'datapackage.json')):
-        errs = [x for x in run(p4) if x.lstrip().startswith('ERROR')]
-        print(f'baseline Phase 4 scratch: {len(errs)} error(s)')
-        fails += bool(errs)
-        for tag, level, f, k, c, v in P4:
-            fails += not trial(p4, 'P4', tag, level, lambda d, f=f, k=k, c=c, v=v: mutate(d, f, k, c, v))
-    else:
-        print('Phase 4 scratch package not found: X22 and the has_* form of X1 were not tested.')
+    for tag, level, f, k, c, v in P4:
+        fails += not trial(base, 'P4', tag, level, lambda d, f=f, k=k, c=c, v=v: mutate(d, f, k, c, v))
     shutil.rmtree(MUT, ignore_errors=True)
     print('RESULT:', 'PASS' if not fails else f'{fails} FAILURE(S)')
     return 1 if fails else 0

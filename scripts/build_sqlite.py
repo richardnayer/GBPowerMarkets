@@ -32,7 +32,7 @@ What it does
   4. Creates the views described in VIEWS below (names start with v_; helper views start with vh_).
   5. Writes every v_* view to build/views/<view>.csv (UTF-8 with BOM, CRLF), for Excel users.
 
-Views (see the R-018 proposal for column lists and sample output; rebuilt for the Phase 3 structure, R-057)
+Views (see the R-018 proposal for column lists and sample output; rebuilt for the Phase 3 structure, R-057; Phase 4 added, R-058)
   v_mechanism       one row per active (not deprecated) mechanism: codes replaced by lookup labels, plus the
                     operator or delivery body, market platform and dispatch platform names taken from
                     MECHANISM_ORG_ROLE, and the number of sub-markets
@@ -45,6 +45,9 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
                     (day, week, month, year, multi-year) derived from min/max_contract_length, or from the band
                     when those are blank (R-022). Durations are read as PnY, PnM, PnW or PnD (365, 30, 7, 1 days)
   v_eligibility, v_parameter_values   the long tables with names and labels
+  v_mechanism_relationship  one row per MECHANISM_RELATIONSHIP row in each direction (2 rows per stored row):
+                    the reading from the first mechanism ('is co-optimised with') and the inverse reading from
+                    the second ('is the underlying of'), using LK_RELATIONSHIP_TYPE label and inverse_label (R-058)
   v_dso_variant     one row per active DSO flexibility family row that has a standard variant, with product labels
   v_organisation    one row per organisation, with type label, parent and predecessor names
   v_platform        one row per platform in LK_PLATFORM, with operator name and use counts
@@ -52,7 +55,8 @@ Views (see the R-018 proposal for column lists and sample output; rebuilt for th
                     cited record belongs to a mechanism, the mechanism ID and name (R-055)
 
 v_citation reaches the mechanism through the cited table: mechanism, market_info, technical, description,
-sub_market, order_types, eligibility, parameter_values and mechanism_org_role (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
+sub_market, order_types, eligibility, parameter_values, mechanism_org_role, instrument_info, scheme_info,
+charge_info and mechanism_relationship (cited through its from-mechanism) (vh_record_mechanism). Citations of other tables (organisations, lookups) show the
 mechanism blank. The wider view v_all_citations (which would also union the record-level source_id
 columns, R-023 proposal) is not built yet.
 
@@ -514,7 +518,31 @@ ORDER BY p.code"""
                                                               ('order_types', 'order_type_id'),
                                                               ('eligibility', 'eligibility_id'),
                                                               ('parameter_values', 'parameter_value_id'),
+                                                              ('instrument_info', 'mechanism_id'),
+                                                              ('scheme_info', 'mechanism_id'),
+                                                              ('charge_info', 'mechanism_id'),
                                                               ('mechanism_org_role', 'role_id'))))
+    views['vh_record_mechanism'] += ("\nUNION ALL\nSELECT 'mechanism_relationship', relationship_id, "
+                                     "from_mechanism_id FROM mechanism_relationship")
+    # v_mechanism_relationship (R-058): each stored row read both ways. The stored direction uses the type's
+    # label; the inverse reading starts from the other mechanism and uses inverse_label (the same text for a
+    # symmetric type).
+    rel_cols = ('r.relationship_id AS "Relationship ID", {a}.mechanism_id AS "Mechanism ID", {a}.name AS "Mechanism", '
+                '{lbl} AS "Relationship", {b}.mechanism_id AS "Related Mechanism ID", {b}.name AS "Related Mechanism", '
+                '{d} AS "Direction", t.code AS "Relationship Code", r.valid_from AS "Valid From", '
+                'r.valid_to AS "Valid To", r.record_status AS "Record Status", r.source_id AS "Source ID", '
+                's.title AS "Source Title", r.notes AS "Notes"')
+    rel_from = ('FROM mechanism_relationship r\n'
+                'JOIN lk_relationship_type t ON t.code = r.relationship_type\n'
+                'JOIN mechanism {a} ON {a}.mechanism_id = r.{fa}\n'
+                'JOIN mechanism {b} ON {b}.mechanism_id = r.{fb}\n'
+                'LEFT JOIN sources s ON s.source_id = r.source_id')
+    views['v_mechanism_relationship'] = (
+        'SELECT ' + rel_cols.format(a='f', b='o', lbl='t.label', d="'stored'") + '\n'
+        + rel_from.format(a='f', b='o', fa='from_mechanism_id', fb='to_mechanism_id')
+        + '\nUNION ALL\nSELECT ' + rel_cols.format(a='o', b='f', lbl='t.inverse_label', d="'inverse'") + '\n'
+        + rel_from.format(a='o', b='f', fa='to_mechanism_id', fb='from_mechanism_id')
+        + '\nORDER BY 2, 4, 5, 1')
     views['v_citation'] = """
 SELECT c.citation_id AS "Citation ID", c.table_name AS "Table", c.record_key AS "Record",
   m.mechanism_id AS "Mechanism ID", k.name AS "Market Name", c.field_name AS "Field",
@@ -642,7 +670,8 @@ def build(csv_dir, out_path, export_dir=None, log=print):
         for vname, want in (('v_mechanism', sum(1 for r in mech if r['record_status'] != 'deprecated')),
                             ('v_mechanism_all', len(mech)),
                             ('v_mechanism_full', sum(1 for r in mech if r['record_status'] != 'deprecated')),
-                            ('v_sub_market', len(tables['sub_market'].records))):
+                            ('v_sub_market', len(tables['sub_market'].records)),
+                            ('v_mechanism_relationship', 2 * len(tables['mechanism_relationship'].records))):
             nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
             if nv != want:
                 raise BuildError(f'{vname} has {nv} rows but {want} were expected: '

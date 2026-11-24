@@ -375,3 +375,13 @@ Applied on 2026-11-24 by R-057 (`scripts/apply_r057.py`, which reuses the build 
 - **Validator.** `scripts/validate.py` carries the section 6 rules (X1, X3, X10, X11, X13, X18 adapted; X2 retired; X19-X24 added). The Phase 4-only checks (X22, and X1's `has_*` form) are in place and skip while their tables are missing. 0 errors, 8 warnings. Mutation tests: `scripts/test_validate_r057.py`.
 - **Build.** `scripts/build_sqlite.py` views are rewritten (section 6 build list, except `v_relationship` and the Phase 4 `vh_record_mechanism` tables, which wait for R-058/R-059) and it keeps the numeric missing-value codes in `missing_value_codes`.
 - **Differences from the draft wrapper.** None in the rule logic. The datapackage.json is written with the repository's formatter (LF, as before), not the draft's indent=1.
+
+## Applied (Phase 4)
+
+Applied on 2026-11-24 by R-058 (`scripts/apply_r058.py`). It starts from the Phase 3 `CSV/` and reads only the seed and lookup files in `research/drafts/R-056/`; it does not use `migrate_r056.py` (that script builds from the pre-Phase 3 files).
+- **Result.** 59 resources; row counts match `EXPECTED_ROW_COUNTS.csv` (after_phase4). CHANGE_LOG 2,850 rows (CHG-002674..002850 added); CITATIONS 203 (CIT-000202/203 for `gb_sem`). The 14 new files (10 lookups, 4 tables) and the 6 changed files (LK_MECHANISM_CLASS, MECHANISM, CITATIONS, MARKET_INFO, CHANGE_LOG, datapackage.json) are byte-identical to the `build/scratch_r056/phase4/` reference build. Every other file is unchanged.
+- **Data.** No non-blank cell is lost; the only cleared cells are the 8 MARKET_INFO notes (MEC-0001..0006, 0010, 0011), each covered by `co_optimised_with` rows (and `settles_via` MEC-0026 for MEC-0010/0011). MEC-0007/0009 keep their notes (J7).
+- **Backup.** `research/backups/2026-11-24-pre-r058/` holds the 6 changed files, with `SHA256SUMS.txt`.
+- **Validator.** X22 and the `has_*` form of X1 are required (the built-in fallback map is gone; a missing `mechanism_relationship` table or `has_*` column is an error). 0 errors, 8 warnings. Mutation tests: `scripts/test_validate_r058.py` (renamed from `test_validate_r057.py`; 33 mutations, all against the real `CSV/`).
+- **Build.** `v_mechanism_relationship` (each stored row in both directions, `inverse_label` for the reverse), `vh_record_mechanism` extended to the 4 new tables, jurisdiction label in `v_mechanism`.
+- **Differences from the spec.** None.
