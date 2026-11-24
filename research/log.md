@@ -16,6 +16,26 @@ Entry template:
 
 ---
 
+## 2026-11-24 · R-006 batch 3 · Status of exchanges, auctions and futures (MEC-0033..0066)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 13 warnings: 10 before, plus the blank SRC-0223 publisher and 2 expected X25 notes).
+**Summary:** 13 `live` confirmations with `status_as_of` 2026-11-24 (MEC-0036, 0038, 0040, 0047, 0057..0065; MEC-0063 low confidence). N2EX still runs (NESO daily dataset); the EPEX 30-minute auction ran through 2025; SEMOpx says IDA-1 and IDA-2 are coupled with GB. UK Spark Spread (ICE Circular 25/144, discontinuation 12 Dec 2025) and EEX GB TB2 (launch 21 Sep 2026) kept `live` with `planned` milestones MIL-000035/36 because no source reports them done. MEC-0033/34/35/37/66 unchanged. SOURCES +10 (SRC-0215..0224), CITATIONS +41 (CIT-001000..001040), MILESTONE +2. epexspot.com blocked automated reads (403).
+**Proposal:** research/proposals/2026-11-24-R-006-status-batch3.md (drafts research/drafts/R-006/batch3/)
+**Sources consulted:** https://www.ice.com/publicdocs/circulars/25144.pdf; https://www.eex.com/fileadmin/Global/News/EEX/EEX_Customer_Information/2026/20260911_EEX_Customer_Information_-_Renewable_Power_Future_Update.pdf; https://www.eex.com/fileadmin/Global/News/EEX/EEX_Press_Release/2026/261106_EEX_Group_Volumes_Oct_2026.pdf; EPEX SPOT annual results 2025 (SRC-0219); Nord Pool GB day-ahead and intraday regulations and June 2026 report; https://www.neso.energy/data-portal/day-ahead-power-exchange-prices-nordpool; https://www.semopx.com/markets/intraday-market
+**Open questions for human:** seven, in the proposal (Spark Spread `closed`?, GB TB2, MEC-0063 weak evidence, EPEX 2025 evidence, ICE/EEX confirmations, SEMOpx organisation, N2EX name).
+**Suggested new backlog items:** R-099 (re-check unconfirmed exchange statuses), R-100 (SEMOpx and Utility Regulator organisations)
+
+---
+
+## 2026-11-24 · R-004 batch 4 · DESCRIPTION summaries: BM, OTC, exchange auctions and continuous (MEC-0026, 0033, 0034, 0057..0061, 0064..0066)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 10 warnings).
+**Summary:** 11 `proposed` summaries (MEC-0062/0063 skipped), SOURCES +3 (SRC-0193..0195), CITATIONS +15 (CIT-000944..000958). EPEX facts rest on one 2024 brochure (epexspot.com pages returned 403). Found: MEC-0060 gate closure 09:20 GMT contradicts the brochure (15:30 GMT); SEMOpx timings (17:55, 08:25) differ from the stored 17:30 and 08:00; time zone GMT vs GMT/BST (R-061).
+**Proposal:** research/proposals/2026-11-24-R-004-description-batch4.md
+**Sources consulted:** https://www.neso.energy/what-we-do/systems-operations/what-balancing-mechanism; https://www.elexon.co.uk/operations-settlement/balancing-and-settlement/balancing-mechanism/; https://www.epexspot.com/sites/default/files/2024-07/Trading%20brochure%20July%202024.pdf; https://www.nordpoolgroup.com/49efe0/globalassets/download-center/rules-and-regulations/intraday-market-regulations-september-2025.pdf; https://support.nordpoolgroup.com/support/solutions/articles/8000086528-about-the-sem-gb-intraday-auction; https://www.nordpoolgroup.com/en/trading/Intraday-trading/; https://www.ofgem.gov.uk/sites/default/files/2023-12/Call%20for%20Input%20-%20Power%20Market%20Liquidity.pdf
+**Open questions for human:** accept a 2024 EPEX brochure as the source for GB times, or hold MEC-0057..0061 until a current EPEX page is readable?
+**Suggested new backlog items:** none
+
+---
+
 ## 2026-11-24 · R-006 batch 2 and R-004 batch 3 applied (main session)
 **Outcome:** done.
 **Summary:** Human approved both as recommended. R-006 batch 2: statuses and `status_as_of` for 20 NESO mechanisms (STOR and Distributed ReStart `closed`; OFR kept `live`), 5 milestones, Slow Reserve `replaces` STOR; unconfirmed items held (Slow Reserve go-live date, Quick Reserve replaces OFR). R-004 batch 3: 8 summaries. Leads passed to R-076. Validator 0 errors, 10 warnings.
