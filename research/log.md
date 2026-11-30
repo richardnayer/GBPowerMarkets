@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-004 batch 5 · Descriptions for the futures (MEC-0036..0056)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
+**Summary:** 7 `proposed` DESCRIPTION rows for the family rows (ICE UBL, options, UPL, Spark Spread in past tense; EEX GB base, peak, TB2 with the go-live described as confirmed, not done). SOURCES +5 (SRC-0225..0229), CITATIONS +14 (CIT-001041..001054). EEX contract specification (release 0106a) contradicts the EEX web page (financial only, no physical) and the peak Day/Weekend sub-markets.
+**Proposal:** research/proposals/2026-11-30-R-004-description-batch5.md (drafts research/drafts/R-004/batch5/)
+**Sources consulted:** ice.com product pages 20799523, 83049946, 67738090; https://www.ice.com/publicdocs/circulars/25144.pdf; EEX Contract Specifications 0106a; EEX TBx webinar (17 Sep 2026); EEX power futures and renewable hedging pages
+**Open questions for human:** none blocking; see contradictions 1 and 2 in the proposal (settlement type and peak tenors, for R-078).
+**Suggested new backlog items:** none
+
+## 2026-11-30 · R-015 · DSO payment and response fields from FMR-PD
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
+**Summary:** 21 standard-variant DSO families get a `proposed` MARKET_INFO row (availability/utilisation payment flags and units) and a TECHNICAL row (`max_time_to_full_delivery_s` 120/900/not_applicable, `delivery_duration_minutes` 30), all from FMR-PD v4.2 Table 3. CITATIONS +114 (CIT-001100..001213). Legacy NGED and NPg FlexAdvance rows skipped.
+**Proposal:** research/proposals/2026-11-30-R-015-dso-payment-fields.md (drafts research/drafts/R-015/)
+**Sources consulted:** https://rulebook.elexon.co.uk/flex-market/documents/fmr-pd-product-definitions
+**Open questions for human:** six, in the proposal (initiation vs full delivery, not_applicable codes, 30 minutes as delivery duration, DNO derogations).
+**Suggested new backlog items:** none
+
 ## 2026-11-30 · R-006 batch 3 and R-004 batch 4 applied (main session)
 **Outcome:** done.
 **Summary:** Human approved both as recommended. Exchange statuses: 12 `live` confirmations with `status_as_of`, ICE UK Spark Spread `closed` (delisting circular), TB2 launch kept `planned`, Nord Pool half-hourly confirmation dropped. 11 summaries for the BM, OTC and exchange markets. Leads passed to R-076 and R-077. Validator 0 errors, 12 warnings.
