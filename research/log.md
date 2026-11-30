@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-015 and R-004 batch 5 applied (main session)
+**Outcome:** done.
+**Summary:** Human took the six decisions one by one, all as recommended. R-015: payment and response fields for the 21 standard DSO families from FMR-PD (minimum utilisation time held for R-101). R-004 batch 5: 7 futures summaries; EEX settlement and peak-tenor contradictions to R-078. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-11-30-R-015-dso-payment-fields.md; research/proposals/2026-11-30-R-004-description-batch5.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** R-101 (added).
+
 ## 2026-11-30 · R-004 batch 5 · Descriptions for the futures (MEC-0036..0056)
 **Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
 **Summary:** 7 `proposed` DESCRIPTION rows for the family rows (ICE UBL, options, UPL, Spark Spread in past tense; EEX GB base, peak, TB2 with the go-live described as confirmed, not done). SOURCES +5 (SRC-0225..0229), CITATIONS +14 (CIT-001041..001054). EEX contract specification (release 0106a) contradicts the EEX web page (financial only, no physical) and the peak Day/Weekend sub-markets.

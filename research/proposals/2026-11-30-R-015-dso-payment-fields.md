@@ -31,3 +31,7 @@ Other fields left blank. No SA OU-2 or VA OU-DA family exists in the database.
 4. **DNO derogations.** Rows assume each DNO's product follows the FMR-PD standard parameters (the `standard_variant` mapping, R-008). A DNO-specific source could differ (e.g. a different unit or minimum time); R-068/R-069/R-095 cover the DNO documents. The 30-minute minimum is the Table 3 value, not a DNO value.
 5. **Utilisation-only variants.** `availability_payment` = no is derived from the payment structure (the LK_PAYMENT_STRUCTURE definition says there is no availability payment); cited to the same Table 3 payment-structure column.
 6. Source reuse terms for SRC-0026 are still "not checked" (R-019).
+
+## Applied
+
+Human decisions 2026-11-30, taken one by one, all as recommended: (1) response time in `max_time_to_full_delivery_s`; (2) `not_applicable` where FMR-PD says N/A; (3) the 30 minutes not stored in `delivery_duration_minutes` (blanked, its 21 citations not applied); to be stored as a PARAMETER_VALUES minimum utilisation time (R-101); (4) `availability_payment` `no` for utilisation-only variants accepted; (5) apply the FMR-PD values now, DNO departures to R-068..R-073. Applied with `scripts/apply_research.py` from `research/drafts/R-015/approved/` (backup `research/backups/2026-11-30-pre-r015/`, CHANGE_LOG +135).

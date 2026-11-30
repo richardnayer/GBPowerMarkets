@@ -59,3 +59,7 @@ Reused (not duplicated): SRC-0009, SRC-0010, SRC-0215, SRC-0216 and SRC-0218. Fo
 
 ## Test
 `python scripts/apply_research.py --item R-004 --tag r004-b5 --proposal research/proposals/2026-11-30-R-004-description-batch5.md --drafts research/drafts/R-004/batch5 --dry-run`
+
+## Applied
+
+Approved 2026-11-30 as drafted; EEX settlement type and peak tenors passed to R-078. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch5/` (backup `research/backups/2026-11-30-pre-r004-b5/`, CHANGE_LOG +26).

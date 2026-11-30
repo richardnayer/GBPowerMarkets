@@ -1,0 +1,962 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-000001,mechanism,MEC-0067,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000002,mechanism,MEC-0068,standard_variant,SRC-0011,"PDF p.6, p.15 (OU_15)",supports,high,Variant taken from the DNO's own product list.
+CIT-000003,mechanism,MEC-0069,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000004,mechanism,MEC-0070,standard_variant,SRC-0011,"PDF p.6, p.15 (SAOU_DA)",supports,high,Variant taken from the DNO's own product list.
+CIT-000005,mechanism,MEC-0071,standard_variant,SRC-0043,PDF p.5-6: legacy ENA product; product definition in SRC-0029 p.9,supports,high,Variant taken from the DNO's own product list.
+CIT-000006,mechanism,MEC-0072,standard_variant,SRC-0011,PDF p.15,supports,high,Variant taken from the DNO's own product list.
+CIT-000007,mechanism,MEC-0073,standard_variant,SRC-0011,PDF p.15,supports,high,Variant taken from the DNO's own product list.
+CIT-000008,mechanism,MEC-0074,standard_variant,SRC-0011,PDF p.6; code SU_LV not found (R-008),supports,medium,The code SU_LV was not found in the NGED statement (R-008).
+CIT-000009,mechanism,MEC-0075,standard_variant,SRC-0012,"Figure 2, PDF p.16 (Sub-Market 1)",supports,high,Variant taken from the DNO's own product list.
+CIT-000010,mechanism,MEC-0077,standard_variant,SRC-0012,"PDF p.11, p.16 (Sub-Market 3)",supports,high,Variant taken from the DNO's own product list.
+CIT-000011,mechanism,MEC-0078,standard_variant,SRC-0012,PDF p.16 (Sub-Market 4),supports,high,Variant taken from the DNO's own product list.
+CIT-000012,mechanism,MEC-0079,standard_variant,SRC-0012,PDF p.16 (Sub-Market 5),supports,high,Variant taken from the DNO's own product list.
+CIT-000013,mechanism,MEC-0080,standard_variant,SRC-0012,"PDF p.3 fn 1, p.9, p.16 (Sub-Market 6)",supports,high,Variant taken from the DNO's own product list.
+CIT-000014,mechanism,MEC-0081,standard_variant,SRC-0012,PDF p.16 (Sub-Market 7),supports,high,Variant taken from the DNO's own product list.
+CIT-000015,mechanism,MEC-0082,standard_variant,SRC-0012,"PDF p.14 Table 7, p.21 (Sub-Market 8)",supports,high,Variant taken from the DNO's own product list.
+CIT-000016,mechanism,MEC-0083,standard_variant,SRC-0012,"PDF p.14, p.21; flagged as window/duplicate of MEC-0082",supports,medium,Flagged in R-008 as a window or duplicate of MEC-0082; the variant is the same as MEC-0082.
+CIT-000017,mechanism,MEC-0084,standard_variant,SRC-0012,"PDF p.14, p.21; flagged as window/duplicate of MEC-0082",supports,medium,Flagged in R-008 as a window or duplicate of MEC-0082; the variant is the same as MEC-0082.
+CIT-000018,mechanism,MEC-0085,standard_variant,SRC-0044,PDF p.6,supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000019,mechanism,MEC-0086,standard_variant,SRC-0045,Section 6.1 and Table 1; also SRC-0044 PDF p.6; standard variant since FLX CP003 (SRC-0030),supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000020,mechanism,MEC-0087,standard_variant,SRC-0044,PDF p.6-7,supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000021,mechanism,MEC-0088,standard_variant,SRC-0045,Table 2 (LV SU month ahead),supports,medium,"Attributed to the 2025/26 sub-markets by matching descriptions, not by a numbered list (R-008)."
+CIT-000022,mechanism,MEC-0089,standard_variant,SRC-0013,PDF p.8,supports,medium,SPEN OU-15 is not in its 2026/27 product list (R-008).
+CIT-000023,mechanism,MEC-0090,standard_variant,SRC-0013,PDF p.8,supports,medium,SPEN OU-15 is not in its 2026/27 product list (R-008).
+CIT-000024,mechanism,MEC-0091,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000025,mechanism,MEC-0092,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000026,mechanism,MEC-0093,standard_variant,SRC-0013,PDF p.7,supports,high,Variant taken from the DNO's own product list.
+CIT-000027,mechanism,MEC-0094,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000028,mechanism,MEC-0095,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000029,mechanism,MEC-0096,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000030,mechanism,MEC-0097,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000031,mechanism,MEC-0098,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000032,mechanism,MEC-0099,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000033,mechanism,MEC-0100,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000034,mechanism,MEC-0101,standard_variant,SRC-0014,PDF p.10-11,supports,high,Variant taken from the DNO's own product list.
+CIT-000035,mechanism,MEC-0102,standard_variant,SRC-0014,PDF p.11,supports,high,Variant taken from the DNO's own product list.
+CIT-000036,mechanism,MEC-0103,standard_variant,SRC-0014,PDF p.11; FMR-PD Table 5 VA OU-2 (SRC-0026),supports,high,Variant taken from the DNO's own product list.
+CIT-000037,mechanism,MEC-0104,standard_variant,SRC-0015,PDF p.6,supports,medium,SSEN describes the 2-minute OU as procured throughout the year; the long-term label is inferred (R-008).
+CIT-000038,mechanism,MEC-0105,standard_variant,SRC-0015,"PDF p.4, p.6",supports,high,Variant taken from the DNO's own product list.
+CIT-000039,mechanism,MEC-0106,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000040,mechanism,MEC-0107,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000041,mechanism,MEC-0108,standard_variant,SRC-0015,PDF p.4,supports,high,Variant taken from the DNO's own product list.
+CIT-000042,mechanism,MEC-0109,standard_variant,SRC-0015,"PDF p.4, p.6",supports,high,Variant taken from the DNO's own product list.
+CIT-000043,mechanism,MEC-0110,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000044,mechanism,MEC-0111,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000045,mechanism,MEC-0112,standard_variant,SRC-0016,PDF p.6,supports,high,Variant taken from the DNO's own product list.
+CIT-000046,mechanism,MEC-0067,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000047,mechanism,MEC-0069,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000048,mechanism,MEC-0071,standard_variant,SRC-0029,p.9,context,medium,"ENA definition of the legacy product; the variant is recorded as a legacy code, not mapped to a current standard variant."
+CIT-000049,mechanism,MEC-0086,standard_variant,SRC-0044,PDF p.6,supports,medium,The 2025/26 NPg statement describes the same month-ahead HV tender.
+CIT-000050,mechanism,MEC-0086,standard_variant,SRC-0030,,supports,high,FLX CP003 made the SA OU-WA variant a standard variant.
+CIT-000051,mechanism,MEC-0103,standard_variant,SRC-0026,Table 5,supports,high,FMR-PD defines the variant VA OU-2. The stored name omits the word Utilisation (R-011).
+CIT-000052,organisations,ORG-0011,notes,SRC-0004,Appendix 2: Notice of Designation,supports,high,Ofgem designated Nord Pool Spot AS as a GB NEMO in December 2015; the notice gives its Norwegian company number.
+CIT-000053,organisations,ORG-0003,notes,SRC-0018,,supports,high,"Elexon acts as the flexibility market facilitator, appointed by Ofgem."
+CIT-000054,mechanism_org_role,MOR-000049,org_id,SRC-0052,s.27(6),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000055,mechanism_org_role,MOR-000054,org_id,SRC-0052,s.27(6),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000056,mechanism_org_role,MOR-000059,org_id,SRC-0052,s.8(3),supports,high,The Act defines the national system operator as the designated ISOP from 1 October 2024; that is NESO.
+CIT-000057,mechanism_org_role,MOR-000224,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000058,mechanism_org_role,MOR-000227,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000059,mechanism_org_role,MOR-000230,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000060,mechanism_org_role,MOR-000233,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000061,mechanism_org_role,MOR-000236,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000062,mechanism_org_role,MOR-000239,platform_code,SRC-0056,PDF p.3 s.1.2,supports,high,"Flexible Power is the platform SSEN uses to schedule, dispatch and settle its flexibility services."
+CIT-000063,market_info,MEC-0064,notes,SRC-0054,PDF p.4-5,context,low,"Describes EUPHEMIA in general. It does not mention GB or the SEM-GB auctions, so the claim in Notes is unconfirmed (R-026)."
+CIT-000064,market_info,MEC-0065,notes,SRC-0054,PDF p.4-5,context,low,"Describes EUPHEMIA in general. It does not mention GB or the SEM-GB auctions, so the claim in Notes is unconfirmed (R-026)."
+CIT-000065,technical,MEC-0010,aggregation_level,SRC-0048,PDF p.29,supports,medium,Assets in one Auction Unit must share a GSP Group; NESO may require the same grid supply point.
+CIT-000066,technical,MEC-0011,aggregation_level,SRC-0048,PDF p.29,supports,medium,Assets in one Auction Unit must share a GSP Group; NESO may require the same grid supply point.
+CIT-000067,mechanism,MEC-0022,category,SRC-0033,,supports,medium,"Stability Markets buy inertia and short-circuit level, not voltage support, so the category is stability."
+CIT-000068,mechanism,MEC-0023,category,SRC-0033,,supports,medium,"Stability Markets buy inertia and short-circuit level, not voltage support, so the category is stability."
+CIT-000069,mechanism,MEC-0022,commodity,SRC-0033,,supports,high,Stability Markets buy inertia and short-circuit level.
+CIT-000070,mechanism,MEC-0023,commodity,SRC-0033,,supports,high,Stability Markets buy inertia and short-circuit level.
+CIT-000071,mechanism,MEC-0023,status,SRC-0033,,contradicts,low,"NESO launched its first long-term (Y-4) stability tender in 2025, so planned may be out of date (R-006)."
+CIT-000072,mechanism,MEC-0019,status,SRC-0036,,contradicts,low,NESO says the Demand Flexibility Service replaces the Local Constraint Market from 7 October 2026 (R-006).
+CIT-000073,mechanism,MEC-0028,category,SRC-0036,,context,low,"DFS replaces the Local Constraint Market from 7 October 2026, so thermal_constraint may also apply."
+CIT-000074,mechanism,MEC-0029,mechanism_class,SRC-0022,,supports,medium,"The Capacity Market is a capacity payment scheme, not a forward contract (re-typed from Forwards)."
+CIT-000075,mechanism,MEC-0030,mechanism_class,SRC-0022,,supports,medium,"The Capacity Market is a capacity payment scheme, not a forward contract (re-typed from Forwards)."
+CIT-000076,mechanism,MEC-0029,category,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity.
+CIT-000077,mechanism,MEC-0030,category,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity.
+CIT-000078,mechanism,MEC-0029,commodity,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity (value filled where the original was blank).
+CIT-000079,mechanism,MEC-0030,commodity,SRC-0022,,supports,medium,The Capacity Market pays for reliable capacity (value filled where the original was blank).
+CIT-000080,mechanism,MEC-0031,mechanism_class,SRC-0021,,supports,medium,CfD is a government revenue support scheme (re-typed from Forwards).
+CIT-000081,mechanism,MEC-0031,category,SRC-0021,,supports,medium,CfD is a government revenue support scheme.
+CIT-000082,mechanism,MEC-0031,commodity,SRC-0021,,supports,medium,CfD generators are paid per unit of electricity produced (value filled where the original was blank).
+CIT-000083,mechanism,MEC-0032,mechanism_class,SRC-0023,,supports,medium,The LDES cap and floor is a regulated revenue support regime (re-typed from Forwards).
+CIT-000084,mechanism,MEC-0032,category,SRC-0023,,supports,medium,The LDES cap and floor regime supports investment in storage.
+CIT-000085,mechanism,MEC-0035,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000086,mechanism,MEC-0036,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000087,mechanism,MEC-0037,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000088,mechanism,MEC-0038,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000089,mechanism,MEC-0039,commodity,SRC-0010,,supports,medium,"The contracts are physically delivered through ECVNs, so the commodity is active power, not a financial exposure."
+CIT-000090,mechanism,MEC-0035,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000091,mechanism,MEC-0036,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000092,mechanism,MEC-0037,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000093,mechanism,MEC-0038,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000094,mechanism,MEC-0039,direction,SRC-0010,,contradicts,low,"Physical delivery suggests both may fit better than not_applicable (R-005, R-024)."
+CIT-000095,mechanism,MEC-0040,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000096,mechanism,MEC-0041,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000097,mechanism,MEC-0042,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000098,mechanism,MEC-0043,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000099,mechanism,MEC-0044,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000100,mechanism,MEC-0045,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000101,mechanism,MEC-0046,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000102,mechanism,MEC-0047,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000103,mechanism,MEC-0048,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000104,mechanism,MEC-0049,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000105,mechanism,MEC-0050,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000106,mechanism,MEC-0051,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000107,mechanism,MEC-0052,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000108,mechanism,MEC-0053,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000109,mechanism,MEC-0054,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000110,mechanism,MEC-0055,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000111,mechanism,MEC-0056,commodity,SRC-0009,,supports,medium,EEX lists GB Power Futures as cash settlement or physical fulfilment; the commodity is active power.
+CIT-000112,mechanism,MEC-0034,commodity,SRC-0041,para 2.13,supports,medium,Ofgem: OTC financial trades have no physical delivery and hedge spot prices; the commodity is recorded as active power.
+CIT-000113,market_info,MEC-0001,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000114,market_info,MEC-0002,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000115,market_info,MEC-0003,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000116,market_info,MEC-0004,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000117,market_info,MEC-0005,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000118,market_info,MEC-0006,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000119,market_info,MEC-0010,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000120,market_info,MEC-0011,pricing_rule,SRC-0046,PDF p.8,supports,high,One uniform clearing price per auction.
+CIT-000121,market_info,MEC-0001,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000122,market_info,MEC-0002,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000123,market_info,MEC-0003,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000124,market_info,MEC-0004,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000125,market_info,MEC-0005,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000126,market_info,MEC-0006,pricing_rule,SRC-0047,para 12.2,supports,high,Uniform clearing price.
+CIT-000127,market_info,MEC-0010,pricing_rule,SRC-0048,para 13.2 (PDF p.12),supports,high,Each contract takes the Market Clearing Price.
+CIT-000128,market_info,MEC-0011,pricing_rule,SRC-0048,para 13.2 (PDF p.12),supports,high,Each contract takes the Market Clearing Price.
+CIT-000129,market_info,MEC-0009,pricing_rule,SRC-0050,para 9.1,supports,high,One Market Clearing Price per EFA block.
+CIT-000130,market_info,MEC-0061,pricing_rule,SRC-0055,PDF p.15,supports,medium,"In continuous trading each trade takes the price of the order already in the book (a correction from pay-as-clear, see R-020)."
+CIT-000131,market_info,MEC-0001,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000132,market_info,MEC-0002,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000133,market_info,MEC-0003,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000134,market_info,MEC-0004,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000135,market_info,MEC-0005,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000136,market_info,MEC-0006,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000137,market_info,MEC-0010,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000138,market_info,MEC-0011,auction_type,SRC-0046,PDF p.8,supports,high,Described as a closed double-sided auction.
+CIT-000139,market_info,MEC-0009,auction_type,SRC-0050,paras 7-9,supports,high,A NESO buy order and provider sell orders are cleared together.
+CIT-000140,market_info,MEC-0001,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000141,market_info,MEC-0002,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000142,market_info,MEC-0003,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000143,market_info,MEC-0004,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000144,market_info,MEC-0005,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000145,market_info,MEC-0006,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000146,market_info,MEC-0010,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000147,market_info,MEC-0011,market_structure,SRC-0046,PDF p.4 (glossary),supports,high,NESO is the only buyer.
+CIT-000148,market_info,MEC-0009,market_structure,SRC-0046,PDF p.4 (glossary),supports,medium,NESO is the only buyer in the EAC rules; whether Static FFR is run on the EAC is unconfirmed (R-027).
+CIT-000149,market_info,MEC-0001,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000150,market_info,MEC-0002,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000151,market_info,MEC-0003,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000152,market_info,MEC-0004,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000153,market_info,MEC-0005,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000154,market_info,MEC-0006,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000155,market_info,MEC-0010,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000156,market_info,MEC-0011,market_objective,SRC-0046,PDF p.8,supports,high,The algorithm maximises social welfare.
+CIT-000157,market_info,MEC-0001,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000158,market_info,MEC-0002,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000159,market_info,MEC-0003,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000160,market_info,MEC-0004,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000161,market_info,MEC-0005,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000162,market_info,MEC-0006,market_objective,SRC-0047,para 9.1.1,supports,high,Matching maximises market welfare.
+CIT-000163,market_info,MEC-0010,market_objective,SRC-0048,para 10.1.1 (PDF p.9),supports,high,Matching maximises market welfare.
+CIT-000164,market_info,MEC-0011,market_objective,SRC-0048,para 10.1.1 (PDF p.9),supports,high,Matching maximises market welfare.
+CIT-000165,market_info,MEC-0009,market_objective,SRC-0050,para 9.2.1,supports,high,Total auction surplus is maximised.
+CIT-000166,technical,MEC-0010,dispatcher,SRC-0049,"PDF p.5, p.13",supports,high,NESO issues the Balancing Mechanism instructions.
+CIT-000167,technical,MEC-0011,dispatcher,SRC-0049,"PDF p.5, p.13",supports,high,NESO issues the Balancing Mechanism instructions.
+CIT-000168,technical,MEC-0033,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000169,technical,MEC-0057,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000170,technical,MEC-0058,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000171,technical,MEC-0059,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000172,technical,MEC-0060,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000173,technical,MEC-0061,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000174,technical,MEC-0062,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000175,technical,MEC-0063,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000176,technical,MEC-0064,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000177,technical,MEC-0065,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000178,technical,MEC-0066,dispatcher,SRC-0059,,supports,medium,Participants dispatch themselves to their traded positions.
+CIT-000179,technical,MEC-0001,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000180,technical,MEC-0002,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000181,technical,MEC-0003,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000182,technical,MEC-0004,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000183,technical,MEC-0005,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000184,technical,MEC-0006,aggregation_level,SRC-0047,PDF p.32,supports,medium,The rules say aggregation is within a GSP Group; NESO may tighten this to one grid supply point.
+CIT-000185,technical,MEC-0009,aggregation_level,SRC-0050,PDF p.22,supports,medium,A unit is a collection of assets with no stated location limit; national is a judgement.
+CIT-000186,market_info,MEC-0001,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000187,market_info,MEC-0002,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000188,market_info,MEC-0003,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000189,market_info,MEC-0004,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000190,market_info,MEC-0005,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000191,market_info,MEC-0006,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000192,market_info,MEC-0010,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000193,market_info,MEC-0011,co_optimised,SRC-0039,,supports,medium,EAC co-optimises day-ahead procurement of frequency response and reserve. Taken from the SOURCES note; the page was not re-read in R-023.
+CIT-000194,market_info,MEC-0007,co_optimised,SRC-0039,,context,low,"EAC co-optimises response and reserve, but the page does not list MFR or Static FFR. The value may be a copy-down (R-027)."
+CIT-000195,market_info,MEC-0009,co_optimised,SRC-0039,,context,low,"EAC co-optimises response and reserve, but the page does not list MFR or Static FFR. The value may be a copy-down (R-027)."
+CIT-000196,eligibility,ELG-000006,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000197,eligibility,ELG-000012,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000198,eligibility,ELG-000018,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000199,eligibility,ELG-000024,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000200,eligibility,ELG-000030,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000201,eligibility,ELG-000036,applies,SRC-0061,"PARTICIPANTS.csv, column Suppliers",supports,low,"The original entry was ""No?"", so the author was unsure. Not yet checked against the NESO service terms."
+CIT-000202,mechanism,MEC-0064,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.
+CIT-000203,mechanism,MEC-0065,jurisdiction,SRC-0060,,supports,high,Nord Pool describes the SEM-GB intraday auctions as coupling the GB and Irish (SEM) markets.
+CIT-000204,mechanism,MEC-0113,name,SRC-0086,"collection page, strike price and term paragraph",supports,high,Name as used by the source.
+CIT-000205,mechanism,MEC-0113,mechanism_class,SRC-0086,"collection page, strike price and term paragraph",supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000206,mechanism,MEC-0113,category,SRC-0086,"collection page, strike price and term paragraph",supports,medium,Judgement against the lookup definition.
+CIT-000207,mechanism,MEC-0113,status,SRC-0086,"collection page, strike price and term paragraph",supports,high,Status as read on 2026-11-23.
+CIT-000208,mechanism,MEC-0113,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000209,mechanism,MEC-0114,name,SRC-0085,page text,supports,high,Name as used by the source.
+CIT-000210,mechanism,MEC-0114,mechanism_class,SRC-0085,page text,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000211,mechanism,MEC-0114,category,SRC-0085,page text,supports,medium,Judgement against the lookup definition.
+CIT-000212,mechanism,MEC-0114,status,SRC-0085,page text,supports,high,Status as read on 2026-11-23.
+CIT-000213,mechanism,MEC-0114,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000214,mechanism,MEC-0115,name,SRC-0087,"Business model summary, Term length and Parties",supports,high,Name as used by the source.
+CIT-000215,mechanism,MEC-0115,mechanism_class,SRC-0087,"Business model summary, Term length and Parties",supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000216,mechanism,MEC-0115,category,SRC-0087,"Business model summary, Term length and Parties",supports,medium,Judgement against the lookup definition.
+CIT-000217,mechanism,MEC-0115,status,SRC-0087,"Business model summary, Term length and Parties",supports,high,Status as read on 2026-11-23.
+CIT-000218,mechanism,MEC-0115,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000219,mechanism,MEC-0116,name,SRC-0072,scheme page,supports,high,Name as used by the source.
+CIT-000220,mechanism,MEC-0116,mechanism_class,SRC-0072,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000221,mechanism,MEC-0116,category,SRC-0072,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000222,mechanism,MEC-0116,status,SRC-0072,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000223,mechanism,MEC-0116,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000224,mechanism,MEC-0117,name,SRC-0078,scheme page,supports,high,Name as used by the source.
+CIT-000225,mechanism,MEC-0117,mechanism_class,SRC-0078,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000226,mechanism,MEC-0117,category,SRC-0078,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000227,mechanism,MEC-0117,status,SRC-0078,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000228,mechanism,MEC-0117,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000229,mechanism,MEC-0118,name,SRC-0080,scheme page,supports,high,Name as used by the source.
+CIT-000230,mechanism,MEC-0118,mechanism_class,SRC-0080,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000231,mechanism,MEC-0118,category,SRC-0080,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000232,mechanism,MEC-0118,status,SRC-0080,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000233,mechanism,MEC-0118,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000234,mechanism,MEC-0119,name,SRC-0082,scheme page,supports,high,Name as used by the source.
+CIT-000235,mechanism,MEC-0119,mechanism_class,SRC-0082,scheme page,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000236,mechanism,MEC-0119,category,SRC-0082,scheme page,supports,medium,Judgement against the lookup definition.
+CIT-000237,mechanism,MEC-0119,status,SRC-0082,scheme page,supports,high,Status as read on 2026-11-23.
+CIT-000238,mechanism,MEC-0119,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000239,mechanism,MEC-0120,name,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,high,Name as used by the source.
+CIT-000240,mechanism,MEC-0120,mechanism_class,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000241,mechanism,MEC-0120,category,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,medium,Judgement against the lookup definition.
+CIT-000242,mechanism,MEC-0120,status,SRC-0092,Overview of the main cap and floor regime features (p.8),supports,high,Status as read on 2026-11-23.
+CIT-000243,mechanism,MEC-0120,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000244,mechanism,MEC-0121,name,SRC-0093,page text,supports,high,Name as used by the source.
+CIT-000245,mechanism,MEC-0121,mechanism_class,SRC-0093,page text,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000246,mechanism,MEC-0121,category,SRC-0093,page text,supports,medium,Judgement against the lookup definition.
+CIT-000247,mechanism,MEC-0121,status,SRC-0093,page text,supports,high,Status as read on 2026-11-23.
+CIT-000248,mechanism,MEC-0121,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000249,mechanism,MEC-0122,name,SRC-0094,consultation summary,supports,high,Name as used by the source.
+CIT-000250,mechanism,MEC-0122,mechanism_class,SRC-0094,consultation summary,supports,medium,Judgement against the lookup definition; see proposal.
+CIT-000251,mechanism,MEC-0122,category,SRC-0094,consultation summary,supports,medium,Judgement against the lookup definition.
+CIT-000252,mechanism,MEC-0122,status,SRC-0094,consultation summary,supports,high,Status as read on 2026-11-23.
+CIT-000253,mechanism,MEC-0122,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-000254,mechanism,MEC-0116,notes,SRC-0076,Closure and exit years,supports,high,"Closure 31 March 2017, grace periods to 31 March 2019, exits 2027-2037."
+CIT-000255,mechanism,MEC-0116,notes,SRC-0077,Consultation page,supports,high,Fixed price certificate consultation published 3 November 2026.
+CIT-000256,mechanism,MEC-0117,notes,SRC-0078,Closure paragraph,supports,high,Closed to new applicants from 1 April 2019.
+CIT-000257,mechanism,MEC-0118,notes,SRC-0081,Art. 3,supports,high,5 MW limit; payment duty is in licence conditions.
+CIT-000258,mechanism,MEC-0114,notes,SRC-0084,"ss.16, 19",supports,high,Designation and supplier obligation.
+CIT-000259,mechanism,MEC-0115,notes,SRC-0088,Press release,supports,high,Contracts signed 10 December 2024.
+CIT-000260,mechanism,MEC-0120,notes,SRC-0097,Consultation list,supports,high,8 October 2026 licence modification decision.
+CIT-000261,mechanism,MEC-0113,notes,SRC-0086,strike price and term,supports,high,35 years from commissioning.
+CIT-000262,mechanism_org_role,MOR-000246,*,SRC-0086,see notes,supports,high,Government collection; Secretary of State directed LCCC to offer the CfD.
+CIT-000263,mechanism_org_role,MOR-000247,*,SRC-0086,see notes,supports,high,Named as the body directed to offer the CfD.
+CIT-000264,mechanism_org_role,MOR-000249,*,SRC-0084,see notes,supports,high,Secretary of State designates the revenue collection counterparty (s.16) and the nuclear company.
+CIT-000265,mechanism_org_role,MOR-000250,*,SRC-0085,see notes,supports,high,Counterparty for the revenue collection contracts.
+CIT-000266,mechanism_org_role,MOR-000252,*,SRC-0084,see notes,supports,high,The Authority enforces requirements under the revenue regulations (s.22).
+CIT-000267,mechanism_org_role,MOR-000253,*,SRC-0087,see notes,supports,high,"Business model published by BEIS, now DESNZ."
+CIT-000268,mechanism_org_role,MOR-000254,*,SRC-0087,see notes,supports,high,DPA counterparty.
+CIT-000269,mechanism_org_role,MOR-000256,*,SRC-0072,see notes,supports,high,"Accredits stations, issues ROCs and runs the buy-out fund."
+CIT-000270,mechanism_org_role,MOR-000257,*,SRC-0074,see notes,supports,high,Secretary of State sets the obligation level through DESNZ.
+CIT-000271,mechanism_org_role,MOR-000258,*,SRC-0078,see notes,supports,high,Runs the central FIT register and levelisation.
+CIT-000272,mechanism_org_role,MOR-000259,*,SRC-0078,see notes,supports,high,DESNZ sets policy and tariff rates.
+CIT-000273,mechanism_org_role,MOR-000260,*,SRC-0080,see notes,supports,high,Publishes SEG licensee list and guidance; the Order gives it these duties (SRC-0081).
+CIT-000274,mechanism_org_role,MOR-000261,*,SRC-0082,see notes,supports,high,Administers REGO for GB.
+CIT-000275,mechanism_org_role,MOR-000262,*,SRC-0082,see notes,supports,high,Ofgem acts on behalf of DESNZ.
+CIT-000276,mechanism_org_role,MOR-000263,*,SRC-0092,see notes,supports,high,Sets and applies the regime.
+CIT-000277,mechanism_org_role,MOR-000264,*,SRC-0093,see notes,supports,high,Publisher of the factsheet. Operating body not yet named.
+CIT-000278,mechanism_org_role,MOR-000266,*,SRC-0094,see notes,supports,high,Consultation owner (the Scottish Government is also involved; not recorded).
+CIT-000279,mechanism_org_role,MOR-000268,*,SRC-0089,see notes,supports,high,Central intermediary under Ofgem decision: collects BSUoS from suppliers and pays floor top-ups (section 8). Licence conditions still being finalised.
+CIT-000280,lk_mechanism_class,certificate_scheme,definition,SRC-0072,scheme page,supports,high,ROCs issued per MWh; suppliers present or pay buy-out.
+CIT-000281,lk_mechanism_class,certificate_scheme,definition,SRC-0082,scheme page,supports,high,One REGO per MWh; proof of origin.
+CIT-000282,lk_category,decarbonisation,definition,SRC-0082,scheme page,supports,high,REGO supports fuel mix disclosure.
+CIT-000283,mechanism,MEC-0113,jurisdiction,SRC-0086,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000284,mechanism,MEC-0113,status_as_of,SRC-0086,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000285,mechanism,MEC-0114,jurisdiction,SRC-0085,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000286,mechanism,MEC-0114,status_as_of,SRC-0085,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000287,mechanism,MEC-0115,jurisdiction,SRC-0087,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000288,mechanism,MEC-0115,status_as_of,SRC-0087,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000289,mechanism,MEC-0116,jurisdiction,SRC-0072,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000290,mechanism,MEC-0116,status_as_of,SRC-0072,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000291,mechanism,MEC-0117,jurisdiction,SRC-0078,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000292,mechanism,MEC-0117,status_as_of,SRC-0078,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000293,mechanism,MEC-0118,jurisdiction,SRC-0080,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000294,mechanism,MEC-0118,status_as_of,SRC-0080,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000295,mechanism,MEC-0119,jurisdiction,SRC-0082,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000296,mechanism,MEC-0119,status_as_of,SRC-0082,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000297,mechanism,MEC-0120,jurisdiction,SRC-0092,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000298,mechanism,MEC-0120,status_as_of,SRC-0092,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000299,mechanism,MEC-0121,jurisdiction,SRC-0093,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000300,mechanism,MEC-0121,status_as_of,SRC-0093,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000301,mechanism,MEC-0122,jurisdiction,SRC-0094,,supports,medium,Judgement: the scheme or its legal basis applies in Great Britain.
+CIT-000302,mechanism,MEC-0122,status_as_of,SRC-0094,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000303,mechanism,MEC-0116,closed_to_new_entrants_from,SRC-0072,scheme page,supports,high,"Ofgem gives 1 April 2017; DESNZ (SRC-0076) says 31 March 2017, with grace periods to 31 March 2019."
+CIT-000304,mechanism,MEC-0116,closed_to_new_entrants_from,SRC-0076,page,supports,high,DESNZ words the closure as 31 March 2017.
+CIT-000305,mechanism,MEC-0117,closed_to_new_entrants_from,SRC-0078,first paragraph,supports,high,Stated by the source: closure to new applicants.
+CIT-000306,mechanism,MEC-0116,notes,SRC-0077,page,supports,high,Consultation from 3 November 2026 on fixed price certificates.
+CIT-000307,mechanism,MEC-0114,notes,SRC-0085,page text,supports,high,Final investment decision on 22 July 2025.
+CIT-000308,mechanism,MEC-0115,notes,SRC-0088,page text,supports,high,Net Zero Teesside Power contract signed 10 December 2024.
+CIT-000309,mechanism,MEC-0029,direction,SRC-0042,LK_DIRECTION,supports,high,A capacity payment has no up/down delivery direction (project convention).
+CIT-000310,mechanism,MEC-0031,direction,SRC-0042,LK_DIRECTION,supports,high,A CfD has no up/down delivery direction (project convention).
+CIT-000311,mechanism,MEC-0032,direction,SRC-0042,LK_DIRECTION,supports,high,A cap and floor has no up/down delivery direction (project convention).
+CIT-000312,mechanism,MEC-0031,notes,SRC-0065,NESO role section,supports,high,"NESO runs the CfD allocation as delivery body; rounds AR7, AR7a and AR8 are named by the source pages."
+CIT-000313,mechanism,MEC-0032,status,SRC-0090,press release,supports,high,Only a minded-to list of 16 Window 1 projects exists; no award is final.
+CIT-000314,mechanism,MEC-0032,status,SRC-0096,Window 1 timeline,supports,medium,The decision page gives no final decision.
+CIT-000315,lk_category,investment_support,definition,SRC-0092,Overview,supports,medium,The Ofgem handbook covers interconnector cap and floor as a revenue-risk reduction for network investment.
+CIT-000316,mechanism,MEC-0032,notes,SRC-0089,"paras 2.2, 2.42-2.43, section 8",supports,high,"Cap and floor with CPIH indexation, funded through BSUoS."
+CIT-000317,sub_market,SUB-000001,min_contract_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000318,sub_market,SUB-000001,max_contract_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000319,sub_market,SUB-000001,procurement_lead_time,SRC-0068,parameter table,supports,high,T-1 means a one-year lead time (the delivery year starts one year after the auction).
+CIT-000320,sub_market,SUB-000002,status,SRC-0070,Section 4,supports,high,T-4 for delivery year 2029/30 ran in March 2026.
+CIT-000321,sub_market,SUB-000002,max_contract_length,SRC-0068,table; SRC-0069 for 2030/31,supports,high,Stated by the source: contract length.
+CIT-000322,sub_market,SUB-000002,procurement_lead_time,SRC-0068,parameter table,supports,high,T-4 means a four-year lead time.
+CIT-000323,sub_market,SUB-000066,name,SRC-0063,results page,supports,high,Round or window name as used by the source.
+CIT-000324,sub_market,SUB-000066,status,SRC-0063,results page,supports,high,Status read from the source on 2026-11-23.
+CIT-000325,sub_market,SUB-000067,name,SRC-0064,results page,supports,high,Round or window name as used by the source.
+CIT-000326,sub_market,SUB-000067,status,SRC-0064,results page,supports,high,Status read from the source on 2026-11-23.
+CIT-000327,sub_market,SUB-000068,name,SRC-0062,collection page,supports,high,Round or window name as used by the source.
+CIT-000328,sub_market,SUB-000068,status,SRC-0062,collection page,supports,medium,Status read from the source on 2026-11-23.
+CIT-000329,sub_market,SUB-000069,name,SRC-0096,timeline,supports,high,Round or window name as used by the source.
+CIT-000330,sub_market,SUB-000069,status,SRC-0096,timeline,supports,medium,Status read from the source on 2026-11-23.
+CIT-000331,sub_market,SUB-000070,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000332,sub_market,SUB-000071,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000333,sub_market,SUB-000072,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000334,sub_market,SUB-000073,name,SRC-0092,scope of the handbook,supports,high,Round or window name as used by the source.
+CIT-000335,sub_market,SUB-000066,min_contract_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000336,sub_market,SUB-000066,max_contract_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000337,scheme_info,MEC-0029,legal_basis,SRC-0051,"reg 2, reg 24",supports,high,Stated by the source: legal basis.
+CIT-000338,scheme_info,MEC-0029,allocation_method,SRC-0070,"CM Rules 5.5.9, Appendix A",supports,high,Stated by the source: allocation method.
+CIT-000339,scheme_info,MEC-0029,min_agreement_length,SRC-0068,note under table,supports,high,Stated by the source: contract length.
+CIT-000340,scheme_info,MEC-0029,max_agreement_length,SRC-0068,table; SRC-0069 for 2030/31,supports,high,Stated by the source: contract length.
+CIT-000341,scheme_info,MEC-0029,notes,SRC-0067,delivery year description,supports,high,Delivery year runs 1 October to 30 September.
+CIT-000342,scheme_info,MEC-0031,legal_basis,SRC-0095,"s.6, s.13; SRC-0053 reg 2",supports,high,Stated by the source: legal basis.
+CIT-000343,scheme_info,MEC-0031,allocation_frequency,SRC-0021,collection page,supports,high,Stated by the source: allocation frequency.
+CIT-000344,scheme_info,MEC-0031,min_agreement_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000345,scheme_info,MEC-0031,max_agreement_length,SRC-0065,AR7 and AR7a section,supports,medium,Stated by the source: contract length.
+CIT-000346,scheme_info,MEC-0031,notes,SRC-0065,AR7 and AR7a section,supports,medium,Contract lengths for AR7; annual rounds from AR5 are in allocation_frequency.
+CIT-000347,scheme_info,MEC-0032,legal_basis,SRC-0091,Introduction,supports,medium,Stated by the source: legal basis.
+CIT-000348,scheme_info,MEC-0032,allocation_method,SRC-0096,timeline,supports,high,Stated by the source: allocation method.
+CIT-000349,scheme_info,MEC-0032,allocation_frequency,SRC-0090,Next steps,supports,high,Stated by the source: allocation frequency.
+CIT-000350,scheme_info,MEC-0032,min_agreement_length,SRC-0089,para 2.2,supports,high,Stated by the source: contract length.
+CIT-000351,scheme_info,MEC-0032,indexation,SRC-0089,paras 2.42-2.43,supports,high,Stated by the source: indexation.
+CIT-000352,scheme_info,MEC-0032,notes,SRC-0090,Next steps,supports,high,"Benchmark term, minded-to list and funding route."
+CIT-000353,scheme_info,MEC-0113,allocation_method,SRC-0086,collection page,supports,high,Stated by the source: counterparty.
+CIT-000354,scheme_info,MEC-0113,min_agreement_length,SRC-0086,collection page,supports,high,Stated by the source: contract length.
+CIT-000355,scheme_info,MEC-0113,max_agreement_length,SRC-0086,collection page,supports,high,Stated by the source: contract length.
+CIT-000356,scheme_info,MEC-0113,notes,SRC-0086,collection page,supports,high,Term runs from commissioning; directed by the Secretary of State.
+CIT-000357,scheme_info,MEC-0114,legal_basis,SRC-0084,Part 2,supports,high,Stated by the source: legal basis.
+CIT-000358,scheme_info,MEC-0114,notes,SRC-0084,"Part 2, s.19",supports,high,Revenue collection by levy on suppliers.
+CIT-000359,scheme_info,MEC-0115,legal_basis,SRC-0087,Energy Act 2013 and eligibility,supports,high,Stated by the source: legal basis.
+CIT-000360,scheme_info,MEC-0115,allocation_method,SRC-0087,Energy Act 2013 and eligibility,supports,medium,Stated by the source: allocation method.
+CIT-000361,scheme_info,MEC-0115,min_agreement_length,SRC-0087,Term length,supports,high,Stated by the source: contract length.
+CIT-000362,scheme_info,MEC-0115,max_agreement_length,SRC-0087,Term length,supports,high,Stated by the source: contract length.
+CIT-000363,scheme_info,MEC-0115,indexation,SRC-0087,Availability Payment table,supports,high,Stated by the source: indexation.
+CIT-000364,scheme_info,MEC-0115,notes,SRC-0087,Energy Act 2013 and eligibility,supports,medium,Business model summary of November 2022; the process may have changed.
+CIT-000365,scheme_info,MEC-0116,legal_basis,SRC-0073,"Parts 2, 8",supports,high,Stated by the source: legal basis.
+CIT-000366,scheme_info,MEC-0116,indexation,SRC-0075,indexation basis,supports,high,Stated by the source: indexation.
+CIT-000367,scheme_info,MEC-0116,notes,SRC-0076,page,supports,high,Generators leave the scheme between 2027 and 2037.
+CIT-000368,scheme_info,MEC-0117,legal_basis,SRC-0079,contents,supports,high,Stated by the source: legal basis.
+CIT-000369,scheme_info,MEC-0117,min_agreement_length,SRC-0078,End date of payments paragraph,supports,high,Stated by the source: contract length.
+CIT-000370,scheme_info,MEC-0117,max_agreement_length,SRC-0078,End date of payments paragraph,supports,high,Stated by the source: contract length.
+CIT-000371,scheme_info,MEC-0117,notes,SRC-0078,first paragraph,supports,high,Closure to new applicants and payment lengths.
+CIT-000372,scheme_info,MEC-0118,legal_basis,SRC-0081,Explanatory note,supports,high,Stated by the source: legal basis.
+CIT-000373,scheme_info,MEC-0118,price_basis,SRC-0080,Tariff rules,supports,high,Stated by the source: price basis.
+CIT-000374,scheme_info,MEC-0118,eligibility_summary,SRC-0080,page,supports,high,Stated by the source: capacity limit.
+CIT-000375,scheme_info,MEC-0118,notes,SRC-0080,page,supports,medium,The absence of a levy is inferred.
+CIT-000376,scheme_info,MEC-0119,legal_basis,SRC-0083,Part 2,supports,medium,Stated by the source: legal basis.
+CIT-000377,scheme_info,MEC-0119,allocation_method,SRC-0082,page,supports,high,Stated by the source: allocation method.
+CIT-000378,scheme_info,MEC-0119,notes,SRC-0082,page,supports,high,One certificate per MWh of eligible output.
+CIT-000379,scheme_info,MEC-0120,legal_basis,SRC-0092,Overview,supports,medium,Stated by the source: legal basis.
+CIT-000380,scheme_info,MEC-0120,allocation_method,SRC-0092,Scope of the handbook,supports,high,Stated by the source: allocation method.
+CIT-000381,scheme_info,MEC-0120,min_agreement_length,SRC-0092,Overview (p.8),supports,high,Stated by the source: contract length.
+CIT-000382,scheme_info,MEC-0120,max_agreement_length,SRC-0092,Overview (p.8),supports,high,Stated by the source: contract length.
+CIT-000383,scheme_info,MEC-0120,notes,SRC-0092,Overview,supports,high,Review frequency; the funding route was not read in full.
+CIT-000384,scheme_info,MEC-0121,legal_basis,SRC-0093,Legislative powers,supports,high,Stated by the source: legal basis.
+CIT-000385,scheme_info,MEC-0121,allocation_method,SRC-0093,Allocation,supports,high,Stated by the source: allocation method.
+CIT-000386,scheme_info,MEC-0121,notes,SRC-0093,Levy,supports,high,"Possible supplier levy, modelled on the CfD levy."
+CIT-000387,scheme_info,MEC-0122,min_agreement_length,SRC-0094,summary,supports,high,Stated by the source: contract length.
+CIT-000388,scheme_info,MEC-0122,max_agreement_length,SRC-0094,summary,supports,high,Stated by the source: contract length.
+CIT-000389,scheme_info,MEC-0122,notes,SRC-0094,summary,supports,high,Proposal in a consultation; nothing is decided.
+CIT-000390,lk_allocation_method,descending_clock_auction,definition,SRC-0070,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000391,lk_allocation_method,application_window,definition,SRC-0096,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000392,lk_allocation_method,ministerial_direction,definition,SRC-0086,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000393,lk_allocation_method,issued_on_application,definition,SRC-0082,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000394,lk_allocation_method,allocation_then_negotiation,definition,SRC-0093,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000395,lk_indexation,cpi,definition,SRC-0087,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000396,lk_indexation,cpih,definition,SRC-0089,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000397,lk_price_basis,supplier_set,definition,SRC-0080,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000398,lk_tariff_period,delivery_year,definition,SRC-0067,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000399,lk_parameter,strike_price,definition,SRC-0095,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000400,lk_parameter,capacity_awarded,definition,SRC-0063,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000401,lk_parameter,clearing_price,definition,SRC-0071,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000402,lk_parameter,capacity_procured,definition,SRC-0071,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000403,lk_parameter,target_capacity,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000404,lk_parameter,price_cap,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000405,lk_parameter,multi_year_capex_threshold,definition,SRC-0068,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000406,lk_parameter,capacity_limit,definition,SRC-0080,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000407,lk_parameter,projects_selected,definition,SRC-0090,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000408,mechanism,MEC-0123,name,SRC-0098,title page,supports,high,The report is titled Final TNUoS Tariffs and uses the name Transmission Network Use of System charges.
+CIT-000409,mechanism,MEC-0123,status,SRC-0098,p.6,supports,high,Final tariffs for 2026/27 took effect 1 April 2026.
+CIT-000410,mechanism,MEC-0123,notes,SRC-0098,p.6; p.25; p.46-47,supports,high,GBP 7.61bn recovered from generation (zonal) and demand (locational plus a residual per site per day).
+CIT-000411,mechanism,MEC-0123,mechanism_class,SRC-0098,see Market Name citation,supports,medium,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000412,mechanism,MEC-0123,category,SRC-0098,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000413,mechanism,MEC-0123,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000414,mechanism,MEC-0123,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000415,mechanism,MEC-0124,name,SRC-0113,document index,supports,high,DCUSA Schedules 16-18 hold the distribution charging methodologies.
+CIT-000416,mechanism,MEC-0124,status,SRC-0114,page text,supports,low,Ofgem treats DUoS as current and under review. Status live is an inference (R-051).
+CIT-000417,mechanism,MEC-0124,notes,SRC-0113,document index,supports,low,Methodologies are in DCUSA schedules; DNO role rows are provisional.
+CIT-000418,mechanism,MEC-0124,mechanism_class,SRC-0113,see Market Name citation,supports,medium,Classed network_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000419,mechanism,MEC-0124,category,SRC-0113,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000420,mechanism,MEC-0124,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000421,mechanism,MEC-0124,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000422,mechanism,MEC-0125,name,SRC-0099,title page,supports,high,BSUoS = Balancing Services Use of System.
+CIT-000423,mechanism,MEC-0125,status,SRC-0099,p.2,supports,high,Fixed Tariffs 7 and 8 apply April 2026 to March 2027.
+CIT-000424,mechanism,MEC-0125,notes,SRC-0099,p.10; p.5; Table 2 p.15,supports,high,Final demand only since April 2023 (CMP308); fixed tariff method; costs include balancing and internal costs.
+CIT-000425,mechanism,MEC-0125,mechanism_class,SRC-0099,see Market Name citation,supports,medium,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000426,mechanism,MEC-0125,category,SRC-0099,see Market Name citation,supports,medium,Category balancing_cost_recovery: the purpose the source gives for the charge.
+CIT-000427,mechanism,MEC-0125,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000428,mechanism,MEC-0125,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000429,mechanism,MEC-0126,name,SRC-0115,page title,supports,high,"Page is titled BSC Costs and Charges; the row name is descriptive, not an official scheme name."
+CIT-000430,mechanism,MEC-0126,status,SRC-0115,last modified 2025-12-01,supports,high,Page describes the current arrangements.
+CIT-000431,mechanism,MEC-0126,notes,SRC-0115,page text,supports,high,Funding Shares and Main/SVA Specified Charges under BSC Section D.
+CIT-000432,mechanism,MEC-0126,mechanism_class,SRC-0115,see Market Name citation,supports,medium,Classed system_charge because of how the charge is set and who pays it (lookup definition).
+CIT-000433,mechanism,MEC-0126,category,SRC-0115,see Market Name citation,supports,medium,Category balancing_cost_recovery: the purpose the source gives for the charge.
+CIT-000434,mechanism,MEC-0126,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000435,mechanism,MEC-0126,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000436,mechanism,MEC-0127,name,SRC-0105,"Part 2, Chapter 2",supports,high,Regulations provide for the supplier obligation and the interim levy rate; the name is descriptive.
+CIT-000437,mechanism,MEC-0127,status,SRC-0104,Q1 2027 bulletin,supports,high,Rate set for 1 Jan-31 Mar 2027.
+CIT-000438,mechanism,MEC-0127,notes,SRC-0104,Q4 2026 bulletin,supports,high,Q4 2026 rate cut from GBP 5.529 to 0.000/MWh from 5 November 2026.
+CIT-000439,mechanism,MEC-0127,mechanism_class,SRC-0105,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000440,mechanism,MEC-0127,category,SRC-0105,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000441,mechanism,MEC-0127,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000442,mechanism,MEC-0127,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000443,mechanism,MEC-0128,name,SRC-0112,levy table,supports,high,The LCCC CfD operational costs levy.
+CIT-000444,mechanism,MEC-0128,status,SRC-0112,timing section,supports,high,Levy takes effect 1 April 2026 for 2026/27.
+CIT-000445,mechanism,MEC-0128,notes,SRC-0112,levy table,supports,high,"Charged to suppliers; budget GBP 38,274k."
+CIT-000446,mechanism,MEC-0128,mechanism_class,SRC-0112,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000447,mechanism,MEC-0128,category,SRC-0112,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000448,mechanism,MEC-0128,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000449,mechanism,MEC-0128,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000450,mechanism,MEC-0129,name,SRC-0106,"Part 3, reg 6",supports,high,Regulation 6 is headed capacity market supplier charge.
+CIT-000451,mechanism,MEC-0129,status,SRC-0119,page text,supports,high,Monthly schedules for 2026/27 issued by end of July 2026.
+CIT-000452,mechanism,MEC-0129,notes,SRC-0119,page text,supports,high,"Based on demand 4pm-7pm on working days Nov-Feb, net of EII exemptions."
+CIT-000453,mechanism,MEC-0129,mechanism_class,SRC-0106,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000454,mechanism,MEC-0129,category,SRC-0106,see Market Name citation,supports,medium,Category capacity_adequacy: the purpose the source gives for the charge.
+CIT-000455,mechanism,MEC-0129,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000456,mechanism,MEC-0129,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000457,mechanism,MEC-0130,name,SRC-0106,"Part 3, reg 9",supports,high,Regulation 9 is headed settlement costs levy.
+CIT-000458,mechanism,MEC-0130,status,SRC-0112,ESC levy,supports,high,Budget GBP 9.112m for 2026/27.
+CIT-000459,mechanism,MEC-0130,notes,SRC-0112,ESC levy,supports,high,Funds the ESC.
+CIT-000460,mechanism,MEC-0130,mechanism_class,SRC-0106,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000461,mechanism,MEC-0130,category,SRC-0106,see Market Name citation,supports,medium,Category capacity_adequacy: the purpose the source gives for the charge.
+CIT-000462,mechanism,MEC-0130,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000463,mechanism,MEC-0130,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000464,mechanism,MEC-0131,name,SRC-0075,page text,supports,high,Suppliers pay the buy-out price for each ROC not presented; the name is descriptive.
+CIT-000465,mechanism,MEC-0131,status,SRC-0074,page text,supports,high,Obligation level published for 2026-27.
+CIT-000466,mechanism,MEC-0131,notes,SRC-0111,PDF p.1,supports,high,Government funds 75% of domestic RO costs from April 2026 to 2028-29.
+CIT-000467,mechanism,MEC-0131,mechanism_class,SRC-0075,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000468,mechanism,MEC-0131,category,SRC-0075,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000469,mechanism,MEC-0131,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000470,mechanism,MEC-0131,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000471,mechanism,MEC-0132,name,SRC-0116,page title,supports,high,Ofgem reports on Feed-in Tariff levelisation by quarter; the name is descriptive.
+CIT-000472,mechanism,MEC-0132,status,SRC-0116,page text,supports,high,Levelisation report for April-June 2026 published 31 August 2026.
+CIT-000473,mechanism,MEC-0132,notes,SRC-0116,page text,supports,low,Mechanism described from general knowledge; the spreadsheet was not opened (low confidence).
+CIT-000474,mechanism,MEC-0132,mechanism_class,SRC-0116,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000475,mechanism,MEC-0132,category,SRC-0116,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000476,mechanism,MEC-0132,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000477,mechanism,MEC-0132,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000478,mechanism,MEC-0133,name,SRC-0112,levy table,supports,high,The Nuclear RAB operational costs levy has its own rate; the interim levy rate is in SRC-0103.
+CIT-000479,mechanism,MEC-0133,status,SRC-0103,item 7,supports,high,Nuclear RAB interim levy rates confirmed through Q1 2026.
+CIT-000480,mechanism,MEC-0133,notes,SRC-0112,legislation list,supports,high,Nuclear RAB (Revenue Collection) Regulations 2023.
+CIT-000481,mechanism,MEC-0133,mechanism_class,SRC-0112,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000482,mechanism,MEC-0133,category,SRC-0112,see Market Name citation,supports,medium,Category investment_support: the purpose the source gives for the charge.
+CIT-000483,mechanism,MEC-0133,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000484,mechanism,MEC-0133,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000485,mechanism,MEC-0134,name,SRC-0101,title page,supports,high,Charging statement for the AAHEDC scheme.
+CIT-000486,mechanism,MEC-0134,status,SRC-0101,Schedule 1,supports,high,2026/27 tariff 0.044269 p/kWh.
+CIT-000487,mechanism,MEC-0134,notes,SRC-0101,"paras 1.1-1.7, 3.1",supports,high,Energy Act 2004; licence condition F8; suppliers liable.
+CIT-000488,mechanism,MEC-0134,mechanism_class,SRC-0101,see Market Name citation,supports,medium,Classed policy_levy because of how the charge is set and who pays it (lookup definition).
+CIT-000489,mechanism,MEC-0134,category,SRC-0101,see Market Name citation,supports,medium,Category network_cost_recovery: the purpose the source gives for the charge.
+CIT-000490,mechanism,MEC-0134,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000491,mechanism,MEC-0134,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000492,mechanism,MEC-0135,name,SRC-0109,page title,supports,high,Climate Change Levy rates guidance.
+CIT-000493,mechanism,MEC-0135,status,SRC-0109,rates table,supports,high,Rates set for each year to 2028.
+CIT-000494,mechanism,MEC-0135,notes,SRC-0109,rates table; exemption note,supports,high,Domestic and charity non-business supplies outside the rates; CCA holders get a 92% discount on electricity.
+CIT-000495,mechanism,MEC-0135,mechanism_class,SRC-0109,see Market Name citation,supports,medium,Classed tax because of how the charge is set and who pays it (lookup definition).
+CIT-000496,mechanism,MEC-0135,category,SRC-0109,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000497,mechanism,MEC-0135,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000498,mechanism,MEC-0135,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000499,mechanism,MEC-0136,name,SRC-0109,Carbon Price Support section,supports,high,Page lists Carbon Price Support rates.
+CIT-000500,mechanism,MEC-0136,status,SRC-0109,Carbon Price Support section,supports,high,Rates listed to 31 March 2028.
+CIT-000501,mechanism,MEC-0136,notes,SRC-0117,not opened,supports,low,Press-reported removal from April 2028; primary text unread. Low confidence.
+CIT-000502,mechanism,MEC-0136,mechanism_class,SRC-0109,see Market Name citation,supports,medium,Classed tax because of how the charge is set and who pays it (lookup definition).
+CIT-000503,mechanism,MEC-0136,category,SRC-0109,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000504,mechanism,MEC-0136,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000505,mechanism,MEC-0136,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (new LK_COMMODITY code, decision D2)."
+CIT-000506,mechanism,MEC-0137,name,SRC-0108,What is the UK ETS?,supports,high,The page uses the name UK Emissions Trading Scheme (UK ETS).
+CIT-000507,mechanism,MEC-0137,status,SRC-0108,What is the UK ETS?,supports,high,Scheme operating; maritime added from 1 July 2026.
+CIT-000508,mechanism,MEC-0137,commodity,SRC-0108,How do ETS work?,supports,high,One allowance equals one tonne of CO2e.
+CIT-000509,mechanism,MEC-0137,mechanism_class,SRC-0108,see Market Name citation,supports,medium,Classed emissions_trading because of how the charge is set and who pays it (lookup definition).
+CIT-000510,mechanism,MEC-0137,category,SRC-0108,see Market Name citation,supports,medium,Category decarbonisation: the purpose the source gives for the charge.
+CIT-000511,mechanism,MEC-0137,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-000512,mechanism_org_role,MOR-000269,role,SRC-0098,see source note,supports,high,Calculates and publishes the TNUoS tariffs under CUSC para 14.29 and bills users.
+CIT-000513,mechanism_org_role,MOR-000270,role,SRC-0098,see source note,supports,high,"Approves CUSC modifications that change the methodology (CMP463 approved for 1 April 2026, report p.9)."
+CIT-000514,mechanism_org_role,MOR-000277,role,SRC-0114,see source note,supports,high,Ofgem is reviewing DUoS reform and has granted derogations on residuals.
+CIT-000515,mechanism_org_role,MOR-000278,role,SRC-0099,see source note,supports,high,Publishes the fixed BSUoS tariffs and runs the tariff-setting process.
+CIT-000516,mechanism_org_role,MOR-000279,role,SRC-0099,see source note,supports,high,Approved CMP408/CMP415 in October 2024 (report p.5).
+CIT-000517,mechanism_org_role,MOR-000280,role,SRC-0115,see source note,supports,high,Elexon recovers its costs and its agents' costs from BSC Parties under BSC Section D.
+CIT-000518,mechanism_org_role,MOR-000281,role,SRC-0104,see source note,supports,high,"LCCC determines the interim levy rate and total reserve amount (SI 2014/2014 regs 6 and 10, per SRC-0103)."
+CIT-000519,mechanism_org_role,MOR-000282,role,SRC-0112,see source note,supports,high,The supplier obligation regulations are DESNZ policy; DESNZ responded on the levy budgets.
+CIT-000520,mechanism_org_role,MOR-000283,role,SRC-0112,see source note,supports,high,LCCC sets the operational costs levy rate from its budget (reg 23 of SI 2014/2014).
+CIT-000521,mechanism_org_role,MOR-000284,role,SRC-0112,see source note,supports,high,DESNZ consulted on and decided the LCCC budget.
+CIT-000522,mechanism_org_role,MOR-000286,role,SRC-0119,see source note,supports,high,EMRS issues each supplier a schedule of monthly charges and credit cover.
+CIT-000523,mechanism_org_role,MOR-000287,role,SRC-0112,see source note,supports,high,DESNZ owns the Capacity Market regulations and the ESC budget decision.
+CIT-000524,mechanism_org_role,MOR-000288,role,SRC-0112,see source note,supports,high,The levy funds the ESC budget (reg 9 of SI 2014/3354).
+CIT-000525,mechanism_org_role,MOR-000289,role,SRC-0112,see source note,supports,high,DESNZ consulted on and decided the ESC budget.
+CIT-000526,mechanism_org_role,MOR-000290,role,SRC-0074,see source note,supports,high,Ofgem administers the Renewables Obligation and publishes the buy-out price (SRC-0075).
+CIT-000527,mechanism_org_role,MOR-000291,role,SRC-0074,see source note,supports,high,DESNZ sets the obligation level under the Renewables Obligation Order 2015.
+CIT-000528,mechanism_org_role,MOR-000292,role,SRC-0116,see source note,supports,high,Ofgem publishes the levelisation reports for the Feed-in Tariff scheme.
+CIT-000529,mechanism_org_role,MOR-000293,role,SRC-0103,see source note,supports,high,LCCC determines the Nuclear RAB interim levy rate (Nuclear RAB (Revenue Collection) Regulations 2023 reg 5).
+CIT-000530,mechanism_org_role,MOR-000294,role,SRC-0112,see source note,supports,high,DESNZ decided the Nuclear RAB operational costs levy budget.
+CIT-000531,mechanism_org_role,MOR-000295,role,SRC-0101,see source note,supports,high,NESO sets the tariff under licence condition F8 and collects it from suppliers.
+CIT-000532,mechanism_org_role,MOR-000296,role,SRC-0101,see source note,supports,high,NESO reports to Ofgem under condition F8 Part D (statement para 1.7).
+CIT-000533,mechanism_org_role,MOR-000297,role,SRC-0109,see source note,supports,high,HMRC publishes the rates and collects the levy (the supplier charges the customer).
+CIT-000535,mechanism_org_role,MOR-000299,role,SRC-0109,see source note,supports,high,HMRC page lists the CPS rates and who is liable.
+CIT-000537,mechanism_org_role,MOR-000301,role,SRC-0108,see source note,supports,high,"The UK ETS Authority runs the scheme (members: UK, Scottish and Welsh governments and DAERA)."
+CIT-000538,organisations,ORG-0038,name,SRC-0109,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000539,organisations,ORG-0039,name,SRC-0117,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000540,organisations,ORG-0040,name,SRC-0108,see source note,supports,high,Organisation named in the source; see ORGANISATIONS notes for limits.
+CIT-000541,lk_mechanism_class,network_charge,definition,SRC-0098,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000542,lk_mechanism_class,system_charge,definition,SRC-0099,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000543,lk_mechanism_class,policy_levy,definition,SRC-0112,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000544,lk_mechanism_class,tax,definition,SRC-0109,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000545,lk_mechanism_class,emissions_trading,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000546,lk_category,network_cost_recovery,definition,SRC-0098,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000547,lk_category,balancing_cost_recovery,definition,SRC-0099,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000548,lk_category,decarbonisation,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000549,lk_commodity,emissions_allowance,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000550,lk_commodity,not_applicable,definition,SRC-0042,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000551,lk_org_type,statutory_authority,definition,SRC-0108,see source note,supports,high,Definition paraphrased from the cited source; project-defined where the source is SRC-0042.
+CIT-000552,mechanism,MEC-0123,jurisdiction,SRC-0098,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000553,mechanism,MEC-0123,status_as_of,SRC-0098,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000554,mechanism,MEC-0124,jurisdiction,SRC-0113,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000555,mechanism,MEC-0124,status_as_of,SRC-0113,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000556,mechanism,MEC-0125,jurisdiction,SRC-0099,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000557,mechanism,MEC-0125,status_as_of,SRC-0099,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000558,mechanism,MEC-0126,jurisdiction,SRC-0115,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000559,mechanism,MEC-0126,status_as_of,SRC-0115,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000560,mechanism,MEC-0127,jurisdiction,SRC-0105,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000561,mechanism,MEC-0127,status_as_of,SRC-0105,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000562,mechanism,MEC-0128,jurisdiction,SRC-0112,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000563,mechanism,MEC-0128,status_as_of,SRC-0112,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000564,mechanism,MEC-0129,jurisdiction,SRC-0106,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000565,mechanism,MEC-0129,status_as_of,SRC-0106,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000566,mechanism,MEC-0130,jurisdiction,SRC-0106,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000567,mechanism,MEC-0130,status_as_of,SRC-0106,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000568,mechanism,MEC-0131,jurisdiction,SRC-0075,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000569,mechanism,MEC-0131,status_as_of,SRC-0075,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000570,mechanism,MEC-0132,jurisdiction,SRC-0116,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000571,mechanism,MEC-0132,status_as_of,SRC-0116,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000572,mechanism,MEC-0133,jurisdiction,SRC-0112,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000573,mechanism,MEC-0133,status_as_of,SRC-0112,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000574,mechanism,MEC-0134,jurisdiction,SRC-0101,,supports,medium,Judgement: the charge or levy applies in Great Britain.
+CIT-000575,mechanism,MEC-0134,status_as_of,SRC-0101,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000576,mechanism,MEC-0135,jurisdiction,SRC-0109,,supports,low,"Judgement: UK-wide tax (project owner decision 2026-11-24, following the R-056 seed); not read from the source."
+CIT-000577,mechanism,MEC-0135,status_as_of,SRC-0109,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000578,mechanism,MEC-0136,jurisdiction,SRC-0109,,supports,low,Judgement: applies in Great Britain only (project owner decision 2026-11-24); not read from the source.
+CIT-000579,mechanism,MEC-0136,status_as_of,SRC-0109,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000580,mechanism,MEC-0137,jurisdiction,SRC-0108,,supports,low,Judgement: the UK ETS covers Great Britain power; Northern Ireland power stays in the EU ETS under the Windsor Framework (project owner decision 2026-11-24); not read from the source.
+CIT-000581,mechanism,MEC-0137,status_as_of,SRC-0108,,supports,high,Status read from the source on the stated date (accessed 2026-11-23).
+CIT-000582,charge_info,MEC-0123,governing_code,SRC-0098,p.6,supports,high,Stated by the source: governing code.
+CIT-000583,charge_info,MEC-0123,governing_code_section,SRC-0098,p.6,supports,high,Stated by the source: governing code.
+CIT-000584,charge_info,MEC-0123,charging_basis,SRC-0098,p.23-25; p.46,supports,high,Stated by the source: charging basis.
+CIT-000585,charge_info,MEC-0123,charging_unit,SRC-0098,p.23-25; p.46,supports,high,Stated by the source: charging basis.
+CIT-000586,charge_info,MEC-0123,tariff_period,SRC-0098,p.6,supports,high,Stated by the source: tariff period.
+CIT-000587,charge_info,MEC-0123,locational,SRC-0098,p.46; p.25,supports,high,Stated by the source: locational.
+CIT-000588,charge_info,MEC-0123,zone_basis,SRC-0098,p.47; Appendix H,supports,medium,Stated by the source: zone basis.
+CIT-000589,charge_info,MEC-0123,single_published_rate,SRC-0098,p.46; p.25,supports,high,Stated by the source: locational.
+CIT-000590,charge_info,MEC-0123,exemptions_summary,SRC-0098,p.28; p.26,supports,medium,Stated by the source: exemptions.
+CIT-000591,charge_info,MEC-0123,notes,SRC-0098,,supports,low,Stated by the source: rate history.
+CIT-000592,charge_info,MEC-0124,governing_code,SRC-0113,document index,supports,high,Stated by the source: governing code.
+CIT-000593,charge_info,MEC-0124,governing_code_section,SRC-0113,document index,supports,high,Stated by the source: governing code.
+CIT-000594,charge_info,MEC-0124,locational,SRC-0114,,supports,low,Stated by the source: locational.
+CIT-000595,charge_info,MEC-0124,zone_basis,SRC-0114,,supports,low,Stated by the source: locational.
+CIT-000596,charge_info,MEC-0124,notes,SRC-0114,page text,supports,high,Stated by the source: reform status.
+CIT-000597,charge_info,MEC-0125,governing_code,SRC-0099,p.5; Appendix C,supports,medium,Stated by the source: governing code.
+CIT-000598,charge_info,MEC-0125,charging_basis,SRC-0099,p.5,supports,high,Stated by the source: charging basis.
+CIT-000599,charge_info,MEC-0125,charging_unit,SRC-0099,p.5,supports,high,Stated by the source: charging basis.
+CIT-000600,charge_info,MEC-0125,tariff_period,SRC-0099,p.2,supports,high,Stated by the source: tariff period.
+CIT-000601,charge_info,MEC-0125,locational,SRC-0099,p.7-10,supports,medium,Stated by the source: locational.
+CIT-000602,charge_info,MEC-0125,single_published_rate,SRC-0099,Table 2 p.15,supports,high,Stated by the source: rate.
+CIT-000603,charge_info,MEC-0125,notes,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000604,charge_info,MEC-0126,governing_code,SRC-0115,page text,supports,high,Stated by the source: governing code.
+CIT-000605,charge_info,MEC-0126,governing_code_section,SRC-0115,page text,supports,high,Stated by the source: governing code.
+CIT-000606,charge_info,MEC-0126,charging_basis,SRC-0115,page text,supports,high,Stated by the source: charging basis.
+CIT-000607,charge_info,MEC-0126,notes,SRC-0115,page text,supports,medium,Stated by the source: tariff period.
+CIT-000608,charge_info,MEC-0127,legal_basis,SRC-0105,Part 2; SRC-0103 notes 1-2,supports,high,Stated by the source: legal basis.
+CIT-000609,charge_info,MEC-0127,governing_code,SRC-0105,Part 2; SRC-0103 notes 1-2,supports,high,Stated by the source: legal basis.
+CIT-000610,charge_info,MEC-0127,charging_basis,SRC-0103,item 3-4,supports,high,Stated by the source: charging basis.
+CIT-000611,charge_info,MEC-0127,charging_unit,SRC-0103,item 3-4,supports,high,Stated by the source: charging basis.
+CIT-000612,charge_info,MEC-0127,tariff_period,SRC-0104,page text,supports,high,Stated by the source: tariff period.
+CIT-000613,charge_info,MEC-0127,single_published_rate,SRC-0104,Q1 2027 bulletin,supports,high,Stated by the source: rate ilr.
+CIT-000614,charge_info,MEC-0127,notes,SRC-0119,,supports,low,Stated by the source: exemptions.
+CIT-000615,charge_info,MEC-0128,legal_basis,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000616,charge_info,MEC-0128,governing_code,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000617,charge_info,MEC-0128,charging_basis,SRC-0112,levy table,supports,high,Stated by the source: charging basis.
+CIT-000618,charge_info,MEC-0128,charging_unit,SRC-0112,levy table,supports,high,Stated by the source: charging basis.
+CIT-000619,charge_info,MEC-0128,single_published_rate,SRC-0112,levy table,supports,high,Stated by the source: rate.
+CIT-000620,charge_info,MEC-0129,legal_basis,SRC-0106,Part 3,supports,high,Stated by the source: legal basis.
+CIT-000621,charge_info,MEC-0129,governing_code,SRC-0106,Part 3,supports,high,Stated by the source: legal basis.
+CIT-000622,charge_info,MEC-0129,charging_basis,SRC-0119,page text,supports,high,Stated by the source: charging basis.
+CIT-000623,charge_info,MEC-0129,tariff_period,SRC-0119,page text,supports,medium,Stated by the source: tariff period.
+CIT-000624,charge_info,MEC-0129,single_published_rate,SRC-0119,page text,supports,high,Stated by the source: rate.
+CIT-000625,charge_info,MEC-0129,exemptions_summary,SRC-0119,page text,supports,high,Stated by the source: exemptions.
+CIT-000626,charge_info,MEC-0129,notes,SRC-0119,page text,supports,high,Stated by the source: rate.
+CIT-000627,charge_info,MEC-0130,legal_basis,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000628,charge_info,MEC-0130,governing_code,SRC-0112,Legislation,supports,high,Stated by the source: legal basis.
+CIT-000629,charge_info,MEC-0130,notes,SRC-0112,ESC levy,supports,high,Stated by the source: rate budget.
+CIT-000630,charge_info,MEC-0131,legal_basis,SRC-0074,page text,supports,high,Stated by the source: legal basis.
+CIT-000631,charge_info,MEC-0131,governing_code,SRC-0074,page text,supports,high,Stated by the source: legal basis.
+CIT-000632,charge_info,MEC-0131,charging_basis,SRC-0075,page text,supports,high,Stated by the source: charging basis.
+CIT-000633,charge_info,MEC-0131,charging_unit,SRC-0074,page text,supports,high,Stated by the source: rate obligation level.
+CIT-000634,charge_info,MEC-0131,tariff_period,SRC-0074,page text,supports,medium,Stated by the source: tariff period.
+CIT-000635,charge_info,MEC-0131,single_published_rate,SRC-0074,page text,supports,high,Stated by the source: rate obligation level.
+CIT-000636,charge_info,MEC-0131,notes,SRC-0075,who is liable,supports,high,Stated by the source: charged party.
+CIT-000637,charge_info,MEC-0132,legal_basis,SRC-0116,,supports,low,Stated by the source: legal basis.
+CIT-000638,charge_info,MEC-0132,governing_code,SRC-0116,,supports,low,Stated by the source: legal basis.
+CIT-000639,charge_info,MEC-0132,tariff_period,SRC-0116,page text,supports,medium,Stated by the source: tariff period.
+CIT-000640,charge_info,MEC-0132,notes,SRC-0116,,supports,low,Stated by the source: rate history.
+CIT-000641,charge_info,MEC-0133,legal_basis,SRC-0112,Legislation; SRC-0103 note 7,supports,high,Stated by the source: legal basis.
+CIT-000642,charge_info,MEC-0133,governing_code,SRC-0112,Legislation; SRC-0103 note 7,supports,high,Stated by the source: legal basis.
+CIT-000643,charge_info,MEC-0133,charging_unit,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000644,charge_info,MEC-0133,single_published_rate,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000645,charge_info,MEC-0133,notes,SRC-0103,item 7,supports,medium,Stated by the source: rate ilr.
+CIT-000646,charge_info,MEC-0134,legal_basis,SRC-0101,"paras 1.1, 1.7",supports,high,Stated by the source: legal basis.
+CIT-000647,charge_info,MEC-0134,governing_code,SRC-0101,paras 1.3-1.4,supports,high,Stated by the source: governing code.
+CIT-000648,charge_info,MEC-0134,charging_basis,SRC-0101,para 3.2,supports,high,Stated by the source: charging basis.
+CIT-000649,charge_info,MEC-0134,charging_unit,SRC-0101,Schedule 1,supports,high,Stated by the source: rate.
+CIT-000650,charge_info,MEC-0134,tariff_period,SRC-0102,p.1; SRC-0118,supports,high,Stated by the source: tariff period.
+CIT-000651,charge_info,MEC-0134,locational,SRC-0101,para 1.2,supports,high,Stated by the source: locational.
+CIT-000652,charge_info,MEC-0134,single_published_rate,SRC-0101,Schedule 1,supports,high,Stated by the source: rate.
+CIT-000653,charge_info,MEC-0134,notes,SRC-0101,para 1.2,supports,high,Stated by the source: funds scheme.
+CIT-000654,charge_info,MEC-0134,tariff_period,SRC-0118,NESO AAHEDC page,supports,medium,Rates are published by 15 July and invoiced quarterly in arrears; the NESO page also lists the charging statement.
+CIT-000655,charge_info,MEC-0135,legal_basis,SRC-0110,legislation note,supports,medium,Stated by the source: legal basis.
+CIT-000656,charge_info,MEC-0135,governing_code,SRC-0110,legislation note,supports,medium,Stated by the source: legal basis.
+CIT-000657,charge_info,MEC-0135,charging_basis,SRC-0109,rates table,supports,high,Stated by the source: charging basis.
+CIT-000658,charge_info,MEC-0135,charging_unit,SRC-0109,rates table,supports,high,Stated by the source: charging basis.
+CIT-000659,charge_info,MEC-0135,tariff_period,SRC-0109,rates table,supports,high,Stated by the source: rate.
+CIT-000660,charge_info,MEC-0135,locational,SRC-0109,rates table,supports,medium,Stated by the source: locational.
+CIT-000661,charge_info,MEC-0135,single_published_rate,SRC-0109,rates table,supports,high,Stated by the source: rate.
+CIT-000662,charge_info,MEC-0135,exemptions_summary,SRC-0109,rates table,supports,high,Stated by the source: exemptions.
+CIT-000663,charge_info,MEC-0135,notes,SRC-0109,liability note,supports,high,Stated by the source: charging body.
+CIT-000664,charge_info,MEC-0136,legal_basis,SRC-0109,,supports,low,Stated by the source: legal basis.
+CIT-000665,charge_info,MEC-0136,governing_code,SRC-0109,,supports,low,Stated by the source: legal basis.
+CIT-000666,charge_info,MEC-0136,charging_basis,SRC-0109,CPS table,supports,high,Stated by the source: charging basis.
+CIT-000667,charge_info,MEC-0136,charging_unit,SRC-0109,CPS table,supports,high,Stated by the source: rate gas.
+CIT-000668,charge_info,MEC-0136,single_published_rate,SRC-0109,CPS table,supports,high,Stated by the source: rate gas.
+CIT-000669,charge_info,MEC-0136,notes,SRC-0117,not opened,supports,low,Stated by the source: removal.
+CIT-000670,charge_info,MEC-0137,legal_basis,SRC-0107,Part 2; art 27,supports,high,Stated by the source: legal basis.
+CIT-000671,charge_info,MEC-0137,governing_code,SRC-0107,Part 2; art 27,supports,high,Stated by the source: legal basis.
+CIT-000672,charge_info,MEC-0137,charging_basis,SRC-0108,policy overview,supports,high,Stated by the source: charging basis.
+CIT-000673,charge_info,MEC-0137,tariff_period,SRC-0108,policy overview,supports,medium,Stated by the source: tariff period.
+CIT-000674,charge_info,MEC-0137,notes,SRC-0108,policy overview,supports,medium,Stated by the source: tariff period.
+CIT-000675,eligibility,ELG-000046,applies,SRC-0098,p.46; p.23,supports,high,Stated by the source: charged party.
+CIT-000676,eligibility,ELG-000047,applies,SRC-0098,p.46; p.23,supports,high,Stated by the source: charged party.
+CIT-000677,eligibility,ELG-000048,applies,SRC-0114,,supports,low,Stated by the source: charged party.
+CIT-000678,eligibility,ELG-000049,applies,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000679,eligibility,ELG-000050,applies,SRC-0099,p.10,supports,high,Stated by the source: charged party.
+CIT-000680,eligibility,ELG-000051,applies,SRC-0115,page text,supports,high,Stated by the source: charged party.
+CIT-000681,eligibility,ELG-000052,applies,SRC-0112,who pays,supports,high,Stated by the source: charged party.
+CIT-000682,eligibility,ELG-000053,applies,SRC-0112,who pays,supports,high,Stated by the source: charged party.
+CIT-000683,eligibility,ELG-000054,applies,SRC-0119,page text,supports,high,Stated by the source: charged party.
+CIT-000684,eligibility,ELG-000055,applies,SRC-0112,ESC levy,supports,high,Stated by the source: charged party.
+CIT-000685,eligibility,ELG-000056,applies,SRC-0075,who is liable,supports,high,Stated by the source: charged party.
+CIT-000686,eligibility,ELG-000057,applies,SRC-0116,,supports,low,Stated by the source: charged party.
+CIT-000687,eligibility,ELG-000058,applies,SRC-0112,levy table,supports,high,Stated by the source: charged party.
+CIT-000688,eligibility,ELG-000059,applies,SRC-0101,para 3.1,supports,high,Stated by the source: charged party.
+CIT-000689,eligibility,ELG-000060,applies,SRC-0109,exemption note,supports,high,Stated by the source: charged party.
+CIT-000690,eligibility,ELG-000061,applies,SRC-0109,liability note,supports,high,Stated by the source: charged party.
+CIT-000691,eligibility,ELG-000062,applies,SRC-0108,What is the UK ETS?,supports,high,Stated by the source: charged party.
+CIT-000692,lk_industry_code,cusc,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000693,lk_industry_code,dcusa,definition,SRC-0113,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000694,lk_industry_code,bsc,definition,SRC-0115,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000695,lk_industry_code,none,definition,SRC-0101,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000696,lk_tariff_period,financial_year,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000697,lk_tariff_period,half_year,definition,SRC-0099,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000698,lk_tariff_period,calendar_quarter,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000699,lk_tariff_period,calendar_year,definition,SRC-0108,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000700,lk_participant_type,bsc_party,definition,SRC-0115,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000701,lk_parameter,rate,definition,SRC-0099,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000702,lk_parameter,interim_levy_rate,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000703,lk_parameter,operational_cost_levy_rate,definition,SRC-0112,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000704,lk_parameter,total_reserve_amount,definition,SRC-0104,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000705,lk_parameter,budget,definition,SRC-0112,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000706,lk_parameter,total_revenue,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000707,lk_parameter,average_tariff,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000708,lk_parameter,demand_residual_tariff,definition,SRC-0098,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000709,lk_parameter,obligation_level,definition,SRC-0074,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000710,lk_parameter,buy_out_price,definition,SRC-0075,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000711,lk_parameter,mutualisation_threshold,definition,SRC-0075,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000712,lk_parameter,government_funded_share,definition,SRC-0111,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-000713,lk_org_type,tax_authority,definition,SRC-0107,HMRC guidance page,supports,medium,HMRC publishes the rates and guidance for the levy it collects; the type was added by a project owner decision of 2026-11-24.
+CIT-000714,organisations,ORG-0038,org_type,SRC-0107,HMRC guidance page,supports,medium,Project owner decision 2026-11-24: HMRC is typed tax_authority.
+CIT-000715,description,MEC-0001,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Post-fault service; 0.5 s initiation, 1 s to full delivery, 15 min duration. Procured in daily auctions on the EAC platform."
+CIT-000716,description,MEC-0001,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000717,description,MEC-0002,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Post-fault service; 0.5 s initiation, 1 s to full delivery, 15 min duration. Procured in daily auctions on the EAC platform."
+CIT-000718,description,MEC-0002,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000719,description,MEC-0003,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Pre-fault, fast-acting service for volatile periods; 0.5 s, 1 s, 30 min. Procured in daily auctions on the EAC platform."
+CIT-000720,description,MEC-0003,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000721,description,MEC-0004,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Pre-fault, fast-acting service for volatile periods; 0.5 s, 1 s, 30 min. Procured in daily auctions on the EAC platform."
+CIT-000722,description,MEC-0004,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000723,description,MEC-0005,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Slower standard pre-fault service; 2 s initiation, 10 s to full delivery, 60 min. Procured in daily auctions on the EAC platform."
+CIT-000724,description,MEC-0005,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000725,description,MEC-0006,summary_paragraph,SRC-0120,Technical requirements and procurement sections of the page,supports,high,"Slower standard pre-fault service; 2 s initiation, 10 s to full delivery, 60 min. Procured in daily auctions on the EAC platform."
+CIT-000726,description,MEC-0006,summary_paragraph,SRC-0047,"Schedule 1 defined terms: Response Products, Response Window, Auction Opening/Closing Time, Product Direction",supports,medium,"Six Response Products named; a Response Window is a four-hour block from 23:00; auctions close 14:00 on the EFA day before the service day; one market clearing price per product and window. The High/Low reading (High = response to a rise in frequency) is inferred from the Product Direction definition, which pairs upward frequency deviations with output curtailment or demand turn-up."
+CIT-000727,description,MEC-0007,summary_paragraph,SRC-0121,"Who must provide MFR, Contracting, Payment and Grid Code link sections",supports,high,Obligation set in the connection agreement and Grid Code CC 8.1/ECC 8.1 (CUSC 4.1.3); monthly holding prices via the FRPS; no daily auction.
+CIT-000728,description,MEC-0007,summary_paragraph,SRC-0038,"Glossary entries: Limited Frequency Sensitive Mode, LFSM-O, LFSM-U",supports,medium,"LFSM is frequency-insensitive until system frequency exceeds 50.4 Hz, then limited high-frequency response is required. The MFR page does not itself mention LFSM; the pairing follows the mechanism name."
+CIT-000729,description,MEC-0008,summary_paragraph,SRC-0121,"Who must provide MFR, Contracting, Payment and Grid Code link sections",supports,high,Obligation set in the connection agreement and Grid Code CC 8.1/ECC 8.1 (CUSC 4.1.3); 3-5% droop and continuous modulation; monthly holding prices via the FRPS; no daily auction.
+CIT-000730,description,MEC-0008,summary_paragraph,SRC-0038,Glossary entry: Frequency Sensitive Mode,supports,medium,"Output changes with frequency in the direction that helps recovery, providing primary, secondary and/or high-frequency response. The MFR page does not itself mention FSM; the pairing follows the mechanism name."
+CIT-000731,description,MEC-0009,summary_paragraph,SRC-0050,"Schedule 1 defined terms (Static FFR, Auction, Auction Opening Time, Availability Payment); para 5.2; paras 7-9",supports,high,"Non-dynamic response by demand reduction or generation increase triggered at a frequency level via a relay; six auctions a day, one per EFA block; availability payment; pre-qualification needs constant demand or generation, relay operation and metering."
+CIT-000800,organisations,ORG-0041,org_type,SRC-0140,page text,supports,high,Companies House registers company information and makes it public; it is an executive agency.
+CIT-000801,organisations,ORG-0042,org_type,SRC-0141,About Us section,supports,high,The National Archives is the official archive and publisher for the UK government and manages legislation.gov.uk.
+CIT-000802,organisations,ORG-0043,org_type,SRC-0142,section on the All NEMO Committee,supports,high,"Contractual decision-making body without legal personality, formed by NEMO representatives."
+CIT-000803,organisations,ORG-0044,org_type,SRC-0143,definitions list; parties page; accession deed form,supports,medium,"DCUSA Ltd is a named party to the agreement, separate from the distributors and suppliers; the text is a 2008 draft."
+CIT-000804,organisations,ORG-0044,registry_id,SRC-0144,search result,supports,high,"Company number 05812381, incorporated 10 May 2006."
+CIT-000805,organisations,ORG-0044,registry_id,SRC-0143,definitions list,supports,medium,Same registered number 5812381 in the 2008 draft agreement.
+CIT-000806,organisations,ORG-0044,notes,SRC-0146,whole letter,supports,high,ElectraLink is the DCUSA Secretariat designated by Ofgem in 2024.
+CIT-000732,mechanism,MEC-0010,*,SRC-0128,page text,context,high,NESO Quick Reserve page: describes Positive Quick Reserve and lists its current rules and terms. Moved from description.useful_references (R-089).
+CIT-000733,mechanism,MEC-0011,*,SRC-0128,page text,context,high,NESO Quick Reserve page: describes Negative Quick Reserve and lists its current rules and terms. Moved from description.useful_references (R-089).
+CIT-000807,description,MEC-0014,summary_paragraph,SRC-0147,"Overview, procurement and eligibility sections",supports,high,Headroom service procured firm at day ahead before the day-ahead energy market; single clearing price per service window in GBP/MW/hour; utilisation payment via BOA; BM Unit and at least 1 MW.
+CIT-000808,description,MEC-0015,summary_paragraph,SRC-0147,"Overview, procurement and eligibility sections",supports,high,Footroom service procured firm at day ahead; single clearing price per window in GBP/MW/hour; utilisation payment via BOA; BM Unit and at least 1 MW.
+CIT-000809,description,MEC-0016,summary_paragraph,SRC-0148,"Status, requirements, procurement and payments sections",supports,high,"3 MW minimum, 20 minute response, two hour duration; daily pay-as-clear auction for one-day contracts from 1 April 2021; availability and utilisation payments; last auction 30 March 2026; replaced by Slow Reserve."
+CIT-000810,description,MEC-0017,summary_paragraph,SRC-0149,"Service description, procurement and status sections",supports,high,"25 MW minimum, 2 minute start, ramp above 25 MW/min, 15 minute sustain; availability fee GBP/hour and utilisation payment GBP/MWh; ceases 23:00 on 17 April 2026; replaced by Quick Reserve."
+CIT-000811,description,MEC-0018,summary_paragraph,SRC-0150,Introduction and regional programme sections,supports,high,Transmission constraint management service using DER; NGED south west and UKPN south-east coast programmes; complements the BM; registration via the Single Market Platform. Live status and payment terms are not stated on the page.
+CIT-000812,milestone,MIL-000003,milestone_date,SRC-0148,Status section,supports,high,"Last STOR day-ahead auction, for the operational day 31 March 2026 05:00 to 1 April 2026 05:00."
+CIT-000813,milestone,MIL-000004,milestone_date,SRC-0149,Status section,supports,high,"OFR scheduled to cease at 23:00 (NESO page; originally due December 2025, extended to support the transition); replaced by Quick Reserve."
+CIT-000853,mechanism,MEC-0020,status,SRC-0166,Demand for Constraints entries,supports,medium,"The page lists design, commercial design (23 June 2026) and progress-to-implementation (20 October 2026) webinars and does not say the service is live, so planned stands. The 20 October slide deck could not be read (password-protected PDF)."
+CIT-000854,mechanism,MEC-0020,status_as_of,SRC-0166,Whole page,supports,high,Date the page was read.
+CIT-000855,mechanism,MEC-0021,status,SRC-0162,Decision text,supports,high,"NESO found no consumer benefit from a short-term reactive power market under current conditions, will not implement it now and will revisit in 2027 at the earliest. The old value planned is contradicted."
+CIT-000856,mechanism,MEC-0021,status,SRC-0161,Short-term day-ahead section,supports,medium,Overview page lists the short-term market with the same outcome; the Y-1 and Y-4 markets are the ones being taken forward.
+CIT-000857,mechanism,MEC-0021,status,SRC-0035,Whole page,context,medium,"The parent reactive power services page lists ORPS, ERPS and the Reactive Power Market and does not mention a day-ahead market."
+CIT-000858,mechanism,MEC-0021,status_as_of,SRC-0162,Whole page,supports,high,Date the page was read.
+CIT-000859,mechanism,MEC-0022,status,SRC-0163,"Round 1, 2 and 3 sections",supports,high,"Round 1 contracts awarded 22 November 2024 for delivery October 2025 to September 2026; round 2 awarded 24 February 2026 for 2026/27; round 3 invitation to tender open. Contracts are running, so live."
+CIT-000860,mechanism,MEC-0022,status,SRC-0165,"News item, 22 November 2024",supports,high,"First contracts under the Y-1 stability market awarded: five contracts, 5 GVA.s."
+CIT-000861,mechanism,MEC-0022,status_as_of,SRC-0163,Whole page,supports,high,Date the page was read. The latest dated item on the page is May 2026.
+CIT-000862,mechanism,MEC-0023,status,SRC-0164,Tender step list,supports,medium,"First Y-4 tender: launch notice 18 July 2025, assessments ongoing and contract award planned; services needed from 2029. No contract yet and no open window, so planned stands (a human may prefer another code)."
+CIT-000863,mechanism,MEC-0023,status,SRC-0033,Long-term section,supports,medium,Stability market page: NESO launched its first long-term tender in 2025 as the second step of the enduring Stability Market.
+CIT-000864,mechanism,MEC-0023,status_as_of,SRC-0164,Whole page,supports,high,Date the page was read.
+CIT-000865,mechanism,MEC-0018,status,SRC-0167,Whole page,context,medium,"The Megawatt Dispatch page lists service terms, guidance and business logic (latest item 12 June 2026) but does not say whether the service is live, so status is left blank."
+CIT-000866,mechanism,MEC-0001,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000867,mechanism,MEC-0002,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000868,mechanism,MEC-0003,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000869,mechanism,MEC-0004,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000870,mechanism,MEC-0005,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000871,mechanism,MEC-0006,status,SRC-0120,Whole page,supports,medium,"Page describes DC, DM and DR as services whose auctions run daily on the EAC platform; Response Services Procurement Rules v6 and Service Terms effective 31 July 2026 are listed; no closure or suspension mentioned. The page does not use the word live, so medium."
+CIT-000872,mechanism,MEC-0007,status,SRC-0121,Whole page,supports,medium,"Page describes MFR as an ongoing obligation (providers submit capabilities at prequalification; 2026-27 frequency response volumes listed). It does not name LFSM or FSM and does not use the word live, so medium."
+CIT-000873,mechanism,MEC-0008,status,SRC-0121,Whole page,supports,medium,"Page describes MFR as an ongoing obligation (providers submit capabilities at prequalification; 2026-27 frequency response volumes listed). It does not name LFSM or FSM and does not use the word live, so medium."
+CIT-000874,mechanism,MEC-0009,status,SRC-0168,Whole page,supports,high,SFFR is procured through a daily tender process; procurement rules and service terms effective 31 July 2026; no closure mentioned.
+CIT-000875,mechanism,MEC-0010,status,SRC-0128,Phase 1 section,supports,high,Phase one of Quick Reserve went live on the EAC platform on 19 November 2024; Procurement Rules v4 effective 31 March 2026 listed. Phase 2 go-live date not stated on the page.
+CIT-000876,mechanism,MEC-0011,status,SRC-0128,Phase 1 section,supports,high,Phase one of Quick Reserve went live on the EAC platform on 19 November 2024; Procurement Rules v4 effective 31 March 2026 listed. Phase 2 go-live date not stated on the page.
+CIT-000877,mechanism,MEC-0012,status,SRC-0169,Whole page,supports,medium,Ofgem approved the service terms and procurement rules on 9 October 2025; go-live notice and transition plan published; March 2026 pre-go-live webinars; linked-window guidance issued. The page text does not state the go-live date.
+CIT-000878,mechanism,MEC-0012,status,SRC-0148,Replacement notice,supports,high,"The STOR page says STOR has been replaced by Slow Reserve, so Slow Reserve is running."
+CIT-000879,mechanism,MEC-0013,status,SRC-0169,Whole page,supports,medium,Ofgem approved the service terms and procurement rules on 9 October 2025; go-live notice and transition plan published; March 2026 pre-go-live webinars; linked-window guidance issued. The page text does not state the go-live date.
+CIT-000880,mechanism,MEC-0013,status,SRC-0148,Replacement notice,supports,high,"The STOR page says STOR has been replaced by Slow Reserve, so Slow Reserve is running."
+CIT-000881,mechanism,MEC-0014,status,SRC-0147,Whole page,supports,medium,"Page describes Balancing Reserve in the present tense (day-ahead procurement of regulating reserve, existing providers section, procurement rules v3 effective 31 March 2026). No go-live or last-auction date given."
+CIT-000882,mechanism,MEC-0015,status,SRC-0147,Whole page,supports,medium,"Page describes Balancing Reserve in the present tense (day-ahead procurement of regulating reserve, existing providers section, procurement rules v3 effective 31 March 2026). No go-live or last-auction date given."
+CIT-000883,mechanism,MEC-0016,status,SRC-0148,Notice at top of page,supports,high,NESO has now ceased all procurement of STOR; last auction 30 March 2026 for the operational day 31 March 05:00 to 1 April 05:00; the service has been replaced by Slow Reserve. Contradicts the old value live.
+CIT-000884,mechanism,MEC-0017,status,SRC-0149,Closure notice,context,high,"Page still gives the closure in the future tense (will cease at 23:00 on Friday 17 April 2026) although the date has passed, and says OFR has been replaced by Quick Reserve. No source confirms the closure happened, so live is kept and status_as_of left blank."
+CIT-000885,mechanism,MEC-0025,status,SRC-0171,Project summary,supports,medium,"Project ran January 2019 to October 2023 and met all agreed objectives; a closedown report is published. This is a completed innovation project, not an operating market, so live contradicts the source. Learnings feed the restoration tenders (SRC-0172)."
+CIT-000886,mechanism,MEC-0025,status,SRC-0172,Distributed ReStart section,context,medium,Restoration tenders incorporate Distributed ReStart learnings; the restoration tenders themselves are a separate service.
+CIT-000887,mechanism,MEC-0026,status,SRC-0037,Whole page,supports,medium,"Page describes the Balancing Mechanism as a continuously open market with bids, offers and instructions issued 24/7, in the present tense. The page is undated."
+CIT-000888,mechanism,MEC-0027,status,SRC-0173,Whole page,supports,medium,"Page lists upcoming and historic trades and says new trade data is pulled every ten minutes. A notice of an interconnector trading restriction for NESO (14 May 2026; scope not read) is shown, so activity may be limited."
+CIT-000889,mechanism,MEC-0028,status,SRC-0160,Whole page,supports,high,DFS became year-round on 27 Nov 2024 and was expanded on 9 April 2026; DFS Market Information Report of August 2026 and Participation Guidance v18 (10 Aug 2026) are listed. From 7 Oct 2026 it also procures constraint management actions.
+CIT-000890,mechanism,MEC-0001,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000891,mechanism,MEC-0002,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000892,mechanism,MEC-0003,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000893,mechanism,MEC-0004,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000894,mechanism,MEC-0005,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000895,mechanism,MEC-0006,status_as_of,SRC-0120,Whole page,supports,high,Date the page was read.
+CIT-000896,mechanism,MEC-0007,status_as_of,SRC-0121,Whole page,supports,high,Date the page was read.
+CIT-000897,mechanism,MEC-0008,status_as_of,SRC-0121,Whole page,supports,high,Date the page was read.
+CIT-000898,mechanism,MEC-0009,status_as_of,SRC-0168,Whole page,supports,high,Date the page was read.
+CIT-000899,mechanism,MEC-0010,status_as_of,SRC-0128,Whole page,supports,high,Date the page was read.
+CIT-000900,mechanism,MEC-0011,status_as_of,SRC-0128,Whole page,supports,high,Date the page was read.
+CIT-000901,mechanism,MEC-0012,status_as_of,SRC-0169,Whole page,supports,high,Date the page was read.
+CIT-000902,mechanism,MEC-0013,status_as_of,SRC-0169,Whole page,supports,high,Date the page was read.
+CIT-000903,mechanism,MEC-0014,status_as_of,SRC-0147,Whole page,supports,high,Date the page was read.
+CIT-000904,mechanism,MEC-0015,status_as_of,SRC-0147,Whole page,supports,high,Date the page was read.
+CIT-000905,mechanism,MEC-0016,status_as_of,SRC-0148,Whole page,supports,high,Date the page was read.
+CIT-000906,mechanism,MEC-0025,status_as_of,SRC-0171,Whole page,supports,high,Date the page was read.
+CIT-000907,mechanism,MEC-0026,status_as_of,SRC-0037,Whole page,supports,high,Date the page was read.
+CIT-000908,mechanism,MEC-0027,status_as_of,SRC-0173,Whole page,supports,high,Date the page was read.
+CIT-000909,mechanism,MEC-0028,status_as_of,SRC-0160,Whole page,supports,high,Date the page was read.
+CIT-000930,description,MEC-0019,summary_paragraph,SRC-0036,"Purpose, procurement and status sections",supports,high,"Purpose (B6 boundary), trials 2023 and go-live December 2023, comparison with BM prices, October 2023 saving rule, July 2025 extension to January 2027, DFS replaces LCM from 7 October 2026."
+CIT-000931,description,MEC-0019,summary_paragraph,SRC-0160,"DFS page, constraint management section",supports,high,DFS adds constraint management actions from 7 October 2026; NESO no longer procures through the LCM.
+CIT-000932,description,MEC-0020,summary_paragraph,SRC-0166,Demand for Constraints items and project notice,supports,medium,Webinars 23 June 2026 (commercial design) and 20 October 2026 (progress to implementation); project not a formal procurement; no go-live date. The thermal-constraint cost purpose is read from the page's assessment wording.
+CIT-000933,description,MEC-0021,summary_paragraph,SRC-0162,Short-term D-1 page,supports,high,No consumer benefit found; not implemented now; revisit in 2027 at the earliest.
+CIT-000934,description,MEC-0021,summary_paragraph,SRC-0161,Overview of the three timescales,supports,high,"Y-4, Y-1 and D-1 timescales of the reactive power market; D-1 not being pursued."
+CIT-000935,description,MEC-0022,summary_paragraph,SRC-0163,Tender rounds table,supports,high,"Inertia in GVA.s; rounds 1 to 3, delivery years October to September, awards 22 Nov 2024 and 24 Feb 2026 (7.3 GVA.s, four providers); round 3 for 2027/28 at tender stage; EOI then ITT."
+CIT-000936,description,MEC-0022,summary_paragraph,SRC-0165,News item 22 November 2024,supports,high,"Five contracts, 5 GVA.s, delivery October 2025 to September 2026."
+CIT-000937,description,MEC-0023,summary_paragraph,SRC-0164,Overview and status steps,supports,high,"First long-term tender for services from 2029; simultaneous procurement; EOI deadline 28 April 2025; ITT launch notice 18 July 2025; assessment ongoing, award planned. Bundling of stability, voltage and restoration is read from the tender document listing."
+CIT-000938,description,MEC-0025,summary_paragraph,SRC-0191,Project overview and funding,supports,high,"Partners, January 2019 to October 2023, bottom-up DER approach, Ofgem NIC funding of 10.3 of 11.7 million GBP."
+CIT-000939,description,MEC-0025,summary_paragraph,SRC-0190,Distributed ReStart paragraph,supports,medium,Described as an initiative informing the 2022 restoration tenders and later regional procurements.
+CIT-000940,description,MEC-0027,summary_paragraph,SRC-0192,"Overview, GTMA and schedule sections",supports,high,"Trading before the BM for three purposes; half-hour blocks; forward trades day ahead to one hour ahead; GTMA, Schedule 7A (BMU) and Schedule 8 (PELI interconnector)."
+CIT-000941,description,MEC-0028,summary_paragraph,SRC-0160,Overview and key dates,supports,high,Launch winter 2022/23 after Ofgem approval 4 Nov 2022; year-round from 27 Nov 2024; 9 April 2026 changes including 0.1 MW; constraint management from 7 Oct 2026; Single Markets Platform registration.
+CIT-000942,milestone,MIL-000025,milestone_date,SRC-0036,Launch section,supports,high,Trials through 2023 and service live in December 2023.
+CIT-000943,milestone,MIL-000026,milestone_date,SRC-0191,Project dates,supports,high,Project ran January 2019 to October 2023.
+CIT-001000,mechanism,MEC-0036,status,SRC-0215,"Circular 25/144, UBL row of the contract table",supports,medium,"ICE Futures Europe notice of 1 Dec 2025 amends the UBL minimum trade size from 30 Jan 2026, so the contract was trading and continuing at that date; no later withdrawal notice was found. The notice is a schedule, so medium."
+CIT-001001,mechanism,MEC-0036,status,SRC-0010,Whole page,context,low,"ICE product page lists UBL with up to 156 consecutive monthly contracts but states no status (the page for the delisted UK Spark Spread also still shows), so context only."
+CIT-001002,mechanism,MEC-0036,status_as_of,SRC-0215,"Circular 25/144, UBL row of the contract table",supports,medium,Date the source was read.
+CIT-001003,mechanism,MEC-0038,status,SRC-0215,"Circular 25/144, UPL row of the contract table",supports,medium,"ICE Futures Europe notice of 1 Dec 2025 amends the UPL minimum trade size from 30 Jan 2026, so the contract was trading and continuing at that date; no later withdrawal notice was found."
+CIT-001004,mechanism,MEC-0038,status,SRC-0125,Whole page,context,low,ICE product page lists UPL with a 156-month listing cycle but states no status; context only.
+CIT-001005,mechanism,MEC-0038,status_as_of,SRC-0215,"Circular 25/144, UPL row of the contract table",supports,medium,Date the source was read.
+CIT-001006,mechanism,MEC-0040,status,SRC-0217,"GB Power Futures line, October 2026",supports,medium,"EEX Group monthly volumes (6 Nov 2026) report a GB Power Futures volume for October 2026; the line is not split into base, peak or TB2."
+CIT-001007,mechanism,MEC-0040,status,SRC-0009,GB Power Future section,supports,medium,"EEX power futures page lists a GB Power Future with tenors, tick size and cash or physical fulfilment; no status statement."
+CIT-001008,mechanism,MEC-0040,status_as_of,SRC-0217,"GB Power Futures line, October 2026",supports,medium,Date the source was read.
+CIT-001009,mechanism,MEC-0047,status,SRC-0217,"GB Power Futures line, October 2026",supports,medium,"EEX Group monthly volumes (6 Nov 2026) report a GB Power Futures volume for October 2026; the line is not split into base, peak or TB2."
+CIT-001010,mechanism,MEC-0047,status,SRC-0009,GB Power Future section,supports,medium,"EEX power futures page lists a GB Power Future with tenors, tick size and cash or physical fulfilment; no status statement."
+CIT-001011,mechanism,MEC-0047,status_as_of,SRC-0217,"GB Power Futures line, October 2026",supports,medium,Date the source was read.
+CIT-001012,mechanism,MEC-0057,status,SRC-0219,Intraday tables (GB intraday auction; GB IDA1 price line),supports,medium,EPEX SPOT annual results published 19 Jan 2026 report GB intraday auction volume and a GB IDA1 average price for 2025; nothing seen about a later end. Evidence is 2025 trading.
+CIT-001013,mechanism,MEC-0057,status_as_of,SRC-0219,Intraday tables (GB intraday auction; GB IDA1 price line),supports,medium,Date the source was read.
+CIT-001014,mechanism,MEC-0058,status,SRC-0219,Intraday tables (GB intraday auction; GB IDA2 price line),supports,medium,EPEX SPOT annual results published 19 Jan 2026 report GB intraday auction volume and a GB IDA2 average price for 2025; nothing seen about a later end. Evidence is 2025 trading.
+CIT-001015,mechanism,MEC-0058,status_as_of,SRC-0219,Intraday tables (GB intraday auction; GB IDA2 price line),supports,medium,Date the source was read.
+CIT-001016,mechanism,MEC-0059,status,SRC-0219,Day-ahead table (GB Day-Ahead auction DAA1; GB price line),supports,medium,EPEX SPOT annual results published 19 Jan 2026 report GB DAA1 volume and a GB average price for 2025; nothing seen about a later end. Evidence is 2025 trading.
+CIT-001017,mechanism,MEC-0059,status_as_of,SRC-0219,Day-ahead table (GB Day-Ahead auction DAA1; GB price line),supports,medium,Date the source was read.
+CIT-001018,mechanism,MEC-0060,status,SRC-0219,Day-ahead table (GB 30min Day-Ahead auction DAA2; GB Half-Hour price line),supports,medium,"EPEX SPOT annual results published 19 Jan 2026 report GB 30 min DAA2 volume and a GB Half-Hour average price for 2025, so the 30-minute auction still ran in 2025. Evidence is 2025 trading."
+CIT-001019,mechanism,MEC-0060,status_as_of,SRC-0219,Day-ahead table (GB 30min Day-Ahead auction DAA2; GB Half-Hour price line),supports,medium,Date the source was read.
+CIT-001020,mechanism,MEC-0061,status,SRC-0219,Intraday table (GB intraday continuous),supports,medium,EPEX SPOT annual results published 19 Jan 2026 report GB intraday continuous volume for 2025. Evidence is 2025 trading.
+CIT-001021,mechanism,MEC-0061,status_as_of,SRC-0219,Intraday table (GB intraday continuous),supports,medium,Date the source was read.
+CIT-001022,mechanism,MEC-0062,status,SRC-0222,Dataset file N2EX GB Day-Ahead Price,supports,high,"NESO dataset of the N2EX GB day-ahead price, updated daily; created 14 Sep 2026 and changed hours before the read."
+CIT-001023,mechanism,MEC-0062,status,SRC-0220,Section 1.2,supports,medium,Nord Pool GB day-ahead rulebook (effective 13 May 2024) provides trading through the GB Auction.
+CIT-001024,mechanism,MEC-0062,status,SRC-0221,Day-ahead distribution slide,context,medium,GB is 24% of Nord Pool day-ahead volume in June 2026; not split between the GB (N2EX) auction and the half-hourly auction.
+CIT-001025,mechanism,MEC-0062,status_as_of,SRC-0222,Dataset file N2EX GB Day-Ahead Price,supports,high,Date the source was read.
+CIT-001030,mechanism,MEC-0064,status,SRC-0223,Intraday auctions description,supports,medium,"SEMOpx says IDA-1 and IDA-2 are coupled with the GB bidding area through Moyle and EWIC (present tense, undated page); order book closes 17:30 D-1."
+CIT-001031,mechanism,MEC-0064,status,SRC-0224,Section 1.1,supports,medium,Nord Pool Intraday Market Regulations (Sept 2025) list SEM-GB IDA1 and SEM-GB IDA2.
+CIT-001032,mechanism,MEC-0064,status,SRC-0221,Intraday auctions slide,context,medium,GB is 44% of Nord Pool intraday auction volume in June 2026; not split between IDA1 and IDA2.
+CIT-001033,mechanism,MEC-0064,status_as_of,SRC-0223,Intraday auctions description,supports,medium,Date the source was read.
+CIT-001034,mechanism,MEC-0065,status,SRC-0223,Intraday auctions description,supports,medium,"SEMOpx says IDA-1 and IDA-2 are coupled with the GB bidding area through Moyle and EWIC (present tense, undated page); order book closes 08:00 D for IDA-2."
+CIT-001035,mechanism,MEC-0065,status,SRC-0224,Section 1.1,supports,medium,Nord Pool Intraday Market Regulations (Sept 2025) list SEM-GB IDA1 and SEM-GB IDA2.
+CIT-001036,mechanism,MEC-0065,status,SRC-0221,Intraday auctions slide,context,medium,GB is 44% of Nord Pool intraday auction volume in June 2026; not split between IDA1 and IDA2.
+CIT-001037,mechanism,MEC-0065,status_as_of,SRC-0223,Intraday auctions description,supports,medium,Date the source was read.
+CIT-001038,mechanism,MEC-0039,status,SRC-0215,Discontinuing UK Spark Spreads,supports,high,"ICE Futures Europe notice of 1 Dec 2025 discontinues the UK Spark Spread trade facility at close of business on 12 Dec 2025. A schedule that is now past; no source read reports it as done, so the status is unchanged (see Q1). Human decision 2026-11-30: the exchange's own delisting circular supports status closed."
+CIT-001039,mechanism,MEC-0054,status,SRC-0216,Whole notice,context,high,"EEX notice of 11 Sep 2026 confirms the TB power futures go-live for 21 Sep 2026. A schedule that is now past; no source read reports the launch as done, so the status is unchanged."
+CIT-001040,mechanism,MEC-0054,status,SRC-0218,GB row of the TBx table,context,medium,"EEX page lists GB TB2 futures with product codes and maturities, without a launch date or a status statement."
+CIT-000944,description,MEC-0026,summary_paragraph,SRC-0037,Page body,supports,high,Continuously open online auction run by NESO; bids and offers per half-hour period; gate closure then selection by price and technical parameters; Bid Offer Acceptances instruct output changes.
+CIT-000945,description,MEC-0026,summary_paragraph,SRC-0193,Page body,supports,medium,BM Units are the units of trade; bids and offers go to BSC Central Services; imbalance settlement compares contracted and metered volumes. The page does not describe selection or acceptances.
+CIT-000946,description,MEC-0033,summary_paragraph,SRC-0041,Paras 2.13 and 3.3; section 1 OTC volume figures,supports,medium,"OTC data covers trades with physical delivery; OTC bilateral trading counted among venues for liquidity; financial trades historically negligible; OTC volumes falling, especially curve products."
+CIT-000947,description,MEC-0034,summary_paragraph,SRC-0041,Paras 2.13 and 2.14,supports,high,OTC Financial trades involve no physical delivery and hedge against spot prices; historically negligible against OTC Physical in GB and most of Europe; Ofgem invites feedback on their role in GB.
+CIT-000948,description,MEC-0057,summary_paragraph,SRC-0194,GB 30 min Intraday coupled auctions with Ireland; timing diagram,supports,high,"Blind auction twice a day; order book opens 14 days ahead; GB IDA1 closes 17:30, results 18:00 (GMT/BST); 30 min contracts; GBP -450 to 4500; price tick 0.01, volume tick 0.1 MW; ECC settlement."
+CIT-000949,description,MEC-0058,summary_paragraph,SRC-0194,GB 30 min Intraday coupled auctions with Ireland; timing diagram,supports,high,"GB IDA2 closes 08:00, results 08:30 (GMT/BST); same price limits and ticks as IDA1; ECC settlement."
+CIT-000950,description,MEC-0059,summary_paragraph,SRC-0194,Local GB 60 min Day-Ahead Auction section,supports,high,Decoupled from SDAC since 31 Dec 2020; moved from 11:00 to 09:20 GMT; results from 09:30 GMT; limits -9000 to 9000 GBP/MWh; tick 0.01.
+CIT-000951,description,MEC-0060,summary_paragraph,SRC-0194,Local GB 30 min Day-Ahead Auction section,supports,high,30 min auction at 15:30 GMT; results from 15:45 GMT; limits -500 to 6000 GBP/MWh; allows half-hour contract trading and arbitrage.
+CIT-000952,description,MEC-0061,summary_paragraph,SRC-0194,Intraday continuous section,supports,high,M7 system; 24/7; GB lead time 15 minutes for 30-minute contracts; GB 30-minute contracts only; GB limits -500 to 6000; ECC nominates to the TSO.
+CIT-000953,description,MEC-0064,summary_paragraph,SRC-0060,Article body,supports,high,"Two daily auctions between GB and SEM over Moyle and East-West; IDA1 gate closure 18:30 CET, results 19:00 CET, full next day; curve, block and exclusive orders."
+CIT-000954,description,MEC-0064,summary_paragraph,SRC-0195,"Sections 1, 2.1 and 7.1-7.2",supports,medium,"SEM-GB IDA1 and IDA2 are the GB Market intraday auctions; GB prices in GBP/MWh; price from intersection of aggregated bid and offer curves. Section 7.3 names the social-welfare algorithm for SIDC auctions only, so no algorithm is claimed for SEM-GB."
+CIT-000955,description,MEC-0065,summary_paragraph,SRC-0060,Article body,supports,high,"IDA2 gate closure 09:00 CET, results 09:30 CET, delivery 12:00 to 24:00; same order types."
+CIT-000956,description,MEC-0065,summary_paragraph,SRC-0195,"Sections 1, 2.1 and 7.1-7.2",supports,medium,"As MEC-0064: GB Market auction, GBP/MWh, price from the crossing of aggregated curves."
+CIT-000957,description,MEC-0066,summary_paragraph,SRC-0008,Page body,supports,medium,Nord Pool offers GB intraday trading; markets run 24/7 all year; membership and a portfolio per market; access via Intraday Web or API. The page links to GB only indirectly.
+CIT-000958,description,MEC-0066,summary_paragraph,SRC-0195,"Sections 1.1, 2.1-2.2",supports,high,Continuous trading matches orders automatically when concurring orders are registered; ranked by price then time; GB order prices in GBP per MWh.
+CIT-001100,market_info,MEC-0068,availability_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,"Variant OU-15 is utilisation-only, so there is no availability payment."
+CIT-001101,market_info,MEC-0068,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001102,market_info,MEC-0068,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column OU-15 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001103,technical,MEC-0068,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column OU-15 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 15 minutes."
+CIT-001105,market_info,MEC-0070,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,Variant SA OU-DA is paid for availability and for utilisation.
+CIT-001106,market_info,MEC-0070,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001107,market_info,MEC-0070,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001108,market_info,MEC-0070,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001109,technical,MEC-0070,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001111,market_info,MEC-0072,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001112,market_info,MEC-0072,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001113,market_info,MEC-0072,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001114,technical,MEC-0072,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001116,market_info,MEC-0075,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001117,market_info,MEC-0075,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001118,market_info,MEC-0075,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001119,technical,MEC-0075,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001121,market_info,MEC-0077,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-WA (payment structure)",supports,high,Variant SA OU-WA is paid for availability and for utilisation.
+CIT-001122,market_info,MEC-0077,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-WA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001123,market_info,MEC-0077,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-WA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001124,market_info,MEC-0077,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-WA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001125,technical,MEC-0077,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-WA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001127,market_info,MEC-0082,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-15 (payment structure)",supports,high,Variant SA OU-15 is paid for availability and for utilisation.
+CIT-001128,market_info,MEC-0082,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-15 (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001129,market_info,MEC-0082,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-15 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001130,market_info,MEC-0082,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-15 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001131,technical,MEC-0082,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-15 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 15 minutes."
+CIT-001133,market_info,MEC-0089,availability_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,"Variant OU-15 is utilisation-only, so there is no availability payment."
+CIT-001134,market_info,MEC-0089,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001135,market_info,MEC-0089,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column OU-15 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001136,technical,MEC-0089,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column OU-15 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 15 minutes."
+CIT-001138,market_info,MEC-0091,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,Variant SA OU-DA is paid for availability and for utilisation.
+CIT-001139,market_info,MEC-0091,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001140,market_info,MEC-0091,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001141,market_info,MEC-0091,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001142,technical,MEC-0091,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001144,market_info,MEC-0092,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001145,market_info,MEC-0092,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001146,market_info,MEC-0092,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001147,technical,MEC-0092,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001149,market_info,MEC-0094,availability_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,"Variant OU-15 is utilisation-only, so there is no availability payment."
+CIT-001150,market_info,MEC-0094,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column OU-15 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001151,market_info,MEC-0094,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column OU-15 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001152,technical,MEC-0094,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column OU-15 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 15 minutes."
+CIT-001154,market_info,MEC-0096,availability_payment,SRC-0026,"Section 2.2 Table 3, column OU-2 (payment structure)",supports,high,"Variant OU-2 is utilisation-only, so there is no availability payment."
+CIT-001155,market_info,MEC-0096,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column OU-2 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001156,market_info,MEC-0096,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column OU-2 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001157,technical,MEC-0096,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column OU-2 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 2 minutes."
+CIT-001159,market_info,MEC-0098,availability_payment,SRC-0026,"Section 2.2 Table 3, column PR (payment structure)",supports,high,"Variant PR is utilisation-only, so there is no availability payment."
+CIT-001160,market_info,MEC-0098,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column PR (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001161,market_info,MEC-0098,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column PR (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001162,technical,MEC-0098,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column PR (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001164,market_info,MEC-0100,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001165,market_info,MEC-0100,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001166,market_info,MEC-0100,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001167,technical,MEC-0100,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001169,market_info,MEC-0102,availability_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-15 (payment structure)",supports,high,Variant VA OU-15 is paid for availability and for utilisation.
+CIT-001170,market_info,MEC-0102,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-15 (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001171,market_info,MEC-0102,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-15 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001172,market_info,MEC-0102,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-15 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001173,technical,MEC-0102,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column VA OU-15 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 15 minutes."
+CIT-001175,market_info,MEC-0103,availability_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-2 (payment structure)",supports,high,Variant VA OU-2 is paid for availability and for utilisation.
+CIT-001176,market_info,MEC-0103,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-2 (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001177,market_info,MEC-0103,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-2 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001178,market_info,MEC-0103,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-2 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001179,technical,MEC-0103,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column VA OU-2 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 2 minutes."
+CIT-001181,market_info,MEC-0104,availability_payment,SRC-0026,"Section 2.2 Table 3, column OU-2 (payment structure)",supports,high,"Variant OU-2 is utilisation-only, so there is no availability payment."
+CIT-001182,market_info,MEC-0104,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column OU-2 (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001183,market_info,MEC-0104,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column OU-2 (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001184,technical,MEC-0104,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column OU-2 (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is 2 minutes."
+CIT-001186,market_info,MEC-0105,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,Variant SA OU-DA is paid for availability and for utilisation.
+CIT-001187,market_info,MEC-0105,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001188,market_info,MEC-0105,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001189,market_info,MEC-0105,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001190,technical,MEC-0105,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001192,market_info,MEC-0107,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001193,market_info,MEC-0107,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001194,market_info,MEC-0107,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001195,technical,MEC-0107,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001197,market_info,MEC-0109,availability_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-WA (payment structure)",supports,high,Variant VA OU-WA is paid for availability and for utilisation.
+CIT-001198,market_info,MEC-0109,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-WA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001199,market_info,MEC-0109,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column VA OU-WA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001200,market_info,MEC-0109,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column VA OU-WA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001201,technical,MEC-0109,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column VA OU-WA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001203,market_info,MEC-0110,availability_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,Variant SA OU-DA is paid for availability and for utilisation.
+CIT-001204,market_info,MEC-0110,availability_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (availability payment unit)",supports,high,Availability is priced in pounds per MW per hour.
+CIT-001205,market_info,MEC-0110,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001206,market_info,MEC-0110,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001207,technical,MEC-0110,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SA OU-DA (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
+CIT-001209,market_info,MEC-0111,availability_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,"Variant SU is utilisation-only, so there is no availability payment."
+CIT-001210,market_info,MEC-0111,utilisation_payment,SRC-0026,"Section 2.2 Table 3, column SU (payment structure)",supports,high,All 12 variants pay for utilisation.
+CIT-001211,market_info,MEC-0111,utilisation_payment_unit,SRC-0026,"Section 2.2 Table 3, column SU (utilisation payment unit)",supports,high,Utilisation is priced in pounds per MWh for every variant.
+CIT-001212,technical,MEC-0111,max_time_to_full_delivery_s,SRC-0026,"Section 2.2 Table 3, column SU (maximum response time)",supports,high,"Maximum response time, defined as time from utilisation instruction to full output, is N/A for this variant."
