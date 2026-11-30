@@ -55,3 +55,7 @@ Wording: the EPEX times are given as "EPEX's 2024 trading brochure shows" becaus
 
 ## Test
 `python scripts/apply_research.py --item R-004 --tag r004-b4 --proposal research/proposals/2026-11-24-R-004-description-batch4.md --drafts research/drafts/R-004/batch4 --dry-run`
+
+## Applied
+
+Approved 2026-11-30 as drafted (EPEX 2024 brochure accepted at medium confidence; refresh in R-099). MEC-0060 gate closure and the SEMOpx times to R-077; BSC Section Q for MEC-0026 to R-076. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch4/` (backup `research/backups/2026-11-30-pre-r004-b4/`, CHANGE_LOG +29).

@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-006 batch 3 and R-004 batch 4 applied (main session)
+**Outcome:** done.
+**Summary:** Human approved both as recommended. Exchange statuses: 12 `live` confirmations with `status_as_of`, ICE UK Spark Spread `closed` (delisting circular), TB2 launch kept `planned`, Nord Pool half-hourly confirmation dropped. 11 summaries for the BM, OTC and exchange markets. Leads passed to R-076 and R-077. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-11-24-R-006-status-batch3.md; research/proposals/2026-11-24-R-004-description-batch4.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-24 · R-006 batch 3 · Status of exchanges, auctions and futures (MEC-0033..0066)
 **Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 13 warnings: 10 before, plus the blank SRC-0223 publisher and 2 expected X25 notes).
 **Summary:** 13 `live` confirmations with `status_as_of` 2026-11-24 (MEC-0036, 0038, 0040, 0047, 0057..0065; MEC-0063 low confidence). N2EX still runs (NESO daily dataset); the EPEX 30-minute auction ran through 2025; SEMOpx says IDA-1 and IDA-2 are coupled with GB. UK Spark Spread (ICE Circular 25/144, discontinuation 12 Dec 2025) and EEX GB TB2 (launch 21 Sep 2026) kept `live` with `planned` milestones MIL-000035/36 because no source reports them done. MEC-0033/34/35/37/66 unchanged. SOURCES +10 (SRC-0215..0224), CITATIONS +41 (CIT-001000..001040), MILESTONE +2. epexspot.com blocked automated reads (403).
