@@ -1,0 +1,10 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000037,MEC-0032,SUB-000069,application_window_opened,2025-04-08,day,actual,SRC-0096,Window 1 of the LDES cap and floor regime opened (Ofgem decision page timeline).,proposed,,
+MIL-000038,MEC-0032,SUB-000069,application_window_closed,2025-06-09,day,actual,SRC-0096,Deadline for Window 1 applications.,proposed,,
+MIL-000039,MEC-0032,SUB-000069,results_published,2026-06-26,day,actual,SRC-0090,Ofgem published minded-to decisions on 16 projects. These are provisional; final decisions are expected later in 2026.,proposed,,
+MIL-000040,MEC-0029,SUB-000001,auction_held,2026-03-04,day,actual,SRC-0067,T-1 auction for delivery year 2026/27 ended on 4 March 2026.,proposed,,
+MIL-000041,MEC-0029,SUB-000002,auction_held,2026-03-10,day,actual,SRC-0067,T-4 auction for delivery year 2029/30 ended on 10 March 2026.,proposed,,
+MIL-000042,MEC-0117,,launched,2010-04-01,day,actual,SRC-0078,The Feed-in Tariff scheme started on 1 April 2010 (Ofgem scheme page).,proposed,,
+MIL-000043,MEC-0118,,launched,2020-01-01,day,actual,SRC-0080,The Smart Export Guarantee launched on 1 January 2020.,proposed,,
+MIL-000044,MEC-0116,,launched,2002-01-01,year,actual,SRC-0072,Ofgem says the Renewables Obligation began in Great Britain in 2002 (year only); extended to Northern Ireland in 2005.,proposed,,
+MIL-000045,MEC-0120,,launched,2014-08-01,month,actual,SRC-0092,"Ofgem rolled the cap and floor regime out to new interconnectors in August 2014 (handbook, Context, p.6).",proposed,,
