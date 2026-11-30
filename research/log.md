@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-087 and R-027 · MFR and Static FFR market fields, trading period
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
+**Summary:** `min/max_trading_period_minutes` goes from 30 to 240 for DC, DM, DR High/Low and Static FFR (Response Window is a four-hour block, SRC-0047 p.27; Static FFR Guidance July 2026); QR stays at 30 (SRC-0048). Static FFR gate closure becomes 11:00 D-1 and `co_optimised` no (standalone auction, new SRC-0255). MEC-0007 auction, gate closure, trading and settlement fields are blanked (SRC-0121: Grid Code obligation with monthly holding prices); MEC-0008 gets a MARKET_INFO row with the availability payment flag and unit. 29 edits, 1 new row, SRC-0255..0257, CIT-001300..001353. Optional role deprecations (MOR-000020, 21, 24) are in `optional/`. No relationship rows exist for MEC-0007/0009, so none changed (R-041 b).
+**Proposal:** research/proposals/2026-11-30-R-087-mfr-sffr-trading-period.md (drafts research/drafts/R-087/)
+**Sources consulted:** NESO Response Procurement Rules v6 (doc 378246); Static FFR Procurement Rules v2.0 (384306), Service Terms (384301), Guidance (372476); Frequency Response Market Information Reports (321086, 321111); QR Procurement Rules v4.0 (378266); NESO MFR, SFFR and EAC pages; MFR prices spreadsheet (276961)
+**Open questions for human:** seven, in the proposal (MFR payment fields and the LFSM/FSM split, MEC-0007 settlement period, co_optimised code, role deprecations).
+**Suggested new backlog items:** R-104 (exchange and SEM auction trading periods), R-105 (Static FFR platform and a 2026 market information report), both added.
+
+---
+
+## 2026-11-30 · R-004 batch 6 · Descriptions for the CM, CfD, LDES and government schemes
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
+**Summary:** 13 `proposed` DESCRIPTION rows (MEC-0029, 0031, 0032, 0113..0122); MEC-0030 skipped (deprecated). SOURCES +2 (SRC-0230 EMRS CM page, SRC-0231 GOV.UK CfD explainer), CITATIONS +24 (CIT-001213..001236), MILESTONE +9 (MIL-000037..000045). No AR8 values or HM Treasury roles used. Contradictions recorded, not changed: the interconnector handbook puts NorthConnect (withdrawn 2022) in Window 2, and states the TNUoS route for top-ups; the GOV.UK CfD explainer says 15 years; HPC GBP 89.50 conditional vs the Sizewell C FID.
+**Proposal:** research/proposals/2026-11-30-R-004-description-batch6.md (drafts research/drafts/R-004/batch6/)
+**Sources consulted:** NESO CM and CfD pages, EMRS CM page, GOV.UK CfD, HPC, WCfD and hydrogen pages, Ofgem RO, FIT, SEG, REGO and LDES pages, the interconnector handbook and DPA summary PDFs, legislation.gov.uk (Nuclear Energy (Financing) Act 2022 Part 2; Electricity Capacity Regulations 2014 contents).
+**Open questions for human:** none
+**Suggested new backlog items:** none (leads go to R-047 and R-045).
+
 ## 2026-11-30 · R-015 and R-004 batch 5 applied (main session)
 **Outcome:** done.
 **Summary:** Human took the six decisions one by one, all as recommended. R-015: payment and response fields for the 21 standard DSO families from FMR-PD (minimum utilisation time held for R-101). R-004 batch 5: 7 futures summaries; EEX settlement and peak-tenor contradictions to R-078. Validator 0 errors, 12 warnings.
