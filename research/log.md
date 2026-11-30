@@ -16,6 +16,26 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-074 · Cite and verify the NESO frequency response rows (MEC-0001..0009)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors).
+**Summary:** 261 citations (CIT-001430..001690) and 7 new sources (SRC-0280..0286: Response Service Terms, Dynamic Provider Guidance v14, Static FFR Service Terms, MFR FAQ, CUSC section 4 v1.33, MFR prices Oct 2026, Serviced Grid Code Rev 33). 318 of 330 values in scope are now cited; 12 are unsupported. One correction: MEC-0009 `max_capacity_mw` not_applicable to 100 (Maximum Sell Size). New rows: MEC-0008 MARKET_INFO and TECHNICAL, 5 ELIGIBILITY rows. The MFR holding payment attaches to FSM (MEC-0008): CUSC 4.1.3 pays Mode A only when NESO instructs, and the NESO FAQ says LFSM is not an ancillary service and is unpaid; unit GBP/MW/h. The supplier `no` values are not supported by the service terms (optional edit to `unknown`).
+**Proposal:** research/proposals/2026-11-30-R-074-cite-neso-frequency-response.md (drafts research/drafts/R-074/)
+**Sources consulted:** https://www.neso.energy/document/{384606,276606,384301,352396,91361,276961,362676,378246,384306,372476,282401}/download; NESO Dynamic Services, MFR and SFFR pages
+**Open questions for human:** seven, in the proposal (LFSM class, LFSM payment flags, supplier values, MEC-0008 dispatcher, unit, delivery window, unsupported direction).
+**Suggested new backlog items:** R-108 (direction convention, CC.8.1), R-109 (MFR monthly prices)
+
+---
+
+## 2026-11-30 · R-004 batch 7 · DESCRIPTION summaries for the DSO families
+**Outcome:** done (pending review).
+**Summary:** Drafted 11 `proposed` DESCRIPTION rows for the non-deprecated DSO families in MEC-0067..0090 (NGED legacy Dynamic, Restore, Secure and its OU-15, SA OU-DA and SU; NPg SU, SA OU-WA, FlexAdvance and SA OU-15; SPEN OU-15), each tied to its FMR-PD product and the DNO's April 2026 statement, plus 24 citations. No new sources or milestones. Contradictions for R-068..R-070: NPg sub-market numbering (Figure 2 shows eight sub-markets, none numbered 9 or 10; SUB-000032 is Sub-market 2, LV SU), NPg direction (DTD/GTU only), NGED legacy products absent from the 2026/27 list, SPEN OU-15 not supported, FLX CP003 date (12 May 2026). Dry-run passes (validator 0 errors, 12 warnings).
+**Proposal:** research/proposals/2026-11-30-R-004-description-batch7.md
+**Sources consulted:** SRC-0011, SRC-0012, SRC-0013, SRC-0043 (re-read from the DNO PDFs); https://rulebook.elexon.co.uk/flex-market/documents/fmr-pd-product-definitions; SRC-0029 (ENA, HTTP 403, relied on the R-008 reading)
+**Open questions for human:** none that block; see the proposal's contradictions.
+**Suggested new backlog items:** none
+
+---
+
 ## 2026-11-30 · R-004 batch 6 and R-087/R-027 applied (main session)
 **Outcome:** done.
 **Summary:** Human took eight decisions one by one. Batch 6: 13 scheme summaries and 9 milestones. R-087/R-027: trading period 240 for DC/DM/DR and Static FFR; Static FFR gate closure 11:00 and not co-optimised; MFR auction fields blanked and `co_optimised` `not_applicable`; three unsupported platform roles deprecated; the MFR holding payment held for R-074. R-104 folded into R-077. `apply_research.py` allows a decided `record_status` edit. Validator 0 errors, 12 warnings.

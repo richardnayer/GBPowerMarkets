@@ -1,0 +1,262 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-001430,mechanism,MEC-0001,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DC as a service with a high and a low frequency variant (DC-H, DC-L)."
+CIT-001431,mechanism,MEC-0001,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DCH is the service-specific code for DC High; the acronym matches.
+CIT-001432,mechanism,MEC-0001,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001433,mechanism,MEC-0001,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001434,mechanism,MEC-0001,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001435,mechanism,MEC-0001,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001436,market_info,MEC-0001,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001437,market_info,MEC-0001,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001438,market_info,MEC-0001,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001439,market_info,MEC-0001,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001440,market_info,MEC-0001,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001441,market_info,MEC-0001,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001442,market_info,MEC-0001,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001443,technical,MEC-0001,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001444,technical,MEC-0001,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001445,technical,MEC-0001,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001446,technical,MEC-0001,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001447,technical,MEC-0001,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001448,technical,MEC-0001,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001449,technical,MEC-0001,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001450,technical,MEC-0001,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001451,technical,MEC-0001,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001452,technical,MEC-0001,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001453,technical,MEC-0001,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001454,technical,MEC-0001,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001455,technical,MEC-0001,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001456,technical,MEC-0001,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001457,mechanism,MEC-0002,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DC as a service with a high and a low frequency variant (DC-H, DC-L)."
+CIT-001458,mechanism,MEC-0002,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DCL is the service-specific code for DC Low; the acronym matches.
+CIT-001459,mechanism,MEC-0002,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001460,mechanism,MEC-0002,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001461,mechanism,MEC-0002,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001462,mechanism,MEC-0002,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001463,market_info,MEC-0002,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001464,market_info,MEC-0002,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001465,market_info,MEC-0002,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001466,market_info,MEC-0002,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001467,market_info,MEC-0002,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001468,market_info,MEC-0002,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001469,market_info,MEC-0002,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001470,technical,MEC-0002,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001471,technical,MEC-0002,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001472,technical,MEC-0002,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001473,technical,MEC-0002,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001474,technical,MEC-0002,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001475,technical,MEC-0002,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001476,technical,MEC-0002,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001477,technical,MEC-0002,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001478,technical,MEC-0002,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001479,technical,MEC-0002,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001480,technical,MEC-0002,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001481,technical,MEC-0002,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001482,technical,MEC-0002,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001483,technical,MEC-0002,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001484,mechanism,MEC-0003,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DM as a service with a high and a low frequency variant (DM-H, DM-L)."
+CIT-001485,mechanism,MEC-0003,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DMH is the service-specific code for DM High; the acronym matches.
+CIT-001486,mechanism,MEC-0003,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001487,mechanism,MEC-0003,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001488,mechanism,MEC-0003,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001489,mechanism,MEC-0003,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001490,market_info,MEC-0003,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001491,market_info,MEC-0003,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001492,market_info,MEC-0003,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001493,market_info,MEC-0003,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001494,market_info,MEC-0003,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001495,market_info,MEC-0003,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001496,market_info,MEC-0003,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001497,technical,MEC-0003,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001498,technical,MEC-0003,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001499,technical,MEC-0003,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001500,technical,MEC-0003,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001501,technical,MEC-0003,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001502,technical,MEC-0003,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001503,technical,MEC-0003,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001504,technical,MEC-0003,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001505,technical,MEC-0003,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001506,technical,MEC-0003,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001507,technical,MEC-0003,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001508,technical,MEC-0003,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001509,technical,MEC-0003,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001510,technical,MEC-0003,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001511,mechanism,MEC-0004,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DM as a service with a high and a low frequency variant (DM-H, DM-L)."
+CIT-001512,mechanism,MEC-0004,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DML is the service-specific code for DM Low; the acronym matches.
+CIT-001513,mechanism,MEC-0004,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001514,mechanism,MEC-0004,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001515,mechanism,MEC-0004,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001516,mechanism,MEC-0004,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001517,market_info,MEC-0004,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001518,market_info,MEC-0004,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001519,market_info,MEC-0004,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001520,market_info,MEC-0004,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001521,market_info,MEC-0004,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001522,market_info,MEC-0004,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001523,market_info,MEC-0004,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001524,technical,MEC-0004,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001525,technical,MEC-0004,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001526,technical,MEC-0004,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001527,technical,MEC-0004,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001528,technical,MEC-0004,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001529,technical,MEC-0004,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001530,technical,MEC-0004,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001531,technical,MEC-0004,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001532,technical,MEC-0004,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001533,technical,MEC-0004,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001534,technical,MEC-0004,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001535,technical,MEC-0004,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001536,technical,MEC-0004,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001537,technical,MEC-0004,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001538,mechanism,MEC-0005,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DR as a service with a high and a low frequency variant (DR-H, DR-L)."
+CIT-001539,mechanism,MEC-0005,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DRH is the service-specific code for DR High; the acronym matches.
+CIT-001540,mechanism,MEC-0005,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001541,mechanism,MEC-0005,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001542,mechanism,MEC-0005,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001543,mechanism,MEC-0005,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001544,market_info,MEC-0005,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001545,market_info,MEC-0005,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001546,market_info,MEC-0005,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001547,market_info,MEC-0005,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001548,market_info,MEC-0005,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001549,market_info,MEC-0005,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001550,market_info,MEC-0005,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001551,technical,MEC-0005,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001552,technical,MEC-0005,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001553,technical,MEC-0005,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001554,technical,MEC-0005,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001555,technical,MEC-0005,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001556,technical,MEC-0005,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001557,technical,MEC-0005,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001558,technical,MEC-0005,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001559,technical,MEC-0005,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001560,technical,MEC-0005,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001561,technical,MEC-0005,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001562,technical,MEC-0005,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001563,technical,MEC-0005,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001564,technical,MEC-0005,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001565,mechanism,MEC-0006,name,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,"The rules name DR as a service with a high and a low frequency variant (DR-H, DR-L)."
+CIT-001566,mechanism,MEC-0006,acronym,SRC-0281,"PDF p.38 (Tables 15-16, reason codes)",supports,high,The re-arm code DRL is the service-specific code for DR Low; the acronym matches.
+CIT-001567,mechanism,MEC-0006,mechanism_class,SRC-0120,Whole page (service description),supports,medium,"NESO presents DC, DM and DR as services it procures to control system frequency; fits so_ancillary_service."
+CIT-001568,mechanism,MEC-0006,category,SRC-0120,Whole page (service description),supports,medium,Page sits under Frequency Response Services and describes automatic frequency-controlled response; fits frequency_response.
+CIT-001569,mechanism,MEC-0006,jurisdiction,SRC-0046,PDF p.8 (auction design: locational granularity),supports,medium,"The EAC clears response products for the GB synchronous area, so the service is GB-only."
+CIT-001570,mechanism,MEC-0006,commodity,SRC-0280,PDF p.9-10 (defined terms: Active Power Output and/or Demand),supports,medium,Response is a change in active power output or demand.
+CIT-001571,market_info,MEC-0006,gate_closure_offset_days,SRC-0047,PDF p.18 (defined terms: Auction Closing Time),supports,high,"Closing time is 14:00 on the EFA Day immediately before the Service Day, so offset -1."
+CIT-001572,market_info,MEC-0006,co_optimised,SRC-0046,PDF p.4 and p.11 (section 4 Co-optimisation),supports,high,The EAC algorithm clears Reserve and Response products together (co-optimised procurement).
+CIT-001573,market_info,MEC-0006,min_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,"The availability payment uses a factor of 0.5 hour per Settlement Period; the half-hour length itself comes from the BSC, not restated here."
+CIT-001574,market_info,MEC-0006,max_settlement_period_minutes,SRC-0280,"PDF p.45 (Schedule 3 formula, factor 0.5 per Settlement Period)",supports,medium,As for the minimum.
+CIT-001575,market_info,MEC-0006,availability_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states payments are for availability only.
+CIT-001576,market_info,MEC-0006,utilisation_payment,SRC-0281,PDF p.6 (overview of the services),supports,high,"Payments are for availability only, so there is no separate utilisation payment."
+CIT-001577,market_info,MEC-0006,availability_payment_unit,SRC-0280,PDF p.45 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,The clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001578,technical,MEC-0006,max_initiation_time_s,SRC-0280,PDF p.37-38 (parameter table: TiMAX),supports,high,Maximum initiation time is 0.5 s for DC and DM and 2 s for DR (0.5 s when stacked).
+CIT-001579,technical,MEC-0006,max_time_to_full_delivery_s,SRC-0280,PDF p.38 (parameter table: TdMAX),supports,high,Maximum time to full delivery is 1 s for DC and DM and 10 s for DR.
+CIT-001580,technical,MEC-0006,lag_upper_bound_tolerance_s,SRC-0280,PDF p.38 (parameter table: lag upper bound tolerance),supports,high,0.05 s for DC and DM; not applicable to DR.
+CIT-001581,technical,MEC-0006,ramp_time_upper_bound_s,SRC-0280,PDF p.39 (parameter table: ramp time upper bound),supports,high,"0.5 s for DC and DM, 8 s for DR (equals TdMAX minus TiMAX)."
+CIT-001582,technical,MEC-0006,ramp_rate_lower_bound_pu_per_s,SRC-0281,PDF p.14 (Table 4: ramp rate lower bound),supports,high,Table 4 gives 2 per second for DC and DM and 0.125 per second for DR (full contracted quantity per second).
+CIT-001583,technical,MEC-0006,delivery_duration_minutes,SRC-0280,PDF p.36 (parameter table: delivery duration Tsus),supports,high,"15 minutes for DC, 30 for DM, 60 for DR."
+CIT-001584,technical,MEC-0006,min_capacity_mw,SRC-0280,PDF p.35-36 (contracted quantity: minimum 1 MW),supports,high,Minimum contracted quantity 1 MW for each service.
+CIT-001585,technical,MEC-0006,max_capacity_mw,SRC-0047,"PDF p.23 (defined terms: Maximum Sell Size, 100 MW unless NESO notifies otherwise)",supports,high,Maximum offered quantity is 100 MW per response product unless notified.
+CIT-001586,technical,MEC-0006,max_capacity_mw,SRC-0281,PDF p.6 (overview of the services),supports,high,Guidance states 100 MW maximum per response unit.
+CIT-001587,technical,MEC-0006,aggregation_level,SRC-0281,PDF p.6 (overview of the services),supports,high,Aggregation allowed when assets sit behind the same GSP Group.
+CIT-001588,technical,MEC-0006,dispatcher,SRC-0281,PDF p.6 (overview of the services),supports,medium,"Activation is automatic; NESO only sends disarm and re-arm instructions, so the provider is self-responding."
+CIT-001589,technical,MEC-0006,dispatch_method,SRC-0281,PDF p.6 (overview of the services),supports,high,Automatic activation is required from the asset.
+CIT-001590,technical,MEC-0006,pre_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001591,technical,MEC-0006,post_fault,SRC-0047,"PDF p.21 (defined terms: Dynamic Containment, Moderation, Regulation)",supports,high,DC is defined as post-fault; DM and DR as pre-fault.
+CIT-001592,eligibility,ELG-000001,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001593,eligibility,ELG-000002,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001594,eligibility,ELG-000003,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001595,eligibility,ELG-000004,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001596,eligibility,ELG-000005,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001597,eligibility,ELG-000006,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001598,eligibility,ELG-000007,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001599,eligibility,ELG-000008,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001600,eligibility,ELG-000009,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001601,eligibility,ELG-000010,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001602,eligibility,ELG-000011,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001603,eligibility,ELG-000012,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001604,eligibility,ELG-000013,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001605,eligibility,ELG-000014,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001606,eligibility,ELG-000015,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001607,eligibility,ELG-000016,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001608,eligibility,ELG-000017,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001609,eligibility,ELG-000018,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001610,eligibility,ELG-000019,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001611,eligibility,ELG-000020,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001612,eligibility,ELG-000021,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001613,eligibility,ELG-000022,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001614,eligibility,ELG-000023,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001615,eligibility,ELG-000024,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001616,eligibility,ELG-000025,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001617,eligibility,ELG-000026,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001618,eligibility,ELG-000027,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001619,eligibility,ELG-000028,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001620,eligibility,ELG-000029,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001621,eligibility,ELG-000030,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001622,eligibility,ELG-000031,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to BM-registered assets.
+CIT-001623,eligibility,ELG-000032,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Participation is open to non-BM registered assets.
+CIT-001624,eligibility,ELG-000033,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001625,eligibility,ELG-000034,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,"Automatic activation is required from generation, demand or energy-limited assets."
+CIT-001626,eligibility,ELG-000035,applies,SRC-0281,PDF p.6 (overview of the services),supports,high,Energy-limited (for example battery) assets are named as providers.
+CIT-001627,eligibility,ELG-000036,applies,SRC-0280,PDF p.9-10 and p.14 (no supplier class in the terms),context,low,"The service terms and procurement rules set eligibility by asset (BM Unit or non-BM, generation, demand, energy limited) and by registered participant; neither names electricity suppliers as excluded or included. The stored value no is not supported."
+CIT-001628,mechanism,MEC-0007,name,SRC-0283,Sections What is LFSM / What is FSM,supports,high,NESO's MFR FAQ names and defines LFSM as one of the two Grid Code frequency response modes.
+CIT-001629,mechanism,MEC-0007,acronym,SRC-0283,Section What is Mandatory Frequency Response,supports,medium,MFR is the mandatory service; LFSM is the mode. The bracketed form is the database's own label.
+CIT-001630,mechanism,MEC-0007,category,SRC-0121,Whole page,supports,medium,Page is in the Frequency Response Services section.
+CIT-001631,mechanism,MEC-0007,jurisdiction,SRC-0283,Introduction,supports,medium,NESO's obligation is to manage frequency on the GB transmission system.
+CIT-001632,mechanism,MEC-0007,commodity,SRC-0121,Opening paragraph,supports,high,Frequency Response is an automatic change in active power output in response to frequency change.
+CIT-001633,mechanism,MEC-0008,name,SRC-0283,Sections What is LFSM / What is FSM,supports,high,NESO's MFR FAQ names and defines FSM as one of the two Grid Code frequency response modes.
+CIT-001634,mechanism,MEC-0008,acronym,SRC-0283,Section What is Mandatory Frequency Response,supports,medium,MFR is the mandatory service; FSM is the mode. The bracketed form is the database's own label.
+CIT-001635,mechanism,MEC-0008,category,SRC-0121,Whole page,supports,medium,Page is in the Frequency Response Services section.
+CIT-001636,mechanism,MEC-0008,jurisdiction,SRC-0283,Introduction,supports,medium,NESO's obligation is to manage frequency on the GB transmission system.
+CIT-001637,mechanism,MEC-0008,commodity,SRC-0121,Opening paragraph,supports,high,Frequency Response is an automatic change in active power output in response to frequency change.
+CIT-001638,mechanism,MEC-0007,mechanism_class,SRC-0121,Opening paragraph and Technical requirements,supports,medium,"The obligation is set by the Grid Code and the connection agreement, so NESO requires it; fits the class definition (procures or requires)."
+CIT-001639,mechanism,MEC-0007,mechanism_class,SRC-0283,Section What is LFSM,context,medium,The FAQ says LFSM is not an ancillary service in the Grid Code sense and is not instructed. The class label so_ancillary_service may need review (question in the proposal).
+CIT-001640,mechanism,MEC-0008,mechanism_class,SRC-0121,Opening paragraph and Technical requirements,supports,medium,MFR under FSM is paid under the Mandatory Services Agreement; fits so_ancillary_service.
+CIT-001641,mechanism,MEC-0008,mechanism_class,SRC-0286,PDF p.98 (ECC.8.1 Part 1(b)),supports,medium,"Frequency control by frequency sensitive generation (ECC.6.3.7, BC3.5.1) is listed as a System Ancillary Service. The Grid Code list does not separate LFSM from FSM, so it does not by itself decide which mode earns the holding payment; the CUSC 4.1.3 instruction and the NESO FAQ do."
+CIT-001642,mechanism,MEC-0007,direction,SRC-0283,Section What is LFSM (LFSM-O and LFSM-U),supports,high,"LFSM covers a response to high frequency (LFSM-O, reduce output) and to low frequency (LFSM-U), so both directions."
+CIT-001643,mechanism,MEC-0008,direction,SRC-0121,Technical requirements (categories of response),supports,high,"MFR categories are primary and secondary (low frequency) and high frequency response, so both directions."
+CIT-001644,technical,MEC-0007,dispatcher,SRC-0283,Section What is LFSM,supports,high,LFSM is the default mode and is not explicitly instructed; the unit responds on its own.
+CIT-001645,technical,MEC-0007,dispatch_method,SRC-0283,Section What is LFSM,supports,high,LFSM requires automatic changes in active power during high or low frequency events.
+CIT-001646,market_info,MEC-0008,availability_payment,SRC-0284,PDF p.8 (para 4.1.3.8: payments are Holding Payments and Response Energy Payments); PDF p.16 (para 4.1.3.13),supports,high,Mode A Frequency Response payments for a BM Unit instructed under 4.1.3.4 comprise a holding payment (set from the monthly submitted rates). Mode A is the Mandatory Services Agreement service that the FAQ equates with FSM.
+CIT-001647,market_info,MEC-0008,availability_payment,SRC-0283,Sections What is FSM and How is MFR paid,supports,high,"FSM is the paid, instructed mode; the holding price is whatever the generator submitted through FRPS. LFSM is not an ancillary service and is not instructed."
+CIT-001648,market_info,MEC-0008,availability_payment_unit,SRC-0285,"Sheets by year, column headers (Primary, Secondary, High Frequency prices)",supports,high,Monthly holding prices per BM Unit are published in GBP/MW/h.
+CIT-001649,market_info,MEC-0008,availability_payment_unit,SRC-0283,Section How is MFR paid,context,medium,"The FAQ labels the holding payment as GBP per hour (the payment, not the price rate); the price rate is per MW per hour."
+CIT-001650,market_info,MEC-0008,utilisation_payment,SRC-0284,PDF p.8 (para 4.1.3.9A Response Energy Payment),supports,high,"A response energy payment rewards the energy actually delivered, which is a utilisation payment."
+CIT-001651,market_info,MEC-0008,utilisation_payment_unit,SRC-0283,"Section How is MFR paid (response energy payment, GBP/MWh)",supports,high,FAQ gives the response energy payment in GBP per MWh.
+CIT-001652,market_info,MEC-0008,co_optimised,SRC-0121,Submitted Data section,supports,medium,"Holding prices are submitted monthly by generators; the service is not cleared in a daily auction, so co-optimisation does not apply (as decided for MEC-0007 in R-087)."
+CIT-001653,market_info,MEC-0008,notes,SRC-0284,"PDF p.7-8 (paras 4.1.3.4, 4.1.3.8)",supports,high,Instruction by NESO and the two payment components are in CUSC 4.1.3.
+CIT-001654,technical,MEC-0008,dispatcher,SRC-0284,PDF p.7 (para 4.1.3.4: NESO may at any time instruct a User),supports,high,"NESO instructs the BM Unit to provide Mode A Frequency Response in a permitted combination of primary, secondary and high frequency response."
+CIT-001655,technical,MEC-0008,dispatch_method,SRC-0283,Section What is MFR (instructed by reason codes via EDL),supports,high,MFR is instructed with reason codes sent through the Electronic Despatch Logger; the unit then responds automatically to frequency.
+CIT-001656,mechanism,MEC-0009,name,SRC-0168,Page title and opening text,supports,high,NESO names the service Static Firm Frequency Response (SFFR).
+CIT-001657,mechanism,MEC-0009,acronym,SRC-0168,Page title,supports,high,The page uses the acronym SFFR.
+CIT-001658,mechanism,MEC-0009,mechanism_class,SRC-0168,Whole page,supports,medium,NESO procures SFFR as a response service; fits so_ancillary_service.
+CIT-001659,mechanism,MEC-0009,category,SRC-0168,Page section Frequency Response Services,supports,medium,Page is in the Frequency Response Services section.
+CIT-001660,mechanism,MEC-0009,jurisdiction,SRC-0255,PDF p.20 (auction design: locational granularity GB synchronous area),supports,medium,The auction covers the GB synchronous area.
+CIT-001661,mechanism,MEC-0009,commodity,SRC-0255,PDF p.7 (performance monitoring: active power measurement),supports,medium,Delivery is checked by active power measurement after the frequency trigger.
+CIT-001662,mechanism,MEC-0009,direction,SRC-0255,PDF p.6 (technical parameters: direction positive),supports,medium,"Direction is stated as positive, meaning an increase in output (the service acts below the 49.65 Hz trigger)."
+CIT-001663,market_info,MEC-0009,gate_closure_offset_days,SRC-0255,PDF p.21 (auction timing table: closes 11:00 D-1),supports,high,Auction closes the day before the Service Day.
+CIT-001664,market_info,MEC-0009,min_settlement_period_minutes,SRC-0282,PDF p.23 (Schedule 3: quantity x 0.5 per Settlement Period),supports,medium,Half-hour factor per Settlement Period; the length itself is from the BSC.
+CIT-001665,market_info,MEC-0009,max_settlement_period_minutes,SRC-0282,PDF p.23 (Schedule 3: quantity x 0.5 per Settlement Period),supports,medium,As for the minimum.
+CIT-001666,market_info,MEC-0009,availability_payment,SRC-0282,PDF p.7 (para 7.1 Availability Payments),supports,high,The service terms provide an Availability Payment per contract.
+CIT-001667,market_info,MEC-0009,utilisation_payment,SRC-0282,"PDF p.7 and p.23 (Availability Payments, Schedule 3 only)",supports,medium,The only payment in the terms is the Availability Payment; no utilisation payment is described.
+CIT-001668,market_info,MEC-0009,availability_payment_unit,SRC-0282,PDF p.23 (Schedule 3: Market Clearing Price in GBP/MW/h),supports,high,Clearing price used for the availability payment is in GBP per MW per hour.
+CIT-001669,technical,MEC-0009,max_time_to_full_delivery_s,SRC-0255,PDF p.6 (technical parameters: time to full delivery up to 30 s),supports,high,Full contracted output within 30 seconds of the trigger.
+CIT-001670,technical,MEC-0009,delivery_duration_minutes,SRC-0282,PDF p.20 (defined terms: Maximum Response Period 1800 s),supports,high,Output is sustained for 1800 seconds (30 minutes) after the trigger.
+CIT-001671,technical,MEC-0009,delivery_duration_minutes,SRC-0255,PDF p.6 (technical parameters: maximum response period 30 minutes),supports,high,Guidance gives 30 minutes.
+CIT-001672,technical,MEC-0009,min_capacity_mw,SRC-0050,PDF p.7 (para 8.4.5: offered quantity not less than 0.1 MW),supports,high,Minimum offered quantity 0.1 MW.
+CIT-001673,technical,MEC-0009,min_capacity_mw,SRC-0255,PDF p.6 (technical parameters: minimum contract size 0.1 MW),supports,high,Guidance gives 0.1 MW.
+CIT-001674,technical,MEC-0009,max_capacity_mw,SRC-0050,"PDF p.20 (defined terms: Maximum Sell Size, 100 MW unless notified)",contradicts,high,The stored value not_applicable is contradicted: the rules cap the contracted quantity of a Static FFR Unit at 100 MW unless NESO notifies otherwise. The correction to 100 is drafted.
+CIT-001675,technical,MEC-0009,max_capacity_mw,SRC-0050,"PDF p.20 (defined terms: Maximum Sell Size, 100 MW unless notified)",supports,high,New value 100 MW (see the contradicting citation for the old value).
+CIT-001676,technical,MEC-0009,aggregation_level,SRC-0255,"PDF p.7 (technical parameters: aggregation allowed, nationally)",supports,high,Aggregation is allowed anywhere in GB.
+CIT-001677,technical,MEC-0009,dispatcher,SRC-0255,PDF p.6 (technical parameters: dispatch mechanism is frequency trigger breach),supports,high,A relay trips at the trigger frequency; nobody instructs delivery.
+CIT-001678,technical,MEC-0009,dispatch_method,SRC-0255,PDF p.6 (technical parameters: dispatch mechanism),supports,high,Dispatch is by the frequency trigger (49.65 Hz at present).
+CIT-001679,technical,MEC-0009,pre_fault,SRC-0255,PDF p.4 (introduction: post-fault delivery),supports,high,SFFR is post-fault delivery.
+CIT-001680,technical,MEC-0009,post_fault,SRC-0255,PDF p.4 (introduction: post-fault delivery),supports,high,SFFR provides post-fault delivery when frequency passes below the trigger.
+CIT-001681,eligibility,ELG-000037,applies,SRC-0255,PDF p.6 (provider eligibility: Non-BM and BM units),supports,high,Both BM and non-BM units are eligible.
+CIT-001682,eligibility,ELG-000038,applies,SRC-0255,PDF p.6 (provider eligibility: Non-BM and BM units),supports,high,Both BM and non-BM units are eligible.
+CIT-001683,eligibility,ELG-000039,applies,SRC-0282,PDF p.11 (para 15.2: generation profile of the unit),supports,medium,The terms describe the unit by its generation or demand profile.
+CIT-001684,eligibility,ELG-000040,applies,SRC-0282,PDF p.12 (response by reducing demand),supports,medium,The terms provide for delivering response by reducing demand.
+CIT-001685,eligibility,ELG-000041,applies,SRC-0255,PDF p.34 (state of energy: providers managing energy limited assets),supports,medium,Guidance addresses providers managing energy limited assets.
+CIT-001686,eligibility,ELG-000063,applies,SRC-0283,Section What is LFSM (the BMU should be operating in LFSM),supports,high,NESO states a BMU should be in LFSM unless instructed otherwise.
+CIT-001687,eligibility,ELG-000064,applies,SRC-0283,Section What is LFSM (applies to Generators owning Power Stations of any size),supports,high,LFSM applies to generators of Type A to D power generating modules.
+CIT-001688,eligibility,ELG-000065,applies,SRC-0283,Section What is LFSM (Electricity Storage Modules in export mode),supports,high,LFSM-O applies to Electricity Storage Modules when exporting.
+CIT-001689,eligibility,ELG-000066,applies,SRC-0283,Section What is MFR (providers of MFR are BMUs),supports,high,NESO states MFR providers are Balancing Mechanism Units.
+CIT-001690,eligibility,ELG-000067,applies,SRC-0283,Section What is FSM (Large Power Stations; Generators with Type C or D modules),supports,high,FSM applies to Large Power Stations and to Type C and D generators.
