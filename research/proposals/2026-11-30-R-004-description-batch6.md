@@ -66,3 +66,7 @@ Reused (not duplicated): SRC-0051, 0065, 0067, 0072, 0076, 0077, 0078, 0080, 008
 
 ## Test
 `python scripts/apply_research.py --item R-004 --tag r004-b6 --proposal research/proposals/2026-11-30-R-004-description-batch6.md --drafts research/drafts/R-004/batch6 --dry-run`
+
+## Applied
+
+Approved 2026-11-30 as drafted; contradictions passed to R-047. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch6/` (backup `research/backups/2026-11-30-pre-r004-b6/`, CHANGE_LOG +48).

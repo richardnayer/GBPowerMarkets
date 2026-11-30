@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-11-30 · R-004 batch 6 and R-087/R-027 applied (main session)
+**Outcome:** done.
+**Summary:** Human took eight decisions one by one. Batch 6: 13 scheme summaries and 9 milestones. R-087/R-027: trading period 240 for DC/DM/DR and Static FFR; Static FFR gate closure 11:00 and not co-optimised; MFR auction fields blanked and `co_optimised` `not_applicable`; three unsupported platform roles deprecated; the MFR holding payment held for R-074. R-104 folded into R-077. `apply_research.py` allows a decided `record_status` edit. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-11-30-R-004-description-batch6.md; research/proposals/2026-11-30-R-087-mfr-sffr-trading-period.md
+**Sources consulted:** none
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-30 · R-087 and R-027 · MFR and Static FFR market fields, trading period
 **Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings).
 **Summary:** `min/max_trading_period_minutes` goes from 30 to 240 for DC, DM, DR High/Low and Static FFR (Response Window is a four-hour block, SRC-0047 p.27; Static FFR Guidance July 2026); QR stays at 30 (SRC-0048). Static FFR gate closure becomes 11:00 D-1 and `co_optimised` no (standalone auction, new SRC-0255). MEC-0007 auction, gate closure, trading and settlement fields are blanked (SRC-0121: Grid Code obligation with monthly holding prices); MEC-0008 gets a MARKET_INFO row with the availability payment flag and unit. 29 edits, 1 new row, SRC-0255..0257, CIT-001300..001353. Optional role deprecations (MOR-000020, 21, 24) are in `optional/`. No relationship rows exist for MEC-0007/0009, so none changed (R-041 b).

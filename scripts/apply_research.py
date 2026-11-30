@@ -5,7 +5,8 @@ decisions first, so the folder is the record of what was applied):
   <TABLE>.csv         rows to append to CSV/<TABLE>.csv (same header; keys must be new)
   <TABLE>_edits.csv   cell edits: columns key, field, old_value, new_value (the first column may be named after
                       the key, e.g. mechanism_id). The old value must match CSV/ exactly. An edited row with a
-                      record_status column is set to `proposed` (unless it is deprecated, which is refused).
+                      record_status column is set to `proposed` (unless it is deprecated, which is refused),
+                      except when the edit itself sets record_status (e.g. a deprecation the human decided).
 Every change gets a CHANGE_LOG row (add_record / set_value; reviewer `project owner`).
 
 Steps: refuse a second run of the same --proposal for the same folder; build in build/scratch_apply/ and validate;
@@ -87,6 +88,7 @@ def build(old, drafts, item, proposal, decided, reason):
         byid = {r[0]: r for r in rows}
         table = target[:-4].lower()
         touched = set()
+        status_edited = {e[0] for e in erows if e[1] == 'record_status'}   # e.g. a decided deprecation
         for e in erows:
             key, field, ov, nv = e[:4]
             r = byid.get(key)
@@ -98,7 +100,7 @@ def build(old, drafts, item, proposal, decided, reason):
             touched.add(key)
         if 'record_status' in h:
             ri = h.index('record_status')
-            for key in sorted(touched):
+            for key in sorted(touched - status_edited):
                 r = byid[key]
                 check(r[ri] != 'deprecated', f'{f}: {key} is not deprecated')
                 if r[ri] != 'proposed':

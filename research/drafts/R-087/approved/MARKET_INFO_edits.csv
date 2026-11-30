@@ -1,0 +1,30 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0001,min_trading_period_minutes,30,240
+MEC-0001,max_trading_period_minutes,30,240
+MEC-0002,min_trading_period_minutes,30,240
+MEC-0002,max_trading_period_minutes,30,240
+MEC-0003,min_trading_period_minutes,30,240
+MEC-0003,max_trading_period_minutes,30,240
+MEC-0004,min_trading_period_minutes,30,240
+MEC-0004,max_trading_period_minutes,30,240
+MEC-0005,min_trading_period_minutes,30,240
+MEC-0005,max_trading_period_minutes,30,240
+MEC-0006,min_trading_period_minutes,30,240
+MEC-0006,max_trading_period_minutes,30,240
+MEC-0009,min_trading_period_minutes,30,240
+MEC-0009,max_trading_period_minutes,30,240
+MEC-0009,gate_closure_time,14:00,11:00
+MEC-0009,co_optimised,yes,no
+MEC-0009,notes,"Co-optimised with Response & Reserve (was ""Yes: Response & Reserve""; to become co_optimised_with relationships, R-001 Change 13).",
+MEC-0007,market_structure,single_buyer,
+MEC-0007,gate_closure_offset_days,-1,
+MEC-0007,gate_closure_time,14:00,
+MEC-0007,min_trading_period_minutes,30,
+MEC-0007,max_trading_period_minutes,30,
+MEC-0007,min_settlement_period_minutes,30,
+MEC-0007,max_settlement_period_minutes,30,
+MEC-0007,auction_type,sealed_double_sided,
+MEC-0007,pricing_rule,pay_as_clear,
+MEC-0007,market_objective,maximise_social_welfare,
+MEC-0007,co_optimised,yes,not_applicable
+MEC-0007,notes,"Co-optimised with Response & Reserve (was ""Yes: Response & Reserve""; to become co_optimised_with relationships, R-001 Change 13).","Holding prices are submitted monthly by generators (Frequency Response Price Submission System); the service is an obligation set by the Grid Code and the connection agreement, not a daily auction."

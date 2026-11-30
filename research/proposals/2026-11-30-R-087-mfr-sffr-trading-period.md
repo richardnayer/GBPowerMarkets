@@ -76,3 +76,7 @@ MOR-000025 (MEC-0009, `neso_smp`, registration and pre-qualification, SRC-0050) 
 
 - R-104 and R-105 as above.
 - R-027 and R-087 (and R-041 part b) can close when this is approved.
+
+## Applied
+
+Human decisions 2026-11-30, one by one: (Q1) 240 approved, QR 30; (Q2) Static FFR 11:00 D-1 and `co_optimised` no approved; (Q3) MFR payment held until a source ties it to FSM or LFSM (MEC-0008 row and SRC-0257 not applied; lead in R-074); (Q4) MEC-0007 auction fields blanked, including the settlement period; (Q5) MEC-0007 `co_optimised` = `not_applicable` (not `no`); (Q6) MOR-000020, 000021, 000024 deprecated; (Q7) R-105 kept, R-104 folded into R-077. Applied with `scripts/apply_research.py` from `research/drafts/R-087/approved/` (backup `research/backups/2026-11-30-pre-r087/`, CHANGE_LOG +92). `apply_research.py` now allows an edit that sets `record_status` itself.
