@@ -16,6 +16,33 @@ Entry template:
 
 ---
 
+## 2026-12-14 · R-004 batch 8 · Apply DSO family summaries (main session)
+**Outcome:** done
+**Summary:** Human approved the 14 summaries (MEC-0091..0111) with one fix: MEC-0109 reworded so VA OU-WA reads availability refined month ahead, utilisation confirmed week ahead. The human downloaded the FMR-PD v4.2 PDF (and other blocked documents) to `research/manual_sources/`; all 14 FMR-PD citations were re-checked against Table 3 (PDF p.7) and their locators updated. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch8/approved/`; validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-12-14-R-004-description-batch8.md
+**Sources consulted:** research/manual_sources/ (local copy of https://bscdocs.elexon.co.uk/flex-market/flexibility-market-rules/fmr-pd-product-definitions)
+**Open questions for human:** none
+**Suggested new backlog items:** R-114 (FMR-PD effective date; use the other manual downloads)
+
+## 2026-12-14 · R-075 · Cite and verify the NESO reserve rows (MEC-0010..0018)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 11 warnings, one fewer than before).
+**Summary:** 264 citations (CIT-001727..001990) and 13 new NESO sources (SRC-0287..0299: Retired Reserve services page, SR go-live notice, QR/SR/BR guidance, SR and BR service terms and procurement rules, STOR auction rules and guidance, Fast Reserve tender rules, MW Dispatch UKPN guidance). 294 of 298 values in scope are now cited (was 32 of 131). Corrections: QR `max_initiation_time_s` 300 to 0 (notice to start ramping is 0 minutes); OFR `status` live to closed (NESO: "Fast reserve service has now ceased"), MIL-000004 planned to actual. New: MARKET_INFO MEC-0012..0018, TECHNICAL MEC-0014..0018, ELG-000068..085, MIL-000046/47 (Slow Reserve launched 31 March 2026 from the go-live notice), REL-0046..0085 (QR replaces OFR; 38 co-optimisation links), LK_UNIT `gbp_per_h`. All delivery windows use the R-110 offset (23:00 service day for QR/SR/BR, 05:00 for STOR and MW Dispatch). Resolved the R-076 leads on OFR closure and the SR go-live notice. Found that BR summaries say BR is bought before the day-ahead energy market although the v3 rules close it at 14:00 D-1 in the EAC auction.
+**Proposal:** research/proposals/2026-12-14-R-075-cite-neso-reserve.md (drafts research/drafts/R-075/)
+**Sources consulted:** https://www.neso.energy/industry-information/balancing-services/reserve-services/retired-reserve-services ; https://www.neso.energy/document/{378736,378266,364276,365006,369916,369921,375811,369846,378251,303546,189891,189926,134361,300496}/download
+**Open questions for human:** nine, in the proposal (QR initiation correction, OFR closure, gbp_per_h unit, SR linked windows, ramp-rate bounds, SR pre_fault, co-optimisation links, MW Dispatch gate closure, BR non-BM no).
+**Suggested new backlog items:** R-111 (QR/SR descriptions, BR summary check, platform roles), R-112 (MW Dispatch variants and status), R-113 (reserve milestones, pending Article 18 changes, price limits)
+
+
+## 2026-12-14 · R-004 batch 8 · DESCRIPTION summaries for DSO families MEC-0091..0111
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings unchanged).
+**Summary:** 14 `proposed` DESCRIPTION rows (SPEN 2, SP Electricity North West 6, SSEN 4, UKPN 2) and 35 citations (CIT-002000..002034), each tied to the DNO's 2026/27 statement and the FMR-PD v4.2 variant; 7 deprecated rows skipped. No new sources or milestones. Contradictions (SPEN inferred SA OU-DA, ENWL payment wording and 2/15-minute split, SSEN post-fault wording, UKPN LTSU/DA SU) are leads on R-070..R-073.
+**Proposal:** research/proposals/2026-12-14-R-004-description-batch8.md
+**Sources consulted:** https://www.ofgem.gov.uk/sites/default/files/2026-06/Procurement-statements-2026-2027.zip (SPEN, UKPN) ; https://www.enwl.co.uk/globalassets/future-energy/flexibility-hub/document-library/ofgem-dfp-reporting/sp-enw-distribution-flexibility-services-procurement-statement-2026..pdf ; https://www.ssen.co.uk/globalassets/our-services/flexibility-services-document-library/slc31e-reports--statements/slc31e--ssen-2026-27-flexibility-services-procurement-statement.pdf ; https://rulebook.elexon.co.uk/flex-market/documents/fmr-pd-product-definitions
+**Open questions for human:** see the proposal (3, all with recommendations)
+**Suggested new backlog items:** none
+
+---
+
 ## 2026-12-14 · R-074 · Apply NESO frequency response citations (main session)
 **Outcome:** done
 **Summary:** Human decisions taken one by one, then applied with `scripts/apply_research.py` from `research/drafts/R-074/approved/` (built by `build_approved.py`). LFSM payment flags `no` with a clarifying description sentence (class kept); FSM dispatcher `self`, `automatic_frequency`, note on the NESO instruction; supplier eligibility `unknown`; DC/DM/DR delivery window 23:00 to 23:00 next day via R-110; DC/DM/DR direction cited to the Provider Guidance v14 p.6 (medium) and the Procurement Rules p.27 (context). CIT-001674 dropped (contradicted the old MEC-0009 value now corrected). Validator 0 errors, 12 warnings (unchanged).

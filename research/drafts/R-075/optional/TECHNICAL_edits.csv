@@ -1,0 +1,5 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0010,ramp_rate_lower_bound_pu_per_s,not_applicable,0.0166667
+MEC-0011,ramp_rate_lower_bound_pu_per_s,not_applicable,0.0166667
+MEC-0012,ramp_rate_lower_bound_pu_per_s,,0.00111111
+MEC-0013,ramp_rate_lower_bound_pu_per_s,,0.00111111
