@@ -61,3 +61,7 @@ Reused (not duplicated): SRC-0011 (NGED statement), SRC-0012 (NPg statement), SR
 ## Test
 `python scripts/apply_research.py --item R-004 --tag r004-b7 --proposal research/proposals/2026-11-30-R-004-description-batch7.md --drafts research/drafts/R-004/batch7 --dry-run`
 Result: all PASS; validator 0 errors, 12 warnings (none new); changes DESCRIPTION +11, CITATIONS +24, CHANGE_LOG +35.
+
+## Applied
+
+Approved 2026-12-14 as drafted; the contradictions with existing DSO rows go to the per-DNO runs (NGED R-068, NPg R-069, SPEN R-070). Applied with `scripts/apply_research.py` (backup `research/backups/2026-12-14-pre-r004-b7/`, CHANGE_LOG +35).
