@@ -75,3 +75,27 @@ Not filled, no single primary value: `gate_closure_time_zone` for all (R-061); `
 
 ## Sources consulted
 NESO (all under https://www.neso.energy): Retired Reserve services page; Quick Reserve, Slow Reserve, Balancing Reserve, STOR, Fast reserve and Megawatt Dispatch pages; documents 378266 (QR Procurement Rules v4), 364276 (QR Service Terms v2.1), 365006 (QR Guidance v5), 378736 (SR Go-Live Notice), 377621 (SR Linking Notice), 369916, 369921, 375811 (SR Service Terms, Procurement Rules, Guidance), 369846, 378251, 303546 (BR Service Terms, Procurement Rules, Guidance v7), 189891, 189926 (STOR Auction Rules, Participation Guidance), 134361 (Fast Reserve Tender Rules Issue 4), 300496 (MW Dispatch UKPN guidance); documents 275511, 347046 read for context only. All under https://www.neso.energy/document/<id>/download.
+
+## Applied
+
+Applied on 2026-12-14 from `research/drafts/R-075/approved/`, which `research/drafts/R-075/build_approved.py` builds from the drafts. Backup: `research/backups/2026-12-14-pre-r075/`. Human decisions, one by one:
+
+1. **QR initiation time, 300 to 0: approved.** The 300 s was the Minimum Activation Period, which had no other home, so it was recorded first:
+   - New LK_PARAMETER codes `min_activation_period` and `recovery_period`, and LK_UNIT `minute`.
+   - PAR-000091..098: QR 5 and 3 minutes, from the QR Service Summary v5.0 (SRC-0300, supplied by the human); SR 30 and 60 minutes, from the SR Service Terms p.29-32.
+   - The stored values are upper limits on what the provider declares.
+   - The contradicts citations CIT-001971/72 were dropped.
+2. **OFR closed: approved, with a change.**
+   - The closure date stays 17 April 2026 (MIL-000004, now `actual`). The milestone keeps SRC-0149, which gives the date; SRC-0287 is cited for `date_status` only, because it gives no date.
+   - `status_as_of` (2026-12-14) is the date the status was checked.
+   - REL-0046/47: Quick Reserve replaces OFR.
+3. **`gbp_per_h`: approved.**
+4. **Human query before Q4:** the Linking Notice (SRC-0301, p.1 para 3(a)) requires each Positive SR unit to register a maximum utilisation period of at least two hours, including ramping. The SR Guidance v2 p.13 confirms the concept. The Procurement Rules' two-hour Flexible Group minimum is a different, bid-format rule.
+   - Stored from the market side as a minimum: LK_PARAMETER `min_continuous_delivery`, PAR-000099, 120 minutes for MEC-0012.
+   - It is valid from 2026-02-24 and applies to the linked windows only.
+5. **Q4: approved.** Positive SR trading period is 30 to 360 while the Linking Notice is in force, cited to SRC-0301 and Procurement Rules para 9.7. Negative SR stays 30. The Flexible Group minimum goes to R-113.
+6. **Q5: approved.** Ramp rate lower bounds: QR 0.0166667 (medium, derived from the 1-minute time to full delivery) and SR 0.00111111 (high).
+7. **Q6: approved.** SR `pre_fault` becomes `unknown`; its citations are now context; follow-up in R-108.
+8. **Q7: approved.** 38 co-optimisation links.
+9. **Q8: approved.** The MW Dispatch 16:00 D-1 deadline stays as gate closure.
+10. **Q9: approved.** BR non-BM units are not eligible.

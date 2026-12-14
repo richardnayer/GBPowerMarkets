@@ -24,3 +24,6 @@ obligation_level,Obligation level,The number of certificates a supplier must pre
 buy_out_price,Buy-out price,"The price a supplier pays for each certificate it is short of, instead of presenting it.",SRC-0075
 mutualisation_threshold,Mutualisation threshold,The level of shortfall in buy-out payments above which the cost of a supplier default is shared among all suppliers.,SRC-0075
 government_funded_share,Government-funded share,The share of a scheme's cost that the government pays instead of bill payers.,SRC-0111
+min_activation_period,Minimum activation period,"The shortest time a unit must deliver once instructed, including ramping, declared by the provider (for a BM unit, its minimum non-zero time). The value stored is the longest declaration the service allows.",SRC-0300
+recovery_period,Recovery period,"The time after one instruction ends before the unit can be instructed again, declared by the provider (for a BM unit, its minimum zero time). The value stored is the longest declaration the service allows.",SRC-0300
+min_continuous_delivery,Minimum continuous delivery duration,"The shortest continuous delivery, including ramping, that a unit must be able to sustain when instructed: the shortest maximum utilisation period the service accepts at registration.",SRC-0301

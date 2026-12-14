@@ -1,0 +1,21 @@
+﻿code,label,definition,source_id
+gbp_per_mw_h,GBP/MW/h,Pounds sterling per MW of availability per hour.,SRC-0042
+gbp_per_mwh,GBP/MWh,Pounds sterling per megawatt-hour of energy.,SRC-0042
+gbp_per_kw_year,GBP/kW/yr,Pounds sterling per kilowatt per year.,SRC-0042
+gbp_per_kw,GBP/kW,Pounds sterling per kilowatt.,SRC-0042
+gbp_per_kwh,GBP/kWh,Pounds sterling per kilowatt-hour.,SRC-0042
+p_per_kwh,p/kWh,Pence per kilowatt-hour.,SRC-0042
+gbp_per_site_day,GBP/site/day,Pounds sterling per site per day.,SRC-0042
+gbp_per_roc,GBP/ROC,Pounds sterling per Renewables Obligation Certificate.,SRC-0042
+roc_per_mwh,ROCs/MWh,Renewables Obligation Certificates per megawatt-hour supplied.,SRC-0042
+gbp_per_kg,GBP/kg,Pounds sterling per kilogram.,SRC-0042
+gbp_per_gj,GBP/GJ,Pounds sterling per gigajoule.,SRC-0042
+gbp_per_tco2e,GBP/tCO2e,Pounds sterling per tonne of carbon dioxide equivalent.,SRC-0042
+gbp,GBP,Pounds sterling.,SRC-0042
+gbp_million,GBP million,Millions of pounds sterling.,SRC-0042
+gbp_billion,GBP billion,Billions of pounds sterling.,SRC-0042
+mw,MW,Megawatts.,SRC-0042
+gw,GW,Gigawatts.,SRC-0042
+mwh,MWh,Megawatt-hours.,SRC-0042
+percent,%,Per cent.,SRC-0042
+count,count,"A number of items (orders, projects, generations and so on).",SRC-0042

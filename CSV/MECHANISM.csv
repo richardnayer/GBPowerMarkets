@@ -15,7 +15,7 @@ MEC-0013,Negative Slow Reserve,NSR,so_ancillary_service,reserve,gb,live,2026-11-
 MEC-0014,Positive Balancing Reserve,PBR,so_ancillary_service,reserve,gb,live,2026-11-24,,active_power,up,,,,proposed,,
 MEC-0015,Negative Balancing Reserve,NBR,so_ancillary_service,reserve,gb,live,2026-11-24,,active_power,down,,,,proposed,,
 MEC-0016,Short-Term Operating Reserve,STOR,so_ancillary_service,reserve,gb,closed,2026-11-24,,active_power,,,,,proposed,,
-MEC-0017,Optional Fast Reserve,OFR,so_ancillary_service,reserve,gb,live,,,active_power,,,,,draft,,
+MEC-0017,Optional Fast Reserve,OFR,so_ancillary_service,reserve,gb,closed,2026-12-14,,active_power,,,,,proposed,,
 MEC-0018,Megawatt Dispatch,,so_ancillary_service,thermal_constraint,gb,,,,active_power,down,,,,draft,,
 MEC-0019,Local Constraint Management,LCM,so_ancillary_service,thermal_constraint,gb,live,,,active_power,,,,,draft,,
 MEC-0020,Demand for Constraint,DFC,so_ancillary_service,thermal_constraint,gb,planned,2026-11-24,,active_power,,,,,proposed,,

@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-14 · R-075 · Apply NESO reserve citations (main session)
+**Outcome:** done
+**Summary:** Nine questions decided one by one, plus one human query. The 300 s QR initiation value was really the Minimum Activation Period, so it is now recorded as a parameter (with the recovery period, for QR and SR) before the correction to 0. The human pointed to the QR Service Summary (SRC-0300) and to the Linking Notice's two-hour maximum utilisation period, which is stored from the market side as `min_continuous_delivery` (SRC-0301). OFR closed 17 April 2026 (date kept on its original source). Positive SR trading period 30 to 360; SR and QR minimum ramp rates; SR pre_fault unknown. Applied from `research/drafts/R-075/approved/`; validator 0 errors, 11 warnings (the OFR milestone warning cleared).
+**Proposal:** research/proposals/2026-12-14-R-075-cite-neso-reserve.md
+**Sources consulted:** https://www.neso.energy/document/{364336,365006,369916,377621,375811,369921}/download
+**Open questions for human:** none
+**Suggested new backlog items:** none (leads added to R-108 and R-113)
+
 ## 2026-12-14 · R-004 batch 8 · Apply DSO family summaries (main session)
 **Outcome:** done
 **Summary:** Human approved the 14 summaries (MEC-0091..0111) with one fix: MEC-0109 reworded so VA OU-WA reads availability refined month ahead, utilisation confirmed week ahead. The human downloaded the FMR-PD v4.2 PDF (and other blocked documents) to `research/manual_sources/`; all 14 FMR-PD citations were re-checked against Table 3 (PDF p.7) and their locators updated. Applied with `scripts/apply_research.py` from `research/drafts/R-004/batch8/approved/`; validator 0 errors, 12 warnings.

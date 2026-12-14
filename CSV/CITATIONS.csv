@@ -1403,3 +1403,281 @@ CIT-002031,description,MEC-0110,summary_paragraph,SRC-0026,"Table 3, variant SA 
 CIT-002032,description,MEC-0111,summary_paragraph,SRC-0016,Section on products (PDF p.6) and day-ahead auctions (PDF p.8),supports,high,Long-term SU (LTSU) and day-ahead SU described; SU procured through the day-ahead market.
 CIT-002033,description,MEC-0111,summary_paragraph,SRC-0016,Executive summary (PDF p.3),supports,high,"Day-ahead market cleared automatically by published logic, co-optimising day-ahead bids and long-term availability contracts; Localflex platform."
 CIT-002034,description,MEC-0111,summary_paragraph,SRC-0026,"Table 3, variant SU (v4.2 PDF p.7, read from a local copy)",supports,high,"SU: utilisation payment only, set at trade, no response time. Checked against the PDF Table 3 on 2026-12-14."
+CIT-001727,mechanism,MEC-0010,name,SRC-0128,Page text (two types of Quick Reserve),supports,high,NESO names Positive Quick Reserve (PQR) as one of the two Quick Reserve products.
+CIT-001728,mechanism,MEC-0010,acronym,SRC-0128,Page text (two types of Quick Reserve),supports,high,The page gives the acronym PQR; the guidance product codes agree.
+CIT-001729,mechanism,MEC-0010,mechanism_class,SRC-0128,Page text (service description),supports,medium,NESO buys and operates Quick Reserve to balance supply and demand; fits so_ancillary_service.
+CIT-001730,mechanism,MEC-0010,category,SRC-0128,Page text (service section Reserve Services),supports,medium,The page sits under Reserve Services and describes a frequency-stabilising reserve; fits category reserve.
+CIT-001731,mechanism,MEC-0010,jurisdiction,SRC-0289,PDF p.15 (auction design: locational granularity),supports,medium,"The auction covers the GB synchronous area, so the service is GB-only."
+CIT-001732,mechanism,MEC-0010,commodity,SRC-0289,PDF p.4 (summary: headroom and footroom flexibility),supports,medium,"QR is upward (headroom) and downward (footroom) flexibility in output or demand, i.e. active power."
+CIT-001733,mechanism,MEC-0010,direction,SRC-0289,PDF p.4 and p.6 (summary; technical parameters),supports,high,Positive Quick Reserve is upward flexibility (headroom); direction is stated as positive and negative.
+CIT-001734,market_info,MEC-0010,gate_closure_offset_days,SRC-0048,PDF p.17 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, so offset -1."
+CIT-001735,market_info,MEC-0010,gate_closure_time,SRC-0048,PDF p.17 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001736,market_info,MEC-0010,min_settlement_period_minutes,SRC-0289,PDF p.35 (performance monitoring: 30-minute Settlement Period),supports,high,The guidance refers to the contracted 30-minute Settlement Period.
+CIT-001737,market_info,MEC-0010,max_settlement_period_minutes,SRC-0289,PDF p.35 (performance monitoring: 30-minute Settlement Period),supports,high,As for the minimum.
+CIT-001738,market_info,MEC-0010,delivery_window_start,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,"A Service Day is each 24-hour period commencing at 23.00, so delivery windows start at 23:00."
+CIT-001739,market_info,MEC-0010,delivery_window_end,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,The 24-hour period from 23.00 ends at 23:00 the next day.
+CIT-001740,market_info,MEC-0010,delivery_window_end_offset_days,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,"The Service Day ends at 23:00 on the following day, so the end offset is 1."
+CIT-001741,market_info,MEC-0010,availability_payment,SRC-0049,PDF p.33 (Schedule 3: QR availability payments),supports,high,An availability payment is calculated per contracted service period from the clearing price.
+CIT-001742,market_info,MEC-0010,utilisation_payment,SRC-0049,PDF p.34 (Schedule 4: QR utilisation payments),supports,high,A utilisation payment is calculated from the energy delivered and the utilisation price.
+CIT-001743,market_info,MEC-0010,availability_payment_unit,SRC-0049,PDF p.33 (Schedule 3: Market Clearing Price x 0.5 per Settlement Period),supports,high,The clearing price is quoted in GBP per MW per hour (the procurement rules give the buy and sell price in GBP/MW/h).
+CIT-001744,market_info,MEC-0010,utilisation_payment_unit,SRC-0289,PDF p.60 (settlement example: GBP45/MWh utilisation price),supports,medium,The worked example prices utilisation in GBP per MWh of energy delivered.
+CIT-001745,technical,MEC-0010,max_initiation_time_s,SRC-0289,PDF p.7 (technical parameters cont.: notice to start ramping),supports,high,"Notice to start ramping is 0 minutes, so the corrected value is 0 s; the full response is due within 1 minute of the instructed start time (old value 300 s: see the contradicts citation)."
+CIT-001746,technical,MEC-0010,max_time_to_full_delivery_s,SRC-0049,PDF p.32 (Schedule 2: response time to full delivery),supports,high,Response time to full delivery including ramping is not greater than 1 minute from the start time in the instruction.
+CIT-001747,technical,MEC-0010,min_capacity_mw,SRC-0048,PDF p.7 (para 9.3.3: Offered Quantity an integer of at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001748,technical,MEC-0010,max_capacity_mw,SRC-0048,PDF p.22 (defined term: Maximum Sell Size),supports,high,Maximum Sell Size is 300 MW unless NESO notifies otherwise.
+CIT-001749,technical,MEC-0010,dispatch_method,SRC-0289,PDF p.6 (technical parameters: dispatch mechanism),supports,high,"Dispatch is by BOA for BM units and by an OBP dispatch instruction for non-BM units, i.e. by instruction."
+CIT-001750,technical,MEC-0010,pre_fault,SRC-0289,PDF p.4 (summary),supports,high,The guidance says QR can be dispatched in both pre- and post-fault operation.
+CIT-001751,technical,MEC-0010,post_fault,SRC-0289,PDF p.4 (summary),supports,high,The guidance says QR can be dispatched in both pre- and post-fault operation.
+CIT-001752,technical,MEC-0010,notes,SRC-0289,PDF p.6 (technical parameters: dispatch mechanism),supports,high,BOAs for BM units; OBP dispatch instruction for non-BM units (matches the stored note).
+CIT-001753,eligibility,ELG-000042,applies,SRC-0289,PDF p.6 (technical parameters: provider eligibility),supports,high,Provider eligibility is BM and non-BM units with control or system telephony in the contracted windows (BM unit: yes).
+CIT-001754,eligibility,ELG-000043,applies,SRC-0289,PDF p.6 (technical parameters: provider eligibility),supports,high,Non-BM units are eligible.
+CIT-001755,mechanism,MEC-0011,name,SRC-0128,Page text (two types of Quick Reserve),supports,high,NESO names Negative Quick Reserve (NQR) as one of the two Quick Reserve products.
+CIT-001756,mechanism,MEC-0011,acronym,SRC-0128,Page text (two types of Quick Reserve),supports,high,The page gives the acronym NQR; the guidance product codes agree.
+CIT-001757,mechanism,MEC-0011,mechanism_class,SRC-0128,Page text (service description),supports,medium,NESO buys and operates Quick Reserve to balance supply and demand; fits so_ancillary_service.
+CIT-001758,mechanism,MEC-0011,category,SRC-0128,Page text (service section Reserve Services),supports,medium,The page sits under Reserve Services and describes a frequency-stabilising reserve; fits category reserve.
+CIT-001759,mechanism,MEC-0011,jurisdiction,SRC-0289,PDF p.15 (auction design: locational granularity),supports,medium,"The auction covers the GB synchronous area, so the service is GB-only."
+CIT-001760,mechanism,MEC-0011,commodity,SRC-0289,PDF p.4 (summary: headroom and footroom flexibility),supports,medium,"QR is upward (headroom) and downward (footroom) flexibility in output or demand, i.e. active power."
+CIT-001761,mechanism,MEC-0011,direction,SRC-0289,PDF p.4 and p.6 (summary; technical parameters),supports,high,Negative Quick Reserve is downward flexibility (footroom); direction is stated as positive and negative.
+CIT-001762,market_info,MEC-0011,gate_closure_offset_days,SRC-0048,PDF p.17 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, so offset -1."
+CIT-001763,market_info,MEC-0011,gate_closure_time,SRC-0048,PDF p.17 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001764,market_info,MEC-0011,min_settlement_period_minutes,SRC-0289,PDF p.35 (performance monitoring: 30-minute Settlement Period),supports,high,The guidance refers to the contracted 30-minute Settlement Period.
+CIT-001765,market_info,MEC-0011,max_settlement_period_minutes,SRC-0289,PDF p.35 (performance monitoring: 30-minute Settlement Period),supports,high,As for the minimum.
+CIT-001766,market_info,MEC-0011,delivery_window_start,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,"A Service Day is each 24-hour period commencing at 23.00, so delivery windows start at 23:00."
+CIT-001767,market_info,MEC-0011,delivery_window_end,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,The 24-hour period from 23.00 ends at 23:00 the next day.
+CIT-001768,market_info,MEC-0011,delivery_window_end_offset_days,SRC-0048,PDF p.25 (defined term: Service Day),supports,high,"The Service Day ends at 23:00 on the following day, so the end offset is 1."
+CIT-001769,market_info,MEC-0011,availability_payment,SRC-0049,PDF p.33 (Schedule 3: QR availability payments),supports,high,An availability payment is calculated per contracted service period from the clearing price.
+CIT-001770,market_info,MEC-0011,utilisation_payment,SRC-0049,PDF p.34 (Schedule 4: QR utilisation payments),supports,high,A utilisation payment is calculated from the energy delivered and the utilisation price.
+CIT-001771,market_info,MEC-0011,availability_payment_unit,SRC-0049,PDF p.33 (Schedule 3: Market Clearing Price x 0.5 per Settlement Period),supports,high,The clearing price is quoted in GBP per MW per hour (the procurement rules give the buy and sell price in GBP/MW/h).
+CIT-001772,market_info,MEC-0011,utilisation_payment_unit,SRC-0289,PDF p.60 (settlement example: GBP45/MWh utilisation price),supports,medium,The worked example prices utilisation in GBP per MWh of energy delivered.
+CIT-001773,technical,MEC-0011,max_initiation_time_s,SRC-0289,PDF p.7 (technical parameters cont.: notice to start ramping),supports,high,"Notice to start ramping is 0 minutes, so the corrected value is 0 s; the full response is due within 1 minute of the instructed start time (old value 300 s: see the contradicts citation)."
+CIT-001774,technical,MEC-0011,max_time_to_full_delivery_s,SRC-0049,PDF p.32 (Schedule 2: response time to full delivery),supports,high,Response time to full delivery including ramping is not greater than 1 minute from the start time in the instruction.
+CIT-001775,technical,MEC-0011,min_capacity_mw,SRC-0048,PDF p.7 (para 9.3.3: Offered Quantity an integer of at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001776,technical,MEC-0011,max_capacity_mw,SRC-0048,PDF p.22 (defined term: Maximum Sell Size),supports,high,Maximum Sell Size is 300 MW unless NESO notifies otherwise.
+CIT-001777,technical,MEC-0011,dispatch_method,SRC-0289,PDF p.6 (technical parameters: dispatch mechanism),supports,high,"Dispatch is by BOA for BM units and by an OBP dispatch instruction for non-BM units, i.e. by instruction."
+CIT-001778,technical,MEC-0011,pre_fault,SRC-0289,PDF p.4 (summary),supports,high,The guidance says QR can be dispatched in both pre- and post-fault operation.
+CIT-001779,technical,MEC-0011,post_fault,SRC-0289,PDF p.4 (summary),supports,high,The guidance says QR can be dispatched in both pre- and post-fault operation.
+CIT-001780,technical,MEC-0011,notes,SRC-0289,PDF p.6 (technical parameters: dispatch mechanism),supports,high,BOAs for BM units; OBP dispatch instruction for non-BM units (matches the stored note).
+CIT-001781,eligibility,ELG-000044,applies,SRC-0289,PDF p.6 (technical parameters: provider eligibility),supports,high,Provider eligibility is BM and non-BM units with control or system telephony in the contracted windows (BM unit: yes).
+CIT-001782,eligibility,ELG-000045,applies,SRC-0289,PDF p.6 (technical parameters: provider eligibility),supports,high,Non-BM units are eligible.
+CIT-001783,mechanism,MEC-0012,name,SRC-0169,Page text (Positive and Negative Slow Reserve),supports,high,NESO names Positive Slow Reserve (PSR).
+CIT-001784,mechanism,MEC-0012,acronym,SRC-0169,Page text (Positive and Negative Slow Reserve),supports,high,The page uses PSR.
+CIT-001785,mechanism,MEC-0012,mechanism_class,SRC-0169,Page text (service description),supports,medium,NESO buys Slow Reserve to restore energy balance after a loss event; fits so_ancillary_service.
+CIT-001786,mechanism,MEC-0012,category,SRC-0169,Page position (Reserve Services),supports,medium,The page sits under Reserve Services; fits category reserve.
+CIT-001787,mechanism,MEC-0012,jurisdiction,SRC-0292,PDF p.17 (auction design: locational granularity),supports,medium,"The auction covers the GB synchronous area, so the service is GB-only."
+CIT-001788,mechanism,MEC-0012,commodity,SRC-0169,Page text (open to any technology),supports,medium,The service is open to any technology able to provide a net change in demand or generation of at least 1 MW: active power.
+CIT-001789,mechanism,MEC-0012,direction,SRC-0292,PDF p.4 (summary: upwards headroom and downwards footroom),supports,high,Positive Slow Reserve is upward (headroom) flexibility.
+CIT-001790,market_info,MEC-0012,market_structure,SRC-0291,PDF p.6 (para 8: Buy Orders submitted by NESO),supports,medium,NESO is the only buyer: it submits the Buy Orders that the auction matches with Sell Orders.
+CIT-001791,market_info,MEC-0012,gate_closure_offset_days,SRC-0291,PDF p.18 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, so offset -1."
+CIT-001792,market_info,MEC-0012,gate_closure_time,SRC-0291,PDF p.18 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001793,market_info,MEC-0012,min_trading_period_minutes,SRC-0291,PDF p.26 (defined term: SR Window),supports,high,An SR Window is each 30-minute period from 23:00 and an SR Contract covers one window. Linked windows apply for Positive SR in a transition (see note).
+CIT-001794,market_info,MEC-0012,max_trading_period_minutes,SRC-0301,"PDF p.1 (paragraph 1: linked blocks 06:00-10:30, 10:30-15:00, 15:00-21:00)",supports,high,"Positive SR windows are linked into blocks of 270, 270 and 360 minutes for a transitional period; the longest is 360 minutes."
+CIT-001795,market_info,MEC-0012,min_settlement_period_minutes,SRC-0290,PDF p.33 (Schedule 3: x 0.5 per Settlement Period),supports,medium,The availability formula uses a half-hour factor per Settlement Period; the 30-minute length is from the BSC.
+CIT-001796,market_info,MEC-0012,max_settlement_period_minutes,SRC-0290,PDF p.33 (Schedule 3: x 0.5 per Settlement Period),supports,medium,As for the minimum.
+CIT-001797,market_info,MEC-0012,delivery_window_start,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,"A Service Day is each 24-hour period from 23.00, so delivery windows start at 23:00."
+CIT-001798,market_info,MEC-0012,delivery_window_end,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,The period ends at 23:00 the next day.
+CIT-001799,market_info,MEC-0012,delivery_window_end_offset_days,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,"End is on the following day, offset 1."
+CIT-001800,market_info,MEC-0012,auction_type,SRC-0292,PDF p.17 (auction design: closed double-sided auction),supports,high,The single daily auction is described as a closed double-sided auction.
+CIT-001801,market_info,MEC-0012,pricing_rule,SRC-0292,PDF p.17 (auction design: uniform clearing price per product per window),supports,high,One uniform clearing price per product and service window: pay-as-clear.
+CIT-001802,market_info,MEC-0012,market_objective,SRC-0291,PDF p.10 (para 10.1.1: maximising Market Welfare),supports,high,The auction algorithm matches orders with the objective of maximising Market Welfare.
+CIT-001803,market_info,MEC-0012,co_optimised,SRC-0292,"PDF p.17-18 (BR, QR, SR, DC, DM, DR in one co-optimised auction)",supports,high,"Slow Reserve is cleared in the same simultaneous co-optimised auction as response, Quick Reserve and Balancing Reserve."
+CIT-001804,market_info,MEC-0012,availability_payment,SRC-0290,PDF p.33 (Schedule 3: SR availability payments),supports,high,An availability payment is calculated per contracted service period.
+CIT-001805,market_info,MEC-0012,utilisation_payment,SRC-0290,PDF p.34 (Schedule 4: SR utilisation payments),supports,high,A utilisation payment is calculated from energy delivered and the utilisation rate.
+CIT-001806,market_info,MEC-0012,availability_payment_unit,SRC-0290,PDF p.33 (Schedule 3: Market Clearing Price x 0.5),supports,medium,The clearing price is in GBP per MW per hour (procurement rules: price in GBP/MW/h).
+CIT-001807,market_info,MEC-0012,utilisation_payment_unit,SRC-0290,PDF p.31 (defined terms: price in GBP/MWh),supports,high,The Service Terms define the declared utilisation price in GBP per MWh.
+CIT-001808,technical,MEC-0012,max_initiation_time_s,SRC-0292,PDF p.7 (technical parameters cont.: notice to start ramping up to 14 minutes),supports,medium,Notice to start ramping is up to 14 minutes (840 s); the Service Terms cap notice plus ramping at 15 minutes.
+CIT-001809,technical,MEC-0012,max_time_to_full_delivery_s,SRC-0290,PDF p.32 (Schedule 2: response time to full delivery),supports,high,Time to full delivery including all ramping and notice is not greater than 15 minutes (900 s).
+CIT-001810,technical,MEC-0012,min_capacity_mw,SRC-0291,PDF p.7 (para 9.3.3: Offered Quantity at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001811,technical,MEC-0012,max_capacity_mw,SRC-0291,PDF p.23 (defined term: Maximum Sell Size),supports,high,Maximum Sell Size is 300 MW unless NESO notifies otherwise.
+CIT-001812,technical,MEC-0012,aggregation_level,SRC-0292,PDF p.7 (technical parameters cont.: aggregation),supports,high,Aggregation is allowed per GSP group.
+CIT-001813,technical,MEC-0012,dispatcher,SRC-0292,PDF p.4 (summary: manual dispatch by NESO control room),supports,high,Capacity is dispatched manually by NESO control room engineers.
+CIT-001814,technical,MEC-0012,dispatch_method,SRC-0292,PDF p.6 (technical parameters: dispatch mechanism),supports,high,BOAs for BM units; OBP dispatch instruction for non-BM units.
+CIT-001815,technical,MEC-0012,pre_fault,SRC-0292,PDF p.4 (summary: typically dispatched post-fault),context,low,"The guidance says SR will typically be dispatched in post-fault scenarios; it neither states nor excludes pre-fault dispatch, and the Service Terms and Procurement Rules are silent. Stored as unknown (human decision 2026-12-14); R-108."
+CIT-001816,technical,MEC-0012,post_fault,SRC-0292,PDF p.4 (summary: post-fault upward and downward reserve),supports,medium,SR is post-fault reserve.
+CIT-001817,mechanism,MEC-0013,name,SRC-0169,Page text (Positive and Negative Slow Reserve),supports,high,NESO names Negative Slow Reserve (NSR).
+CIT-001818,mechanism,MEC-0013,acronym,SRC-0169,Page text (Positive and Negative Slow Reserve),supports,high,The page uses NSR.
+CIT-001819,mechanism,MEC-0013,mechanism_class,SRC-0169,Page text (service description),supports,medium,NESO buys Slow Reserve to restore energy balance after a loss event; fits so_ancillary_service.
+CIT-001820,mechanism,MEC-0013,category,SRC-0169,Page position (Reserve Services),supports,medium,The page sits under Reserve Services; fits category reserve.
+CIT-001821,mechanism,MEC-0013,jurisdiction,SRC-0292,PDF p.17 (auction design: locational granularity),supports,medium,"The auction covers the GB synchronous area, so the service is GB-only."
+CIT-001822,mechanism,MEC-0013,commodity,SRC-0169,Page text (open to any technology),supports,medium,The service is open to any technology able to provide a net change in demand or generation of at least 1 MW: active power.
+CIT-001823,mechanism,MEC-0013,direction,SRC-0292,PDF p.4 (summary: upwards headroom and downwards footroom),supports,high,Negative Slow Reserve is downward (footroom) flexibility.
+CIT-001824,market_info,MEC-0013,market_structure,SRC-0291,PDF p.6 (para 8: Buy Orders submitted by NESO),supports,medium,NESO is the only buyer: it submits the Buy Orders that the auction matches with Sell Orders.
+CIT-001825,market_info,MEC-0013,gate_closure_offset_days,SRC-0291,PDF p.18 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, so offset -1."
+CIT-001826,market_info,MEC-0013,gate_closure_time,SRC-0291,PDF p.18 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001827,market_info,MEC-0013,min_trading_period_minutes,SRC-0291,PDF p.26 (defined term: SR Window),supports,high,An SR Window is each 30-minute period from 23:00 and an SR Contract covers one window. Linked windows apply for Positive SR in a transition (see note).
+CIT-001828,market_info,MEC-0013,max_trading_period_minutes,SRC-0291,PDF p.26 (defined term: SR Window),supports,high,As for the minimum.
+CIT-001829,market_info,MEC-0013,min_settlement_period_minutes,SRC-0290,PDF p.33 (Schedule 3: x 0.5 per Settlement Period),supports,medium,The availability formula uses a half-hour factor per Settlement Period; the 30-minute length is from the BSC.
+CIT-001830,market_info,MEC-0013,max_settlement_period_minutes,SRC-0290,PDF p.33 (Schedule 3: x 0.5 per Settlement Period),supports,medium,As for the minimum.
+CIT-001831,market_info,MEC-0013,delivery_window_start,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,"A Service Day is each 24-hour period from 23.00, so delivery windows start at 23:00."
+CIT-001832,market_info,MEC-0013,delivery_window_end,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,The period ends at 23:00 the next day.
+CIT-001833,market_info,MEC-0013,delivery_window_end_offset_days,SRC-0291,PDF p.26 (defined term: Service Day),supports,high,"End is on the following day, offset 1."
+CIT-001834,market_info,MEC-0013,auction_type,SRC-0292,PDF p.17 (auction design: closed double-sided auction),supports,high,The single daily auction is described as a closed double-sided auction.
+CIT-001835,market_info,MEC-0013,pricing_rule,SRC-0292,PDF p.17 (auction design: uniform clearing price per product per window),supports,high,One uniform clearing price per product and service window: pay-as-clear.
+CIT-001836,market_info,MEC-0013,market_objective,SRC-0291,PDF p.10 (para 10.1.1: maximising Market Welfare),supports,high,The auction algorithm matches orders with the objective of maximising Market Welfare.
+CIT-001837,market_info,MEC-0013,co_optimised,SRC-0292,"PDF p.17-18 (BR, QR, SR, DC, DM, DR in one co-optimised auction)",supports,high,"Slow Reserve is cleared in the same simultaneous co-optimised auction as response, Quick Reserve and Balancing Reserve."
+CIT-001838,market_info,MEC-0013,availability_payment,SRC-0290,PDF p.33 (Schedule 3: SR availability payments),supports,high,An availability payment is calculated per contracted service period.
+CIT-001839,market_info,MEC-0013,utilisation_payment,SRC-0290,PDF p.34 (Schedule 4: SR utilisation payments),supports,high,A utilisation payment is calculated from energy delivered and the utilisation rate.
+CIT-001840,market_info,MEC-0013,availability_payment_unit,SRC-0290,PDF p.33 (Schedule 3: Market Clearing Price x 0.5),supports,medium,The clearing price is in GBP per MW per hour (procurement rules: price in GBP/MW/h).
+CIT-001841,market_info,MEC-0013,utilisation_payment_unit,SRC-0290,PDF p.31 (defined terms: price in GBP/MWh),supports,high,The Service Terms define the declared utilisation price in GBP per MWh.
+CIT-001842,technical,MEC-0013,max_initiation_time_s,SRC-0292,PDF p.7 (technical parameters cont.: notice to start ramping up to 14 minutes),supports,medium,Notice to start ramping is up to 14 minutes (840 s); the Service Terms cap notice plus ramping at 15 minutes.
+CIT-001843,technical,MEC-0013,max_time_to_full_delivery_s,SRC-0290,PDF p.32 (Schedule 2: response time to full delivery),supports,high,Time to full delivery including all ramping and notice is not greater than 15 minutes (900 s).
+CIT-001844,technical,MEC-0013,min_capacity_mw,SRC-0291,PDF p.7 (para 9.3.3: Offered Quantity at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001845,technical,MEC-0013,max_capacity_mw,SRC-0291,PDF p.23 (defined term: Maximum Sell Size),supports,high,Maximum Sell Size is 300 MW unless NESO notifies otherwise.
+CIT-001846,technical,MEC-0013,aggregation_level,SRC-0292,PDF p.7 (technical parameters cont.: aggregation),supports,high,Aggregation is allowed per GSP group.
+CIT-001847,technical,MEC-0013,dispatcher,SRC-0292,PDF p.4 (summary: manual dispatch by NESO control room),supports,high,Capacity is dispatched manually by NESO control room engineers.
+CIT-001848,technical,MEC-0013,dispatch_method,SRC-0292,PDF p.6 (technical parameters: dispatch mechanism),supports,high,BOAs for BM units; OBP dispatch instruction for non-BM units.
+CIT-001849,technical,MEC-0013,pre_fault,SRC-0292,PDF p.4 (summary: typically dispatched post-fault),context,low,"The guidance says SR will typically be dispatched in post-fault scenarios; it neither states nor excludes pre-fault dispatch, and the Service Terms and Procurement Rules are silent. Stored as unknown (human decision 2026-12-14); R-108."
+CIT-001850,technical,MEC-0013,post_fault,SRC-0292,PDF p.4 (summary: post-fault upward and downward reserve),supports,medium,SR is post-fault reserve.
+CIT-001851,mechanism,MEC-0014,name,SRC-0295,PDF p.6 and p.8 (Positive and Negative Balancing Reserve),supports,high,NESO names Positive Balancing Reserve as one of two services.
+CIT-001852,mechanism,MEC-0014,acronym,SRC-0292,PDF p.17 (product codes PBR and NBR),supports,medium,The auction product code is PBR.
+CIT-001853,mechanism,MEC-0014,mechanism_class,SRC-0147,Page text (service description),supports,medium,NESO buys Balancing Reserve (Regulating Reserve) to correct energy imbalances; fits so_ancillary_service.
+CIT-001854,mechanism,MEC-0014,category,SRC-0147,Page position (Reserve Services),supports,medium,The page sits under Reserve Services; fits category reserve.
+CIT-001855,mechanism,MEC-0014,jurisdiction,SRC-0295,PDF p.17 (auction design: GB synchronous area),supports,medium,The auction covers the GB synchronous area.
+CIT-001856,mechanism,MEC-0014,commodity,SRC-0147,Page text (headroom and footroom),supports,medium,Headroom is capacity to increase output and footroom capacity to decrease it: active power.
+CIT-001857,mechanism,MEC-0014,direction,SRC-0295,PDF p.8 (technical parameters: direction),supports,high,Positive Balancing Reserve is upwards flexibility.
+CIT-001858,market_info,MEC-0014,market_structure,SRC-0294,PDF p.5 (para 7: Buy Orders submitted by NESO),supports,medium,NESO is the only buyer in the auction.
+CIT-001859,market_info,MEC-0014,gate_closure_offset_days,SRC-0294,PDF p.16 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, offset -1."
+CIT-001860,market_info,MEC-0014,gate_closure_time,SRC-0294,PDF p.16 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001861,market_info,MEC-0014,min_trading_period_minutes,SRC-0294,PDF p.18 (defined term: BR Service Window = each of 48 Settlement Periods),supports,medium,"A BR Service Window is one of 48 Settlement Periods in a day, i.e. 30 minutes."
+CIT-001862,market_info,MEC-0014,max_trading_period_minutes,SRC-0294,PDF p.18 (defined term: BR Service Window),supports,medium,As for the minimum.
+CIT-001863,market_info,MEC-0014,min_settlement_period_minutes,SRC-0293,PDF p.22 (Schedule 3: x 0.5 per window),supports,medium,The availability formula uses a half-hour factor; the 30-minute length is from the BSC.
+CIT-001864,market_info,MEC-0014,max_settlement_period_minutes,SRC-0293,PDF p.22 (Schedule 3: x 0.5 per window),supports,medium,As for the minimum.
+CIT-001865,market_info,MEC-0014,delivery_window_start,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,A Service Day is each 24-hour period from 23.00.
+CIT-001866,market_info,MEC-0014,delivery_window_end,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,The period ends at 23:00 the next day.
+CIT-001867,market_info,MEC-0014,delivery_window_end_offset_days,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,"End is on the following day, offset 1."
+CIT-001868,market_info,MEC-0014,auction_type,SRC-0295,PDF p.17 (auction design: closed double-sided),supports,high,The daily auction is closed and double-sided.
+CIT-001869,market_info,MEC-0014,pricing_rule,SRC-0294,PDF p.17 (defined term: Market Clearing Price per product and window),supports,high,One Market Clearing Price per Auction Product and BR Service Window: pay-as-clear.
+CIT-001870,market_info,MEC-0014,market_objective,SRC-0294,PDF p.8 (para 9.1.1: maximising Market Welfare),supports,high,The algorithm maximises Market Welfare.
+CIT-001871,market_info,MEC-0014,co_optimised,SRC-0294,"PDF p.20 (defined term: Market Welfare across Response, QR, SR)",supports,high,"Market Welfare adds the welfare of the response, QR and SR products to the BR orders: the products are cleared together."
+CIT-001872,market_info,MEC-0014,availability_payment,SRC-0293,PDF p.10 (BR availability payments) and p.22 (Schedule 3),supports,high,An availability payment is made per Contracted Service Window.
+CIT-001873,market_info,MEC-0014,utilisation_payment,SRC-0293,PDF p.10 (energy utilisation payments),supports,high,Energy is paid per Bid Offer Acceptance under the BSC.
+CIT-001874,market_info,MEC-0014,availability_payment_unit,SRC-0294,PDF p.17 (defined term: Bid Price in GBP/MW/h),supports,high,Bid and clearing prices are in GBP per MW per hour.
+CIT-001875,technical,MEC-0014,max_initiation_time_s,SRC-0293,PDF p.21 (Schedule 2: notice period),supports,high,Notice period is not greater than 2 minutes from the Bid-Offer Acceptance (120 s).
+CIT-001876,technical,MEC-0014,max_time_to_full_delivery_s,SRC-0293,PDF p.21 (Schedule 2: response time),supports,high,"Instructed volume must be delivered within 10 minutes of the BOA, including ramping and notice (600 s)."
+CIT-001877,technical,MEC-0014,min_capacity_mw,SRC-0294,PDF p.7 (para 8.3.3: Offered Quantity at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001878,technical,MEC-0014,dispatcher,SRC-0295,PDF p.6 (summary: manual dispatch by NESO control engineers),supports,high,Capacity is dispatched manually by NESO.
+CIT-001879,technical,MEC-0014,dispatch_method,SRC-0295,PDF p.8 (technical parameters: dispatch mechanism),supports,high,Dispatch is by Bid Offer Acceptance to contracted BM units.
+CIT-001880,technical,MEC-0014,pre_fault,SRC-0295,PDF p.6 (summary),supports,high,BR can be dispatched in both pre- and post-fault operation.
+CIT-001881,technical,MEC-0014,post_fault,SRC-0295,PDF p.6 (summary),supports,high,BR can be dispatched in both pre- and post-fault operation.
+CIT-001882,mechanism,MEC-0015,name,SRC-0295,PDF p.6 and p.8 (Positive and Negative Balancing Reserve),supports,high,NESO names Negative Balancing Reserve as one of two services.
+CIT-001883,mechanism,MEC-0015,acronym,SRC-0292,PDF p.17 (product codes PBR and NBR),supports,medium,The auction product code is NBR.
+CIT-001884,mechanism,MEC-0015,mechanism_class,SRC-0147,Page text (service description),supports,medium,NESO buys Balancing Reserve (Regulating Reserve) to correct energy imbalances; fits so_ancillary_service.
+CIT-001885,mechanism,MEC-0015,category,SRC-0147,Page position (Reserve Services),supports,medium,The page sits under Reserve Services; fits category reserve.
+CIT-001886,mechanism,MEC-0015,jurisdiction,SRC-0295,PDF p.17 (auction design: GB synchronous area),supports,medium,The auction covers the GB synchronous area.
+CIT-001887,mechanism,MEC-0015,commodity,SRC-0147,Page text (headroom and footroom),supports,medium,Headroom is capacity to increase output and footroom capacity to decrease it: active power.
+CIT-001888,mechanism,MEC-0015,direction,SRC-0295,PDF p.8 (technical parameters: direction),supports,high,Negative Balancing Reserve is downwards flexibility.
+CIT-001889,market_info,MEC-0015,market_structure,SRC-0294,PDF p.5 (para 7: Buy Orders submitted by NESO),supports,medium,NESO is the only buyer in the auction.
+CIT-001890,market_info,MEC-0015,gate_closure_offset_days,SRC-0294,PDF p.16 (defined term: Auction Closing Time),supports,high,"Closing time is 14:00 on the day before the Service Day, offset -1."
+CIT-001891,market_info,MEC-0015,gate_closure_time,SRC-0294,PDF p.16 (defined term: Auction Closing Time),supports,high,Closing time is 14:00.
+CIT-001892,market_info,MEC-0015,min_trading_period_minutes,SRC-0294,PDF p.18 (defined term: BR Service Window = each of 48 Settlement Periods),supports,medium,"A BR Service Window is one of 48 Settlement Periods in a day, i.e. 30 minutes."
+CIT-001893,market_info,MEC-0015,max_trading_period_minutes,SRC-0294,PDF p.18 (defined term: BR Service Window),supports,medium,As for the minimum.
+CIT-001894,market_info,MEC-0015,min_settlement_period_minutes,SRC-0293,PDF p.22 (Schedule 3: x 0.5 per window),supports,medium,The availability formula uses a half-hour factor; the 30-minute length is from the BSC.
+CIT-001895,market_info,MEC-0015,max_settlement_period_minutes,SRC-0293,PDF p.22 (Schedule 3: x 0.5 per window),supports,medium,As for the minimum.
+CIT-001896,market_info,MEC-0015,delivery_window_start,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,A Service Day is each 24-hour period from 23.00.
+CIT-001897,market_info,MEC-0015,delivery_window_end,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,The period ends at 23:00 the next day.
+CIT-001898,market_info,MEC-0015,delivery_window_end_offset_days,SRC-0294,PDF p.24 (defined term: Service Day),supports,high,"End is on the following day, offset 1."
+CIT-001899,market_info,MEC-0015,auction_type,SRC-0295,PDF p.17 (auction design: closed double-sided),supports,high,The daily auction is closed and double-sided.
+CIT-001900,market_info,MEC-0015,pricing_rule,SRC-0294,PDF p.17 (defined term: Market Clearing Price per product and window),supports,high,One Market Clearing Price per Auction Product and BR Service Window: pay-as-clear.
+CIT-001901,market_info,MEC-0015,market_objective,SRC-0294,PDF p.8 (para 9.1.1: maximising Market Welfare),supports,high,The algorithm maximises Market Welfare.
+CIT-001902,market_info,MEC-0015,co_optimised,SRC-0294,"PDF p.20 (defined term: Market Welfare across Response, QR, SR)",supports,high,"Market Welfare adds the welfare of the response, QR and SR products to the BR orders: the products are cleared together."
+CIT-001903,market_info,MEC-0015,availability_payment,SRC-0293,PDF p.10 (BR availability payments) and p.22 (Schedule 3),supports,high,An availability payment is made per Contracted Service Window.
+CIT-001904,market_info,MEC-0015,utilisation_payment,SRC-0293,PDF p.10 (energy utilisation payments),supports,high,Energy is paid per Bid Offer Acceptance under the BSC.
+CIT-001905,market_info,MEC-0015,availability_payment_unit,SRC-0294,PDF p.17 (defined term: Bid Price in GBP/MW/h),supports,high,Bid and clearing prices are in GBP per MW per hour.
+CIT-001906,technical,MEC-0015,max_initiation_time_s,SRC-0293,PDF p.21 (Schedule 2: notice period),supports,high,Notice period is not greater than 2 minutes from the Bid-Offer Acceptance (120 s).
+CIT-001907,technical,MEC-0015,max_time_to_full_delivery_s,SRC-0293,PDF p.21 (Schedule 2: response time),supports,high,"Instructed volume must be delivered within 10 minutes of the BOA, including ramping and notice (600 s)."
+CIT-001908,technical,MEC-0015,min_capacity_mw,SRC-0294,PDF p.7 (para 8.3.3: Offered Quantity at least 1 MW),supports,high,Minimum offered quantity 1 MW.
+CIT-001909,technical,MEC-0015,dispatcher,SRC-0295,PDF p.6 (summary: manual dispatch by NESO control engineers),supports,high,Capacity is dispatched manually by NESO.
+CIT-001910,technical,MEC-0015,dispatch_method,SRC-0295,PDF p.8 (technical parameters: dispatch mechanism),supports,high,Dispatch is by Bid Offer Acceptance to contracted BM units.
+CIT-001911,technical,MEC-0015,pre_fault,SRC-0295,PDF p.6 (summary),supports,high,BR can be dispatched in both pre- and post-fault operation.
+CIT-001912,technical,MEC-0015,post_fault,SRC-0295,PDF p.6 (summary),supports,high,BR can be dispatched in both pre- and post-fault operation.
+CIT-001913,mechanism,MEC-0016,name,SRC-0148,Page title and opening text,supports,high,NESO names the service Short term operating reserve (STOR).
+CIT-001914,mechanism,MEC-0016,acronym,SRC-0148,Page title,supports,high,The page uses the acronym STOR.
+CIT-001915,mechanism,MEC-0016,mechanism_class,SRC-0148,Page text (service description),supports,medium,NESO bought STOR as additional active power; fits so_ancillary_service.
+CIT-001916,mechanism,MEC-0016,category,SRC-0148,Page position (Reserve Services),supports,medium,The page sat under Reserve Services; fits category reserve.
+CIT-001917,mechanism,MEC-0016,jurisdiction,SRC-0148,Page text (providers connected to the transmission or distribution network),supports,medium,NESO procured STOR from providers connected to the GB networks.
+CIT-001918,mechanism,MEC-0016,commodity,SRC-0148,Opening text,supports,high,STOR provided additional active power from generation or demand reduction.
+CIT-001919,market_info,MEC-0016,market_structure,SRC-0296,PDF p.6 (para 8: NESO assesses bids against its requirement),supports,medium,NESO is the only buyer; it matches bids against its published STOR requirement.
+CIT-001920,market_info,MEC-0016,gate_closure_offset_days,SRC-0297,PDF p.6 (auction timing: close at 05:00 on D-1),supports,high,"The daily auction closes the day before the service day, offset -1."
+CIT-001921,market_info,MEC-0016,gate_closure_time,SRC-0297,PDF p.6 (auction timing: close at 05:00 on D-1),supports,high,Auction close is at 05:00.
+CIT-001922,market_info,MEC-0016,delivery_window_start,SRC-0297,PDF p.2 (operational day 05.00 to 05.00),supports,high,The operational day starts at 05:00.
+CIT-001923,market_info,MEC-0016,delivery_window_end,SRC-0297,PDF p.2 (operational day 05.00 to 05.00),supports,high,The operational day ends at 05:00 the next day.
+CIT-001924,market_info,MEC-0016,delivery_window_end_offset_days,SRC-0297,PDF p.2 (operational day 05.00 to 05.00),supports,high,"End is on the following day, offset 1."
+CIT-001925,market_info,MEC-0016,pricing_rule,SRC-0296,PDF p.6 (para 8.8: Market Clearing Price is the highest accepted price),supports,high,All accepted bids earn one clearing price: pay-as-clear.
+CIT-001926,market_info,MEC-0016,availability_payment,SRC-0297,PDF p.3 (payments over the committed windows),supports,high,Availability payments are made over the committed windows.
+CIT-001927,market_info,MEC-0016,utilisation_payment,SRC-0297,PDF p.3 (utilisation payment when dispatched),supports,high,A utilisation payment is made when the unit is dispatched.
+CIT-001928,market_info,MEC-0016,availability_payment_unit,SRC-0296,PDF p.5 (para 5.5.3: bid price in GBP/MW/h),supports,high,"The bid price, which sets the availability price, is in GBP per MW per hour."
+CIT-001929,technical,MEC-0016,max_time_to_full_delivery_s,SRC-0297,PDF p.3 (service parameters: respond within a maximum of 20 minutes),supports,high,A STOR unit must respond to an instruction within 20 minutes (1200 s).
+CIT-001930,technical,MEC-0016,delivery_duration_minutes,SRC-0297,PDF p.3 (service parameters: sustain for a minimum of two hours),supports,high,The response must be sustained for at least two hours (120 min).
+CIT-001931,technical,MEC-0016,min_capacity_mw,SRC-0296,PDF p.5 (para 5.5.5: Contracted MW at least 3 MW),supports,high,Minimum 3 MW.
+CIT-001932,technical,MEC-0016,dispatcher,SRC-0148,Page text (STOR dispatch),supports,high,"NESO instructs: via the Balancing Mechanism for BM providers, via PAS for non-BM."
+CIT-001933,technical,MEC-0016,dispatch_method,SRC-0148,Page text (STOR dispatch),supports,high,Dispatch is by instruction through the BM or PAS.
+CIT-001934,mechanism,MEC-0017,status,SRC-0287,Page text (Fast reserve: has now ceased),supports,high,NESO states that the Fast reserve service has now ceased: status closed.
+CIT-001935,mechanism,MEC-0017,status_as_of,SRC-0287,Page read 2026-12-14,supports,high,Date the closure statement was read.
+CIT-001936,mechanism,MEC-0017,name,SRC-0149,Page text (Optional Fast Reserve service),supports,high,NESO names the Optional Fast Reserve (OFR) service.
+CIT-001937,mechanism,MEC-0017,acronym,SRC-0149,Page text,supports,high,The page uses OFR.
+CIT-001938,mechanism,MEC-0017,mechanism_class,SRC-0149,Page text (service description),supports,medium,NESO secured fast reserve to control frequency; fits so_ancillary_service.
+CIT-001939,mechanism,MEC-0017,category,SRC-0149,Page position (Reserve Services),supports,medium,Fits category reserve.
+CIT-001940,mechanism,MEC-0017,jurisdiction,SRC-0149,Page text (generators on transmission and distribution networks),supports,medium,Service bought by NESO from providers on the GB networks.
+CIT-001941,mechanism,MEC-0017,commodity,SRC-0149,Page text (delivery of active power),supports,high,Fast reserve is delivery of active power by raising output or cutting demand.
+CIT-001942,market_info,MEC-0017,availability_payment,SRC-0149,Page text (payments),supports,high,Providers receive an availability fee in GBP per hour.
+CIT-001943,market_info,MEC-0017,utilisation_payment,SRC-0149,Page text (payments),supports,high,Providers receive a utilisation payment in GBP per MWh.
+CIT-001944,market_info,MEC-0017,availability_payment_unit,SRC-0149,Page text (availability fee in GBP/hour),supports,high,"The fee is stated in GBP per hour (not per MW), new unit code gbp_per_h."
+CIT-001945,market_info,MEC-0017,utilisation_payment_unit,SRC-0149,Page text (utilisation payment in GBP/MWh),supports,high,Utilisation is paid in GBP per MWh of energy delivered.
+CIT-001946,technical,MEC-0017,max_initiation_time_s,SRC-0149,Page text (technical requirements: start within two minutes),supports,high,Delivery must start within two minutes of the instruction (120 s); the 2019 contract terms agree.
+CIT-001947,technical,MEC-0017,min_capacity_mw,SRC-0298,PDF p.14 (capability: not less than 25 MW),supports,high,"Minimum 25 MW, singly or in aggregate; the web page agrees."
+CIT-001948,technical,MEC-0017,delivery_duration_minutes,SRC-0298,PDF p.14 (capability: sustain for at least 15 minutes),supports,high,Delivery must be sustainable for at least 15 minutes.
+CIT-001949,technical,MEC-0017,dispatcher,SRC-0149,Page text (how providers will be dispatched),supports,high,"Dispatched electronically by NESO: through the BM for BM providers, PAS for non-BM."
+CIT-001950,technical,MEC-0017,dispatch_method,SRC-0149,Page text (how providers will be dispatched),supports,high,Dispatch is by instruction.
+CIT-001951,mechanism,MEC-0018,name,SRC-0150,Page title,supports,high,NESO names the service Megawatt Dispatch (MW Dispatch).
+CIT-001952,mechanism,MEC-0018,mechanism_class,SRC-0150,Page text (transmission constraint management service),supports,medium,A NESO service that manages transmission constraints; fits so_ancillary_service.
+CIT-001953,mechanism,MEC-0018,category,SRC-0299,PDF p.4 (service manages pre-fault thermal constraints),supports,medium,The guidance calls it a service to manage transmission pre-fault thermal constraints; fits thermal_constraint.
+CIT-001954,mechanism,MEC-0018,jurisdiction,SRC-0150,Page text (NESO with NGED and UKPN),supports,medium,Run with GB distribution network operators.
+CIT-001955,mechanism,MEC-0018,commodity,SRC-0299,PDF p.4 (reduce real power export to zero),supports,high,The service curtails real (active) power export.
+CIT-001956,mechanism,MEC-0018,direction,SRC-0299,PDF p.4 (turn to zero),supports,high,Providers turn down: reduce export to zero on instruction.
+CIT-001957,market_info,MEC-0018,gate_closure_offset_days,SRC-0299,PDF p.5 (utilisation rate revised daily by 16:00 for the next Trading Day),supports,medium,Price revision deadline is the day before the Trading Day (not an auction gate).
+CIT-001958,market_info,MEC-0018,gate_closure_time,SRC-0299,PDF p.5 (revisions by 16:00),supports,medium,Deadline 16:00.
+CIT-001959,market_info,MEC-0018,delivery_window_start,SRC-0299,PDF p.5 (Trading Day 05:00:00 to 04:59:59),supports,high,Trading Day starts at 05:00.
+CIT-001960,market_info,MEC-0018,delivery_window_end,SRC-0299,PDF p.5 (Trading Day),supports,high,Trading Day ends at 05:00 the next day (04:59:59).
+CIT-001961,market_info,MEC-0018,delivery_window_end_offset_days,SRC-0299,PDF p.5 (Trading Day),supports,high,"End is on the following day, offset 1."
+CIT-001962,market_info,MEC-0018,availability_payment,SRC-0299,PDF p.9 (no other payment),supports,high,"Only a utilisation payment is made, so no availability payment."
+CIT-001963,market_info,MEC-0018,utilisation_payment,SRC-0299,PDF p.9 (pay as bid utilisation payment),supports,high,A utilisation payment for curtailed energy.
+CIT-001964,market_info,MEC-0018,utilisation_payment_unit,SRC-0299,PDF p.24 (price in GBP/MWh),supports,medium,The utilisation price is entered in GBP per MWh.
+CIT-001965,market_info,MEC-0018,notes,SRC-0299,PDF p.5 and p.9,supports,high,"Price update deadline, Trading Day and pay-as-bid utilisation payment."
+CIT-001966,technical,MEC-0018,min_capacity_mw,SRC-0299,PDF p.4 (minimum 1 MW installed capacity),supports,high,Minimum 1 MW installed capacity.
+CIT-001967,technical,MEC-0018,dispatcher,SRC-0299,PDF p.4 (NESO instructs via the DNO control equipment),supports,high,NESO issues the dispatch instruction (relayed through the DNO).
+CIT-001968,technical,MEC-0018,dispatch_method,SRC-0299,PDF p.4 (instructions via control equipment),supports,high,Dispatch is by instruction.
+CIT-001969,technical,MEC-0018,pre_fault,SRC-0299,PDF p.4 (pre-fault thermal constraints),supports,high,The service manages pre-fault thermal constraints.
+CIT-001970,market_info,MEC-0012,notes,SRC-0292,PDF p.13 (linked windows and maximum utilisation period),supports,high,"Positive SR only; three linked blocks (morning 06:00-10:30, midday 10:30-15:00, evening 15:00-21:00) for an initial transitional period."
+CIT-001973,eligibility,ELG-000068,applies,SRC-0292,PDF p.6 (technical parameters: provider eligibility),supports,high,BM and non-BM units with control or system telephony are eligible.
+CIT-001974,eligibility,ELG-000069,applies,SRC-0292,PDF p.6 (technical parameters: provider eligibility),supports,high,BM and non-BM units with control or system telephony are eligible.
+CIT-001975,eligibility,ELG-000070,applies,SRC-0292,PDF p.6 (technical parameters: provider eligibility),supports,high,BM and non-BM units with control or system telephony are eligible.
+CIT-001976,eligibility,ELG-000071,applies,SRC-0292,PDF p.6 (technical parameters: provider eligibility),supports,high,BM and non-BM units with control or system telephony are eligible.
+CIT-001977,eligibility,ELG-000072,applies,SRC-0295,PDF p.8 (technical parameters: provider eligibility),supports,high,"Only BM Units can provide BR: bmu yes, non_bmu no."
+CIT-001978,eligibility,ELG-000073,applies,SRC-0295,PDF p.8 (technical parameters: provider eligibility),supports,high,"Only BM Units can provide BR: bmu yes, non_bmu no."
+CIT-001979,eligibility,ELG-000074,applies,SRC-0295,PDF p.8 (technical parameters: provider eligibility),supports,high,"Only BM Units can provide BR: bmu yes, non_bmu no."
+CIT-001980,eligibility,ELG-000075,applies,SRC-0295,PDF p.8 (technical parameters: provider eligibility),supports,high,"Only BM Units can provide BR: bmu yes, non_bmu no."
+CIT-001981,eligibility,ELG-000076,applies,SRC-0148,Page text (who can provide STOR),supports,high,"Both BM and non-BM participants, any technology able to increase generation or reduce demand by at least 3 MW."
+CIT-001982,eligibility,ELG-000077,applies,SRC-0148,Page text (who can provide STOR),supports,high,"Both BM and non-BM participants, any technology able to increase generation or reduce demand by at least 3 MW."
+CIT-001983,eligibility,ELG-000078,applies,SRC-0148,Page text (who can provide STOR),supports,high,"Both BM and non-BM participants, any technology able to increase generation or reduce demand by at least 3 MW."
+CIT-001984,eligibility,ELG-000079,applies,SRC-0148,Page text (who can provide STOR),supports,high,"Both BM and non-BM participants, any technology able to increase generation or reduce demand by at least 3 MW."
+CIT-001985,eligibility,ELG-000080,applies,SRC-0149,Page text (who can provide this service),supports,high,"Open to BM and non-BM providers: generators, storage and aggregated demand-side response."
+CIT-001986,eligibility,ELG-000081,applies,SRC-0149,Page text (who can provide this service),supports,high,"Open to BM and non-BM providers: generators, storage and aggregated demand-side response."
+CIT-001987,eligibility,ELG-000082,applies,SRC-0149,Page text (who can provide this service),supports,high,"Open to BM and non-BM providers: generators, storage and aggregated demand-side response."
+CIT-001988,eligibility,ELG-000083,applies,SRC-0149,Page text (who can provide this service),supports,high,"Open to BM and non-BM providers: generators, storage and aggregated demand-side response."
+CIT-001989,eligibility,ELG-000084,applies,SRC-0149,Page text (who can provide this service),supports,high,"Open to BM and non-BM providers: generators, storage and aggregated demand-side response."
+CIT-001990,eligibility,ELG-000085,applies,SRC-0299,PDF p.4 (turn generation output to zero),supports,medium,Providers reduce generation to zero; batteries reduce their generation only.
+CIT-002035,parameter_values,PAR-000091,value,SRC-0300,PDF p.5 (technical parameters) and p.11 (Minimum Activation Period),supports,high,Not greater than 5 minutes; the provider declares 1 to 5 minutes.
+CIT-002036,parameter_values,PAR-000092,value,SRC-0300,PDF p.5 (technical parameters) and p.11 (Minimum Activation Period),supports,high,Not greater than 5 minutes; the provider declares 1 to 5 minutes.
+CIT-002037,parameter_values,PAR-000093,value,SRC-0300,PDF p.5 (technical parameters) and p.12 (Recovery Period),supports,high,Not greater than 3 minutes (maximum recovery period).
+CIT-002038,parameter_values,PAR-000094,value,SRC-0300,PDF p.5 (technical parameters) and p.12 (Recovery Period),supports,high,Not greater than 3 minutes (maximum recovery period).
+CIT-002039,parameter_values,PAR-000095,value,SRC-0290,PDF p.29 (definition: Minimum Activation Period) and p.32 (Schedule 2: MNZT),supports,high,"Declared MNZT for a BM unit, or the declared minimum instruction length for a non-BM unit; not greater than 30 minutes."
+CIT-002040,parameter_values,PAR-000096,value,SRC-0290,PDF p.29 (definition: Minimum Activation Period) and p.32 (Schedule 2: MNZT),supports,high,"Declared MNZT for a BM unit, or the declared minimum instruction length for a non-BM unit; not greater than 30 minutes."
+CIT-002041,parameter_values,PAR-000097,value,SRC-0290,PDF p.30 (definition: Recovery Period) and p.32 (Schedule 2: MZT),supports,high,"Declared MZT for a BM unit, or the declared recovery time for a non-BM unit; not greater than 60 minutes."
+CIT-002042,parameter_values,PAR-000098,value,SRC-0290,PDF p.30 (definition: Recovery Period) and p.32 (Schedule 2: MZT),supports,high,"Declared MZT for a BM unit, or the declared recovery time for a non-BM unit; not greater than 60 minutes."
+CIT-002043,milestone,MIL-000004,date_status,SRC-0287,Page text (Fast reserve: has now ceased),supports,high,"NESO states in the past tense that the Fast reserve service has now ceased, so the scheduled closure of 17 April 2026 (SRC-0149) happened: date_status actual. The page gives no date."
+CIT-002044,parameter_values,PAR-000099,value,SRC-0301,PDF p.1 (paragraphs 2 and 3(a)); PDF p.2 (paragraph 4),supports,high,"NESO term: registered maximum utilisation period of not less than two hours, including ramping. Applies to Positive SR in the linked windows 06:00-21:00 only, while the Linking Notice is in force (transitional; end date to be notified by NESO)."
+CIT-002045,market_info,MEC-0012,max_trading_period_minutes,SRC-0291,PDF p.8 (paragraph 9.7: Linked SR Windows offered in one Flexible Group),supports,high,"A sell order for a Linked SR Window is valid only within a Flexible Group covering every window it is linked with, so each linked block trades as one product."
+CIT-002046,market_info,MEC-0012,notes,SRC-0301,PDF p.1 (opening paragraph and paragraph 1),supports,high,Immediate effect for a transitional period ending when NESO notifies; three linked blocks for Positive SR only.
+CIT-002047,technical,MEC-0010,ramp_rate_lower_bound_pu_per_s,SRC-0289,PDF p.6 (time to full delivery up to 1 minute) and p.7 (minimum ramp rate in line with Time to Full Delivery),supports,medium,"Derived: the minimum ramp-up and ramp-down rate is ""in line with Time to Full Delivery"", which is 1 minute, so full contracted output in 60 s = 1/60 = 0.0166667 pu per second."
+CIT-002048,technical,MEC-0011,ramp_rate_lower_bound_pu_per_s,SRC-0289,PDF p.6 (time to full delivery up to 1 minute) and p.7 (minimum ramp rate in line with Time to Full Delivery),supports,medium,"Derived: the minimum ramp-up and ramp-down rate is ""in line with Time to Full Delivery"", which is 1 minute, so full contracted output in 60 s = 1/60 = 0.0166667 pu per second."
+CIT-002049,technical,MEC-0012,ramp_rate_lower_bound_pu_per_s,SRC-0290,PDF p.32 (Schedule 2: minimum ramp rate),supports,high,A unit may not deliver at a rate of less than 100% per 15 minutes (ramp-up and ramp-down): 1/900 = 0.00111111 pu per second.
+CIT-002050,technical,MEC-0013,ramp_rate_lower_bound_pu_per_s,SRC-0290,PDF p.32 (Schedule 2: minimum ramp rate),supports,high,A unit may not deliver at a rate of less than 100% per 15 minutes (ramp-up and ramp-down): 1/900 = 0.00111111 pu per second.

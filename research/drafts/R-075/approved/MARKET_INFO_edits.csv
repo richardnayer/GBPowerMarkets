@@ -1,0 +1,11 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0010,delivery_window_start,,23:00
+MEC-0010,delivery_window_end,,23:00
+MEC-0010,delivery_window_end_offset_days,,1
+MEC-0010,availability_payment_unit,,gbp_per_mw_h
+MEC-0010,utilisation_payment_unit,,gbp_per_mwh
+MEC-0011,delivery_window_start,,23:00
+MEC-0011,delivery_window_end,,23:00
+MEC-0011,delivery_window_end_offset_days,,1
+MEC-0011,availability_payment_unit,,gbp_per_mw_h
+MEC-0011,utilisation_payment_unit,,gbp_per_mwh

@@ -19,3 +19,5 @@ gw,GW,Gigawatts.,SRC-0042
 mwh,MWh,Megawatt-hours.,SRC-0042
 percent,%,Per cent.,SRC-0042
 count,count,"A number of items (orders, projects, generations and so on).",SRC-0042
+gbp_per_h,GBP/h,"Pounds sterling per hour of availability for a unit, not scaled by MW.",SRC-0149
+minute,minutes,A duration in minutes.,SRC-0042

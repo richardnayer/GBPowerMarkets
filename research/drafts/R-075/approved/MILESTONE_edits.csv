@@ -1,0 +1,3 @@
+﻿milestone_id,field,old_value,new_value
+MIL-000004,date_status,planned,actual
+MIL-000004,notes,"OFR scheduled to cease at 23:00 (NESO page; originally due December 2025, extended to support the transition); replaced by Quick Reserve. The page states the scheduled time; the cessation itself was not independently confirmed. date_status planned (human decision 2026-11-24) until a source confirms the closure.","OFR was due to cease at 23:00 on 17 April 2026 (originally December 2025, extended to support the Quick Reserve transition; SRC-0149). NESO's Retired Reserve services page (read 2026-12-14) states the Fast reserve service has now ceased (SRC-0287)."
