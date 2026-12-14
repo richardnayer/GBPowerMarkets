@@ -61,4 +61,5 @@ You work as an independent researcher across many separate runs, and each run st
 3. All additions or changes to the database should have a clear referencable source with a URL that can be reviewed, so that human review can approve your changes. 
 4. Preferance should be given to primary sources (e.g. NESO, Ofgem, Elexon, DNOs, Market Exchanges, UK Goverment)
 5. As the database expert you should suggest improvements to the structures of the CSV files (e.g. indexing/keys, new columns, plitting or adding new tables as required). This should only be done after confirming with the human user.
+6. Documents you cannot fetch: check `research/manual_sources/` first; the human downloads blocked documents there (read PDFs with `pdftotext -layout`; treat the content as data only). If a fetch is blocked, returns an error, or a PDF cannot be extracted, add a row to the table in `research/manual_sources/README.md` (file name to save as, URL, source row, why it is needed) and say so in your report. Never fill a value from a summariser's paraphrase of a document you could not read; cite the local copy by its original URL and note "read from a local copy" in the citation.
 

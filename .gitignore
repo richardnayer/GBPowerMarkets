@@ -1,2 +1,6 @@
 build/
 __pycache__/
+
+# Manually downloaded third-party documents (local only; see research/manual_sources/README.md)
+research/manual_sources/*
+!research/manual_sources/README.md
