@@ -1,0 +1,2 @@
+﻿mechanism_id,max_initiation_time_s,max_time_to_full_delivery_s,lag_upper_bound_tolerance_s,ramp_time_upper_bound_s,ramp_rate_lower_bound_pu_per_s,delivery_duration_minutes,min_capacity_mw,max_capacity_mw,aggregation_level,dispatcher,dispatch_method,pre_fault,post_fault,notes,record_status,last_verified_date,last_verified_by
+MEC-0008,,,,,,,,,,self,automatic_frequency,,,"NESO instructs the unit into Frequency Sensitive Mode (CUSC 4.1.3); in that mode the unit responds automatically to frequency, so it is not dispatched instruction by instruction.",proposed,,

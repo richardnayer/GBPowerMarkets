@@ -96,6 +96,8 @@ What is checked
     X26 sub_market.direction (R-089 D4): equals the family's direction unless that is both or blank (error)
     X27 market_info payment units (R-089 D5): availability_payment_unit only when availability_payment is
         yes, utilisation_payment_unit only when utilisation_payment is yes (warning)
+    X28 market_info delivery window (R-110): delivery_window_end_offset_days is 0 or 1 and needs both window
+        times; with 0 or blank the end is after the start, with 1 the end is not after the start (error)
   The report ends with the next free ID for each prefixed table.
 
 Import use (for example by the R-018 SQLite build):
@@ -892,6 +894,28 @@ def cross_table_rules(tables, report):
                         report.warn(scope, 'X27 payment unit', f'market_info {r["mechanism_id"]}: '
                                     f'{kind}_payment_unit is set but {kind}_payment is '
                                     f'{r.get(f"{kind}_payment") or "blank"}')
+
+        # X28 delivery window crossing midnight (R-110)
+        if ok('market_info'):
+            def _mins(t):
+                return int(t[:2]) * 60 + int(t[3:5])
+            for r in tables['market_info'].records:
+                st, en = r.get('delivery_window_start', ''), r.get('delivery_window_end', '')
+                off = r.get('delivery_window_end_offset_days', '')
+                where = f'market_info {r["mechanism_id"]}'
+                if off not in ('', '0', '1'):
+                    report.error(scope, 'X28 delivery window', f'{where}: offset {off!r} must be 0 or 1')
+                    continue
+                if off and not (st and en):
+                    report.error(scope, 'X28 delivery window', f'{where}: offset {off} set without both window times')
+                    continue
+                if not (st and en) or len(st) != 5 or len(en) != 5:
+                    continue
+                if off == '1' and _mins(en) > _mins(st):
+                    report.error(scope, 'X28 delivery window', f'{where}: {st} to {en} next day is over 24 hours')
+                elif off != '1' and _mins(en) <= _mins(st):
+                    report.error(scope, 'X28 delivery window', f'{where}: end {en} is not after start {st}; '
+                                 'a window that crosses midnight needs delivery_window_end_offset_days 1')
     else:
         report.error(scope, 'X1 mechanism', 'the package has no readable mechanism table')
 

@@ -73,3 +73,20 @@ Also not filled (no source or not a single value): `gate_closure_time_zone` and 
 
 ## Sources consulted
 NESO: Response Services Procurement Rules v6 (378246), Response Service Terms (384606), Dynamic Response Provider Guidance v14 (276606), Static FFR Procurement Rules v2.0 (384306), Service Terms (384301), Guidance (372476), EAC Reserve and Response algorithm description (282401), MFR FAQ (352396), MFR prices October 2026 (276961), CUSC Section 4 v1.33 (91361), Serviced Grid Code Issue 6 Rev 33 (362676), the NESO Dynamic Services, MFR/CFR and SFFR pages. All under https://www.neso.energy/document/<id>/download.
+
+## Applied
+
+Applied on 2026-12-14 with `scripts/apply_research.py` from `research/drafts/R-074/approved/`, which `research/drafts/R-074/build_approved.py` builds from the drafts. Backup: `research/backups/2026-12-14-pre-r074/`. Human decisions, taken one by one:
+
+1. **LFSM payment flags (MEC-0007):** `no` and `no`, cited to the MFR FAQ (SRC-0283), with CUSC 4.1.3 (SRC-0284) as context. The MARKET_INFO note was reworded: the monthly holding prices apply to FSM.
+2. **LFSM class:** kept as `so_ancillary_service`. The last sentence of the description now says LFSM is not instructed and not separately paid, and is grouped here because NESO requires it.
+3. **Supplier eligibility (MEC-0001..0006):** `unknown` (`optional/ELIGIBILITY_edits.csv`).
+4. **FSM technical (MEC-0008):** dispatcher `self`, dispatch_method `automatic_frequency`. The note says NESO instructs the unit into FSM (CUSC 4.1.3); CIT-001654 now cites that note.
+5. **FSM availability unit:** `gbp_per_mw_h`, as drafted.
+6. **Delivery window (DC/DM/DR):** 23:00 to 23:00 next day, using the new R-110 column `delivery_window_end_offset_days`. Cited to the Procurement Rules (SRC-0047) PDF p.27: "Service Day" is each 24-hour period commencing at 23.00 hours.
+7. **Direction (DC/DM/DR):**
+   - Cited to the Provider Guidance v14 (SRC-0281) PDF p.6: "We procure low and high frequency services separately." Support `supports`, confidence medium; the up/down reading is the convention.
+   - Also cited to the Procurement Rules p.27 (Response Products, Low and High), as context.
+   - The other unsupported values stay and go to R-108.
+
+CIT-001674 was dropped: it contradicted the old MEC-0009 `max_capacity_mw` value, which is now corrected to 100. The old value is in the CHANGE_LOG.

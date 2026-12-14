@@ -1,0 +1,22 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0007,availability_payment,,no
+MEC-0007,utilisation_payment,,no
+MEC-0007,notes,"Holding prices are submitted monthly by generators (Frequency Response Price Submission System); the service is an obligation set by the Grid Code and the connection agreement, not a daily auction.","LFSM is the default Grid Code mode and is not separately paid. Holding prices submitted monthly through the Frequency Response Price Submission System apply only when NESO instructs Frequency Sensitive Mode (MEC-0008). The obligation is set by the Grid Code and the connection agreement, not a daily auction."
+MEC-0001,delivery_window_start,,23:00
+MEC-0001,delivery_window_end,,23:00
+MEC-0001,delivery_window_end_offset_days,,1
+MEC-0002,delivery_window_start,,23:00
+MEC-0002,delivery_window_end,,23:00
+MEC-0002,delivery_window_end_offset_days,,1
+MEC-0003,delivery_window_start,,23:00
+MEC-0003,delivery_window_end,,23:00
+MEC-0003,delivery_window_end_offset_days,,1
+MEC-0004,delivery_window_start,,23:00
+MEC-0004,delivery_window_end,,23:00
+MEC-0004,delivery_window_end_offset_days,,1
+MEC-0005,delivery_window_start,,23:00
+MEC-0005,delivery_window_end,,23:00
+MEC-0005,delivery_window_end_offset_days,,1
+MEC-0006,delivery_window_start,,23:00
+MEC-0006,delivery_window_end,,23:00
+MEC-0006,delivery_window_end_offset_days,,1

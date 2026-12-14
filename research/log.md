@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-14 · R-074 · Apply NESO frequency response citations (main session)
+**Outcome:** done
+**Summary:** Human decisions taken one by one, then applied with `scripts/apply_research.py` from `research/drafts/R-074/approved/` (built by `build_approved.py`). LFSM payment flags `no` with a clarifying description sentence (class kept); FSM dispatcher `self`, `automatic_frequency`, note on the NESO instruction; supplier eligibility `unknown`; DC/DM/DR delivery window 23:00 to 23:00 next day via R-110; DC/DM/DR direction cited to the Provider Guidance v14 p.6 (medium) and the Procurement Rules p.27 (context). CIT-001674 dropped (contradicted the old MEC-0009 value now corrected). Validator 0 errors, 12 warnings (unchanged).
+**Proposal:** research/proposals/2026-11-30-R-074-cite-neso-frequency-response.md
+**Sources consulted:** https://www.neso.energy/document/276606/download ; https://www.neso.energy/document/378246/download
+**Open questions for human:** none
+**Suggested new backlog items:** none (R-108 widened)
+
+## 2026-12-14 · R-110 · Delivery window end offset (main session)
+**Outcome:** done
+**Summary:** Human decision: record delivery windows that cross midnight rather than leave them blank. Added MARKET_INFO `delivery_window_end_offset_days` (integer 0 or 1) after `delivery_window_end`, validator X28 (offset 0 or 1, needs both times, end after start unless offset 1, at most 24 hours) with 7 mutation tests, CHANGE_LOG rows, coverage report treats the column as optional, agent Data section updated.
+**Proposal:** research/proposals/2026-12-14-R-110-delivery-window-end-offset.md
+**Sources consulted:** https://www.neso.energy/document/378246/download (Service Day definition, PDF p.27)
+**Open questions for human:** none
+**Suggested new backlog items:** none
+
 ## 2026-11-30 · R-074 · Cite and verify the NESO frequency response rows (MEC-0001..0009)
 **Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors).
 **Summary:** 261 citations (CIT-001430..001690) and 7 new sources (SRC-0280..0286: Response Service Terms, Dynamic Provider Guidance v14, Static FFR Service Terms, MFR FAQ, CUSC section 4 v1.33, MFR prices Oct 2026, Serviced Grid Code Rev 33). 318 of 330 values in scope are now cited; 12 are unsupported. One correction: MEC-0009 `max_capacity_mw` not_applicable to 100 (Maximum Sell Size). New rows: MEC-0008 MARKET_INFO and TECHNICAL, 5 ELIGIBILITY rows. The MFR holding payment attaches to FSM (MEC-0008): CUSC 4.1.3 pays Mode A only when NESO instructs, and the NESO FAQ says LFSM is not an ancillary service and is unpaid; unit GBP/MW/h. The supplier `no` values are not supported by the service terms (optional edit to `unknown`).
