@@ -16,6 +16,30 @@ Entry template:
 
 ---
 
+## 2026-12-14 · R-004 batch 9 · Apply charges, levies and taxes summaries (main session)
+**Outcome:** done
+**Summary:** Applied batch 9 (MEC-0123..0137) after review: 15 summaries, 16 parameter values, 1 milestone, 5 sources, 47 citations. TNUoS revenue figures set to `forecast`; future levy rates and budgets kept `draft`; the 92% CCA discount stored under the new parameter code `rate_discount`; CPS closure milestone accepted with MEC-0136 left `live`; the UK-EU ETS link stays a note in the summary. Validator 0 errors, 11 warnings.
+**Proposal:** research/proposals/2026-12-14-R-004-description-batch9.md
+**Sources consulted:** research/manual_sources/Written Statements 2026-04-16.txt (checked the CPS removal wording)
+**Open questions for human:** none
+**Suggested new backlog items:** none (R-130 reworded)
+
+## 2026-12-14 · R-076 · Cite and verify the NESO constraint, voltage, stability, restoration, BM, trading and DFS rows (MEC-0019..0028)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 11 warnings, none new; the optional files dry-run clean too).
+**Summary:** None of the ten rows had MARKET_INFO, TECHNICAL or ELIGIBILITY rows, so the drafts add 8 MARKET_INFO, 5 TECHNICAL, 16 ELIGIBILITY, 2 PARAMETER_VALUES (the 14 May 2026 interconnector within-day trading limit, 1,500 MW total and 300 MW per link), 3 milestones and 2 platform roles, with 164 citations (CIT-002051..002214) and 12 sources (SRC-0302..0313: LCM terms, guidance and glossary, DFS rules, terms and guidance v19, Q3 2026 routes-to-market review, DfC slides, Y-1 round 3 and long-term 2029 ITTs, Elexon gate closure glossary, trading notice). All 163 in-scope values are cited (was 20 of 73 on the mechanism table). Corrections: names and acronyms of MEC-0020 (DfC), MEC-0024 (renamed Restoration Services; no NESO page says "Electricity System Restoration Events") and MEC-0026 (Balancing Mechanism, BM), five blank directions filled. The LCM replacement by DFS from 7 October 2026 is still in the future tense in every source, so MEC-0019 stays `live`; the Y-1 page now reports Round 3 awarded (18.1 GVA.s) and Round 4 at EOI. BSC Section Q could not be read (JavaScript page; manual source row added).
+**Proposal:** research/proposals/2026-12-14-R-076-cite-neso-constraint-services.md (drafts research/drafts/R-076/, builder build_r076.py)
+**Sources consulted:** https://www.neso.energy/industry-information/balancing-services/{local-constraint-market,demand-flexibility-service,trading,constraints-collaboration-project,system-security-services/restoration-services,stability-market/mid-term-y-1-stability-market,stability-market/long-term-2029-tender} ; https://www.neso.energy/document/{277791,352126,277801,379391,379396,346011,388931,390696,365156}/download ; https://www.neso.energy/q3-2026-demand-side-flexibility-route-market-quarterly-update ; https://www.elexon.co.uk/glossary/gate-closure/
+**Open questions for human:** ten, in the proposal (LCM status, directions, renames, LCM unit, Y-1 summary refresh, MEC-0025 class, duplicate milestone, DFS category, new codes and gate-closure structure, DFS BM-unit eligibility).
+**Suggested new backlog items:** R-131 (relative gate closure structure), R-132 (re-check LCM close), R-133 (BSC Sections Q and T), R-134 (sub-markets and DfC technical table), R-135 (stability and restoration follow-ups)
+
+## 2026-12-14 · R-004 batch 9 · DESCRIPTION summaries for charges, levies and taxes (MEC-0123..0137)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 11 warnings, none new).
+**Summary:** 15 `proposed` summaries (every active row; none deprecated), 47 citations (CIT-002500..002546), 5 new primary sources (SRC-0330..0334: Ofgem FIT page, EMRS Nuclear RAB scheme page and three EMRS news items), 16 parameter values (PAR-000130..000145: 2027/28 and 2028/29 levy rates and budgets as `draft`, Nuclear RAB Q4 2026 adjustment and Q1 2027 rates, TNUoS generation and demand revenue, AAHEDC components, CCA discount) and 1 milestone (MIL-000060, Carbon Price Support removal planned April 2028, from the Treasury statement read from the local copy). Found that SRC-0104's URL now returns the EMRS news index, and that Ofgem's FIT page gives the FiT legal basis (leads on R-130).
+**Proposal:** research/proposals/2026-12-14-R-004-description-batch9.md (drafts research/drafts/R-004/batch9/)
+**Sources consulted:** https://www.neso.energy/document/{376336,375086,384481}/download ; https://www.gov.uk/guidance/climate-change-levy-rates ; https://www.gov.uk/government/publications/uk-emissions-trading-scheme-uk-ets-policy-overview/uk-emissions-trading-scheme-uk-ets-a-policy-overview ; https://www.ofgem.gov.uk/environmental-and-social-schemes/feed-tariffs-fit ; https://www.emrsettlement.co.uk/schemes/nuclearrab/ ; https://www.legislation.gov.uk/uksi/2014/{2014,3354}/contents ; the Treasury statement (research/manual_sources/)
+**Open questions for human:** six, in the proposal (accept summaries, `draft` status for future levy rates, CCA discount coding, CPS milestone, no UK-EU link milestone type, R-130).
+**Suggested new backlog items:** R-130
+
 ## 2026-12-14 · R-075 · Apply NESO reserve citations (main session)
 **Outcome:** done
 **Summary:** Nine questions decided one by one, plus one human query. The 300 s QR initiation value was really the Minimum Activation Period, so it is now recorded as a parameter (with the recovery period, for QR and SR) before the correction to 0. The human pointed to the QR Service Summary (SRC-0300) and to the Linking Notice's two-hour maximum utilisation period, which is stored from the market side as `min_continuous_delivery` (SRC-0301). OFR closed 17 April 2026 (date kept on its original source). Positive SR trading period 30 to 360; SR and QR minimum ramp rates; SR pre_fault unknown. Applied from `research/drafts/R-075/approved/`; validator 0 errors, 11 warnings (the OFR milestone warning cleared).
