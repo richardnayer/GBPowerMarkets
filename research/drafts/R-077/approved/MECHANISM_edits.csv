@@ -1,0 +1,6 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0059,status_as_of,2026-11-24,2026-12-14
+MEC-0064,status_as_of,2026-11-24,2026-12-14
+MEC-0065,status_as_of,2026-11-24,2026-12-14
+MEC-0060,acronym,GB DAA 1 (30'),GB DAA 2 (30')
+MEC-0062,notes,,Nord Pool's rulebook and product specification call this auction the GB Auction (contract code N2EX_DA_2); the row keeps the N2EX name that Nord Pool's support article still uses.

@@ -1,0 +1,9 @@
+﻿order_type_id,mechanism_id,order_type,supported,notes,record_status,last_verified_date,last_verified_by
+ORD-000018,MEC-0062,block,yes,Block orders; limit and number per portfolio are in PARAMETER_VALUES.,proposed,,
+ORD-000019,MEC-0062,parent_child,yes,"Linked Block Orders: seven priority levels, at most 6 blocks per level and 13 in all (specification).",proposed,,
+ORD-000020,MEC-0063,block,yes,Block orders; limit and number per portfolio are in PARAMETER_VALUES.,proposed,,
+ORD-000021,MEC-0063,parent_child,no,Not a listed order type (Half-hourly Orders and Block Orders only).,proposed,,
+ORD-000022,MEC-0064,block,yes,Block orders; limit and number per portfolio are in PARAMETER_VALUES.,proposed,,
+ORD-000023,MEC-0064,parent_child,yes,"Linked Block Orders: seven priority levels, at most 6 blocks per level and 13 in all (specification).",proposed,,
+ORD-000024,MEC-0065,block,yes,Block orders; limit and number per portfolio are in PARAMETER_VALUES.,proposed,,
+ORD-000025,MEC-0065,parent_child,yes,"Linked Block Orders: seven priority levels, at most 6 blocks per level and 13 in all (specification).",proposed,,

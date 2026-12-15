@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-077 · Apply power exchange rows (main session)
+**Outcome:** done
+**Summary:** Applied R-077 (290 citations, 35 parameter values, 8 order types, SEMOpx organisation, corrections to MEC-0060 gate closure and acronym, Nord Pool delivery windows in UK time, pre/post-fault blanked on exchange rows). Decisions per the agent's recommendations; logged in research/review_queue.md. Validator 0 errors, 10 warnings.
+**Proposal:** research/proposals/2026-12-15-R-077-cite-wholesale-auctions-continuous.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-077 · Cite and verify the wholesale auction and continuous rows (MEC-0057..0066)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 10 warnings, none new; optional folder dry-runs clean).
+**Summary:** Cited the ten EPEX, Nord Pool and SEMOpx rows from the local EPEX block-parameter, EPEX market-results and SEMOpx files and from Nord Pool's GB Product Specifications (2023), Day-ahead Regulations (2024), Intraday Regulations (2025) and support articles: 290 citations (supports coverage of the rows' values 29 to 186 of 228), 6 sources, SEMOpx organisation, 35 parameter values, 8 order-type rows, 1 MARKET_INFO row (MEC-0066), 4 lookup codes. All 16 stored EPEX order limits agree with the sheet. Corrections: MEC-0060 gate closure 09:20 to 15:30 and acronym DAA 1 to DAA 2; MEC-0062..0065 delivery windows (23:00 start UK time, were CET-based); SEM-GB IDA trading and settlement maxima 60 to 30; GMT to Europe/London where sources say GMT/BST or UK time; MEC-0062/0063 summaries rewritten in own words. Lead (b) settled: 17:30/08:00 is correct, 17:55/08:25 is in no source. EPEX brochure (SRC-0194) could not be re-read; EPEX uncited values left and flagged (R-137). ELIGIBILITY not drafted (R-136).
+**Proposal:** research/proposals/2026-12-15-R-077-cite-wholesale-auctions-continuous.md (drafts research/drafts/R-077/, builder build_r077.py)
+**Sources consulted:** research/manual_sources/ (EPEX block parameters, EPEX market results, SEMOpx page and Operating Procedures v9.0); https://www.nordpoolgroup.com/497dea/globalassets/download-center/rules-and-regulations/product-specifications-gb-18.04.23.pdf ; https://nordpoolgroup.com/49b336/globalassets/download-center/rules-and-regulations/day-ahead-market-regulations---gb-market.pdf ; https://www.nordpoolgroup.com/49f00c/globalassets/download-center/rules-and-regulations/intraday-market-regulations-september-2025.pdf ; Nord Pool support articles 8000086528, 8000077433, 8000088463
+**Open questions for human:** ten, in the proposal (time-zone labels, MEC-0060 corrections, delivery windows, blank pre/post fault, GBP 3000/4000, new lookup codes, SEMOpx organisation and role, MEC-0066 1440, uncited EPEX values, ID collision check for ORG-0045 and ORD-000018..025).
+**Suggested new backlog items:** R-136 (eligibility), R-137 (EPEX brochure local copy), R-138 (SEM-GB IDA links and structure), R-139 (newer Nord Pool GB specification)
+
 ## 2026-12-15 · R-068 · Apply NGED flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-068 main drafts (107 citations, 2 sub-markets, 15 parameter values, 6 milestones, 4 lookup codes, 46 edits). All 11 questions decided per the agent's recommendations; logged in research/review_queue.md. Validator 0 errors, 11 warnings.

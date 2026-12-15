@@ -1,0 +1,5 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000500,MEC-0031,SUB-000202,ORG-0002,delivery_body,,,,SRC-0509,"The round notice is given under regulation 4 to National Grid ESO, the EMR Delivery Body; the AR3 notice does not use the title.",proposed,,
+MOR-000501,MEC-0031,SUB-000203,ORG-0002,delivery_body,,,,SRC-0510,"National Grid ESO (now NESO, ORG-0001, the same company renamed) was the EMR Delivery Body for this round.",proposed,,
+MOR-000502,MEC-0031,SUB-000204,ORG-0002,delivery_body,,,,SRC-0511,"National Grid ESO (now NESO, ORG-0001, the same company renamed) was the EMR Delivery Body for this round.",proposed,,
+MOR-000503,MEC-0031,SUB-000205,ORG-0002,delivery_body,,,,SRC-0512,"National Grid ESO (now NESO, ORG-0001, the same company renamed) was the EMR Delivery Body for this round.",proposed,,

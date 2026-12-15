@@ -1,0 +1,2 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0031,notes,"One row for the whole scheme. Allocation rounds are sub-markets (AR7, AR7a and AR8 so far; AR1 to AR6 are not yet added). Agreements run 15 or 20 years by technology (SCHEME_INFO). NESO is delivery body, LCCC counterparty.","One row for the whole scheme. Allocation rounds are sub-markets (AR1 to AR7a and AR8). Agreements run 15 or 20 years by technology (SCHEME_INFO). NESO is delivery body, LCCC counterparty."

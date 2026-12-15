@@ -24,7 +24,7 @@ The structure has 73 tables (R-001 Phases 1-4, R-032, R-089/R-090). The human de
 - **Flag and draft, do not apply:** new rows are `record_status = proposed`; never set `verified`. Put drafts in `research/drafts/R-xxx/` (or `.../batchN/`) in the format `scripts/apply_research.py` applies: `<TABLE>.csv` with new rows (the exact CSV/ header) and `<TABLE>_edits.csv` with cell changes (columns `<key>,field,old_value,new_value`), in the final column names, with IDs continuing from the validator's "Next free IDs", and write a proposal. New codes need a lookup row with a definition and a source. A new code in an existing lookup is data and may be added in a research run (R-089 D14); a new table or column is a structure change: propose it, do not add it.
 - **Validate before handing over:** copy `CSV/` to `build/scratch_rxxx/`, append your rows (see `research/drafts/R-059/apply_r059_test.py` for a worked pattern), then run `python scripts/validate.py --package build/scratch_rxxx/datapackage.json` (0 errors) and `python scripts/build_sqlite.py --csv-dir build/scratch_rxxx --out build/scratch_rxxx/test.sqlite --no-export`.
 - **Find gaps first:** run `python scripts/coverage_report.py` to find gaps. It lists blank cells, uncited values and missing rows per non-deprecated mechanism (`build/coverage/gaps.csv`, with the backlog item that covers each gap).
-- **Size:** one run is one item. Split anything bigger and add the pieces below with the next free R-number (next: R-140).
+- **Size:** one run is one item. Split anything bigger and add the pieces below with the next free R-number (next: R-152; R-144..R-151 are reserved for running agents).
 
 ---
 

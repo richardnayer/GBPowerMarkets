@@ -37,3 +37,17 @@ Applied 2026-12-15, tag `r068`, backup `research/backups/2026-12-15-pre-r068/`. 
 - **Q10 [structure, deferred]** MEC-0072 SU's four non-contiguous 4-hour delivery windows are in the MARKET_INFO note; a `delivery_window` table is proposed (R-140).
 - **Q11 [gap]** MEC-0067..0072 DSO sub-market contract lengths left blank; no per-sub-market source.
 
+## R-077 · Power exchange auctions and continuous trading (MEC-0057..0066)
+Applied 2026-12-15, tag `r077`, backup `research/backups/2026-12-15-pre-r077/`. Main drafts plus `optional/TECHNICAL_edits.csv`.
+
+- **Q1 [judgement]** MEC-0062..0065 Time zone GMT changed to Europe/London where the source says GMT/BST or UK time; MEC-0059/0060 keep GMT because EPEX says only GMT (R-061).
+- **Q2 [judgement]** MEC-0060 gate closure corrected 09:20 to 15:30 and acronym "GB DAA 1 (30')" to "GB DAA 2 (30')". Re-check against EPEX's live page (R-137).
+- **Q3 [judgement]** MEC-0062..0065 Delivery windows corrected to UK time from Nord Pool's specification (23:00 to 23:00; IDA2 11:00 to 23:00), replacing CET-based text.
+- **Q4 [judgement]** MEC-0057..0066 `pre_fault`/`post_fault` blanked on all ten exchange rows: no source, and the fields do not describe exchange trading.
+- **Q5 [gap]** MEC-0062 `price_cap` kept at GBP 4000 (April 2023 specification) with a contradicts citation to the May 2024 rulebook ("currently 3000"). Resolve under R-139.
+- **Q6 [structure]** MEC-0057..0061 New LK_PARAMETER codes `max_blocks_per_portfolio`, `max_exclusive_groups_per_portfolio`, `max_blocks_per_exclusive_group`, `price_floor`.
+- **Q7 [judgement]** MEC-0064/0065 New organisation SEMOpx (ORG-0045) with a second `operator` role for the SEM side; Nord Pool stays the GB-side operator.
+- **Q8 [judgement]** MEC-0066 `max_trading_period_minutes` 1440 (the day base product), convention stated in the note; revisit under R-139.
+- **Q9 [gap]** MEC-0057..0061 EPEX values still without a citation (market structure, auction type, pricing rule, direction; all of MEC-0061) left as stored until the EPEX brochure is read from a local copy (R-137).
+- **[gap]** MEC-0063/0066 Nord Pool GB status rests on 2024/2025 rulebooks only: cited `low`, `status_as_of` blank (R-099).
+

@@ -1,0 +1,2 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-004490,scheme_info,MEC-0031,indexation,SRC-0519,Key points on contract terms,supports,medium,"The standard CfD terms of 4 December 2013 index payments to inflation (CPI). The document is a 2013 policy decision; the strike prices of AR1 to AR6 are in 2012 prices and the AR6 core parameters give a CPI adjustor, so the indexation is CPI for these rounds."

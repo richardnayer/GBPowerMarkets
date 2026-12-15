@@ -1,0 +1,3 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000400,MEC-0064,,ORG-0045,operator,,,,SRC-0402,"SEMOpx runs the SEM side of the coupled SEM-GB intraday auction (Operating Procedures, Chapter C); Nord Pool runs the GB side (existing operator row).",proposed,,
+MOR-000401,MEC-0065,,ORG-0045,operator,,,,SRC-0402,"SEMOpx runs the SEM side of the coupled SEM-GB intraday auction (Operating Procedures, Chapter C); Nord Pool runs the GB side (existing operator row).",proposed,,

@@ -32,3 +32,7 @@ max_interconnector_reversal_total,"Maximum within-day reversal trading, all cont
 max_interconnector_reversal_per_link,"Maximum within-day reversal trading, one interconnector","The most NESO may trade within day, in any hour, on any one continental interconnector in the opposite direction to the day-ahead schedule.",SRC-0313
 utilisation_grace_factor,Utilisation grace factor,"The share of an instructed volume that a provider may under-deliver before the performance multiplier is applied to its utilisation payment (NGED: 5 percent for SU and SAOU_DA, 10 percent for OU_15).",SRC-0011
 performance_multiplier,Performance multiplier,"The factor by which a utilisation payment is reduced for each 1 percent of under-delivery beyond the grace factor (NGED: 3 for SU and SAOU_DA, 2 for OU_15).",SRC-0011
+max_blocks_per_portfolio,Maximum blocks per portfolio,The most block orders one trading portfolio may hold in an auction for one delivery date. Qualify by what is counted.,SRC-0400
+max_exclusive_groups_per_portfolio,Maximum exclusive groups per portfolio,The most exclusive groups (sets of block orders of which at most one is accepted) one trading portfolio may hold.,SRC-0400
+max_blocks_per_exclusive_group,Maximum blocks per exclusive group,The most block orders one exclusive group may contain.,SRC-0400
+price_floor,Price floor,The lowest price an order may carry or an auction may clear at. Qualify by whether it is an order limit or a clearing limit.,SRC-0403

@@ -1,0 +1,5 @@
+﻿code,label,definition,source_id
+max_blocks_per_portfolio,Maximum blocks per portfolio,The most block orders one trading portfolio may hold in an auction for one delivery date. Qualify by what is counted.,SRC-0400
+max_exclusive_groups_per_portfolio,Maximum exclusive groups per portfolio,The most exclusive groups (sets of block orders of which at most one is accepted) one trading portfolio may hold.,SRC-0400
+max_blocks_per_exclusive_group,Maximum blocks per exclusive group,The most block orders one exclusive group may contain.,SRC-0400
+price_floor,Price floor,The lowest price an order may carry or an auction may clear at. Qualify by whether it is an order limit or a clearing limit.,SRC-0403

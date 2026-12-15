@@ -1,0 +1,33 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0057,gate_closure_offset_days,,-1
+MEC-0057,gate_closure_time,,17:30
+MEC-0057,gate_closure_time_zone,,Europe/London
+MEC-0058,gate_closure_offset_days,,0
+MEC-0058,gate_closure_time,,08:00
+MEC-0058,gate_closure_time_zone,,Europe/London
+MEC-0057,notes,https://www.epexspot.com/sites/default/files/download_center_files/EPEX%20SPOT_Power%20Spot%20Auctions_Block%20Parameters.pdf,Trading period: 30-minute contracts (EPEX block-parameter sheet for the GB 30min intraday auctions). Gate closure is from EPEX's July 2024 brochure and agrees with the SEM-GB IDA times in SEMOpx's procedures.
+MEC-0058,notes,https://www.epexspot.com/sites/default/files/download_center_files/EPEX%20SPOT_Power%20Spot%20Auctions_Block%20Parameters.pdf,Trading period: 30-minute contracts (EPEX block-parameter sheet for the GB 30min intraday auctions). Gate closure is from EPEX's July 2024 brochure and agrees with the SEM-GB IDA times in SEMOpx's procedures.
+MEC-0059,notes,https://www.epexspot.com/sites/default/files/download_center_files/EPEX%20SPOT_Power%20Spot%20Auctions_Block%20Parameters.pdf,Trading period: 60-minute contracts (EPEX block-parameter sheet). Gate closure is from EPEX's July 2024 brochure.
+MEC-0060,notes,https://www.epexspot.com/sites/default/files/download_center_files/EPEX%20SPOT_Power%20Spot%20Auctions_Block%20Parameters.pdf,Trading period: 30-minute contracts (EPEX block-parameter sheet). Gate closure is from EPEX's July 2024 brochure.
+MEC-0060,gate_closure_time,09:20,15:30
+MEC-0062,gate_closure_time_zone,GMT,Europe/London
+MEC-0062,delivery_window_start,00:00,23:00
+MEC-0062,delivery_window_end,24:00,23:00
+MEC-0062,delivery_window_end_offset_days,,1
+MEC-0063,gate_closure_time_zone,GMT,Europe/London
+MEC-0063,delivery_window_start,00:00,23:00
+MEC-0063,delivery_window_end,24:00,23:00
+MEC-0063,delivery_window_end_offset_days,,1
+MEC-0062,notes,,Nord Pool's rulebook calls this the GB Auction (contract code N2EX_DA_2). Since September 2021 the auction has also cleared flows between GB and Norway's NO2 area over the North Sea Link (support article); the rulebook's welfare objective counts the NO2-GB congestion rent.
+MEC-0063,notes,,"Nord Pool's rulebook calls this the Half-hourly Auction (contract code GB_HH_1). Nord Pool's support article gives gate closure as 15:30 CET, which is 14:30 UK time."
+MEC-0064,gate_closure_time_zone,GMT,Europe/London
+MEC-0064,max_trading_period_minutes,60,30
+MEC-0064,max_settlement_period_minutes,60,30
+MEC-0064,delivery_window_start,00:00,23:00
+MEC-0064,delivery_window_end,24:00,23:00
+MEC-0064,delivery_window_end_offset_days,,1
+MEC-0065,gate_closure_time_zone,GMT,Europe/London
+MEC-0065,max_trading_period_minutes,60,30
+MEC-0065,max_settlement_period_minutes,60,30
+MEC-0065,delivery_window_start,12:00,11:00
+MEC-0065,delivery_window_end,24:00,23:00

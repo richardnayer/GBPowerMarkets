@@ -1,0 +1,291 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-003000,mechanism,MEC-0057,name,SRC-0400,PDF p.6 (page heading),supports,medium,"EPEX lists the product as ""EPEX SPOT Intraday GB 30min Auctions (IDA1 & IDA2)""; the row name is a shortened form of it."
+CIT-003001,mechanism,MEC-0057,mechanism_class,SRC-0400,"PDF p.6 (title: ""Power Spot Auctions"")",supports,high,An EPEX SPOT auction with a daily order book (classic and smart block orders): an exchange auction.
+CIT-003002,mechanism,MEC-0057,jurisdiction,SRC-0400,PDF p.6,supports,medium,"The product is the ""GB"" market area of EPEX SPOT."
+CIT-003003,mechanism,MEC-0057,category,SRC-0400,PDF p.6,supports,medium,Spot power (energy) auction; block orders are in MW.
+CIT-003004,mechanism,MEC-0057,commodity,SRC-0400,PDF p.6,supports,medium,Spot power; block sizes in MW (active power).
+CIT-003005,mechanism,MEC-0058,name,SRC-0400,PDF p.6 (page heading),supports,medium,"EPEX lists the product as ""EPEX SPOT Intraday GB 30min Auctions (IDA1 & IDA2)""; the row name is a shortened form of it."
+CIT-003006,mechanism,MEC-0058,mechanism_class,SRC-0400,"PDF p.6 (title: ""Power Spot Auctions"")",supports,high,An EPEX SPOT auction with a daily order book (classic and smart block orders): an exchange auction.
+CIT-003007,mechanism,MEC-0058,jurisdiction,SRC-0400,PDF p.6,supports,medium,"The product is the ""GB"" market area of EPEX SPOT."
+CIT-003008,mechanism,MEC-0058,category,SRC-0400,PDF p.6,supports,medium,Spot power (energy) auction; block orders are in MW.
+CIT-003009,mechanism,MEC-0058,commodity,SRC-0400,PDF p.6,supports,medium,Spot power; block sizes in MW (active power).
+CIT-003010,mechanism,MEC-0059,name,SRC-0400,PDF p.2 (page heading),supports,medium,"EPEX lists the product as ""EPEX SPOT Day-Ahead GB 60min Auction""; the row name is a shortened form of it."
+CIT-003011,mechanism,MEC-0059,mechanism_class,SRC-0400,"PDF p.2 (title: ""Power Spot Auctions"")",supports,high,An EPEX SPOT auction with a daily order book (classic and smart block orders): an exchange auction.
+CIT-003012,mechanism,MEC-0059,jurisdiction,SRC-0400,PDF p.2,supports,medium,"The product is the ""GB"" market area of EPEX SPOT."
+CIT-003013,mechanism,MEC-0059,category,SRC-0400,PDF p.2,supports,medium,Spot power (energy) auction; block orders are in MW.
+CIT-003014,mechanism,MEC-0059,commodity,SRC-0400,PDF p.2,supports,medium,Spot power; block sizes in MW (active power).
+CIT-003015,mechanism,MEC-0060,name,SRC-0400,PDF p.3 (page heading),supports,medium,"EPEX lists the product as ""EPEX SPOT Day-Ahead GB 30min Auction""; the row name is a shortened form of it."
+CIT-003016,mechanism,MEC-0060,mechanism_class,SRC-0400,"PDF p.3 (title: ""Power Spot Auctions"")",supports,high,An EPEX SPOT auction with a daily order book (classic and smart block orders): an exchange auction.
+CIT-003017,mechanism,MEC-0060,jurisdiction,SRC-0400,PDF p.3,supports,medium,"The product is the ""GB"" market area of EPEX SPOT."
+CIT-003018,mechanism,MEC-0060,category,SRC-0400,PDF p.3,supports,medium,Spot power (energy) auction; block orders are in MW.
+CIT-003019,mechanism,MEC-0060,commodity,SRC-0400,PDF p.3,supports,medium,Spot power; block sizes in MW (active power).
+CIT-003020,mechanism,MEC-0057,acronym,SRC-0219,"Intraday tables (GB IDA1 price line), as in CIT-001012",supports,medium,EPEX labels the first GB intraday auction IDA1.
+CIT-003021,mechanism,MEC-0059,acronym,SRC-0401,"Page breadcrumb ""Auction > Day-Ahead > GB DAA 1 (60') > GB""",supports,high,EPEX's own market-results page calls the 60-minute GB day-ahead auction GB DAA 1 (60').
+CIT-003022,mechanism,MEC-0060,acronym,SRC-0219,"Day-ahead table (GB 30min Day-Ahead auction DAA2), as in CIT-001018",supports,medium,"EPEX labels the 30-minute GB day-ahead auction DAA2, so the stored ""GB DAA 1 (30')"" is a copy of the 60-minute label. Correction proposed (question 2)."
+CIT-003023,mechanism,MEC-0060,acronym,SRC-0401,Page breadcrumb,context,medium,"On EPEX's results page DAA 1 is the 60-minute auction, so DAA 1 cannot also be the 30-minute auction."
+CIT-003024,mechanism,MEC-0059,status,SRC-0401,"Page content (GB DAA 1 (60'), delivery 15 December 2026)",supports,high,EPEX published GB DAA 1 (60') results for delivery on 15 December 2026 on 14 December 2026: the auction is running.
+CIT-003025,mechanism,MEC-0059,status_as_of,SRC-0401,"Page header (""Last update: 14 December 2026"")",supports,high,Date the results page was printed.
+CIT-003026,mechanism,MEC-0059,direction,SRC-0401,Table columns Buy Volume and Sell Volume,supports,medium,"The auction has buy and sell volumes in every hour, so it is two-sided."
+CIT-003027,mechanism,MEC-0062,mechanism_class,SRC-0403,PDF p.10 (3.1),supports,high,Orders are submitted until gate closure and then matched by the auction method of the Day-ahead Market Regulations.
+CIT-003028,mechanism,MEC-0062,jurisdiction,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.10 (3.1)",supports,high,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003029,mechanism,MEC-0062,category,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.10 (3.1)",supports,medium,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003030,mechanism,MEC-0062,commodity,SRC-0403,PDF p.10 (3.1),supports,medium,Trade lot in MW and tick in GBP/MWh: electrical energy (active power).
+CIT-003031,mechanism,MEC-0062,direction,SRC-0220,Section 2.2.2,supports,medium,Each order is a bid (buy) or an offer (sell): two-sided. The Intraday Market Regulations (SRC-0224) rank buy and sell orders in the same way.
+CIT-003032,mechanism,MEC-0063,mechanism_class,SRC-0403,PDF p.15 (4.1),supports,high,Orders are submitted until closure of the auction and then matched by the auction method.
+CIT-003033,mechanism,MEC-0063,jurisdiction,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.15 (4.1)",supports,high,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003034,mechanism,MEC-0063,category,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.15 (4.1)",supports,medium,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003035,mechanism,MEC-0063,commodity,SRC-0403,PDF p.15 (4.1),supports,medium,Trade lot in MW and tick in GBP/MWh: electrical energy (active power).
+CIT-003036,mechanism,MEC-0063,direction,SRC-0220,Section 2.2.2,supports,medium,Each order is a bid (buy) or an offer (sell): two-sided. The Intraday Market Regulations (SRC-0224) rank buy and sell orders in the same way.
+CIT-003037,mechanism,MEC-0064,mechanism_class,SRC-0403,PDF p.20 (5.1),supports,high,"Auction method: orders submitted until closure, then matched by the auction method."
+CIT-003038,mechanism,MEC-0064,category,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.20 (5.1)",supports,medium,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003039,mechanism,MEC-0064,commodity,SRC-0403,PDF p.20 (5.1),supports,medium,Trade lot in MW and tick in GBP/MWh: electrical energy (active power).
+CIT-003040,mechanism,MEC-0064,direction,SRC-0220,Section 2.2.2,supports,medium,Each order is a bid (buy) or an offer (sell): two-sided. The Intraday Market Regulations (SRC-0224) rank buy and sell orders in the same way.
+CIT-003041,mechanism,MEC-0065,mechanism_class,SRC-0403,PDF p.20 (5.1),supports,high,"Auction method: orders submitted until closure, then matched by the auction method."
+CIT-003042,mechanism,MEC-0065,category,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.20 (5.1)",supports,medium,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003043,mechanism,MEC-0065,commodity,SRC-0403,PDF p.20 (5.1),supports,medium,Trade lot in MW and tick in GBP/MWh: electrical energy (active power).
+CIT-003044,mechanism,MEC-0065,direction,SRC-0220,Section 2.2.2,supports,medium,Each order is a bid (buy) or an offer (sell): two-sided. The Intraday Market Regulations (SRC-0224) rank buy and sell orders in the same way.
+CIT-003045,mechanism,MEC-0066,mechanism_class,SRC-0403,PDF p.5 (2.1),supports,high,Continuous trading: transactions are matched automatically when concurring orders are registered.
+CIT-003046,mechanism,MEC-0066,jurisdiction,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.5 (2.1)",supports,high,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003047,mechanism,MEC-0066,category,SRC-0403,"PDF p.3 (1.1, 1.2) and PDF p.5 (2.1)",supports,medium,"The specification is the ""GB Market"" specification; the contracts are energy contracts in MW and GBP/MWh."
+CIT-003048,mechanism,MEC-0066,commodity,SRC-0403,PDF p.5 (2.1),supports,medium,Trade lot in MW and tick in GBP/MWh: electrical energy (active power).
+CIT-003049,mechanism,MEC-0066,direction,SRC-0220,Section 2.2.2,supports,medium,Each order is a bid (buy) or an offer (sell): two-sided. The Intraday Market Regulations (SRC-0224) rank buy and sell orders in the same way.
+CIT-003050,mechanism,MEC-0062,name,SRC-0405,Article title and text,supports,high,Nord Pool still calls the GB hourly auction the N2EX Day Ahead Auction.
+CIT-003051,mechanism,MEC-0062,notes,SRC-0220,Section 1.2,supports,high,The rulebook says trading is by means of the GB Auction and the Half-hourly Auction.
+CIT-003052,mechanism,MEC-0062,notes,SRC-0403,"PDF p.10-11 (3.1, 3.2)",supports,high,The product specification calls it the GB Auction; the contract code prefix is N2EX_DA_2.
+CIT-003053,mechanism,MEC-0063,name,SRC-0404,Article title and text,supports,high,Nord Pool calls it the GB Half Hour auction (Half-hourly Auction in the rulebook).
+CIT-003054,mechanism,MEC-0064,name,SRC-0403,PDF p.20 (5.1),supports,medium,"The specification calls these auctions SEM-GB Intraday Auctions, IDA1 and IDA2."
+CIT-003055,mechanism,MEC-0065,name,SRC-0403,PDF p.20 (5.1),supports,medium,"The specification calls these auctions SEM-GB Intraday Auctions, IDA1 and IDA2."
+CIT-003056,mechanism,MEC-0064,acronym,SRC-0403,PDF p.20 (5.1),supports,high,"Gate closure ""IDA1 - 17:30""; contract code SEM-GB-ID1."
+CIT-003057,mechanism,MEC-0065,acronym,SRC-0403,PDF p.20 (5.1),supports,high,"Gate closure ""IDA2 - 08:00""; contract code SEM-GB-ID2."
+CIT-003058,mechanism,MEC-0066,name,SRC-0403,PDF p.5 (2.1),supports,medium,Nord Pool calls it the Intraday Market (continuous trading); GB is the market area of the specification.
+CIT-003059,mechanism,MEC-0063,status,SRC-0220,"Sections 1.2, 3.2, 7.4",supports,low,The GB day-ahead rulebook effective 13 May 2024 provides the Half-hourly Auction and a cancellation rule for it. It is the newest rulebook found; no 2026 evidence that the auction still runs (R-099).
+CIT-003060,mechanism,MEC-0066,status,SRC-0224,Section 2.1.3,supports,low,"The September 2025 Intraday Market Regulations quote GB order prices in GBP per MWh for continuous trading, so GB continuous trading was in the rulebook in September 2025. No 2026 evidence on volumes (R-099)."
+CIT-003061,mechanism,MEC-0064,status,SRC-0223,"Local copy of the page, p.1 (How it works)",supports,high,SEMOpx page read again on 14 December 2026: IDA-1 and IDA-2 are coupled with the GB bidding area through Moyle and EWIC.
+CIT-003062,mechanism,MEC-0065,status,SRC-0223,"Local copy of the page, p.1 (How it works)",supports,high,SEMOpx page read again on 14 December 2026: IDA-1 and IDA-2 are coupled with the GB bidding area through Moyle and EWIC.
+CIT-003063,mechanism,MEC-0064,status_as_of,SRC-0223,Local copy printed 14 December 2026,supports,high,Date the SEMOpx page was printed.
+CIT-003064,mechanism,MEC-0065,status_as_of,SRC-0223,Local copy printed 14 December 2026,supports,high,Date the SEMOpx page was printed.
+CIT-003065,mechanism,MEC-0064,status,SRC-0402,Para A.2.4.4 table,supports,high,Version 9.0 (April 2025) still lists IDA-1 as a coupled SEM-GB auction.
+CIT-003066,mechanism,MEC-0065,status,SRC-0402,Para A.2.4.4 table,supports,high,Version 9.0 (April 2025) still lists IDA-2 as a coupled SEM-GB auction.
+CIT-003067,market_info,MEC-0057,gate_closure_offset_days,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000948); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 17:30 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000948)."
+CIT-003068,market_info,MEC-0057,gate_closure_time,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000948); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 17:30 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000948)."
+CIT-003069,market_info,MEC-0057,gate_closure_time_zone,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000948); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 17:30 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000948)."
+CIT-003070,market_info,MEC-0057,gate_closure_time,SRC-0402,Para A.2.4.4 table,context,medium,"The SEM-GB IDA run by SEMOpx closes at the same time (17:30); the same coupled auction, not the EPEX order book."
+CIT-003071,market_info,MEC-0058,gate_closure_offset_days,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000949); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 08:00 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000949)."
+CIT-003072,market_info,MEC-0058,gate_closure_time,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000949); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 08:00 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000949)."
+CIT-003073,market_info,MEC-0058,gate_closure_time_zone,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000949); the brochure labels the time GMT/BST",supports,medium,"The brochure shows the GB IDA order book closing at 08:00 (GMT/BST), UK local time. The brochure was not re-read in this run; the value is the one already cited for the summary (CIT-000949)."
+CIT-003074,market_info,MEC-0058,gate_closure_time,SRC-0402,Para A.2.4.4 table,context,medium,"The SEM-GB IDA run by SEMOpx closes at the same time (08:00); the same coupled auction, not the EPEX order book."
+CIT-003075,market_info,MEC-0057,min_trading_period_minutes,SRC-0400,"PDF p.6 (page title ""Intraday GB 30min Auctions"")",supports,high,The GB intraday auctions are 30-minute auctions.
+CIT-003076,market_info,MEC-0057,max_trading_period_minutes,SRC-0400,"PDF p.6 (page title ""Intraday GB 30min Auctions"")",supports,high,The GB intraday auctions are 30-minute auctions.
+CIT-003077,market_info,MEC-0058,min_trading_period_minutes,SRC-0400,"PDF p.6 (page title ""Intraday GB 30min Auctions"")",supports,high,The GB intraday auctions are 30-minute auctions.
+CIT-003078,market_info,MEC-0058,max_trading_period_minutes,SRC-0400,"PDF p.6 (page title ""Intraday GB 30min Auctions"")",supports,high,The GB intraday auctions are 30-minute auctions.
+CIT-003079,market_info,MEC-0059,min_trading_period_minutes,SRC-0400,PDF p.2 (page title),supports,high,The page is for the GB 60 min auction.
+CIT-003080,market_info,MEC-0059,max_trading_period_minutes,SRC-0400,PDF p.2 (page title),supports,high,The page is for the GB 60 min auction.
+CIT-003081,market_info,MEC-0060,min_trading_period_minutes,SRC-0400,PDF p.3 (page title),supports,high,The page is for the GB 30 min auction.
+CIT-003082,market_info,MEC-0060,max_trading_period_minutes,SRC-0400,PDF p.3 (page title),supports,high,The page is for the GB 30 min auction.
+CIT-003083,market_info,MEC-0059,gate_closure_offset_days,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000950)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000950); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003084,market_info,MEC-0059,gate_closure_time,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000950)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000950); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003085,market_info,MEC-0059,gate_closure_time_zone,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000950)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000950); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003086,market_info,MEC-0060,gate_closure_offset_days,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000951)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000951); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003087,market_info,MEC-0060,gate_closure_time,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000951)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000951); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003088,market_info,MEC-0060,gate_closure_time_zone,SRC-0194,"Trading brochure July 2024, as read in R-004 batch 4 (see CIT-000951)",supports,medium,Gate closure and its GMT label as cited for the summary (CIT-000951); the brochure was not re-read in this run. Time zone left as GMT (R-061).
+CIT-003089,market_info,MEC-0057,notes,SRC-0400,PDF p.6,supports,high,Product page title gives the contract length.
+CIT-003090,market_info,MEC-0057,notes,SRC-0194,Trading brochure July 2024 (CIT-000948),supports,medium,Gate closure as cited for the summary.
+CIT-003091,market_info,MEC-0058,notes,SRC-0400,PDF p.6,supports,high,Product page title gives the contract length.
+CIT-003092,market_info,MEC-0058,notes,SRC-0194,Trading brochure July 2024 (CIT-000949),supports,medium,Gate closure as cited for the summary.
+CIT-003093,market_info,MEC-0059,notes,SRC-0400,PDF p.2,supports,high,Product page title gives the contract length.
+CIT-003094,market_info,MEC-0059,notes,SRC-0194,Trading brochure July 2024 (CIT-000950),supports,medium,Gate closure as cited for the summary.
+CIT-003095,market_info,MEC-0060,notes,SRC-0400,PDF p.3,supports,high,Product page title gives the contract length.
+CIT-003096,market_info,MEC-0060,notes,SRC-0194,Trading brochure July 2024 (CIT-000951),supports,medium,Gate closure as cited for the summary.
+CIT-003097,market_info,MEC-0060,gate_closure_time,SRC-0194,Local GB 30 min Day-Ahead Auction section (CIT-000951); correction of the stored 09:20,supports,medium,"The 30-minute auction runs at 15:30 GMT with results from 15:45 GMT, after the 60-minute auction. The stored 09:20 was the 60-minute time."
+CIT-003098,market_info,MEC-0062,gate_closure_time,SRC-0403,PDF p.10 (3.1),supports,high,Gate closure 09:50 GMT/BST.
+CIT-003099,market_info,MEC-0062,gate_closure_time_zone,SRC-0403,PDF p.10 (3.1),supports,high,"The specification labels gate closure GMT/BST and says all times are UK time (p.3, 1.2): Europe/London."
+CIT-003100,market_info,MEC-0062,gate_closure_offset_days,SRC-0403,PDF p.10 (3.1),supports,high,"Orders are submitted until gate closure; the delivery day follows (support article: delivery the next day, d+1)."
+CIT-003101,market_info,MEC-0062,gate_closure_time,SRC-0405,Introduction,supports,high,"Article gives 09:50 GMT (10:50 CET), which is 09:50 UK time."
+CIT-003102,market_info,MEC-0062,gate_closure_offset_days,SRC-0405,Introduction,supports,high,Physical delivery the following day (d+1).
+CIT-003103,market_info,MEC-0062,min_trading_period_minutes,SRC-0403,PDF p.10 (3.1) and delivery schedule p.12,supports,high,"Orders are for a delivery hour (hourly orders); cash settlement is per delivery period (p.3, 1.3 and 3.1)."
+CIT-003104,market_info,MEC-0062,max_trading_period_minutes,SRC-0403,PDF p.10 (3.1) and delivery schedule p.12,supports,high,"Orders are for a delivery hour (hourly orders); cash settlement is per delivery period (p.3, 1.3 and 3.1)."
+CIT-003105,market_info,MEC-0062,min_settlement_period_minutes,SRC-0403,PDF p.10 (3.1) and delivery schedule p.12,supports,medium,"Orders are for a delivery hour (hourly orders); cash settlement is per delivery period (p.3, 1.3 and 3.1)."
+CIT-003106,market_info,MEC-0062,max_settlement_period_minutes,SRC-0403,PDF p.10 (3.1) and delivery schedule p.12,supports,medium,"Orders are for a delivery hour (hourly orders); cash settlement is per delivery period (p.3, 1.3 and 3.1)."
+CIT-003107,market_info,MEC-0062,delivery_window_start,SRC-0403,Delivery schedule p.12,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003108,market_info,MEC-0062,delivery_window_end,SRC-0403,Delivery schedule p.12,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003109,market_info,MEC-0062,delivery_window_end_offset_days,SRC-0403,Delivery schedule p.12,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003110,market_info,MEC-0062,delivery_window_start,SRC-0220,Section 2.2.6,supports,high,Each day-ahead price calculation relates to the following day starting from 23:00 UK time.
+CIT-003111,market_info,MEC-0062,market_structure,SRC-0220,Sections 1.2-1.3,supports,medium,Many participants submit orders to the auction and are matched against each other: multilateral.
+CIT-003112,market_info,MEC-0062,auction_type,SRC-0220,Sections 1.3 and 2.4.1,supports,medium,"Orders are collected until gate closure (later orders void) and stacked after it; a closed, one-round, two-sided auction."
+CIT-003113,market_info,MEC-0062,pricing_rule,SRC-0220,Section 4.1.3,supports,high,All transactions for a delivery period are matched at the one day-ahead price for that period.
+CIT-003114,market_info,MEC-0062,market_objective,SRC-0220,Section 4.3(a),supports,high,The algorithm maximises social welfare.
+CIT-003115,technical,MEC-0062,min_capacity_mw,SRC-0403,PDF p.10 (3.1),supports,medium,Trade lot 0.1 MW (the smallest tradable volume).
+CIT-003116,market_info,MEC-0063,gate_closure_time,SRC-0403,PDF p.15 (4.1),supports,high,Gate closure 14:30 GMT/BST.
+CIT-003117,market_info,MEC-0063,gate_closure_time_zone,SRC-0403,PDF p.15 (4.1),supports,high,"The specification labels gate closure GMT/BST and says all times are UK time (p.3, 1.2): Europe/London."
+CIT-003118,market_info,MEC-0063,gate_closure_offset_days,SRC-0403,PDF p.15 (4.1),supports,high,"Orders are submitted until gate closure; the delivery day follows (support article: delivery the next day, d+1)."
+CIT-003119,market_info,MEC-0063,gate_closure_time,SRC-0404,Introduction,supports,high,"Article gives 15:30 CET (15:30 CET), which is 14:30 UK time."
+CIT-003120,market_info,MEC-0063,gate_closure_offset_days,SRC-0404,Introduction,supports,high,Physical delivery the following day (d+1).
+CIT-003121,market_info,MEC-0063,min_trading_period_minutes,SRC-0403,PDF p.15 (4.1) and delivery schedule p.16,supports,high,"Orders are for a delivery half-hour; cash settlement is per half-hour delivery period (p.15, 4.1)."
+CIT-003122,market_info,MEC-0063,max_trading_period_minutes,SRC-0403,PDF p.15 (4.1) and delivery schedule p.16,supports,high,"Orders are for a delivery half-hour; cash settlement is per half-hour delivery period (p.15, 4.1)."
+CIT-003123,market_info,MEC-0063,min_settlement_period_minutes,SRC-0403,PDF p.15 (4.1) and delivery schedule p.16,supports,medium,"Orders are for a delivery half-hour; cash settlement is per half-hour delivery period (p.15, 4.1)."
+CIT-003124,market_info,MEC-0063,max_settlement_period_minutes,SRC-0403,PDF p.15 (4.1) and delivery schedule p.16,supports,medium,"Orders are for a delivery half-hour; cash settlement is per half-hour delivery period (p.15, 4.1)."
+CIT-003125,market_info,MEC-0063,delivery_window_start,SRC-0403,Delivery schedule p.16,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003126,market_info,MEC-0063,delivery_window_end,SRC-0403,Delivery schedule p.16,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003127,market_info,MEC-0063,delivery_window_end_offset_days,SRC-0403,Delivery schedule p.16,supports,high,The first delivery period starts at 23:00 and the last ends at 23:00 next day (EFA day cycle). The stored 00:00 to 24:00 is corrected (question 3).
+CIT-003128,market_info,MEC-0063,delivery_window_start,SRC-0220,Section 2.2.6,supports,high,Each day-ahead price calculation relates to the following day starting from 23:00 UK time.
+CIT-003129,market_info,MEC-0063,market_structure,SRC-0220,Sections 1.2-1.3,supports,medium,Many participants submit orders to the auction and are matched against each other: multilateral.
+CIT-003130,market_info,MEC-0063,auction_type,SRC-0220,Sections 1.3 and 2.4.1,supports,medium,"Orders are collected until gate closure (later orders void) and stacked after it; a closed, one-round, two-sided auction."
+CIT-003131,market_info,MEC-0063,pricing_rule,SRC-0220,Section 4.1.3,supports,high,All transactions for a delivery period are matched at the one day-ahead price for that period.
+CIT-003132,market_info,MEC-0063,market_objective,SRC-0220,Section 4.3(a),supports,high,The algorithm maximises social welfare.
+CIT-003133,technical,MEC-0063,min_capacity_mw,SRC-0403,PDF p.15 (4.1),supports,medium,Trade lot 0.1 MW (the smallest tradable volume).
+CIT-003134,market_info,MEC-0062,notes,SRC-0405,North Sea Link section,supports,high,North Sea Link and NO2 added to the auction in September 2021 (product code N2EX_DA_2).
+CIT-003135,market_info,MEC-0062,notes,SRC-0220,Sections 4.3(a) and 7.2,supports,high,Welfare includes congestion rent between NO2 and GB; the rulebook has NO2-GB decoupling rules.
+CIT-003136,market_info,MEC-0063,notes,SRC-0403,"PDF p.15-16 (4.1, 4.2)",supports,high,Half-hourly Auction; contract code prefix GB_HH_1; gate closure 14:30.
+CIT-003137,market_info,MEC-0063,notes,SRC-0404,Introduction,supports,high,Gate closure 15:30 CET.
+CIT-003138,market_info,MEC-0064,gate_closure_time,SRC-0402,Para A.2.4.4 table,supports,high,Order book closes 17:30 (D-1) for trading periods 23:00 to 23:00.
+CIT-003139,market_info,MEC-0064,gate_closure_time,SRC-0403,PDF p.20 (5.1),supports,high,Gate closure 17:30 GMT/BST.
+CIT-003140,market_info,MEC-0064,gate_closure_time,SRC-0223,Local copy p.2 (Order Book timelines),supports,high,Order book closure 17:30.
+CIT-003141,market_info,MEC-0064,gate_closure_offset_days,SRC-0402,Para A.2.4.4 table,supports,high,Order book closes 17:30 (D-1) for trading periods 23:00 to 23:00.
+CIT-003142,market_info,MEC-0064,gate_closure_offset_days,SRC-0403,PDF p.20 (5.1),supports,high,Gate closure 17:30 GMT/BST.
+CIT-003143,market_info,MEC-0064,gate_closure_offset_days,SRC-0223,Local copy p.2 (Order Book timelines),supports,high,Order book closure 17:30.
+CIT-003144,market_info,MEC-0064,gate_closure_time_zone,SRC-0403,PDF p.3 (1.2) and p.20 (5.1),supports,high,"Times are UK time (GMT/BST). Nord Pool's support article gives 18:30 CET / 09:00 CET (SRC-0060), the same instants."
+CIT-003145,market_info,MEC-0064,gate_closure_time,SRC-0060,Article text,context,medium,"Gate closure 18:30 CET, one hour later than the UK-time value: consistent. The earlier lead of 17:55/08:25 is not in any source read; the local SEMOpx page shows auction start and order-book close as the same time (R-077 lead b)."
+CIT-003146,market_info,MEC-0064,min_trading_period_minutes,SRC-0402,Schedule A.3 (Trading Period duration),supports,high,Trading period duration 30 minutes.
+CIT-003147,market_info,MEC-0064,min_trading_period_minutes,SRC-0223,Local copy p.1,supports,high,The trading period of each intraday auction is 30 minutes.
+CIT-003148,market_info,MEC-0064,max_trading_period_minutes,SRC-0402,Schedule A.3 (Trading Period duration),supports,high,Trading period duration 30 minutes.
+CIT-003149,market_info,MEC-0064,max_trading_period_minutes,SRC-0223,Local copy p.1,supports,high,The trading period of each intraday auction is 30 minutes.
+CIT-003150,market_info,MEC-0064,min_settlement_period_minutes,SRC-0403,"PDF p.20 (5.1, cash settlement)",supports,medium,Settlement calculations are per half-hour delivery period. The stored maximum of 60 is corrected to 30.
+CIT-003151,market_info,MEC-0064,max_settlement_period_minutes,SRC-0403,"PDF p.20 (5.1, cash settlement)",supports,medium,Settlement calculations are per half-hour delivery period. The stored maximum of 60 is corrected to 30.
+CIT-003152,market_info,MEC-0064,delivery_window_start,SRC-0402,Para A.2.4.4 table,supports,high,Trading periods cover 23:00 to 23:00.
+CIT-003153,market_info,MEC-0064,delivery_window_start,SRC-0403,PDF p.20-21 (delivery schedule),supports,high,"IDA1 starts at 23:00 UK time; the stored value was Nord Pool's CET text (correction, question 3)."
+CIT-003154,market_info,MEC-0064,delivery_window_end,SRC-0402,Para A.2.4.4 table,supports,high,Trading periods cover 23:00 to 23:00.
+CIT-003155,market_info,MEC-0064,delivery_window_end,SRC-0403,PDF p.20-21 (delivery schedule),supports,high,"IDA1 starts at 23:00 UK time; the stored value was Nord Pool's CET text (correction, question 3)."
+CIT-003156,market_info,MEC-0064,delivery_window_end_offset_days,SRC-0402,Para A.2.4.4 table,supports,high,Trading periods cover 23:00 to 23:00.
+CIT-003157,market_info,MEC-0064,delivery_window_end_offset_days,SRC-0403,PDF p.20-21 (delivery schedule),supports,high,"IDA1 starts at 23:00 UK time; the stored value was Nord Pool's CET text (correction, question 3)."
+CIT-003158,market_info,MEC-0064,market_structure,SRC-0402,Chapter C,supports,medium,Many exchange members submit orders to a coupled auction.
+CIT-003159,market_info,MEC-0064,pricing_rule,SRC-0402,Chapter C (rules for matching orders),supports,high,In-merit orders are accepted at the one auction price for each trading period; marginal orders at the auction price.
+CIT-003160,market_info,MEC-0064,market_objective,SRC-0403,PDF p.20 (5.1 quotation method),supports,medium,"Matched by the auction method of the Day-ahead Market Regulations - GB Market (welfare maximised, section 4.3)."
+CIT-003161,market_info,MEC-0064,market_objective,SRC-0220,Section 4.3(a),supports,medium,Social welfare is maximised.
+CIT-003162,technical,MEC-0064,min_capacity_mw,SRC-0403,PDF p.20 (5.1),supports,medium,Trade lot 0.1 MW.
+CIT-003163,market_info,MEC-0065,gate_closure_time,SRC-0402,Para A.2.4.4 table,supports,high,Order book closes 08:00 (D) for trading periods 11:00 to 23:00.
+CIT-003164,market_info,MEC-0065,gate_closure_time,SRC-0403,PDF p.20 (5.1),supports,high,Gate closure 08:00 GMT/BST.
+CIT-003165,market_info,MEC-0065,gate_closure_time,SRC-0223,Local copy p.2 (Order Book timelines),supports,high,Order book closure 08:00.
+CIT-003166,market_info,MEC-0065,gate_closure_offset_days,SRC-0402,Para A.2.4.4 table,supports,high,Order book closes 08:00 (D) for trading periods 11:00 to 23:00.
+CIT-003167,market_info,MEC-0065,gate_closure_offset_days,SRC-0403,PDF p.20 (5.1),supports,high,Gate closure 08:00 GMT/BST.
+CIT-003168,market_info,MEC-0065,gate_closure_offset_days,SRC-0223,Local copy p.2 (Order Book timelines),supports,high,Order book closure 08:00.
+CIT-003169,market_info,MEC-0065,gate_closure_time_zone,SRC-0403,PDF p.3 (1.2) and p.20 (5.1),supports,high,"Times are UK time (GMT/BST). Nord Pool's support article gives 18:30 CET / 09:00 CET (SRC-0060), the same instants."
+CIT-003170,market_info,MEC-0065,gate_closure_time,SRC-0060,Article text,context,medium,"Gate closure 09:00 CET, one hour later than the UK-time value: consistent. The earlier lead of 17:55/08:25 is not in any source read; the local SEMOpx page shows auction start and order-book close as the same time (R-077 lead b)."
+CIT-003171,market_info,MEC-0065,min_trading_period_minutes,SRC-0402,Schedule A.3 (Trading Period duration),supports,high,Trading period duration 30 minutes.
+CIT-003172,market_info,MEC-0065,min_trading_period_minutes,SRC-0223,Local copy p.1,supports,high,The trading period of each intraday auction is 30 minutes.
+CIT-003173,market_info,MEC-0065,max_trading_period_minutes,SRC-0402,Schedule A.3 (Trading Period duration),supports,high,Trading period duration 30 minutes.
+CIT-003174,market_info,MEC-0065,max_trading_period_minutes,SRC-0223,Local copy p.1,supports,high,The trading period of each intraday auction is 30 minutes.
+CIT-003175,market_info,MEC-0065,min_settlement_period_minutes,SRC-0403,"PDF p.20 (5.1, cash settlement)",supports,medium,Settlement calculations are per half-hour delivery period. The stored maximum of 60 is corrected to 30.
+CIT-003176,market_info,MEC-0065,max_settlement_period_minutes,SRC-0403,"PDF p.20 (5.1, cash settlement)",supports,medium,Settlement calculations are per half-hour delivery period. The stored maximum of 60 is corrected to 30.
+CIT-003177,market_info,MEC-0065,delivery_window_start,SRC-0402,Para A.2.4.4 table,supports,high,Trading periods cover 11:00 to 23:00.
+CIT-003178,market_info,MEC-0065,delivery_window_start,SRC-0403,PDF p.20-21 (delivery schedule),supports,high,"IDA2 starts at 11:00 UK time; the stored value was Nord Pool's CET text (correction, question 3)."
+CIT-003179,market_info,MEC-0065,delivery_window_end,SRC-0402,Para A.2.4.4 table,supports,high,Trading periods cover 11:00 to 23:00.
+CIT-003180,market_info,MEC-0065,delivery_window_end,SRC-0403,PDF p.20-21 (delivery schedule),supports,high,"IDA2 starts at 11:00 UK time; the stored value was Nord Pool's CET text (correction, question 3)."
+CIT-003181,market_info,MEC-0065,market_structure,SRC-0402,Chapter C,supports,medium,Many exchange members submit orders to a coupled auction.
+CIT-003182,market_info,MEC-0065,pricing_rule,SRC-0402,Chapter C (rules for matching orders),supports,high,In-merit orders are accepted at the one auction price for each trading period; marginal orders at the auction price.
+CIT-003183,market_info,MEC-0065,market_objective,SRC-0403,PDF p.20 (5.1 quotation method),supports,medium,"Matched by the auction method of the Day-ahead Market Regulations - GB Market (welfare maximised, section 4.3)."
+CIT-003184,market_info,MEC-0065,market_objective,SRC-0220,Section 4.3(a),supports,medium,Social welfare is maximised.
+CIT-003185,technical,MEC-0065,min_capacity_mw,SRC-0403,PDF p.20 (5.1),supports,medium,Trade lot 0.1 MW.
+CIT-003186,market_info,MEC-0064,auction_type,SRC-0402,Para A.2.4.1,supports,medium,After closure orders cannot be modified or cancelled and are binding; one matching for all orders: a closed two-sided auction.
+CIT-003187,market_info,MEC-0065,auction_type,SRC-0402,Para A.2.4.1,supports,medium,After closure orders cannot be modified or cancelled and are binding; one matching for all orders: a closed two-sided auction.
+CIT-003188,market_info,MEC-0066,market_structure,SRC-0403,PDF p.5 (2.1),supports,medium,Orders from many participants are matched in one order book.
+CIT-003189,market_info,MEC-0066,min_trading_period_minutes,SRC-0403,"PDF p.6-8 (2.2, 2.3)",supports,high,The shortest product is the half hour.
+CIT-003190,market_info,MEC-0066,max_trading_period_minutes,SRC-0403,"PDF p.6-8 (2.2, 2.3)",supports,medium,The longest product is the day base (24 hours).
+CIT-003191,market_info,MEC-0066,delivery_window_start,SRC-0403,PDF p.6 (2.2),supports,high,Delivery periods start at 23:00 (EFA day).
+CIT-003192,market_info,MEC-0066,delivery_window_end,SRC-0403,PDF p.6 (2.2),supports,high,The last delivery period ends at 23:00 the next day.
+CIT-003193,market_info,MEC-0066,delivery_window_end_offset_days,SRC-0403,PDF p.6 (2.2),supports,high,End is on the next day.
+CIT-003194,market_info,MEC-0066,notes,SRC-0403,PDF p.5-9 (2.1-2.4),supports,high,"Products, order types, trading start and the minutes before delivery at which trading ends are from the specification."
+CIT-003195,technical,MEC-0066,min_capacity_mw,SRC-0403,PDF p.5 (2.1),supports,medium,Trade lot 0.1 MW.
+CIT-003196,technical,MEC-0057,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003197,technical,MEC-0058,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003198,technical,MEC-0059,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003199,technical,MEC-0060,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003200,technical,MEC-0061,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003201,technical,MEC-0062,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003202,technical,MEC-0063,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003203,technical,MEC-0064,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003204,technical,MEC-0065,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003205,technical,MEC-0066,dispatch_method,SRC-0059,Scheduling and dispatch assessment (self-dispatch in the wholesale market),supports,medium,Same source as the dispatcher citation: wholesale market participants self-dispatch to their traded position.
+CIT-003206,description,MEC-0062,summary_paragraph,SRC-0403,PDF p.10 (3.1),supports,high,"Gate closure 09:50, hourly orders, block and exclusive-group orders, sterling."
+CIT-003207,description,MEC-0062,summary_paragraph,SRC-0405,Introduction and NSL section,supports,high,"Gate closure 09:50 GMT, results by 10:00 GMT, North Sea Link added in 2021."
+CIT-003208,description,MEC-0062,summary_paragraph,SRC-0220,"Sections 1.2, 2.2.6, 4.1, 4.3",supports,high,GB Auction; delivery from 23:00 UK time; price where curves cross; NO2-GB congestion rent.
+CIT-003209,description,MEC-0063,summary_paragraph,SRC-0404,Introduction,supports,high,"Gate closure 15:30 CET, results within 5 minutes."
+CIT-003210,description,MEC-0063,summary_paragraph,SRC-0403,"PDF p.15-16 (4.1, 4.2)",supports,high,"Gate closure 14:30, half-hourly and block orders, 48 delivery half-hours from 23:00."
+CIT-003211,description,MEC-0063,summary_paragraph,SRC-0220,"Sections 1.2, 3.2, 4.1",supports,high,Half-hourly Auction; price where the aggregated curves intersect.
+CIT-003212,order_types,ORD-000018,supported,SRC-0403,PDF p.10 (3.1),supports,high,Block Orders are a listed order type.
+CIT-003213,order_types,ORD-000019,supported,SRC-0403,PDF p.10 (3.1),supports,high,Linked Block Orders are listed; a block that is not top priority is matched only if the higher-priority blocks are.
+CIT-003214,order_types,ORD-000020,supported,SRC-0403,PDF p.15 (4.1),supports,high,Block Orders are a listed order type.
+CIT-003215,order_types,ORD-000021,supported,SRC-0403,PDF p.15 (4.1),supports,medium,The Half-hourly Auction order types are half-hourly and block orders; linked blocks are not listed.
+CIT-003216,order_types,ORD-000022,supported,SRC-0403,PDF p.20 (5.1),supports,high,Block Orders are a listed order type.
+CIT-003217,order_types,ORD-000023,supported,SRC-0403,PDF p.20 (5.1),supports,high,Linked Block Orders are listed; a block that is not top priority is matched only if the higher-priority blocks are.
+CIT-003218,order_types,ORD-000024,supported,SRC-0403,PDF p.20 (5.1),supports,high,Block Orders are a listed order type.
+CIT-003219,order_types,ORD-000025,supported,SRC-0403,PDF p.20 (5.1),supports,high,Linked Block Orders are listed; a block that is not top priority is matched only if the higher-priority blocks are.
+CIT-003220,parameter_values,PAR-000200,value,SRC-0400,PDF p.2 (Classic Block Orders),supports,high,Classic block order (C01) limit; big blocks have the larger limit in PAR-000012.
+CIT-003221,parameter_values,PAR-000201,value,SRC-0400,PDF p.6 (Classic Block Orders),supports,high,Classic block orders per portfolio per delivery date.
+CIT-003222,parameter_values,PAR-000202,value,SRC-0400,PDF p.6 (Exclusive Groups),supports,high,Exclusive Groups (C04) per portfolio and market area.
+CIT-003223,parameter_values,PAR-000203,value,SRC-0400,PDF p.6 (Exclusive Groups),supports,high,Block orders within one Exclusive Group.
+CIT-003224,parameter_values,PAR-000204,value,SRC-0400,PDF p.6 (Classic Block Orders),supports,high,Classic block orders per portfolio per delivery date.
+CIT-003225,parameter_values,PAR-000205,value,SRC-0400,PDF p.6 (Exclusive Groups),supports,high,Exclusive Groups (C04) per portfolio and market area.
+CIT-003226,parameter_values,PAR-000206,value,SRC-0400,PDF p.6 (Exclusive Groups),supports,high,Block orders within one Exclusive Group.
+CIT-003227,parameter_values,PAR-000207,value,SRC-0400,PDF p.2 (Classic Block Orders),supports,high,Classic block orders per portfolio per delivery date (including big blocks).
+CIT-003228,parameter_values,PAR-000208,value,SRC-0400,PDF p.2 (Exclusive Groups),supports,high,Exclusive Groups (C04) per portfolio and market area.
+CIT-003229,parameter_values,PAR-000209,value,SRC-0400,PDF p.2 (Exclusive Groups),supports,high,Block orders within one Exclusive Group.
+CIT-003230,parameter_values,PAR-000210,value,SRC-0400,PDF p.3 (Classic Block Orders),supports,high,Classic block orders per portfolio per delivery date.
+CIT-003231,parameter_values,PAR-000211,value,SRC-0400,PDF p.3 (Exclusive Groups),supports,high,Exclusive Groups (C04) per portfolio and market area.
+CIT-003232,parameter_values,PAR-000212,value,SRC-0400,PDF p.3 (Exclusive Groups),supports,high,Block orders within one Exclusive Group.
+CIT-003233,parameter_values,PAR-000213,value,SRC-0403,PDF p.10 (3.1),supports,high,Block Order Volume Limit.
+CIT-003234,parameter_values,PAR-000214,value,SRC-0403,PDF p.10 (3.1),supports,high,Maximum amount of block orders per trading portfolio.
+CIT-003235,parameter_values,PAR-000215,value,SRC-0403,PDF p.10 (3.1),supports,high,Maximum amount of exclusive groups per trading portfolio.
+CIT-003236,parameter_values,PAR-000216,value,SRC-0403,PDF p.10 (3.1),supports,high,Maximum block orders within an exclusive group.
+CIT-003237,parameter_values,PAR-000217,value,SRC-0403,PDF p.10 (3.1),supports,high,Lower technical order price limit.
+CIT-003238,parameter_values,PAR-000218,value,SRC-0403,PDF p.10 (3.1),supports,high,Upper technical order price limit.
+CIT-003239,parameter_values,PAR-000218,value,SRC-0220,Section 4.4,contradicts,medium,"The rulebook effective 13 May 2024 says curtailment of purchase bids happens at the upper limit ""currently"" GBP 3000, against 4000 in the April 2023 specification. The specification is the document that sets price ranges (rulebook 2.3.1), so 4000 is kept (question 5)."
+CIT-003240,parameter_values,PAR-000219,value,SRC-0403,PDF p.15 (4.1),supports,high,Block Order Volume Limit.
+CIT-003241,parameter_values,PAR-000220,value,SRC-0403,PDF p.15 (4.1),supports,high,Maximum amount of block orders per trading portfolio.
+CIT-003242,parameter_values,PAR-000221,value,SRC-0403,PDF p.15 (4.1),supports,high,Lower technical order price limit.
+CIT-003243,parameter_values,PAR-000222,value,SRC-0403,PDF p.15 (4.1),supports,high,Upper technical order price limit.
+CIT-003244,parameter_values,PAR-000222,value,SRC-0220,Section 4.4,context,low,Section 4.4 gives limits for the GB Auction only; none stated for the half-hourly auction in the rulebook.
+CIT-003245,parameter_values,PAR-000223,value,SRC-0403,PDF p.20 (5.1),supports,high,Block Order Volume Limit.
+CIT-003246,parameter_values,PAR-000224,value,SRC-0403,PDF p.20 (5.1),supports,high,Maximum amount of block orders per trading portfolio.
+CIT-003247,parameter_values,PAR-000225,value,SRC-0403,PDF p.20 (5.1),supports,high,Maximum amount of exclusive groups per trading portfolio.
+CIT-003248,parameter_values,PAR-000226,value,SRC-0403,PDF p.20 (5.1),supports,high,"Maximum block orders within an exclusive group (IDA1 48, IDA2 24)."
+CIT-003249,parameter_values,PAR-000227,value,SRC-0403,PDF p.20 (5.1),supports,high,Lower technical order price limit.
+CIT-003250,parameter_values,PAR-000228,value,SRC-0403,PDF p.20 (5.1),supports,high,Upper technical order price limit.
+CIT-003251,parameter_values,PAR-000229,value,SRC-0403,PDF p.20 (5.1),supports,high,Block Order Volume Limit.
+CIT-003252,parameter_values,PAR-000230,value,SRC-0403,PDF p.20 (5.1),supports,high,Maximum amount of block orders per trading portfolio.
+CIT-003253,parameter_values,PAR-000231,value,SRC-0403,PDF p.20 (5.1),supports,high,Maximum amount of exclusive groups per trading portfolio.
+CIT-003254,parameter_values,PAR-000232,value,SRC-0403,PDF p.20 (5.1),supports,high,"Maximum block orders within an exclusive group (IDA1 48, IDA2 24)."
+CIT-003255,parameter_values,PAR-000233,value,SRC-0403,PDF p.20 (5.1),supports,high,Lower technical order price limit.
+CIT-003256,parameter_values,PAR-000234,value,SRC-0403,PDF p.20 (5.1),supports,high,Upper technical order price limit.
+CIT-003257,parameter_values,PAR-000001,value,SRC-0400,PDF p.6 (Maximum number of generations),supports,high,Sheet gives 7 for GB intraday auctions; matches the stored value.
+CIT-003258,parameter_values,PAR-000002,value,SRC-0400,PDF p.6 (Maximum number of children per parent),supports,high,Sheet gives 6 for GB intraday auctions; matches the stored value.
+CIT-003259,parameter_values,PAR-000003,value,SRC-0400,PDF p.6 (Maximum number of parents per child),supports,high,Sheet gives 1 for GB intraday auctions; matches the stored value.
+CIT-003260,parameter_values,PAR-000004,value,SRC-0400,PDF p.6 (Maximum block size),supports,high,Sheet gives 500 for GB intraday auctions; matches the stored value.
+CIT-003261,parameter_values,PAR-000005,value,SRC-0400,PDF p.6 (Maximum number of generations),supports,high,Sheet gives 7 for GB intraday auctions; matches the stored value.
+CIT-003262,parameter_values,PAR-000006,value,SRC-0400,PDF p.6 (Maximum number of children per parent),supports,high,Sheet gives 6 for GB intraday auctions; matches the stored value.
+CIT-003263,parameter_values,PAR-000007,value,SRC-0400,PDF p.6 (Maximum number of parents per child),supports,high,Sheet gives 1 for GB intraday auctions; matches the stored value.
+CIT-003264,parameter_values,PAR-000008,value,SRC-0400,PDF p.6 (Maximum block size),supports,high,Sheet gives 500 for GB intraday auctions; matches the stored value.
+CIT-003265,parameter_values,PAR-000009,value,SRC-0400,PDF p.2 (Maximum number of generations),supports,high,Sheet gives 7 for GB 60 min day-ahead; matches the stored value.
+CIT-003266,parameter_values,PAR-000010,value,SRC-0400,PDF p.2 (Maximum number of children per parent),supports,high,Sheet gives 6 for GB 60 min day-ahead; matches the stored value.
+CIT-003267,parameter_values,PAR-000011,value,SRC-0400,PDF p.2 (Maximum number of parents per child),supports,high,Sheet gives 1 for GB 60 min day-ahead; matches the stored value.
+CIT-003268,parameter_values,PAR-000012,value,SRC-0400,PDF p.2 (Maximum big block size),supports,high,Sheet gives 1500 for GB 60 min day-ahead; matches the stored value.
+CIT-003269,parameter_values,PAR-000013,value,SRC-0400,PDF p.3 (Maximum number of generations),supports,high,Sheet gives 7 for GB 30 min day-ahead; matches the stored value.
+CIT-003270,parameter_values,PAR-000014,value,SRC-0400,PDF p.3 (Maximum number of children per parent),supports,high,Sheet gives 6 for GB 30 min day-ahead; matches the stored value.
+CIT-003271,parameter_values,PAR-000015,value,SRC-0400,PDF p.3 (Maximum number of parents per child),supports,high,Sheet gives 1 for GB 30 min day-ahead; matches the stored value.
+CIT-003272,parameter_values,PAR-000016,value,SRC-0400,PDF p.3 (Maximum block size),supports,high,Sheet gives 500 for GB 30 min day-ahead; matches the stored value.
+CIT-003273,lk_parameter,max_blocks_per_portfolio,definition,SRC-0400,Block parameters sheet,supports,high,Defined from the limit the source lists.
+CIT-003274,lk_parameter,max_exclusive_groups_per_portfolio,definition,SRC-0400,Block parameters sheet,supports,high,Defined from the limit the source lists.
+CIT-003275,lk_parameter,max_blocks_per_exclusive_group,definition,SRC-0400,Block parameters sheet,supports,high,Defined from the limit the source lists.
+CIT-003276,lk_parameter,price_floor,definition,SRC-0403,"PDF p.10, 15, 20 (Lower Technical Order Price Limit)",supports,high,Defined from the limit the source lists.
+CIT-003277,mechanism_org_role,MOR-000400,org_id,SRC-0402,Para A.2.4.4 and Chapter C,supports,high,SEMOpx conducts IDA-1 and IDA-2 as auctions coupled with the GB region.
+CIT-003278,mechanism_org_role,MOR-000401,org_id,SRC-0402,Para A.2.4.4 and Chapter C,supports,high,SEMOpx conducts IDA-1 and IDA-2 as auctions coupled with the GB region.
+CIT-003279,organisations,ORG-0045,org_type,SRC-0402,Introduction and Chapter A,supports,medium,"SEMOpx operates exchange markets (day-ahead, intraday auctions, intraday continuous) under its own rules."
+CIT-003280,organisations,ORG-0045,name,SRC-0223,Local copy footer,supports,high,"Footer reads ""SEMOpx Power Exchange""; addresses in Dublin and Belfast."
+CIT-003281,mechanism_org_role,MOR-000088,org_id,SRC-0400,PDF cover,supports,medium,EPEX SPOT publishes the block parameters of its own GB auctions.
+CIT-003282,mechanism_org_role,MOR-000090,org_id,SRC-0400,PDF cover,supports,medium,EPEX SPOT publishes the block parameters of its own GB auctions.
+CIT-003283,mechanism_org_role,MOR-000092,org_id,SRC-0400,PDF cover,supports,medium,EPEX SPOT publishes the block parameters of its own GB auctions.
+CIT-003284,mechanism_org_role,MOR-000094,org_id,SRC-0400,PDF cover,supports,medium,EPEX SPOT publishes the block parameters of its own GB auctions.
+CIT-003285,mechanism_org_role,MOR-000097,org_id,SRC-0405,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
+CIT-003286,mechanism_org_role,MOR-000099,org_id,SRC-0404,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
+CIT-003287,mechanism_org_role,MOR-000101,org_id,SRC-0060,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
+CIT-003288,mechanism_org_role,MOR-000103,org_id,SRC-0060,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
+CIT-003289,mechanism_org_role,MOR-000105,org_id,SRC-0403,PDF p.1,supports,medium,Nord Pool runs the auction (article) or issues the specification for the market.

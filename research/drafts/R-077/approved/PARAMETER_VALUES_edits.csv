@@ -1,0 +1,50 @@
+﻿parameter_value_id,field,old_value,new_value
+PAR-000001,source_id,SRC-0061,SRC-0400
+PAR-000001,as_of_date,,2026-12-14
+PAR-000001,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000002,source_id,SRC-0061,SRC-0400
+PAR-000002,as_of_date,,2026-12-14
+PAR-000002,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000003,source_id,SRC-0061,SRC-0400
+PAR-000003,as_of_date,,2026-12-14
+PAR-000003,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000004,source_id,SRC-0061,SRC-0400
+PAR-000004,as_of_date,,2026-12-14
+PAR-000004,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000005,source_id,SRC-0061,SRC-0400
+PAR-000005,as_of_date,,2026-12-14
+PAR-000005,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000006,source_id,SRC-0061,SRC-0400
+PAR-000006,as_of_date,,2026-12-14
+PAR-000006,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000007,source_id,SRC-0061,SRC-0400
+PAR-000007,as_of_date,,2026-12-14
+PAR-000007,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000008,source_id,SRC-0061,SRC-0400
+PAR-000008,as_of_date,,2026-12-14
+PAR-000008,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000009,source_id,SRC-0061,SRC-0400
+PAR-000009,as_of_date,,2026-12-14
+PAR-000009,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000010,source_id,SRC-0061,SRC-0400
+PAR-000010,as_of_date,,2026-12-14
+PAR-000010,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000011,source_id,SRC-0061,SRC-0400
+PAR-000011,as_of_date,,2026-12-14
+PAR-000011,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000012,source_id,SRC-0061,SRC-0400
+PAR-000012,as_of_date,,2026-12-14
+PAR-000012,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,"Big block limit (the 60 min auction also allows classic blocks up to 500 MW, PAR-000200). Matches the EPEX sheet."
+PAR-000012,qualifier,,big block
+PAR-000013,source_id,SRC-0061,SRC-0400
+PAR-000013,as_of_date,,2026-12-14
+PAR-000013,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000014,source_id,SRC-0061,SRC-0400
+PAR-000014,as_of_date,,2026-12-14
+PAR-000014,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000015,source_id,SRC-0061,SRC-0400
+PAR-000015,as_of_date,,2026-12-14
+PAR-000015,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
+PAR-000016,source_id,SRC-0061,SRC-0400
+PAR-000016,as_of_date,,2026-12-14
+PAR-000016,notes,From the original dataset. The EPEX block-parameter document is to be added as a source (R-040).,Matches the EPEX block-parameter sheet (last update 13/12/2023).
