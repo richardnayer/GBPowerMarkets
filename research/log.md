@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-068 · Apply NGED flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-068 main drafts (107 citations, 2 sub-markets, 15 parameter values, 6 milestones, 4 lookup codes, 46 edits). All 11 questions decided per the agent's recommendations; logged in research/review_queue.md. Validator 0 errors, 11 warnings.
+**Proposal:** research/proposals/2026-12-15-R-068-nged-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-068 · DSO details for NGED (MEC-0067..0072)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 11 warnings, none new; the four options dry-run clean on top of the main drafts).
+**Summary:** Read the April 2026 statement and May 2026 report in full, plus the October 2025 deck and April 2025 statement (new sources SRC-0450, SRC-0451). Drafts: 107 citations (CIT-003500..003606), 2 new sub-markets (SU_HV_DTUGTD, SAOU_DA_DTUGTD; DTD/GTU = up, DTU/GTD = down), 18 sub-market edits (week-ahead SU closed April 2026, day ahead launched March 2026, Market Gateway codes, frequency, lead time), MARKET_INFO and TECHNICAL edits (pricing rules, gate closure 12:00 D-1, dispatch, no minimum capacity), 6 eligibility rows, 15 parameter values (grace factor and multiplier, volumes), 6 milestones (including legacy products ceasing in 2029), 2 OU_15 coupling links and 4 new lookup codes. Platform roles confirmed unchanged. Not stored: SU_SPP, SU_SEP, Sustain, FlexUp codes, SU's four 4-hour windows (need a delivery_window table), contract-length bands.
+**Proposal:** research/proposals/2026-12-15-R-068-nged-dso-details.md (drafts research/drafts/R-068/, builder build_r068.py)
+**Sources consulted:** https://dso.nationalgrid.co.uk/downloads/15141/nged-dso-distribution-flexibility-services-procurement-statement-2026-27.pdf ; https://dso.nationalgrid.co.uk/downloads/15152/nged-distribution-flexibility-services-procurement-report-2025-26.pdf ; https://dso.nationalgrid.co.uk/downloads/15098/unlocking-the-power-of-flexibility-deep-dive-oct-2025-1-.pdf ; https://www.nationalgrid.co.uk/downloads-view-reciteme/697312 ; https://www.nationalgrid.co.uk/downloads-view-reciteme/616794 (Nov 2022, background only) ; research/manual_sources/fmr-pd-product-definitions v4.2.pdf
+**Open questions for human:** eleven, in the proposal (OU_15 direction, Restore status, 2029 milestones, DTU/GTD sub-markets, SU dispatch, new codes, coupled_with, min capacity 0, delivery windows, contract lengths).
+**Suggested new backlog items:** R-140 (delivery_window table), R-141 (SU_SPP, SU_SEP, Sustain, FlexUp, Restore status), R-142 (requirement tables), R-143 (FMR-VSM settlement rules)
+
 ## 2026-12-15 · R-076 · Apply NESO constraint, stability, restoration, BM, trading and DFS rows (main session)
 **Outcome:** done
 **Summary:** Applied R-076. Q1 decided by the human (LCM stays live). The human then switched to autonomous build mode: Q2-Q10 decided by the main session per the agent's recommendations and logged in research/review_queue.md (new). Validator 0 errors, 11 warnings.
