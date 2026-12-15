@@ -2,7 +2,7 @@
 
 Decisions the main session took **without the human**, from 2026-12-15 (autonomous build mode). Each entry is applied in `CSV/` and can be reversed from the named backup. Review at the end of the build.
 
-Format: `item · question · decision taken · why · how to reverse`. Rows the decision touched stay `record_status = proposed` until reviewed.
+Format: one bullet per decision, naming every affected market ID (MEC-xxxx; ranges as MEC-0001..0005 or MEC-0001/0002) so the website can show it on those pages. Rows the decision touched stay `record_status = proposed` until reviewed.
 
 Legend: **[judgement]** a call between reasonable options; **[gap]** the source is silent or unclear, so a value stays unknown/blank or a status may be out of date; **[structure]** a schema or lookup change.
 
@@ -13,11 +13,11 @@ Applied 2026-12-15, tag `r076`, backup `research/backups/2026-12-15-pre-r076/`. 
 
 - **Q2 [judgement]** Directions filled: MEC-0019 LCM and MEC-0020 DfC `down`; MEC-0026 BM, MEC-0027 NESO trading and MEC-0028 DFS `both`. All cited at high confidence. NESO's DFS "Upwards/Downwards Flexibility" is named by demand change, the reverse of our up/down; noted on the citation.
 - **Q3 [judgement]** Renamed MEC-0020 to Demand for Constraints (DfC), MEC-0024 to Restoration Services (acronym blank), MEC-0026 to Balancing Mechanism (BM). These are the names NESO uses on its pages.
-- **Q4 [judgement]** LCM utilisation price unit `gbp_per_mwh`, from the payment formula; the same document also says "GBP/MW/h" loosely.
+- **Q4 [judgement]** MEC-0019 LCM utilisation price unit `gbp_per_mwh`, from the payment formula; the same document also says "GBP/MW/h" loosely.
 - **Q5 [judgement]** MEC-0022 Y-1 stability summary refreshed for Round 3 award and Round 4 EOI (CIT-002215). Re-read under R-135.
 - **Q6 [judgement]** MEC-0025 (Distributed ReStart, a finished innovation project) kept as `so_ancillary_service`, `closed`. Open point: do you want a `project` class in LK_MECHANISM_CLASS?
-- **Q7 [judgement]** Duplicate milestone MIL-000026 deprecated; MIL-000017 keeps the event.
-- **Q8 [gap]** DFS `category` stays `energy` although NESO says DFS also buys constraint actions from 7 October 2026; no source yet documents the live constraint product. Re-check under R-132.
-- **Q9a [structure]** New lookup codes: LK_UNIT `gbp_per_settlement_period`, LK_AGGREGATION_LEVEL `dfs_zone`, LK_PARAMETER `max_interconnector_reversal_total` and `max_interconnector_reversal_per_link` (PAR-000100/101: 1,500 MW total and 300 MW per link, valid to 2026-12-31 as NESO's stated intention).
-- **Q9b [structure, deferred]** Relative gate closure ("one hour before each Settlement Period") has no column; kept in the BM note until R-131 adds `gate_closure_lead_minutes`.
-- **Q10 [judgement]** DFS eligibility: BM units `no`, with the "except a Supplier Base BM Unit" condition in the text; suppliers `yes`.
+- **Q7 [judgement]** Duplicate milestone MIL-000026 deprecated; MIL-000017 keeps the event (MEC-0025).
+- **Q8 [gap]** MEC-0028 DFS `category` stays `energy` although NESO says DFS also buys constraint actions from 7 October 2026; no source yet documents the live constraint product. Re-check under R-132.
+- **Q9a [structure]** MEC-0024/0027/0028 New lookup codes: LK_UNIT `gbp_per_settlement_period`, LK_AGGREGATION_LEVEL `dfs_zone`, LK_PARAMETER `max_interconnector_reversal_total` and `max_interconnector_reversal_per_link` (PAR-000100/101: 1,500 MW total and 300 MW per link, valid to 2026-12-31 as NESO's stated intention).
+- **Q9b [structure, deferred]** MEC-0026 Relative gate closure ("one hour before each Settlement Period") has no column; kept in the BM note until R-131 adds `gate_closure_lead_minutes`.
+- **Q10 [judgement]** MEC-0028 DFS eligibility: BM units `no`, with the "except a Supplier Base BM Unit" condition in the text; suppliers `yes`.

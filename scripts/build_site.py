@@ -1,0 +1,851 @@
+"""Build the static website from the SQLite database.
+
+One page per market (mechanism), in the style of an encyclopedia article:
+an infobox, the summary, sections per subject, numbered citations to the
+sources, and a "Points of uncertainty" box listing what the sources do not
+settle. Also an index, a sources list, an organisations list, an overview of
+all points of uncertainty, and an About page.
+
+Standard library only. Reads build/gb_power_markets.sqlite (run
+scripts/build_sqlite.py first), CSV/datapackage.json for field descriptions,
+and research/review_queue.md for decisions awaiting human review.
+
+Run:  python scripts/build_site.py [--db PATH] [--out DIR]
+Out:  build/site/ (open build/site/index.html)
+"""
+import argparse
+import datetime as dt
+import html
+import json
+import re
+import shutil
+import sqlite3
+from collections import OrderedDict, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+TODAY = dt.date.today().isoformat()
+
+# Fields never shown as data.
+HIDDEN = {"record_status", "last_verified_date", "last_verified_by", "mechanism_id",
+          "notes", "legacy_log_row"}
+
+LABELS = {
+    "mechanism_class": "Class", "status_as_of": "Status checked",
+    "closed_to_new_entrants_from": "Closed to new entrants from",
+    "standard_variant": "DSO standard variant",
+    "merged_into_mechanism_id": "Merged into",
+    "max_initiation_time_s": "Max initiation time (s)",
+    "max_time_to_full_delivery_s": "Max time to full delivery (s)",
+    "lag_upper_bound_tolerance_s": "Lag tolerance, upper bound (s)",
+    "ramp_time_upper_bound_s": "Ramp time, upper bound (s)",
+    "ramp_rate_lower_bound_pu_per_s": "Ramp rate, lower bound (p.u./s)",
+    "delivery_duration_minutes": "Delivery duration (minutes)",
+    "min_capacity_mw": "Minimum capacity (MW)", "max_capacity_mw": "Maximum capacity (MW)",
+    "pre_fault": "Pre-fault service", "post_fault": "Post-fault service",
+    "min_trading_period_minutes": "Minimum trading period (minutes)",
+    "max_trading_period_minutes": "Maximum trading period (minutes)",
+    "min_settlement_period_minutes": "Minimum settlement period (minutes)",
+    "max_settlement_period_minutes": "Maximum settlement period (minutes)",
+    "co_optimised": "Co-optimised", "sub_market_id": "Sub-market",
+    "order_type_id": "Order type", "valid_from": "Valid from", "valid_to": "Valid to",
+    "as_of_date": "As of", "value_status": "Status", "source_id": "Source",
+}
+
+CATEGORY_ORDER = None  # filled from lk_category order
+
+
+def esc(x):
+    return html.escape("" if x is None else str(x))
+
+
+def humanise(field):
+    if field in LABELS:
+        return LABELS[field]
+    s = field.replace("_", " ")
+    s = re.sub(r"\bmw\b", "MW", s)
+    s = re.sub(r"\bgbp\b", "GBP", s)
+    s = re.sub(r"\bdso\b", "DSO", s)
+    return s[:1].upper() + s[1:]
+
+
+def slug(mid):
+    return mid.lower()
+
+
+# --------------------------------------------------------------------------
+# Data loading
+# --------------------------------------------------------------------------
+class Data:
+    def __init__(self, db_path):
+        self.con = sqlite3.connect(db_path)
+        self.con.row_factory = sqlite3.Row
+        dp = json.loads((ROOT / "CSV" / "datapackage.json").read_text(encoding="utf-8"))
+        self.field_desc = {}
+        self.fk = {}
+        for res in dp["resources"]:
+            for f in res["schema"]["fields"]:
+                self.field_desc[(res["name"], f["name"])] = f.get("description", "")
+            for fk in res["schema"].get("foreignKeys", []):
+                ref = fk["reference"].get("resource", "")
+                if ref.startswith("lk_") and len(fk["fields"]) == 1:
+                    self.fk[(res["name"], fk["fields"][0])] = ref
+        self.lk = {}
+        for (name,) in self.con.execute(
+                "select name from sqlite_master where type='table' and name like 'lk_%'"):
+            self.lk[name] = OrderedDict(
+                (r["code"], (r["label"], r["definition"]))
+                for r in self.con.execute(f'select code,label,definition from "{name}"'))
+        self.sources = {r["source_id"]: dict(r) for r in self.q("select * from sources")}
+        self.orgs = {r["org_id"]: dict(r) for r in self.q("select * from organisations")}
+        self.mechs = OrderedDict((r["mechanism_id"], dict(r)) for r in
+                                 self.q("select * from mechanism order by mechanism_id"))
+        self.cites = defaultdict(list)
+        for r in self.q("select * from vh_all_citation_rows"):
+            self.cites[(r["table_name"], r["record_key"])].append(dict(r))
+        self.missing = {(r["table_name"], r["record_key"], r["field_name"]): r["code"]
+                        for r in self.q("select * from missing_value_codes")}
+        self.build_info = {r["item"]: r["value"] for r in self.q("select * from build_info")}
+        self.review = load_review_queue(ROOT / "research" / "review_queue.md")
+
+    def q(self, sql, args=()):
+        return [dict(r) for r in self.con.execute(sql, args)]
+
+    def label(self, table, field, value):
+        """Return (label, definition) for a coded value, or (value, None)."""
+        if value is None:
+            return None, None
+        ref = self.fk.get((table, field))
+        if ref and ref in self.lk and value in self.lk[ref]:
+            return self.lk[ref][value]
+        if value in self.lk.get("lk_yesno", {}):
+            return self.lk["lk_yesno"][value]
+        return value, None
+
+    def mech_name(self, mid):
+        m = self.mechs.get(mid)
+        if not m:
+            return mid
+        return m["name"] + (f" ({m['acronym']})" if m["acronym"] else "")
+
+
+def load_review_queue(path):
+    """Map mechanism id -> list of review-queue lines that mention it, by section."""
+    out = defaultdict(list)
+    if not path.exists():
+        return out
+    section_mecs = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section_mecs = expand_mec_refs(line)
+            continue
+        if line.startswith("- **"):
+            mecs = expand_mec_refs(line)
+            text = re.sub(r"\*\*", "", line[2:])
+            for m in mecs:
+                out[m].append(text)
+    return out
+
+
+def expand_mec_refs(text):
+    mecs = set()
+    for a, b in re.findall(r"MEC-(\d{4})(?:\.\.(\d{4}))?", text):
+        if b:
+            mecs.update(f"MEC-{i:04d}" for i in range(int(a), int(b) + 1))
+        else:
+            mecs.add(f"MEC-{a}")
+    for grp in re.findall(r"MEC-\d{4}(?:/\d{4})+", text):
+        for n in re.findall(r"\d{4}", grp):
+            mecs.add(f"MEC-{n}")
+    return sorted(mecs)
+
+
+# --------------------------------------------------------------------------
+# Page builder: references and uncertainties
+# --------------------------------------------------------------------------
+class Page:
+    def __init__(self, data, mid):
+        self.d = data
+        self.mid = mid
+        self.refs = OrderedDict()      # (source_id, locator) -> number
+        self.ref_notes = defaultdict(list)
+        self.uncertain = []            # (section, html message)
+        self.uncited = OrderedDict()   # section -> field labels with no citation
+
+    def finish(self):
+        for sec, labs in self.uncited.items():
+            self.flag(sec, "No source cited yet for: " + ", ".join(f"<b>{esc(x)}</b>" for x in labs) + ".")
+        self.uncited = OrderedDict()
+
+    def ref_number(self, sid, locator):
+        key = (sid, locator or "")
+        if key not in self.refs:
+            self.refs[key] = len(self.refs) + 1
+        return self.refs[key]
+
+    def flag(self, section, msg_html):
+        self.uncertain.append((section, msg_html))
+
+    def cite(self, table, key, field, section, label=None, value=None, need=True):
+        """Superscript citation markers for one field (plus row-level sources)."""
+        rows = [c for c in self.d.cites.get((table, key), [])
+                if c["field_name"] == field or (field is None and c["origin"] == "record source")]
+        out = []
+        seen = set()
+        for c in rows:
+            n = self.ref_number(c["source_id"], c["locator"])
+            if (n, c["support"]) in seen:
+                continue
+            seen.add((n, c["support"]))
+            sup = c["support"] or "supports"
+            conf = c["confidence"] or ""
+            title = "; ".join(x for x in [
+                f"{sup}" + (f", {conf} confidence" if conf else ""),
+                c["locator"], c["note"]] if x)
+            cls = "ref"
+            mark = str(n)
+            if sup == "contradicts":
+                cls += " ref-contra"
+                mark = f"{n}&#x2009;&#x26A0;"
+                self.flag(section, f"<b>{esc(label or humanise(field or ''))}</b>: a source "
+                          f"contradicts the stored value [{n}]"
+                          + (f": {esc(c['note'])}" if c["note"] else "."))
+            elif sup == "context":
+                cls += " ref-context"
+            if conf == "low" and sup != "contradicts":
+                cls += " ref-low"
+                self.flag(section, f"<b>{esc(label or humanise(field or ''))}</b>: supported only "
+                          f"at low confidence [{n}]" + (f": {esc(c['note'])}" if c["note"] else "."))
+            elif conf == "medium":
+                cls += " ref-medium"
+            out.append(f'<sup class="{cls}"><a href="#ref-{n}" title="{esc(title)}">[{mark}]</a></sup>')
+        if not out and need and value not in (None, ""):
+            out.append('<sup class="cn" title="No source is cited for this value.">[citation needed]</sup>')
+            self.uncited.setdefault(section, [])
+            lab = label or humanise(field or "")
+            if lab not in self.uncited[section]:
+                self.uncited[section].append(lab)
+        return "".join(out)
+
+    def row_cite(self, table, key, section, label):
+        """Citations attached to the whole row (record source and '*' citations)."""
+        rows = [c for c in self.d.cites.get((table, key), [])
+                if c["origin"] == "record source" or c["field_name"] in ("*", "source_id")]
+        out, seen = [], set()
+        for c in rows:
+            n = self.ref_number(c["source_id"], c["locator"])
+            if n in seen:
+                continue
+            seen.add(n)
+            cls = "ref"
+            if c["support"] == "contradicts":
+                cls += " ref-contra"
+                self.flag(section, f"<b>{esc(label)}</b>: a source contradicts this row [{n}].")
+            elif c["confidence"] == "low":
+                cls += " ref-low"
+            elif c["confidence"] == "medium":
+                cls += " ref-medium"
+            title = "; ".join(x for x in [c["support"], c["locator"], c["note"]] if x)
+            out.append(f'<sup class="{cls}"><a href="#ref-{n}" title="{esc(title)}">[{n}]</a></sup>')
+        return "".join(out)
+
+
+# --------------------------------------------------------------------------
+# Value rendering
+# --------------------------------------------------------------------------
+def render_value(d, page, table, key, field, value, section):
+    if value in (None, ""):
+        code = d.missing.get((table, key, field))
+        if code:
+            lab, defn = d.label(table, field, code) if code in d.lk.get("lk_yesno", {}) else (code, None)
+            lab, defn = d.lk["lk_yesno"].get(code, (code, None))
+            if code == "unknown":
+                page.flag(section, f"<b>{esc(humanise(field))}</b>: not stated in the sources read.")
+            return f'<span class="na" title="{esc(defn)}">{esc(lab)}</span>'
+        return None
+    lab, defn = d.label(table, field, value)
+    if field.endswith("_mechanism_id") and value in d.mechs:
+        return f'<a href="{slug(value)}.html">{esc(d.mech_name(value))}</a>'
+    if value == "unknown":
+        page.flag(section, f"<b>{esc(humanise(field))}</b>: researched, but no source states it.")
+        return f'<span class="unknown" title="{esc(defn)}">Unknown</span>'
+    if defn:
+        return f'<span class="coded" title="{esc(defn)}">{esc(lab)}</span>'
+    if isinstance(value, float):
+        value = f"{value:g}"
+    return esc(lab)
+
+
+def field_table(d, page, table, row, key, section, skip=(), combine=None):
+    """A two-column table of non-empty fields with citations."""
+    lines = []
+    fields = [f for f in row if f not in HIDDEN and f not in skip]
+    done = set()
+    for f in fields:
+        if f in done:
+            continue
+        if combine and f in combine:
+            label, html_val, members = combine[f](d, page, row)
+            done.update(members)
+            if html_val is None:
+                continue
+            cites = "".join(page.cite(table, key, m, section, label, row.get(m), need=False)
+                            for m in members if row.get(m) not in (None, ""))
+            if not cites:
+                cites = page.cite(table, key, members[0], section, label, "x")
+            lines.append((label, html_val + cites, d.field_desc.get((table, members[0]), "")))
+            continue
+        v = render_value(d, page, table, key, f, row[f], section)
+        if v is None:
+            continue
+        label = humanise(f)
+        c = page.cite(table, key, f, section, label, row[f])
+        lines.append((label, v + c, d.field_desc.get((table, f), "")))
+    if not lines:
+        return ""
+    body = "".join(f'<tr><th title="{esc(desc)}">{esc(lab)}</th><td>{val}</td></tr>'
+                   for lab, val, desc in lines)
+    return f'<table class="facts">{body}</table>'
+
+
+def combine_gate(d, page, row):
+    members = ["gate_closure_offset_days", "gate_closure_time", "gate_closure_time_zone"]
+    t = row.get("gate_closure_time")
+    if not t:
+        return "Gate closure", None, members
+    off = row.get("gate_closure_offset_days")
+    day = "" if off in (None, "", 0) else f"D-{int(off)} " if int(off) > 0 else f"D+{-int(off)} "
+    tz = row.get("gate_closure_time_zone") or ""
+    return "Gate closure", esc(f"{day}{t} {tz}".strip()), members
+
+
+def combine_window(d, page, row):
+    members = ["delivery_window_start", "delivery_window_end", "delivery_window_end_offset_days"]
+    s, e = row.get("delivery_window_start"), row.get("delivery_window_end")
+    if not s and not e:
+        return "Delivery window", None, members
+    off = row.get("delivery_window_end_offset_days")
+    nxt = " next day" if off in (1, "1") else ""
+    return "Delivery window", esc(f"{s or '?'} to {e or '?'}{nxt}"), members
+
+
+# --------------------------------------------------------------------------
+# Market page
+# --------------------------------------------------------------------------
+def market_page(d, mid):
+    m = d.mechs[mid]
+    page = Page(d, mid)
+    sections = []
+
+    # Infobox
+    info = []
+    roles = d.q("select * from v_mechanism_role where ID=? order by Role, Organisation", (mid,))
+    for f in ["acronym", "mechanism_class", "category", "jurisdiction", "status", "status_as_of",
+              "closed_to_new_entrants_from", "commodity", "direction", "standard_variant"]:
+        v = render_value(d, page, "mechanism", mid, f, m[f], "Overview")
+        if v is None:
+            if f == "status_as_of" and m["status"]:
+                page.flag("Overview", "<b>Status</b>: the date it was last checked is not recorded.")
+            continue
+        info.append((humanise(f), v + page.cite("mechanism", mid, f, "Overview", humanise(f), m[f])))
+    by_role = OrderedDict()
+    for r in roles:
+        if r["Valid To"] and r["Valid To"] < TODAY:
+            continue
+        cite = page.row_cite("mechanism_org_role", r["Role ID"], "Organisations",
+                             f"{r['Organisation']} as {r['Role']}")
+        sub = f" ({esc(r['Sub-Market'])})" if r["Sub-Market"] else ""
+        plat = f" via {esc(r['Platform'])}" if r["Platform"] else ""
+        by_role.setdefault(r["Role"], []).append(
+            f'<a href="organisations.html#{esc(r["Organisation ID"])}">{esc(r["Organisation"])}</a>{plat}{sub}{cite}')
+    for role, items in by_role.items():
+        info.append((role[:1].upper() + role[1:], "<br>".join(items)))
+    infobox = ('<table class="infobox"><caption>' + esc(m["name"]) + "</caption>"
+               + "".join(f"<tr><th>{esc(k)}</th><td>{v}</td></tr>" for k, v in info) + "</table>")
+
+    # Lead
+    desc = d.q("select * from description where mechanism_id=?", (mid,))
+    if desc and desc[0]["summary_paragraph"]:
+        lead = (f'<p class="lead">{esc(desc[0]["summary_paragraph"])}'
+                + page.cite("description", mid, "summary_paragraph", "Summary", "Summary", "x") + "</p>")
+    else:
+        lead = '<p class="lead missing">No summary has been written for this market yet.</p>'
+        page.flag("Summary", "No summary paragraph yet.")
+    if m["notes"]:
+        lead += (f'<p class="note"><b>Note.</b> {esc(m["notes"])}'
+                 + page.cite("mechanism", mid, "notes", "Overview", "Note", None, need=False) + "</p>")
+
+    # One-to-one detail tables
+    combos = {"gate_closure_offset_days": combine_gate, "gate_closure_time": combine_gate,
+              "gate_closure_time_zone": combine_gate,
+              "delivery_window_start": combine_window, "delivery_window_end": combine_window,
+              "delivery_window_end_offset_days": combine_window}
+    for table, title in [("market_info", "Market design"), ("technical", "Technical requirements"),
+                         ("scheme_info", "Scheme design"), ("charge_info", "Charge design"),
+                         ("instrument_info", "Instrument")]:
+        rows = d.q(f"select * from {table} where mechanism_id=?", (mid,))
+        if not rows:
+            continue
+        row = rows[0]
+        t = field_table(d, page, table, row, mid, title, combine=combos if table == "market_info" else None)
+        note = ""
+        if row.get("notes"):
+            note = (f'<p class="note">{esc(row["notes"])}'
+                    + page.cite(table, mid, "notes", title, "Notes", None, need=False) + "</p>")
+        if t or note:
+            sections.append((title, t + note))
+
+    # Sub-markets
+    subs = d.q("select * from sub_market where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
+               "order by sub_market_id", (mid,))
+    if subs:
+        rows = []
+        for s in subs:
+            sec = "Sub-markets"
+            name = esc(s["name"] or s["sub_market_id"]) + page.cite("sub_market", s["sub_market_id"], "name", sec, "Sub-market name", s["name"], need=False)
+            typ = render_value(d, page, "sub_market", s["sub_market_id"], "sub_market_type", s["sub_market_type"], sec) or ""
+            length = " to ".join(x for x in [s["min_contract_length"], s["max_contract_length"]] if x) or (
+                render_value(d, page, "sub_market", s["sub_market_id"], "contract_length_band", s["contract_length_band"], sec) or "")
+            dates = " to ".join(x for x in [s["delivery_start_date"], s["delivery_end_date"]] if x)
+            st = render_value(d, page, "sub_market", s["sub_market_id"], "status", s["status"], sec) or ""
+            st += page.cite("sub_market", s["sub_market_id"], "status", sec, "Sub-market status", s["status"], need=False)
+            rows.append(f"<tr><td>{name}</td><td>{typ}</td><td>{length}</td><td>{esc(dates)}</td><td>{st}</td>"
+                        f"<td class='small'>{esc(s['notes'] or '')}</td></tr>")
+        sections.append(("Sub-markets", '<table class="data"><tr><th>Name</th><th>Type</th><th>Contract length</th>'
+                         '<th>Delivery</th><th>Status</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
+
+    # Order types
+    ots = d.q("select * from order_types where mechanism_id=? order by order_type_id", (mid,))
+    if ots:
+        rows = []
+        for o in ots:
+            sec = "Order types"
+            lab = render_value(d, page, "order_types", o["order_type_id"], "order_type", o["order_type"], sec)
+            sup = render_value(d, page, "order_types", o["order_type_id"], "supported", o["supported"], sec) or ""
+            sup += page.cite("order_types", o["order_type_id"], "supported", sec, f"Order type {o['order_type']}", o["supported"])
+            rows.append(f"<tr><td>{lab}</td><td>{sup}</td><td class='small'>{esc(o['notes'] or '')}</td></tr>")
+        sections.append(("Order types", '<table class="data"><tr><th>Order type</th><th>Supported</th><th>Notes</th></tr>'
+                         + "".join(rows) + "</table>"))
+
+    # Eligibility
+    elg = d.q("select * from eligibility where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
+              "order by participation_role, participant_type", (mid,))
+    if elg:
+        rows = []
+        for e in elg:
+            sec = "Who can take part"
+            pt = render_value(d, page, "eligibility", e["eligibility_id"], "participant_type", e["participant_type"], sec)
+            pr = render_value(d, page, "eligibility", e["eligibility_id"], "participation_role", e["participation_role"], sec) or ""
+            ap = render_value(d, page, "eligibility", e["eligibility_id"], "applies", e["applies"], sec) or ""
+            ap += page.cite("eligibility", e["eligibility_id"], "applies", sec, f"Eligibility of {e['participant_type']}", e["applies"])
+            extra = " ".join(x for x in [e["conditions"], e["notes"]] if x)
+            rows.append(f"<tr><td>{pt}</td><td>{pr}</td><td>{ap}</td><td class='small'>{esc(extra)}</td></tr>")
+        sections.append(("Who can take part", '<table class="data"><tr><th>Participant</th><th>Role</th><th>Eligible</th>'
+                         '<th>Conditions and notes</th></tr>' + "".join(rows) + "</table>"))
+
+    # Parameters
+    pars = d.q("select * from parameter_values where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
+               "order by parameter, qualifier, valid_from", (mid,))
+    if pars:
+        rows = []
+        for p in pars:
+            sec = "Prices, rates and limits"
+            plab, pdef = d.lk["lk_parameter"].get(p["parameter"], (p["parameter"], ""))
+            ulab = d.lk["lk_unit"].get(p["unit"], (p["unit"], ""))[0] if p["unit"] else ""
+            val = p["value"]
+            if isinstance(val, float):
+                val = f"{val:,.6g}"
+            vcell = f"{esc(val)} {esc(ulab)}" + page.cite("parameter_values", p["parameter_value_id"], "value", sec, plab, "x", need=False)
+            vcell += page.row_cite("parameter_values", p["parameter_value_id"], sec, plab)
+            stat = p["value_status"] or ""
+            badge = ""
+            if stat and stat != "final":
+                slab, sdef = d.lk["lk_value_status"].get(stat, (stat, ""))
+                badge = f' <span class="badge badge-{esc(stat)}" title="{esc(sdef)}">{esc(slab)}</span>'
+            period = " to ".join(x for x in [p["valid_from"] or "", p["valid_to"] or ""] if x) or (p["as_of_date"] or "")
+            scope = ", ".join(x for x in [p["qualifier"], p["technology"], p["zone"],
+                                          p["sub_market_id"] and esc(p["sub_market_id"])] if x)
+            rows.append(f'<tr><td><span class="coded" title="{esc(pdef)}">{esc(plab)}</span></td><td>{esc(scope)}</td>'
+                        f"<td class='num'>{vcell}{badge}</td><td>{esc(period)}</td><td class='small'>{esc(p['notes'] or '')}</td></tr>")
+        sections.append(("Prices, rates and limits", '<table class="data"><tr><th>Parameter</th><th>Scope</th><th>Value</th>'
+                         '<th>Valid</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
+
+    # Organisations (full list incl. past)
+    if roles:
+        rows = []
+        for r in roles:
+            cite = page.row_cite("mechanism_org_role", r["Role ID"], "Organisations", f"{r['Organisation']} as {r['Role']}")
+            period = " to ".join(x for x in [r["Valid From"] or "", r["Valid To"] or ""] if x)
+            rows.append(f'<tr><td><a href="organisations.html#{esc(r["Organisation ID"])}">{esc(r["Organisation"])}</a>{cite}</td>'
+                        f"<td>{esc(r['Role'])}</td><td>{esc(r['Platform'] or '')}</td><td>{esc(r['Sub-Market'] or '')}</td>"
+                        f"<td>{esc(period)}</td><td class='small'>{esc(r['Notes'] or '')}</td></tr>")
+        sections.append(("Organisations", '<table class="data"><tr><th>Organisation</th><th>Role</th><th>Platform</th>'
+                         '<th>Sub-market</th><th>Period</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
+
+    # Related markets
+    rels = d.q("select * from v_mechanism_relationship where \"Mechanism ID\"=? order by Relationship", (mid,))
+    if rels:
+        items = []
+        for r in rels:
+            cite = page.row_cite("mechanism_relationship", r["Relationship ID"], "Related markets",
+                                 f"{r['Relationship']} {r['Related Mechanism']}")
+            when = " to ".join(x for x in [r["Valid From"] or "", r["Valid To"] or ""] if x)
+            when = f" ({esc(when)})" if when else ""
+            note = f' <span class="small">{esc(r["Notes"])}</span>' if r["Notes"] else ""
+            items.append(f'<li>{esc(r["Relationship"])} <a href="{slug(r["Related Mechanism ID"])}.html">'
+                         f'{esc(r["Related Mechanism"])}</a>{when}{cite}{note}</li>')
+        sections.append(("Related markets", "<ul>" + "".join(items) + "</ul>"))
+
+    # Timeline
+    mils = d.q("select * from milestone where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
+               "order by milestone_date", (mid,))
+    if mils:
+        items = []
+        for ms in mils:
+            sec = "Timeline"
+            typ, tdef = d.lk["lk_milestone_type"].get(ms["milestone_type"], (ms["milestone_type"], ""))
+            date = ms["milestone_date"] or ""
+            if ms["date_precision"] == "month":
+                date = date[:7]
+            elif ms["date_precision"] == "year":
+                date = date[:4]
+            badge = ""
+            if ms["date_status"] and ms["date_status"] != "actual":
+                slab, sdef = d.lk["lk_date_status"].get(ms["date_status"], (ms["date_status"], ""))
+                badge = f' <span class="badge badge-{esc(ms["date_status"])}" title="{esc(sdef)}">{esc(slab)}</span>'
+                if ms["date_status"] == "planned" and (ms["milestone_date"] or "9999") < TODAY:
+                    page.flag(sec, f"<b>{esc(typ)} ({esc(date)})</b>: the planned date has passed and no "
+                                   "source yet confirms it happened.")
+            cite = page.row_cite("milestone", ms["milestone_id"], sec, typ)
+            cite += page.cite("milestone", ms["milestone_id"], "date_status", sec, typ, None, need=False)
+            items.append(f'<li><span class="date">{esc(date)}</span> <span class="coded" title="{esc(tdef)}">{esc(typ)}</span>'
+                         f"{badge}{cite} <span class='small'>{esc(ms['notes'] or '')}</span></li>")
+        sections.append(("Timeline", '<ul class="timeline">' + "".join(items) + "</ul>"))
+
+    # Review queue
+    for line in d.review.get(mid, []):
+        page.flag("Pending review", re.sub(r"`([^`]+)`", r"<code>\1</code>", esc(line)))
+
+    if m["record_status"] == "draft":
+        page.flag("Overview", "This market's main record is still a <b>draft</b>: core fields have not been checked against a primary source.")
+
+    page.finish()
+    # Points of uncertainty box
+    if page.uncertain:
+        grouped = OrderedDict()
+        for sec, msg in page.uncertain:
+            grouped.setdefault(sec, [])
+            if msg not in grouped[sec]:
+                grouped[sec].append(msg)
+        unc = ('<div class="uncertainty" id="uncertainty"><h2>Points of uncertainty</h2>'
+               "<p>What the sources read so far do not settle. Contradictions and decisions taken without "
+               "human review are listed first.</p>")
+        order = sorted(grouped, key=lambda s: (s != "Pending review", s))
+        for sec in order:
+            unc += f"<h3>{esc(sec)}</h3><ul>" + "".join(f"<li>{x}</li>" for x in grouped[sec]) + "</ul>"
+        unc += "</div>"
+    else:
+        unc = ""
+
+    # References
+    refs = []
+    for (sid, loc), n in page.refs.items():
+        s = d.sources.get(sid, {})
+        pub = d.orgs.get(s.get("publisher") or "", {}).get("name", s.get("publisher") or "")
+        title = esc(s.get("title") or sid)
+        if s.get("url"):
+            title = f'<a href="{esc(s["url"])}" rel="nofollow noopener">{title}</a>'
+        bits = [title, esc(pub), esc(s.get("version_or_date") or "")]
+        bits = [b for b in bits if b]
+        loc_html = f", {esc(loc)}" if loc else ""
+        acc = f" Accessed {esc(s['accessed_date'])}." if s.get("accessed_date") else ""
+        refs.append(f'<li id="ref-{n}">{". ".join(bits)}{loc_html}.{acc} '
+                    f'<a class="small" href="sources.html#{esc(sid)}">{esc(sid)}</a></li>')
+    refs_html = '<ol class="references">' + "".join(refs) + "</ol>" if refs else "<p>No sources cited.</p>"
+
+    toc = "".join(f'<li><a href="#{anchor(t)}">{esc(t)}</a></li>' for t, _ in sections)
+    if unc:
+        toc = '<li><a href="#uncertainty">Points of uncertainty</a></li>' + toc
+    toc += '<li><a href="#references">References</a></li>'
+
+    n_unc = len({msg for _, msg in page.uncertain})
+    banner = ""
+    if n_unc:
+        banner = (f'<div class="banner">This page has <a href="#uncertainty">{n_unc} point'
+                  f'{"s" if n_unc != 1 else ""} of uncertainty</a>.</div>')
+    body = (f'<h1>{esc(m["name"])}{" (" + esc(m["acronym"]) + ")" if m["acronym"] else ""}</h1>'
+            f'<div class="sub">{esc(mid)} · from the GB Power Markets database</div>{banner}'
+            f"{infobox}{lead}"
+            f'<div class="toc"><b>Contents</b><ol>{toc}</ol></div>{unc}'
+            + "".join(f'<h2 id="{anchor(t)}">{esc(t)}</h2>{h}' for t, h in sections)
+            + f'<h2 id="references">References</h2>{refs_html}')
+    stats = {"refs": len(page.refs), "uncertain": n_unc}
+    return body, stats, page.uncertain
+
+
+def anchor(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def stub_page(d, mid):
+    m = d.mechs[mid]
+    target = m["merged_into_mechanism_id"]
+    tgt = (f'It was merged into <a href="{slug(target)}.html">{esc(d.mech_name(target))}</a>.'
+           if target else "It is no longer kept as a separate market.")
+    return (f"<h1>{esc(m['name'])}</h1><div class='sub'>{esc(mid)} · retired entry</div>"
+            f"<p>This entry was retired from the database. {tgt}</p>"
+            + (f"<p class='note'>{esc(m['notes'])}</p>" if m["notes"] else ""))
+
+
+# --------------------------------------------------------------------------
+# Other pages
+# --------------------------------------------------------------------------
+def index_page(d, stats):
+    cats = d.lk["lk_category"]
+    groups = OrderedDict((c, []) for c in cats)
+    groups[None] = []
+    for mid, m in d.mechs.items():
+        if m["record_status"] == "deprecated":
+            continue
+        groups.setdefault(m["category"], []).append(m)
+    total = sum(len(v) for v in groups.values())
+    out = [f"<h1>GB Power Markets</h1><p class='lead'>An open, sourced reference to the {total} markets, "
+           "mechanisms, charges and schemes through which electricity is bought, sold, balanced and paid for "
+           "in Great Britain. Every value links to the source it came from; what the sources do not settle "
+           "is marked on each page.</p>",
+           '<input id="filter" type="search" placeholder="Filter markets…" oninput="filterRows(this.value)">']
+    for cat, ms in groups.items():
+        if not ms:
+            continue
+        lab, defn = cats.get(cat, ("Uncategorised", "")) if cat else ("Uncategorised", "")
+        rows = []
+        for m in sorted(ms, key=lambda x: x["name"]):
+            st = stats.get(m["mechanism_id"], {})
+            slab = d.lk["lk_status"].get(m["status"], (m["status"] or "", ""))[0]
+            clab = d.lk["lk_mechanism_class"].get(m["mechanism_class"], (m["mechanism_class"], ""))[0]
+            u = st.get("uncertain", 0)
+            rows.append(f'<tr class="mrow"><td><a href="markets/{slug(m["mechanism_id"])}.html">{esc(m["name"])}</a></td>'
+                        f"<td>{esc(m['acronym'] or '')}</td><td>{esc(clab)}</td>"
+                        f'<td><span class="status status-{esc(m["status"])}">{esc(slab)}</span></td>'
+                        f"<td class='num'>{st.get('refs', 0)}</td>"
+                        f"<td class='num'>{'<span class=warn>' + str(u) + '</span>' if u else '0'}</td></tr>")
+        out.append(f'<h2 title="{esc(defn)}">{esc(lab)}</h2><table class="data index"><tr><th>Market</th><th>Acronym</th>'
+                   "<th>Class</th><th>Status</th><th>Sources</th><th>Uncertain</th></tr>" + "".join(rows) + "</table>")
+    out.append("""<script>
+function filterRows(q){q=q.toLowerCase();document.querySelectorAll('tr.mrow').forEach(function(r){
+r.style.display=r.textContent.toLowerCase().indexOf(q)>=0?'':'none';});}
+</script>""")
+    return "".join(out)
+
+
+def sources_page(d):
+    used = defaultdict(set)
+    rec_mech = {(r["table_name"], r["record_key"]): r["mechanism_id"] for r in d.q("select * from vh_record_mechanism")}
+    for (table, key), cs in d.cites.items():
+        mid = key if key in d.mechs else rec_mech.get((table, key))
+        for c in cs:
+            if mid:
+                used[c["source_id"]].add(mid)
+    items = []
+    for sid, s in sorted(d.sources.items()):
+        pub = d.orgs.get(s.get("publisher") or "", {}).get("name", s.get("publisher") or "")
+        title = esc(s["title"])
+        if s.get("url"):
+            title = f'<a href="{esc(s["url"])}" rel="nofollow noopener">{title}</a>'
+        ms = ", ".join(f'<a href="markets/{slug(m)}.html">{esc(d.mechs[m]["acronym"] or d.mechs[m]["name"])}</a>'
+                       for m in sorted(used.get(sid, [])) if m in d.mechs)
+        typ = d.lk["lk_source_type"].get(s["source_type"], (s["source_type"] or "", ""))[0]
+        items.append(f'<tr id="{esc(sid)}"><td>{esc(sid)}</td><td>{title}<div class="small">{esc(pub)} '
+                     f'{esc(s.get("version_or_date") or "")}</div></td><td>{esc(typ)}</td>'
+                     f"<td>{esc(s.get('accessed_date') or '')}</td><td class='small'>{ms}</td></tr>")
+    return ("<h1>Sources</h1><p>Every document or page the database cites. "
+            "Primary sources are published by the market operator, regulator, government or code body.</p>"
+            '<table class="data"><tr><th>ID</th><th>Source</th><th>Type</th><th>Accessed</th><th>Cited for</th></tr>'
+            + "".join(items) + "</table>")
+
+
+def orgs_page(d):
+    roles = defaultdict(list)
+    for r in d.q("select * from v_mechanism_role"):
+        roles[r["Organisation ID"]].append(r)
+    items = []
+    for oid, o in sorted(d.orgs.items(), key=lambda x: x[1]["name"]):
+        typ = d.lk["lk_org_type"].get(o["org_type"], (o["org_type"] or "", ""))[0]
+        url = f' · <a href="{esc(o["url"])}" rel="nofollow noopener">website</a>' if o.get("url") else ""
+        rs = "".join(f'<li>{esc(r["Role"])}: <a href="markets/{slug(r["ID"])}.html">{esc(r["Market Name"])}</a></li>'
+                     for r in sorted(roles.get(oid, []), key=lambda r: (r["Role"], r["Market Name"])))
+        items.append(f'<div class="org" id="{esc(oid)}"><h3>{esc(o["name"])}'
+                     f'{" (" + esc(o["short_name"]) + ")" if o.get("short_name") else ""}</h3>'
+                     f'<div class="small">{esc(typ)}{url}</div>'
+                     + (f"<p>{esc(o['notes'])}</p>" if o.get("notes") else "")
+                     + (f"<ul>{rs}</ul>" if rs else "") + "</div>")
+    return "<h1>Organisations</h1>" + "".join(items)
+
+
+def uncertainty_page(d, all_unc):
+    out = ["<h1>Points of uncertainty</h1><p>Everything the database does not yet settle, by market. "
+           "Each item links to the market page, where the citation explains the issue.</p>"]
+    counts = defaultdict(int)
+    for mid, items in all_unc.items():
+        for sec, msg in items:
+            counts[sec] += 1
+    out.append("<p>" + " · ".join(f"{esc(k)}: {v}" for k, v in sorted(counts.items())) + "</p>")
+    for mid, items in all_unc.items():
+        if not items:
+            continue
+        seen = []
+        for sec, msg in items:
+            if (sec, msg) not in seen:
+                seen.append((sec, msg))
+        out.append(f'<h2><a href="markets/{slug(mid)}.html#uncertainty">{esc(d.mech_name(mid))}</a></h2><ul>'
+                   + "".join(f"<li><i>{esc(s)}</i>: {m}</li>" for s, m in seen) + "</ul>")
+    return "".join(out).replace('href="#ref-', 'href="#ref-')
+
+
+def about_page(d):
+    bi = d.build_info
+    return f"""<h1>About</h1>
+<p>This site is generated from the GB Power Markets database, an open dataset of the markets, mechanisms,
+charges and schemes of the Great Britain power system. The database is the source; these pages are a
+readable view of it.</p>
+<h2>How to read a page</h2>
+<ul>
+<li><sup class="ref"><a>[1]</a></sup> A citation: the numbered source in the References list states this value.
+Hover for the page or section and a note.</li>
+<li><sup class="ref ref-medium"><a>[1]</a></sup> Supported at medium confidence (the source implies it, or is secondary).</li>
+<li><sup class="ref ref-low"><a>[1]</a></sup> Supported at low confidence; listed under Points of uncertainty.</li>
+<li><sup class="ref ref-context"><a>[1]</a></sup> Context: the source is relevant but does not state the value itself.</li>
+<li><sup class="ref ref-contra"><a>[1&#x2009;&#x26A0;]</a></sup> A source contradicts the stored value; listed under Points of uncertainty.</li>
+<li><sup class="cn">[citation needed]</sup> No source is cited yet.</li>
+<li><span class="unknown">Unknown</span> Researched, but no source states it. Values are never guessed.</li>
+<li><span class="badge badge-draft">Draft</span> <span class="badge badge-forecast">Forecast</span>
+<span class="badge badge-planned">Planned</span> The value or date is not yet final.</li>
+</ul>
+<p>"Pending review" items are decisions the research process took that a human reviewer has not yet confirmed.</p>
+<h2>Build</h2>
+<table class="facts"><tr><th>Built</th><td>{esc(bi.get('built_at_utc'))}</td></tr>
+<tr><th>Database commit</th><td>{esc((bi.get('git_commit') or '')[:10])}</td></tr>
+<tr><th>Markets</th><td>{esc(bi.get('rows.mechanism'))}</td></tr>
+<tr><th>Sources</th><td>{esc(bi.get('rows.sources'))}</td></tr>
+<tr><th>Citations</th><td>{esc(bi.get('rows.citations'))}</td></tr></table>
+"""
+
+
+CSS = """
+body{font-family:Georgia,'Times New Roman',serif;color:#202122;margin:0;background:#f6f6f6}
+header{background:#fff;border-bottom:1px solid #a2a9b1;padding:.6em 1.5em;font-family:system-ui,sans-serif}
+header a{margin-right:1.2em;color:#0645ad;text-decoration:none}
+header .brand{font-weight:bold;color:#202122}
+main{background:#fff;max-width:1100px;margin:1em auto;padding:1em 2em 3em;border:1px solid #a2a9b1}
+h1{font-weight:normal;border-bottom:1px solid #a2a9b1;margin-bottom:.1em}
+h2{font-weight:normal;border-bottom:1px solid #c8ccd1;margin-top:1.6em}
+h3{font-family:system-ui,sans-serif;font-size:1em}
+a{color:#0645ad}
+.sub{color:#54595d;font-size:.9em;margin-bottom:1em}
+.lead{font-size:1.05em;line-height:1.6}
+.missing{color:#72777d;font-style:italic}
+.note{background:#f8f9fa;border-left:3px solid #c8ccd1;padding:.4em .8em;font-size:.95em}
+.infobox{float:right;clear:right;width:300px;margin:0 0 1em 1.5em;border:1px solid #a2a9b1;background:#f8f9fa;
+ font-family:system-ui,sans-serif;font-size:.85em;border-collapse:collapse}
+.infobox caption{font-weight:bold;font-size:1.15em;padding:.4em}
+.infobox th{text-align:left;vertical-align:top;padding:.3em .5em;width:40%}
+.infobox td{padding:.3em .5em;vertical-align:top}
+.toc{display:inline-block;border:1px solid #a2a9b1;background:#f8f9fa;padding:.5em 1.2em;font-family:system-ui,sans-serif;font-size:.9em}
+.toc ol{margin:.3em 0;padding-left:1.4em}
+table.facts{border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.9em;margin:.5em 0}
+table.facts th{text-align:left;font-weight:600;padding:.25em 1em .25em 0;vertical-align:top;color:#333;cursor:help}
+table.facts td{padding:.25em 0}
+table.data{border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.85em;width:100%;margin:.5em 0}
+table.data th{background:#eaecf0;text-align:left;padding:.35em .5em;border:1px solid #a2a9b1}
+table.data td{padding:.35em .5em;border:1px solid #c8ccd1;vertical-align:top}
+td.num{white-space:nowrap}
+.small{font-size:.85em;color:#54595d}
+sup.ref a{text-decoration:none;font-size:.8em}
+sup.ref-medium a{color:#3366cc;opacity:.85}
+sup.ref-low a{color:#ac6600}
+sup.ref-context a{color:#72777d}
+sup.ref-contra a{color:#d33;font-weight:bold}
+sup.cn{color:#d33;font-style:italic;font-size:.75em}
+.coded{border-bottom:1px dotted #a2a9b1;cursor:help}
+.unknown{color:#ac6600;font-style:italic}
+.na{color:#72777d;font-style:italic}
+.badge{font-family:system-ui,sans-serif;font-size:.72em;padding:.05em .45em;border-radius:3px;background:#eaecf0;color:#333;white-space:nowrap}
+.badge-draft,.badge-proposed{background:#fef6e7;color:#ac6600;border:1px solid #fc3}
+.badge-forecast,.badge-planned{background:#eaf3ff;color:#36c;border:1px solid #a6c8ff}
+.uncertainty{border:1px solid #fc3;background:#fef6e7;padding:.2em 1.2em .8em;margin:1em 0;clear:none}
+.uncertainty h2{border:none;margin-top:.4em;font-size:1.2em}
+.uncertainty h3{margin-bottom:.2em}
+.uncertainty li{font-size:.92em;margin:.2em 0}
+.banner{font-family:system-ui,sans-serif;font-size:.9em;background:#fef6e7;border:1px solid #fc3;padding:.3em .8em;margin-bottom:1em;display:inline-block}
+.references{font-size:.88em;line-height:1.5}
+.references li:target{background:#eaf3ff}
+ul.timeline{list-style:none;padding-left:0}
+ul.timeline li{margin:.35em 0}
+.date{font-family:system-ui,sans-serif;font-weight:600;display:inline-block;min-width:6.5em}
+.status{font-family:system-ui,sans-serif;font-size:.85em}
+.status-live{color:#14866d}.status-closed,.status-shelved{color:#72777d}.status-planned{color:#36c}
+.warn{color:#ac6600;font-weight:bold}
+#filter{font-size:1em;padding:.4em .6em;width:100%;max-width:400px;margin:1em 0}
+.org{border-bottom:1px solid #eaecf0;padding-bottom:.5em}
+code{font-size:.9em;background:#f0f0f0;padding:0 .2em}
+footer{text-align:center;font-family:system-ui,sans-serif;font-size:.8em;color:#72777d;margin:1em}
+@media (max-width:800px){.infobox{float:none;width:100%;margin:0 0 1em}main{padding:1em}}
+"""
+
+
+def wrap(title, body, depth=0):
+    up = "../" * depth
+    return f"""<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} · GB Power Markets</title>
+<link rel="stylesheet" href="{up}style.css"></head><body>
+<header><a class="brand" href="{up}index.html">GB Power Markets</a>
+<a href="{up}index.html">Markets</a><a href="{up}uncertainty.html">Uncertainty</a>
+<a href="{up}sources.html">Sources</a><a href="{up}organisations.html">Organisations</a>
+<a href="{up}about.html">About</a></header>
+<main>{body}</main>
+<footer>Generated from the GB Power Markets database on {TODAY}. Values are as stated by the cited sources.</footer>
+</body></html>"""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--db", default=str(ROOT / "build" / "gb_power_markets.sqlite"))
+    ap.add_argument("--out", default=str(ROOT / "build" / "site"))
+    a = ap.parse_args()
+    d = Data(a.db)
+    out = Path(a.out)
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "markets").mkdir(parents=True)
+    (out / "style.css").write_text(CSS, encoding="utf-8")
+
+    stats, all_unc = {}, OrderedDict()
+    for mid, m in d.mechs.items():
+        if m["record_status"] == "deprecated":
+            body = stub_page(d, mid)
+        else:
+            body, stats[mid], unc = market_page(d, mid)
+            all_unc[mid] = unc
+        (out / "markets" / f"{slug(mid)}.html").write_text(wrap(m["name"], body, 1), encoding="utf-8")
+
+    # Market pages link to sibling market pages and to ../ pages.
+    for p in (out / "markets").glob("*.html"):
+        t = p.read_text(encoding="utf-8")
+        t = t.replace('href="organisations.html', 'href="../organisations.html').replace(
+            'href="sources.html', 'href="../sources.html')
+        p.write_text(t, encoding="utf-8")
+
+    (out / "index.html").write_text(wrap("Markets", index_page(d, stats)), encoding="utf-8")
+    (out / "sources.html").write_text(wrap("Sources", sources_page(d)), encoding="utf-8")
+    (out / "organisations.html").write_text(wrap("Organisations", orgs_page(d)), encoding="utf-8")
+    (out / "uncertainty.html").write_text(wrap("Points of uncertainty", uncertainty_page(d, all_unc)), encoding="utf-8")
+    (out / "about.html").write_text(wrap("About", about_page(d)), encoding="utf-8")
+    n_unc = sum(s["uncertain"] for s in stats.values())
+    print(f"Built {out}: {len(stats)} market pages, {len(d.mechs) - len(stats)} retired stubs, "
+          f"{n_unc} points of uncertainty.")
+
+
+if __name__ == "__main__":
+    main()
