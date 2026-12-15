@@ -1,0 +1,19 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000025,direction,,up
+SUB-000025,external_code,,SU_HV
+SUB-000025,procurement_lead_time,,P1D
+SUB-000025,procurement_frequency,,daily
+SUB-000025,status_as_of,,2026-12-15
+SUB-000026,status,live,closed
+SUB-000026,status_as_of,,2026-12-15
+SUB-000026,notes,,"Week-ahead short-term procurement of SU_HV, retired by NGED from April 2026 and replaced by the day-ahead sub-market (SUB-000025). The 2025/26 report says the transition began in March 2026 in a few zones."
+SUB-000027,procurement_frequency,,annual
+SUB-000027,status_as_of,,2026-12-15
+SUB-000023,direction,,up
+SUB-000023,external_code,,SAOU_DA
+SUB-000023,procurement_frequency,,annual
+SUB-000023,status_as_of,,2026-12-15
+SUB-000021,procurement_frequency,,annual
+SUB-000021,external_code,,OU_15
+SUB-000021,notes,,"NGED does not tender OU_15 on its own: it is attached to the main product in a zone, so each SAOU_DA or SU procurement also procures the matching OU_15 volume (SRC-0043 PDF p.38)."
+SUB-000021,status_as_of,,2026-12-15

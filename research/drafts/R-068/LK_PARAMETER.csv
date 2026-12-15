@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+utilisation_grace_factor,Utilisation grace factor,"The share of an instructed volume that a provider may under-deliver before the performance multiplier is applied to its utilisation payment (NGED: 5 percent for SU and SAOU_DA, 10 percent for OU_15).",SRC-0011
+performance_multiplier,Performance multiplier,"The factor by which a utilisation payment is reduced for each 1 percent of under-delivery beyond the grace factor (NGED: 3 for SU and SAOU_DA, 2 for OU_15).",SRC-0011

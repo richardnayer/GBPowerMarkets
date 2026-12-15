@@ -1,0 +1,108 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-003500,mechanism,MEC-0068,status,SRC-0011,PDF p.6 (Figure 3) and p.15 (section 2.3.1),supports,high,The April 2026 statement lists OU_15 among the three products NGED procures for 2026/27.
+CIT-003501,mechanism,MEC-0070,status,SRC-0011,PDF p.6 (Figure 3) and p.15 (section 2.3.1),supports,high,SAOU_DA is one of the three products NGED procures for 2026/27; long-term availability is bought each autumn.
+CIT-003502,mechanism,MEC-0072,status,SRC-0011,PDF p.6 (Figure 3) and p.15 (section 2.3),supports,high,SU is the short-term product; the short-term market moved from week ahead to day ahead.
+CIT-003503,mechanism,MEC-0067,status,SRC-0043,PDF p.6 (Table 1),supports,medium,"Dynamic: 93.47 MW contracted in prior years for delivery in 2025/26 and 0.02 MW tendered and contracted in the year, so still running under existing contracts. Not in the 2026/27 product list (SRC-0011 p.6)."
+CIT-003504,mechanism,MEC-0071,status,SRC-0043,"PDF p.6-8 (Table 3, zone rows naming Secure)",supports,medium,"Secure has no volume in the Table 1 summary, but several HV zone rows name Secure with MW contracted in prior years (for example CMZ_T4B_EM_0002, 4.71 MW), so contracts were still running in 2025/26."
+CIT-003505,mechanism,MEC-0069,status,SRC-0043,PDF p.6 (Table 1),context,low,"Restore shows a dash in every Table 1 column and is not in the 2026/27 list; no source read shows an existing contract, so `live` is not confirmed."
+CIT-003506,mechanism,MEC-0072,direction,SRC-0011,PDF p.14 (Table 3),supports,high,"Table 3 splits SU into DTD/GTU (686.75 MW peak, 48 zones) and DTU/GTD (173.29 MW, 28 zones), so the family works in both directions."
+CIT-003507,mechanism,MEC-0070,direction,SRC-0451,PDF p.13 (Table 4),supports,high,Table 4 lists SAOU_DA (DTD/GTU) 224.06 MW in 42 zones and SAOU_DA (DTU/GTD) 2.30 MW in 3 zones for 2025/26.
+CIT-003508,mechanism,MEC-0070,direction,SRC-0450,PDF p.11 and p.20,supports,high,SAOU service required: DTD/GTU and DTU/GTD; Market Gateway codes SAOU_DA and SAOU_DA_DTUGTD.
+CIT-003509,mechanism,MEC-0068,direction,SRC-0011,"PDF p.18 (section 2.4.3, Responder)",supports,medium,"NGED will procure the Responder service (customers raise demand before a storm) through OU_15, which is a demand turn-up use."
+CIT-003510,mechanism,MEC-0068,direction,SRC-0450,PDF p.13,context,medium,"The October 2025 deck lists OU as Demand Turn Down / Generation Turn Up only. The statement (2026) is later and adds Responder, hence `both` (medium)."
+CIT-003511,mechanism,MEC-0067,direction,SRC-0043,PDF p.5-6,context,low,"No source read gives a direction for Dynamic; `both` is unsourced (left as is, see proposal)."
+CIT-003512,mechanism,MEC-0071,direction,SRC-0043,PDF p.5-6,context,low,"No source read gives a direction for Secure; `both` is unsourced (left as is, see proposal)."
+CIT-003513,mechanism,MEC-0069,direction,SRC-0043,PDF p.5-6,context,low,"No source read gives a direction for Restore; `both` is unsourced (left as is, see proposal)."
+CIT-003514,sub_market,SUB-000025,direction,SRC-0011,PDF p.14 (Table 3),supports,high,SU DTD/GTU (up) and DTU/GTD (down) are reported as separate lines.
+CIT-003515,sub_market,SUB-000150,direction,SRC-0011,PDF p.14 (Table 3),supports,high,SU (DTU/GTD) is a separate line in Table 3 (28 zones).
+CIT-003516,sub_market,SUB-000025,external_code,SRC-0450,PDF p.20,supports,high,Market Gateway product code SU_HV.
+CIT-003517,sub_market,SUB-000150,external_code,SRC-0450,PDF p.20,supports,high,Market Gateway product code SU_HV_DTUGTD.
+CIT-003518,sub_market,SUB-000150,*,SRC-0450,PDF p.12 and p.20,supports,high,The deck lists SU_HV_DTUGTD as a Market Gateway product and SU as Demand Turn Down and Demand Turn Up.
+CIT-003519,sub_market,SUB-000150,*,SRC-0011,"PDF p.14 (Table 3), p.17",supports,high,"SU (DTU/GTD): 173.29 MW peak, 28 zones; DTU is business as usual."
+CIT-003520,sub_market,SUB-000025,procurement_lead_time,SRC-0011,PDF p.22 (Table 4),supports,medium,"Final bid cut-off is the day before delivery (D-1) with a 12:00 deadline; for Saturday, Sunday and Monday delivery the cut-off is Friday 12:00, so P1D is the normal lead time only."
+CIT-003521,sub_market,SUB-000025,procurement_frequency,SRC-0011,PDF p.22 (Table 4),supports,high,Bids close every day (by 12:00) for Tuesday to Friday delivery.
+CIT-003522,sub_market,SUB-000025,status_as_of,SRC-0011,PDF p.17 (section 2.4.1),supports,high,The day-ahead market launched in March 2026; the statement (April 2026) describes it as the short-term mechanism.
+CIT-003523,sub_market,SUB-000026,status,SRC-0043,PDF p.22 (section 2.3),supports,high,From April 2026 week-ahead procurement was fully retired and day-ahead became the primary short-term mechanism.
+CIT-003524,sub_market,SUB-000026,notes,SRC-0043,PDF p.21-22,supports,high,Transition began in March 2026 in a few zones; week ahead retired from April 2026.
+CIT-003525,sub_market,SUB-000027,procurement_frequency,SRC-0450,PDF p.14,supports,high,"SU for LV is procured long term, a year ahead (the deck predates the March 2026 day-ahead launch)."
+CIT-003526,sub_market,SUB-000027,procurement_frequency,SRC-0043,PDF p.21 (Table 4),supports,medium,The 2025/26 long-term calendar includes a Low Voltage Scheduled Utilisation service.
+CIT-003527,sub_market,SUB-000027,status_as_of,SRC-0451,PDF p.13 (Table 4),supports,low,"LV SU: 21.94 MW and 7,459 MWh for 2025/26 across 744 zones. The April 2026 statement lists only HV zones (PDF p.7-8), so LV SU for 2026/27 is not confirmed: `live` is kept as it was."
+CIT-003528,sub_market,SUB-000023,direction,SRC-0451,PDF p.13 (Table 4),supports,high,"SAOU_DA DTD/GTU is the main line (224.06 MW, 42 zones)."
+CIT-003529,sub_market,SUB-000023,external_code,SRC-0450,PDF p.20,supports,high,Market Gateway product code SAOU_DA.
+CIT-003530,sub_market,SUB-000023,procurement_frequency,SRC-0011,PDF p.22 (Figure 7 text),supports,high,"Long-term trades open once a year; tender in September, declarations October to November, acceptances by end December."
+CIT-003531,sub_market,SUB-000023,status_as_of,SRC-0011,PDF p.15 (section 2.3),supports,high,Availability is secured through the long-term SAOU_DA procurement.
+CIT-003532,sub_market,SUB-000151,*,SRC-0450,PDF p.11 and p.20,supports,high,SAOU for DTD/GTU and DTU/GTD; product code SAOU_DA_DTUGTD.
+CIT-003533,sub_market,SUB-000151,*,SRC-0451,PDF p.13 (Table 4),supports,high,SAOU_DA (DTU/GTD): 2.30 MW in 3 zones for 2025/26.
+CIT-003534,sub_market,SUB-000151,direction,SRC-0450,PDF p.11,supports,high,DTU/GTD is the down direction.
+CIT-003535,sub_market,SUB-000021,procurement_frequency,SRC-0011,PDF p.22 (section 3.3.1),supports,high,OU_15 availability declarations are accepted automatically in the long-term round (no availability payment).
+CIT-003536,sub_market,SUB-000021,notes,SRC-0043,PDF p.38,supports,high,Report notes OU_15 is not tendered as a sole product; it is attached to SAOU_DA or SU.
+CIT-003537,sub_market,SUB-000021,external_code,SRC-0450,PDF p.20,supports,high,Market Gateway product code OU_15.
+CIT-003538,sub_market,SUB-000021,status_as_of,SRC-0011,PDF p.6,supports,high,OU_15 is among the three products NGED procures for 2026/27.
+CIT-003539,market_info,MEC-0068,market_structure,SRC-0011,PDF p.6 and p.21,supports,medium,"NGED is the sole buyer, running tenders on its Market Gateway."
+CIT-003540,market_info,MEC-0070,market_structure,SRC-0011,PDF p.6 and p.21,supports,medium,"NGED is the sole buyer, running tenders on its Market Gateway."
+CIT-003541,market_info,MEC-0072,market_structure,SRC-0011,PDF p.6 and p.21,supports,medium,"NGED is the sole buyer, running tenders on its Market Gateway."
+CIT-003542,market_info,MEC-0068,pricing_rule,SRC-0011,PDF p.21 (section 3.2),supports,high,"Default pricing for OU_15 is a fixed price, kept fixed so services can be used quickly after rare high-impact events."
+CIT-003543,market_info,MEC-0068,pricing_rule,SRC-0450,PDF p.13,supports,high,"OU: pricing mechanic ""fixed premium price""."
+CIT-003544,market_info,MEC-0070,pricing_rule,SRC-0011,PDF p.21 (section 3.2),supports,high,Default pricing for SAOU_DA is pay-as-clear; the trade can specify fixed pricing instead.
+CIT-003545,market_info,MEC-0072,pricing_rule,SRC-0011,PDF p.21 (section 3.2),supports,high,Default pricing for SU is pay-as-clear; the trade can specify fixed pricing instead.
+CIT-003546,market_info,MEC-0070,pricing_rule,SRC-0450,PDF p.11,supports,high,SAOU: pricing mechanic pay-as-clear.
+CIT-003547,market_info,MEC-0072,pricing_rule,SRC-0450,PDF p.12,supports,high,SU: pricing mechanic pay-as-clear.
+CIT-003548,market_info,MEC-0068,delivery_window_start,SRC-0450,PDF p.13,supports,medium,"OU service window: availability; three 8-hour windows 00:00-08:00, 08:00-16:00 and 16:00-24:00."
+CIT-003549,market_info,MEC-0068,delivery_window_end,SRC-0450,PDF p.13,supports,medium,"The three windows end at 24:00, so the union is the full day."
+CIT-003550,market_info,MEC-0068,notes,SRC-0011,PDF p.21-22,supports,high,Fixed price and automatic acceptance of availability declarations.
+CIT-003551,market_info,MEC-0070,notes,SRC-0011,PDF p.15 and p.22,supports,high,Long-term timeline and the Joint Utilisation Competition.
+CIT-003552,market_info,MEC-0072,gate_closure_offset_days,SRC-0011,PDF p.22 (Table 4),supports,high,Final bid cut-off: day before delivery (D-1).
+CIT-003553,market_info,MEC-0072,gate_closure_time,SRC-0011,PDF p.22 (Table 4),supports,high,Bid deadline every day by 12:00 (gate opens on Market Gateway from 11:00 the Thursday before).
+CIT-003554,market_info,MEC-0072,notes,SRC-0011,PDF p.22 (Table 4),supports,high,Friday 12:00 cut-off for Saturday to Monday delivery; Piclo timings may differ.
+CIT-003555,market_info,MEC-0072,notes,SRC-0450,PDF p.12,supports,high,"Four 4-hour windows: night 00:00-04:00, morning 08:00-12:00, afternoon 12:00-16:00, evening 16:00-20:00."
+CIT-003556,technical,MEC-0068,min_capacity_mw,SRC-0011,PDF p.7,supports,medium,"No contractual minimum capacity threshold, so assets at low voltage can take part. Stored as 0."
+CIT-003557,technical,MEC-0070,min_capacity_mw,SRC-0011,PDF p.7,supports,medium,"No contractual minimum capacity threshold, so assets at low voltage can take part. Stored as 0."
+CIT-003558,technical,MEC-0072,min_capacity_mw,SRC-0011,PDF p.7,supports,medium,"No contractual minimum capacity threshold, so assets at low voltage can take part. Stored as 0."
+CIT-003559,technical,MEC-0068,dispatcher,SRC-0011,PDF p.15 (section 2.3.1),supports,high,NGED issues utilisation instructions via the API.
+CIT-003560,technical,MEC-0068,dispatch_method,SRC-0011,PDF p.15 (section 2.3.1),supports,high,Instruction via API in response to real-time network conditions.
+CIT-003561,technical,MEC-0070,dispatcher,SRC-0011,PDF p.15 (section 2.3.1),supports,high,NGED decides utilisation and instructs day ahead via the API.
+CIT-003562,technical,MEC-0070,dispatch_method,SRC-0011,PDF p.15 (section 2.3.1),supports,high,Instruction via API the day before.
+CIT-003563,technical,MEC-0068,notes,SRC-0450,PDF p.13,supports,high,"OU: 15 min ahead of delivery, mandatory API dispatch signal."
+CIT-003564,technical,MEC-0070,notes,SRC-0450,PDF p.14,supports,high,SAOU: day-ahead notice with optional 15 minute API dispatch signal.
+CIT-003565,technical,MEC-0072,notes,SRC-0011,PDF p.15 (section 2.3.1),supports,high,Default: utilised once the trade is accepted; optional API instruction 15 minutes ahead.
+CIT-003566,eligibility,ELG-000250,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"OU_15 includes Generation Turn Up / Turn Down (DTD/GTU, DTU/GTD)."
+CIT-003567,eligibility,ELG-000251,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"OU_15 includes Demand Turn Down / Turn Up (DTD/GTU, DTU/GTD)."
+CIT-003568,eligibility,ELG-000252,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"SAOU_DA includes Generation Turn Up / Turn Down (DTD/GTU, DTU/GTD)."
+CIT-003569,eligibility,ELG-000253,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"SAOU_DA includes Demand Turn Down / Turn Up (DTD/GTU, DTU/GTD)."
+CIT-003570,eligibility,ELG-000254,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"SU includes Generation Turn Up / Turn Down (DTD/GTU, DTU/GTD)."
+CIT-003571,eligibility,ELG-000255,applies,SRC-0011,PDF p.7 and p.14,supports,medium,"SU includes Demand Turn Down / Turn Up (DTD/GTU, DTU/GTD)."
+CIT-003572,parameter_values,PAR-000250,value,SRC-0011,PDF p.6,supports,high,"Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003573,parameter_values,PAR-000251,value,SRC-0011,PDF p.6,supports,high,"Utilisation payment reduced by this many percent for each 1 percent of under-delivery. Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003574,parameter_values,PAR-000252,value,SRC-0011,PDF p.6,supports,high,"Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003575,parameter_values,PAR-000253,value,SRC-0011,PDF p.6,supports,high,"Utilisation payment reduced by this many percent for each 1 percent of under-delivery. Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003576,parameter_values,PAR-000254,value,SRC-0011,PDF p.6,supports,high,"Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003577,parameter_values,PAR-000255,value,SRC-0011,PDF p.6,supports,high,"Utilisation payment reduced by this many percent for each 1 percent of under-delivery. Grace factor and multiplier as stated in the April 2026 statement (aligned settlement mechanics; the rules sit in the Flexibility Market Rule on verification and settlement, not read here)."
+CIT-003578,parameter_values,PAR-000256,value,SRC-0011,PDF p.14 (Table 3),supports,high,"Total peak capacity of the zonal requirements listed for 2026/27 (forecast utilisation 23,716.24 MWh)."
+CIT-003579,parameter_values,PAR-000257,value,SRC-0011,PDF p.14 (Table 3),supports,high,"Total peak capacity of the DTU/GTD zonal requirements for 2026/27 (forecast utilisation 8,474.28 MWh)."
+CIT-003580,parameter_values,PAR-000258,value,SRC-0043,PDF p.6 (Table 1),supports,high,"Dynamic, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003581,parameter_values,PAR-000259,value,SRC-0043,PDF p.6 (Table 1),supports,high,"Dynamic, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003582,parameter_values,PAR-000260,value,SRC-0043,PDF p.6 (Table 1),supports,high,"SAOU_DA, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003583,parameter_values,PAR-000261,value,SRC-0043,PDF p.6 (Table 1),supports,high,"SAOU_DA, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003584,parameter_values,PAR-000262,value,SRC-0043,PDF p.6 (Table 1),supports,high,"OU_15, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003585,parameter_values,PAR-000263,value,SRC-0043,PDF p.6 (Table 1),supports,high,"OU_15, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted)."
+CIT-003586,parameter_values,PAR-000264,value,SRC-0043,PDF p.6 (Table 1),supports,high,"SU, 2025/26 delivery year; from the May 2026 report Table 1 (total peak contracted). Prior years show a dash. SU_SPP (3.24 MW prior years, 3.24 MW in year) and SU_SEP (1.66 MW in year) are separate lines the report does not define, so they are not stored (R-141)."
+CIT-003587,milestone,MIL-000120,*,SRC-0011,PDF p.17 (section 2.4.1),supports,high,"The day-ahead short-term market launched in March 2026, after testing; the 2025/26 report says it started in a small number of zones alongside week ahead."
+CIT-003588,milestone,MIL-000121,*,SRC-0043,PDF p.22 (section 2.3),supports,high,Week-ahead procurement was fully retired from April 2026 (first day of the month stored).
+CIT-003589,milestone,MIL-000122,*,SRC-0043,PDF p.21 (Table 4),supports,high,Long-term trade awards announced on 26 January 2026 (the 2025/26 calendar; delivery from April 2026).
+CIT-003590,milestone,MIL-000123,*,SRC-0043,PDF p.37,supports,medium,"The report says NGED is still dispatching non-standard long-term legacy products ""which will cease in 2029"" (year stored as 1 January). It does not name them; the legacy ENA products (Sustain, Secure, Dynamic, Restore) are the non-standard ones."
+CIT-003591,milestone,MIL-000124,*,SRC-0043,PDF p.37,supports,medium,"The report says NGED is still dispatching non-standard long-term legacy products ""which will cease in 2029"" (year stored as 1 January). It does not name them; the legacy ENA products (Sustain, Secure, Dynamic, Restore) are the non-standard ones."
+CIT-003592,milestone,MIL-000125,*,SRC-0043,PDF p.37,supports,medium,"The report says NGED is still dispatching non-standard long-term legacy products ""which will cease in 2029"" (year stored as 1 January). It does not name them; the legacy ENA products (Sustain, Secure, Dynamic, Restore) are the non-standard ones."
+CIT-003593,mechanism_relationship,REL-0120,*,SRC-0043,PDF p.38,supports,medium,"OU_15 is an additional product attached to the main one (SAOU_DA or SU) in each zone. coupled_with is the closest existing type (joint procurement), see proposal Q8."
+CIT-003594,mechanism_relationship,REL-0121,*,SRC-0043,PDF p.38,supports,medium,"OU_15 is an additional product attached to the main one (SAOU_DA or SU) in each zone. coupled_with is the closest existing type (joint procurement), see proposal Q8."
+CIT-003595,mechanism_org_role,MOR-000111,*,SRC-0011,PDF p.6 (section 2.2),supports,high,"April 2026 statement confirms: NGED Market Gateway (registration, qualification, contracting, trading). No change."
+CIT-003596,mechanism_org_role,MOR-000112,*,SRC-0011,PDF p.6 (section 2.2),supports,high,"April 2026 statement confirms: Piclo, partnered since 2024 as a second route into the markets. No change."
+CIT-003597,mechanism_org_role,MOR-000113,*,SRC-0011,PDF p.6 (section 2.2),supports,high,"April 2026 statement confirms: Flexible Power Portal (dispatch, performance monitoring, settlement). No change."
+CIT-003598,mechanism_org_role,MOR-000119,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: NGED Market Gateway. No change.
+CIT-003599,mechanism_org_role,MOR-000120,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: Piclo. No change.
+CIT-003600,mechanism_org_role,MOR-000121,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: Flexible Power Portal. No change.
+CIT-003601,mechanism_org_role,MOR-000127,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: NGED Market Gateway. No change.
+CIT-003602,mechanism_org_role,MOR-000128,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: Piclo. No change.
+CIT-003603,mechanism_org_role,MOR-000129,*,SRC-0011,PDF p.6 (section 2.2),supports,high,April 2026 statement confirms: Flexible Power Portal. No change.
+CIT-003604,mechanism_org_role,MOR-000110,*,SRC-0011,PDF p.4-6,supports,high,"National Grid DSO, part of NGED, runs the flexibility procurement. No change."
+CIT-003605,mechanism_org_role,MOR-000118,*,SRC-0011,PDF p.4-6,supports,high,"National Grid DSO, part of NGED, runs the flexibility procurement. No change."
+CIT-003606,mechanism_org_role,MOR-000126,*,SRC-0011,PDF p.4-6,supports,high,"National Grid DSO, part of NGED, runs the flexibility procurement. No change."

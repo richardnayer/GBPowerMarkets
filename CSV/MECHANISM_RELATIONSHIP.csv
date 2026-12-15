@@ -84,3 +84,5 @@ REL-0082,MEC-0012,MEC-0014,co_optimised_with,,,SRC-0294,"Both are cleared in NES
 REL-0083,MEC-0012,MEC-0015,co_optimised_with,,,SRC-0294,"Both are cleared in NESO's single daily co-optimised auction. BR Procurement Rules v3 (PDF p.20) define Market Welfare across the Response, QR, SR and BR products.",proposed,,
 REL-0084,MEC-0013,MEC-0014,co_optimised_with,,,SRC-0294,"Both are cleared in NESO's single daily co-optimised auction. BR Procurement Rules v3 (PDF p.20) define Market Welfare across the Response, QR, SR and BR products.",proposed,,
 REL-0085,MEC-0013,MEC-0015,co_optimised_with,,,SRC-0294,"Both are cleared in NESO's single daily co-optimised auction. BR Procurement Rules v3 (PDF p.20) define Market Welfare across the Response, QR, SR and BR products.",proposed,,
+REL-0120,MEC-0068,MEC-0070,coupled_with,,,SRC-0043,NGED does not tender OU_15 on its own: whenever it procures SAOU_DA it also procures the equivalent OU_15 volume (PDF p.38).,proposed,,
+REL-0121,MEC-0068,MEC-0072,coupled_with,,,SRC-0043,NGED does not tender OU_15 on its own: whenever it procures SU it also procures the equivalent OU_15 volume (PDF p.38).,proposed,,

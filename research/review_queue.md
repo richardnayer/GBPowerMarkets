@@ -21,3 +21,19 @@ Applied 2026-12-15, tag `r076`, backup `research/backups/2026-12-15-pre-r076/`. 
 - **Q9a [structure]** MEC-0024/0027/0028 New lookup codes: LK_UNIT `gbp_per_settlement_period`, LK_AGGREGATION_LEVEL `dfs_zone`, LK_PARAMETER `max_interconnector_reversal_total` and `max_interconnector_reversal_per_link` (PAR-000100/101: 1,500 MW total and 300 MW per link, valid to 2026-12-31 as NESO's stated intention).
 - **Q9b [structure, deferred]** MEC-0026 Relative gate closure ("one hour before each Settlement Period") has no column; kept in the BM note until R-131 adds `gate_closure_lead_minutes`.
 - **Q10 [judgement]** MEC-0028 DFS eligibility: BM units `no`, with the "except a Supplier Base BM Unit" condition in the text; suppliers `yes`.
+
+## R-068 · NGED flexibility services (MEC-0067..0072)
+Applied 2026-12-15, tag `r068`, backup `research/backups/2026-12-15-pre-r068/`. Main drafts only; none of the optional folders.
+
+- **Q1 [judgement]** MEC-0067..0072 Drafts accepted as a whole: 107 citations, 2 new DTU/GTD sub-markets, 15 parameter values, 6 eligibility rows, 6 milestones, 2 relationships.
+- **Q2 [judgement]** MEC-0070 OU_15 direction kept `both` (the 2026 statement adds a demand-turn-up use to the 2025 deck's DTD/GTU listing). Alternative was `up`.
+- **Q3 [gap]** MEC-0067/0069/0071 Legacy Dynamic and Secure stay `live` (existing contracts); Restore stays `live` with `status_as_of` blank because no source shows a contract. Settle under R-141.
+- **Q4 [judgement]** MEC-0067/0069/0071 Planned `closed` milestones for 2029 ("non-standard legacy products will cease in 2029"), medium confidence: the report does not name the products.
+- **Q5 [judgement]** MEC-0072 SU week-ahead sub-market set `closed` (day-ahead launched March 2026); FlexUp kept as a note on SUB-000151, not a row.
+- **Q6 [gap]** MEC-0072 SU `dispatcher` and `dispatch_method` left blank: an accepted trade is utilised by default without instruction, which no code fits.
+- **Q7 [structure]** MEC-0068/0070/0072 New lookup codes `fixed_price` (pricing rule), `multiplier` (unit), `utilisation_grace_factor` and `performance_multiplier` (parameters), cited to SRC-0011; definitions may be refined after FMR-VSM is read (R-143).
+- **Q8 [judgement, structure]** MEC-0068/0070 OU_15 "attached to the main product in each zone" stored as `coupled_with`, a loose fit (its definition is about cross-border or cross-platform clearing). Consider a `procured_with` relationship type.
+- **Q9 [judgement]** MEC-0068/0070/0072 "No contractual minimum capacity" stored as `min_capacity_mw` 0 with a note.
+- **Q10 [structure, deferred]** MEC-0072 SU's four non-contiguous 4-hour delivery windows are in the MARKET_INFO note; a `delivery_window` table is proposed (R-140).
+- **Q11 [gap]** MEC-0067..0072 DSO sub-market contract lengths left blank; no per-sub-market source.
+

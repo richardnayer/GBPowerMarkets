@@ -1,0 +1,14 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0068,market_structure,,single_buyer
+MEC-0068,pricing_rule,,fixed_price
+MEC-0068,delivery_window_start,,00:00
+MEC-0068,delivery_window_end,,24:00
+MEC-0068,notes,,"Three 8-hour service windows (00:00-08:00, 08:00-16:00, 16:00-24:00) per SRC-0450 PDF p.13, stored as one delivery window covering the day. Availability declarations are accepted automatically because there is no availability payment (SRC-0011 PDF p.22). Priced at a fixed premium price, not pay-as-clear (SRC-0011 PDF p.21)."
+MEC-0070,market_structure,,single_buyer
+MEC-0070,pricing_rule,,pay_as_clear
+MEC-0070,notes,,"Long-term annual round: tender published each September, availability declarations October and November, acceptances by end December and awards in January (SRC-0011 PDF p.22). Service window is DSO defined (SRC-0450 PDF p.11). Providers holding a long-term position can offer a lower utilisation price in the short-term market through the Joint Utilisation Competition (SRC-0011 PDF p.15)."
+MEC-0072,market_structure,,single_buyer
+MEC-0072,pricing_rule,,pay_as_clear
+MEC-0072,gate_closure_offset_days,,-1
+MEC-0072,gate_closure_time,,12:00
+MEC-0072,notes,,"Day-ahead short-term market: bids close at 12:00 the day before delivery; for Saturday, Sunday and Monday delivery the cut-off is 12:00 on Friday; outcomes are communicated from 15:00 (SRC-0011 PDF p.22). Day-ahead timings may differ for providers trading through Piclo. Four fixed 4-hour service windows (night 00:00-04:00, morning 08:00-12:00, afternoon 12:00-16:00, evening 16:00-20:00) per SRC-0450 PDF p.12, which do not fit one delivery window, so none is stored (R-140). Long-term SU is also procured for LV, year ahead."

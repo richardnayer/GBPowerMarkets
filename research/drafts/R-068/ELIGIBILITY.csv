@@ -1,0 +1,7 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-000250,MEC-0068,generation,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,
+ELG-000251,MEC-0068,demand,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,
+ELG-000252,MEC-0070,generation,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,
+ELG-000253,MEC-0070,demand,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,
+ELG-000254,MEC-0072,generation,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,
+ELG-000255,MEC-0072,demand,provider,yes,No contractual minimum capacity; assets connected at low voltage can take part (SRC-0011 PDF p.7).,,proposed,,

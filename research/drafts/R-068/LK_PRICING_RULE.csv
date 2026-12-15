@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+fixed_price,Fixed price (set by the buyer),The buyer sets the price in advance and every accepted provider is paid it; there is no bid-based price discovery. NGED keeps its OU_15 service at a fixed premium price so it can be used quickly.,SRC-0011

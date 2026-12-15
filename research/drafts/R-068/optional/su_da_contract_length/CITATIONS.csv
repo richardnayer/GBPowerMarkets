@@ -1,0 +1,2 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-003900,sub_market,SUB-000025,max_contract_length,SRC-0011,PDF p.22 (Table 4),supports,low,"Table 4 gives one delivery day per bid cycle for Tuesday to Friday, but one Friday bid covers Saturday to Monday, so a single-day contract is not certain."
