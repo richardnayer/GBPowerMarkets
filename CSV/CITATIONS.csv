@@ -2290,3 +2290,6 @@ CIT-003286,mechanism_org_role,MOR-000099,org_id,SRC-0404,Introduction,supports,h
 CIT-003287,mechanism_org_role,MOR-000101,org_id,SRC-0060,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
 CIT-003288,mechanism_org_role,MOR-000103,org_id,SRC-0060,Introduction,supports,high,Nord Pool runs the auction (article) or issues the specification for the market.
 CIT-003289,mechanism_org_role,MOR-000105,org_id,SRC-0403,PDF p.1,supports,medium,Nord Pool runs the auction (article) or issues the specification for the market.
+CIT-003950,market_info,MEC-0026,gate_closure_lead_minutes,SRC-0312,Page text (Gate Closure one hour before),supports,high,Gate Closure is one hour before the start of each Settlement Period (BSC definition).
+CIT-003951,market_info,MEC-0061,gate_closure_lead_minutes,SRC-0194,Intraday continuous section,supports,medium,"GB lead time 15 minutes for 30-minute contracts (read in R-004; the brochure could not be re-read in R-077, so medium)."
+CIT-003952,market_info,MEC-0066,gate_closure_lead_minutes,SRC-0403,PDF p.5-9 (2.1-2.4),supports,high,"Trading ends 15 minutes before a half-hour product (16, 17 and 19 for longer products, in the note)."

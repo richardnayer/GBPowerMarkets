@@ -50,7 +50,7 @@ CODES = ('not_applicable', 'unknown')
 RANK = {'high': 3, 'medium': 2, 'low': 1}
 SUBTYPES = ['market_info', 'technical', 'instrument_info', 'scheme_info', 'charge_info']
 # Columns where blank is normal (not a research gap) and columns that are keys or housekeeping.
-OPTIONAL = {'notes', 'delivery_window_end_offset_days', 'useful_references', 'external_code', 'legacy_mechanism_id', 'acronym',
+OPTIONAL = {'notes', 'delivery_window_end_offset_days', 'gate_closure_lead_minutes', 'useful_references', 'external_code', 'legacy_mechanism_id', 'acronym',
             'merged_into_mechanism_id', 'closed_to_new_entrants_from', 'valid_from', 'valid_to',
             'sub_market_id', 'order_type_id', 'platform_code', 'qualifier', 'as_of_date',
             'delivery_start_date', 'delivery_end_date', 'standard_variant',

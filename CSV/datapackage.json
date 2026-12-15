@@ -176,6 +176,12 @@
             "constraints": {"pattern": "[A-Za-z_]+(/[A-Za-z0-9_+\\-]+)*"}
           },
           {
+            "name": "gate_closure_lead_minutes",
+            "type": "integer",
+            "description": "Rolling gate closure (R-131): minutes before the start of each delivery period at which gate closure falls, for markets that close relative to delivery rather than at a daily clock time (Balancing Mechanism: 60, one hour before each Settlement Period). Where products have different leads, the lead for the shortest product; the others go in notes. Not combined with gate_closure_offset_days or gate_closure_time (validator X29).",
+            "constraints": {"minimum": 1}
+          },
+          {
             "name": "min_trading_period_minutes",
             "type": "integer",
             "description": "Shortest trading period, in minutes: the length of the delivery block that is bid, offered and cleared as one product (for example 240 for a four-hour EFA block, 30 for a half-hourly spot product). Not the settlement period, which has its own columns. Equal to the maximum when the market has one trading period length.",

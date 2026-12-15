@@ -51,3 +51,8 @@ Applied 2026-12-15, tag `r077`, backup `research/backups/2026-12-15-pre-r077/`. 
 - **Q9 [gap]** MEC-0057..0061 EPEX values still without a citation (market structure, auction type, pricing rule, direction; all of MEC-0061) left as stored until the EPEX brochure is read from a local copy (R-137).
 - **[gap]** MEC-0063/0066 Nord Pool GB status rests on 2024/2025 rulebooks only: cited `low`, `status_as_of` blank (R-099).
 
+## R-131 · Rolling gate closure column
+Applied 2026-12-15 by `scripts/apply_r131.py`, backup `research/backups/2026-12-15-pre-r131/`.
+
+- **[structure]** MEC-0026/0061/0066 New MARKET_INFO column `gate_closure_lead_minutes` (minutes before each delivery period; not combined with a clock-time gate closure, validator X29). Values: BM 60, EPEX continuous 15 (medium), Nord Pool continuous 15 (half-hour product; longer products in the note).
+

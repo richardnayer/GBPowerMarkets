@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-065 · CfD allocation rounds AR1 to AR6 (MEC-0031)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 10 warnings, none new; the optional rows dry-run clean too).
+**Summary:** Drafted AR1..AR6 as `allocation_round` sub-markets (SUB-000200..205, closed, 15-year contract from each round's generic CfD Agreement), 19 milestones (round notice dates, application windows, results), 45 parameter values for AR3 to AR6 (strike prices in 2012 prices, capacity awarded by technology), 20 GOV.UK sources (SRC-0500..0519) and 127 citations (CIT-004000..). The PAR range (50) could not hold AR1/AR2 and the administrative strike prices, so those 52 rows, 4 AR3-AR6 delivery-body roles (they add X11 warnings), an `administrative_strike_price` lookup code and a SCHEME_INFO `indexation` cell are in `research/drafts/R-065/optional/` with a renumbering script. AR4 to AR6 results PDFs scramble when extracted, so figures were read from the GOV.UK accessible webpages.
+**Proposal:** research/proposals/2026-12-15-R-065-cfd-allocation-rounds-ar1-ar6.md (drafts research/drafts/R-065/, builder build_r065.py)
+**Sources consulted:** https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-{4,5,6}-results (and accessible webpages, round-3-results, round-one-outcome, second-allocation-round-results PDFs) ; the statutory notices pages for AR2 to AR6 ; the standard terms pages for AR1 to AR6 (generic agreements) ; the AR1 allocation framework and budget notice ; https://www.gov.uk/government/publications/investing-in-renewable-technologies-cfd-contract-terms-and-strike-prices
+**Open questions for human:** eight, in the proposal (apply optional AR1/AR2 and ASP rows, ASP lookup code, derived AR1 totals, DECC/BEIS publisher, delivery-body roles, `closed` round-end milestones, indexation cpi, MEC-0031 notes).
+**Suggested new backlog items:** R-144 (budgets, applications and AR7/AR7a/AR8 dates), R-145 (DECC, BEIS, NGET orgs and AR1 to AR6 delivery-body roles), R-146 (allocation method and price basis)
+
 ## 2026-12-15 · R-077 · Apply power exchange rows (main session)
 **Outcome:** done
 **Summary:** Applied R-077 (290 citations, 35 parameter values, 8 order types, SEMOpx organisation, corrections to MEC-0060 gate closure and acronym, Nord Pool delivery windows in UK time, pre/post-fault blanked on exchange rows). Decisions per the agent's recommendations; logged in research/review_queue.md. Validator 0 errors, 10 warnings.

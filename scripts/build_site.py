@@ -309,8 +309,13 @@ def field_table(d, page, table, row, key, section, skip=(), combine=None):
 
 
 def combine_gate(d, page, row):
-    members = ["gate_closure_offset_days", "gate_closure_time", "gate_closure_time_zone"]
+    members = ["gate_closure_offset_days", "gate_closure_time", "gate_closure_time_zone",
+               "gate_closure_lead_minutes"]
     t = row.get("gate_closure_time")
+    lead = row.get("gate_closure_lead_minutes")
+    if lead and not t:
+        return ("Gate closure", esc(f"{lead} minutes before the start of each delivery period (rolling)"),
+                ["gate_closure_lead_minutes"] + members[:3])
     if not t:
         return "Gate closure", None, members
     off = row.get("gate_closure_offset_days")
@@ -377,7 +382,7 @@ def market_page(d, mid):
 
     # One-to-one detail tables
     combos = {"gate_closure_offset_days": combine_gate, "gate_closure_time": combine_gate,
-              "gate_closure_time_zone": combine_gate,
+              "gate_closure_time_zone": combine_gate, "gate_closure_lead_minutes": combine_gate,
               "delivery_window_start": combine_window, "delivery_window_end": combine_window,
               "delivery_window_end_offset_days": combine_window}
     for table, title in [("market_info", "Market design"), ("technical", "Technical requirements"),

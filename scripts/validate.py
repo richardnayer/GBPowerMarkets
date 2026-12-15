@@ -104,6 +104,8 @@ Import use (for example by the R-018 SQLite build):
   from validate import WorkingTree, load_package, read_table
   pkg = load_package(WorkingTree(), 'CSV/datapackage.json')   # dict; pkg['_dir'] is the folder
   table = read_table(WorkingTree(), pkg, resource)           # Table: header, rows, records, typed
+    X29 market_info rolling gate closure (R-131): gate_closure_lead_minutes is a whole number >= 1 and is not
+        combined with gate_closure_time or gate_closure_offset_days.
 """
 import argparse
 import csv
@@ -916,6 +918,19 @@ def cross_table_rules(tables, report):
                 elif off != '1' and _mins(en) <= _mins(st):
                     report.error(scope, 'X28 delivery window', f'{where}: end {en} is not after start {st}; '
                                  'a window that crosses midnight needs delivery_window_end_offset_days 1')
+
+        # X29 rolling gate closure (R-131)
+        if ok('market_info'):
+            for r in tables['market_info'].records:
+                lead = r.get('gate_closure_lead_minutes', '')
+                if not lead:
+                    continue
+                where = f'market_info {r["mechanism_id"]}'
+                if not lead.isdigit() or int(lead) < 1:
+                    report.error(scope, 'X29 gate closure lead', f'{where}: lead {lead!r} must be a whole number of minutes, 1 or more')
+                if r.get('gate_closure_time') or r.get('gate_closure_offset_days'):
+                    report.error(scope, 'X29 gate closure lead', f'{where}: a rolling lead cannot be combined '
+                                 'with gate_closure_time or gate_closure_offset_days')
     else:
         report.error(scope, 'X1 mechanism', 'the package has no readable mechanism table')
 
