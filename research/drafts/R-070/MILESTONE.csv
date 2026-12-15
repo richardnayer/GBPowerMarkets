@@ -1,0 +1,2 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000180,MEC-0092,SUB-000045,launched,2024-06-01,month,actual,SRC-0013,SPEN month-ahead tendering model launched June 2024; SU is a month-ahead product in 2026/27 but whether it was in the first round is not stated.,proposed,,

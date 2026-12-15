@@ -1,0 +1,10 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000045,name,Scheduled Utilisation (SU),"Scheduled Utilisation (SU), month ahead"
+SUB-000045,procurement_frequency,,monthly
+SUB-000045,min_contract_length,,P1M
+SUB-000045,status_as_of,,2026-12-15
+SUB-000045,notes,,"Monthly tender cycle since June 2024 (SRC-0013 PDF p.10): requirements published on the 1st, trade window opens on the 15th, trades accepted or rejected on the 22nd, award letter on the 30th-31st, dispatch scheduled from the 1st of the following month. Service windows are one calendar month; bids must cover whole windows, though a tender may run for more than one (PDF p.8, p.12). The statement also lists SU as procured day ahead (PDF p.7) but describes no day-ahead process and says day ahead is still being reviewed (PDF p.10), so no day-ahead sub-market is added."
+SUB-000046,notes,,"Existing band month_to_year comes from an older tender name. The April 2026 statement describes only one-month service windows (SRC-0013 PDF p.8) and says SPEN has moved away from the earlier 18-month to 5-year windows; it does not say whether SU still has contracts longer than a month. Contracts from the older long-term tenders (last held autumn 2023) still run to 2027/28 (PDF p.7), but the products they cover are not named."
+SUB-000044,notes,,"Existing band le_day and the day-ahead name come from an older tender name. The April 2026 statement lists the product as procured ""day ahead, weekly and month ahead"" (SRC-0013 PDF p.7) but describes only the monthly cycle with one-month service windows (PDF p.8, p.10); no day-ahead or weekly process is described."
+SUB-000042,notes,,"Existing band week_to_month comes from an older tender name; not supported by the April 2026 statement, which does not list OU as a product (SRC-0013 PDF p.7) and gives no response time."
+SUB-000043,notes,,"Existing band day_to_week comes from an older tender name; not supported by the April 2026 statement, which does not list OU as a product (SRC-0013 PDF p.7) and gives no response time."

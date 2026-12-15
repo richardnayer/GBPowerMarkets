@@ -69,3 +69,15 @@ Applied 2026-12-15, tag `r065`, backup `research/backups/2026-12-15-pre-r065/`. 
 - **Q8 [judgement]** MEC-0031 notes updated to list the rounds held.
 - **[gap]** MEC-0031 AR1 has no round-closed milestone (date not found); AR1 round notice of 29 August 2014 not found on GOV.UK, the date is cited from the budget notice.
 
+## R-070 · SP Energy Networks flexibility services (MEC-0089..0092)
+Applied 2026-12-15, tag `r070`, backup `research/backups/2026-12-15-pre-r070/`. Main drafts only. SPEN's website returns 403; the April 2026 statement was read from the Ofgem ZIP.
+
+- **Q1 [judgement]** MEC-0089..0092 Drafts accepted: 58 citations, market and technical fields on all three families, 3 target capacities, 6 eligibility rows, 1 milestone.
+- **Q2 [gap]** MEC-0089 OU alone is not listed in the 2026/27 statement; status left `live` with no `status_as_of` (R-153).
+- **Q3 [gap]** MEC-0091 The B6 boundary day-ahead Demand Turn Up product has no row yet; a new family row is proposed (R-152).
+- **Q4 [judgement]** MEC-0089/0091/0092 `min_capacity_mw` 0 (no contractual minimum) and operator-instruction dispatch (medium confidence).
+- **Q5 [gap]** MEC-0091 Contract-length bands on SUB-000042..044 and SUB-000046 come from older tender names the statement does not support; values kept with notes and low-confidence citations.
+- **Q6 [judgement]** MEC-0089/0091 2026/27 target capacities (149 MW, 223 MW, 100 MW) stored as `forecast`, as for NGED.
+- **Q7 [judgement]** MEC-0089 `pay_as_bid` from a general pricing sentence, medium confidence.
+- **Q8 [judgement]** MEC-0091 Month-ahead launch milestone (June 2024) recorded on SU only.
+

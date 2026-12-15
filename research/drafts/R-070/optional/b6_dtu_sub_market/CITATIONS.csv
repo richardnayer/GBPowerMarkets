@@ -1,0 +1,4 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-005455,sub_market,SUB-000300,*,SRC-0013,PDF p.4 (section 1.2) and p.19 (section 6.1.2),supports,high,"Planned day-ahead DTU product for the B6 boundary: procurement zones, day-ahead tenders, trial in February 2026, rollout in the 2026/27 regulatory period."
+CIT-005456,sub_market,SUB-000300,direction,SRC-0013,PDF p.19 (section 6.1.2),supports,medium,"Demand Turn-Up service, which this database records as the down direction."
+CIT-005457,sub_market,SUB-000300,status,SRC-0013,PDF p.19 (section 6.1.2),supports,high,"Described as to launch ""in the new year"" after a successful trial; not yet live when the statement was written."

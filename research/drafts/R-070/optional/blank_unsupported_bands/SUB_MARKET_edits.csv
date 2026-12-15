@@ -1,0 +1,5 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000042,contract_length_band,week_to_month,
+SUB-000043,contract_length_band,day_to_week,
+SUB-000044,contract_length_band,le_day,
+SUB-000046,contract_length_band,month_to_year,

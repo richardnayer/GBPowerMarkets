@@ -1,0 +1,2 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-005450,sub_market,SUB-000046,status,SRC-0013,PDF p.8 (section 2.6.4) and p.10 (section 3.1),supports,medium,"SPEN replaced its long-term tenders (5-year to 18-month windows) with month-ahead tenders in June 2024. The sub-market is still delivering under legacy contracts, and the statement does not say these were SU contracts, so `closed` (no new procurement) is medium confidence."

@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-070 · Apply SP Energy Networks flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-070 main drafts (58 citations, market and technical fields, 3 target capacities, 6 eligibility rows, 1 milestone). Decisions logged in research/review_queue.md. Validator 0 errors, 10 warnings.
+**Proposal:** research/proposals/2026-12-15-R-070-spen-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-070 · DSO details for SP Energy Networks (MEC-0089..0092)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 10 warnings, none new; optional folder dry-runs 0 errors).
+**Summary:** Re-read the April 2026 SPEN Procurement Statement (SRC-0013, from the Ofgem ZIP; SPEN site returns 403) in full and drafted 58 citations, market structure and pay-as-bid pricing, 0 MW minimum capacity and operator dispatch fields, SU month-ahead sub-market details (monthly, P1M), 2026/27 requirements (149, 223, 100 MW), 6 eligibility rows and the June 2024 month-ahead launch milestone. Flagged unsupported legacy bands on SUB-000042/043/044/046 and that OU alone is not in the 2026/27 product list. No new sources, codes or relationships; B6 day-ahead DTU has no MEC range so it is an optional stop-gap and R-152.
+**Proposal:** research/proposals/2026-12-15-R-070-spen-dso-details.md (drafts research/drafts/R-070/, builder build_r070.py)
+**Sources consulted:** https://www.spenergynetworks.co.uk/userfiles/file/SP5175_SPEN_DSO_C31E_Procurement_Statement_2026_v8_003.pdf (read from https://www.ofgem.gov.uk/sites/default/files/2026-06/Procurement-statements-2026-2027.zip); SPEN ITT letter 2026 v3 (403, logged in manual_sources)
+**Open questions for human:** eight, in the proposal (OU-15 status, B6 DTU row, min capacity and dispatch fields, unsupported bands, forecast status, others).
+**Suggested new backlog items:** R-152 (B6 DTU row), R-153 (StormFlex and bilateral operational flexibility), R-154 (SPEN ITT letter and guidance), R-155 (legacy contract volumes)
+
 ## 2026-12-15 · R-065 · Apply CfD allocation rounds AR1 to AR6 (main session)
 **Outcome:** done
 **Summary:** Applied R-065: 6 allocation-round sub-markets, 19 milestones, 97 parameter values (strike prices, capacities, administrative strike prices), 20 sources, 224 citations, new code administrative_strike_price, indexation cpi. Roles held back. Decisions logged in research/review_queue.md.

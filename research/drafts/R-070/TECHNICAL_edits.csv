@@ -1,0 +1,11 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0089,min_capacity_mw,,0
+MEC-0091,min_capacity_mw,,0
+MEC-0092,min_capacity_mw,,0
+MEC-0089,dispatcher,,operator
+MEC-0089,dispatch_method,,operator_instruction
+MEC-0091,dispatcher,,operator
+MEC-0091,dispatch_method,,operator_instruction
+MEC-0092,notes,,"Delivery time is pre-agreed with the provider, so dispatcher and dispatch_method are left blank (SRC-0013 PDF p.8). Dispatch is scheduled on trade acceptance for the following month (PDF p.10). min_capacity_mw 0 records that SPEN sets no minimum threshold in the month-ahead market (PDF p.4)."
+MEC-0091,notes,,"Procures ahead of time the ability to deliver an agreed change following a network abnormality; availability is set at procurement; the operator dispatches against measured network need and pays utilisation only for what it uses (SRC-0013 PDF p.8). No response time is stated, so the FMR-PD SA OU-DA mapping rests on day-ahead timing only. min_capacity_mw 0 records that SPEN sets no minimum threshold in the month-ahead market (PDF p.4)."
+MEC-0089,notes,,No response time is stated by SPEN; max_time_to_full_delivery_s 900 follows the FMR-PD OU-15 definition (SRC-0026). Dispatch against measured network conditions (SRC-0013 PDF p.8). min_capacity_mw 0 records that SPEN sets no minimum threshold in the month-ahead market (PDF p.4).
