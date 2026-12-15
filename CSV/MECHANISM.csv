@@ -29,7 +29,7 @@ MEC-0027,Trading,,so_ancillary_service,energy,gb,live,2026-11-24,,active_power,b
 MEC-0028,Demand Flexibility Service,DFS,so_ancillary_service,energy,gb,live,2026-11-24,,active_power,both,,,,proposed,,
 MEC-0029,Capacity Market,CM,capacity_mechanism,capacity_adequacy,gb,live,2026-11-23,,firm_capacity,not_applicable,,,,proposed,,
 MEC-0030,Capacity Market (T-4),CM,capacity_mechanism,capacity_adequacy,gb,,,,firm_capacity,,,MEC-0029,,deprecated,,
-MEC-0031,Contracts for Difference,CfD,revenue_support_scheme,investment_support,gb,live,2026-11-23,,active_power,not_applicable,,,"One row for the whole scheme. Allocation rounds are sub-markets (AR7, AR7a and AR8 so far; AR1 to AR6 are not yet added). Agreements run 15 or 20 years by technology (SCHEME_INFO). NESO is delivery body, LCCC counterparty.",proposed,,
+MEC-0031,Contracts for Difference,CfD,revenue_support_scheme,investment_support,gb,live,2026-11-23,,active_power,not_applicable,,,"One row for the whole scheme. Allocation rounds are sub-markets (AR1 to AR7a and AR8). Agreements run 15 or 20 years by technology (SCHEME_INFO). NESO is delivery body, LCCC counterparty.",proposed,,
 MEC-0032,LDES Cap & Floor,,revenue_support_scheme,investment_support,gb,planned,2026-11-23,,,not_applicable,,,"Ofgem regime: revenue cap and floor, indexed to CPIH; floor top-ups funded through BSUoS with NESO as payment intermediary. Window 1 final decisions expected later in 2026.",proposed,,
 MEC-0033,Over the Counter: Physical,,otc_bilateral,energy,gb,live,,,active_power,,,,,draft,,
 MEC-0034,Over the Counter: Financial,,otc_bilateral,energy,gb,live,,,active_power,not_applicable,,,,draft,,

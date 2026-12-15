@@ -58,3 +58,7 @@ All strike prices are stated by the sources in 2012 prices (`price_base_year` 20
 - The AR5 and AR6 capacity tables on GOV.UK are in MW to two decimals; AR2's offshore total (3,196) is rounded in the source.
 - Where the source writes "Pot 1" and so on, it is kept in the note, not in a column.
 - Not stored: round budgets and the value of applications (R-144), supply chain plan outcomes, individual project names, unsuccessful bids (not published).
+
+## Applied
+Applied 2026-12-15 (tag `r065`; backup `research/backups/2026-12-15-pre-r065/`) from `research/drafts/R-065/approved/`, built with `optional/renumber_optional.py approved 500 4200` (optional PAR rows renumbered PAR-000500..000551; citations CIT-004200..004297). Delivery-body roles not applied (Q5). All questions decided per the recommendations above (autonomous build mode); see `research/review_queue.md`.
+

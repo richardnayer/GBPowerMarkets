@@ -2293,3 +2293,227 @@ CIT-003289,mechanism_org_role,MOR-000105,org_id,SRC-0403,PDF p.1,supports,medium
 CIT-003950,market_info,MEC-0026,gate_closure_lead_minutes,SRC-0312,Page text (Gate Closure one hour before),supports,high,Gate Closure is one hour before the start of each Settlement Period (BSC definition).
 CIT-003951,market_info,MEC-0061,gate_closure_lead_minutes,SRC-0194,Intraday continuous section,supports,medium,"GB lead time 15 minutes for 30-minute contracts (read in R-004; the brochure could not be re-read in R-077, so medium)."
 CIT-003952,market_info,MEC-0066,gate_closure_lead_minutes,SRC-0403,PDF p.5-9 (2.1-2.4),supports,high,"Trading ends 15 minutes before a half-hour product (16, 17 and 19 for longer products, in the note)."
+CIT-004000,sub_market,SUB-000200,name,SRC-0500,document title,supports,high,The results document names the round (Allocation Round 1).
+CIT-004001,sub_market,SUB-000200,external_code,SRC-0500,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004002,sub_market,SUB-000200,status,SRC-0500,opening paragraph,supports,medium,"Results were published on 2015-02-26, so the allocation is complete; later contract signing is not tracked here."
+CIT-004003,sub_market,SUB-000200,min_contract_length,SRC-0513,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004004,sub_market,SUB-000200,max_contract_length,SRC-0513,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004005,sub_market,SUB-000200,notes,SRC-0506,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004006,sub_market,SUB-000201,name,SRC-0501,document title,supports,high,The results document names the round (Allocation Round 2).
+CIT-004007,sub_market,SUB-000201,external_code,SRC-0501,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004008,sub_market,SUB-000201,status,SRC-0501,opening paragraph,supports,medium,"Results were published on 2017-09-11, so the allocation is complete; later contract signing is not tracked here."
+CIT-004009,sub_market,SUB-000201,min_contract_length,SRC-0514,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004010,sub_market,SUB-000201,max_contract_length,SRC-0514,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004011,sub_market,SUB-000201,notes,SRC-0508,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004012,sub_market,SUB-000202,name,SRC-0502,document title,supports,high,The results document names the round (Allocation Round 3).
+CIT-004013,sub_market,SUB-000202,external_code,SRC-0502,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004014,sub_market,SUB-000202,status,SRC-0502,opening paragraph,supports,medium,"Results were published on 2019-09-20, so the allocation is complete; later contract signing is not tracked here."
+CIT-004015,sub_market,SUB-000202,min_contract_length,SRC-0515,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004016,sub_market,SUB-000202,max_contract_length,SRC-0515,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004017,sub_market,SUB-000202,notes,SRC-0509,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004018,sub_market,SUB-000203,name,SRC-0503,document title,supports,high,The results document names the round (Allocation Round 4).
+CIT-004019,sub_market,SUB-000203,external_code,SRC-0503,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004020,sub_market,SUB-000203,status,SRC-0503,opening paragraph,supports,medium,"Results were published on 2022-07-07, so the allocation is complete; later contract signing is not tracked here."
+CIT-004021,sub_market,SUB-000203,min_contract_length,SRC-0516,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004022,sub_market,SUB-000203,max_contract_length,SRC-0516,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004023,sub_market,SUB-000203,notes,SRC-0510,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004024,sub_market,SUB-000204,name,SRC-0504,document title,supports,high,The results document names the round (Allocation Round 5).
+CIT-004025,sub_market,SUB-000204,external_code,SRC-0504,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004026,sub_market,SUB-000204,status,SRC-0504,opening paragraph,supports,medium,"Results were published on 2023-09-08, so the allocation is complete; later contract signing is not tracked here."
+CIT-004027,sub_market,SUB-000204,min_contract_length,SRC-0517,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004028,sub_market,SUB-000204,max_contract_length,SRC-0517,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004029,sub_market,SUB-000204,notes,SRC-0511,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004030,sub_market,SUB-000205,name,SRC-0505,document title,supports,high,The results document names the round (Allocation Round 6).
+CIT-004031,sub_market,SUB-000205,external_code,SRC-0505,document title,supports,medium,Standard abbreviation of the round number; the source title names the round.
+CIT-004032,sub_market,SUB-000205,status,SRC-0505,opening paragraph,supports,medium,"Results were published on 2024-09-03, so the allocation is complete; later contract signing is not tracked here."
+CIT-004033,sub_market,SUB-000205,min_contract_length,SRC-0518,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004034,sub_market,SUB-000205,max_contract_length,SRC-0518,Part 3 Term,supports,high,The generic CfD Agreement for the round sets the Specified Expiry Date at the 15th anniversary of the start date or the end of the target commissioning window: 15 years for every technology.
+CIT-004035,sub_market,SUB-000205,notes,SRC-0512,notice or framework,supports,high,"Dates and delivery years in the note come from the round notice (or, for AR1, the allocation framework and budget notice) and the results document."
+CIT-004036,sub_market,SUB-000200,notes,SRC-0507,paragraph 3,supports,high,The budget notice says the first allocation round was established by the allocation round notice of 29 August 2014.
+CIT-004037,sub_market,SUB-000200,min_contract_length,SRC-0519,Key points on contract terms,supports,medium,The December 2013 policy decision sets a 15-year contract for renewable technologies.
+CIT-004038,sub_market,SUB-000200,max_contract_length,SRC-0519,Key points on contract terms,supports,medium,The December 2013 policy decision sets a 15-year contract for renewable technologies.
+CIT-004039,milestone,MIL-000140,milestone_date,SRC-0506,Rule 1.2,supports,high,AR1 opened for applications.
+CIT-004040,milestone,MIL-000141,milestone_date,SRC-0500,opening paragraph,supports,high,AR1 outcome published by DECC at 7am.
+CIT-004041,milestone,MIL-000142,milestone_date,SRC-0508,bullet 1 (commencement date),supports,high,"Commencement date of AR2, as set by the allocation round notice."
+CIT-004042,milestone,MIL-000143,milestone_date,SRC-0508,bullet 2 (application closing date),supports,high,"Application closing date of AR2, as set by the allocation round notice."
+CIT-004043,milestone,MIL-000144,milestone_date,SRC-0501,opening paragraph,supports,high,AR2 results published.
+CIT-004044,milestone,MIL-000145,milestone_date,SRC-0509,bullet 1 (commencement date),supports,high,"Commencement date of AR3, as set by the allocation round notice."
+CIT-004045,milestone,MIL-000146,milestone_date,SRC-0509,bullet 2 (application closing date),supports,high,"Application closing date of AR3, as set by the allocation round notice."
+CIT-004046,milestone,MIL-000147,milestone_date,SRC-0502,opening paragraph,supports,high,AR3 results published.
+CIT-004047,milestone,MIL-000148,milestone_date,SRC-0510,bullet 1 (commencement date),supports,high,"Commencement date of AR4, as set by the allocation round notice."
+CIT-004048,milestone,MIL-000149,milestone_date,SRC-0510,bullet 2 (application closing date),supports,high,"Application closing date of AR4, as set by the allocation round notice."
+CIT-004049,milestone,MIL-000150,milestone_date,SRC-0503,opening paragraph,supports,high,AR4 results published.
+CIT-004050,milestone,MIL-000151,milestone_date,SRC-0511,bullet 1 (commencement date),supports,high,"Commencement date of AR5, as set by the allocation round notice."
+CIT-004051,milestone,MIL-000152,milestone_date,SRC-0511,bullet 2 (application closing date),supports,high,"Application closing date of AR5, as set by the allocation round notice."
+CIT-004052,milestone,MIL-000153,milestone_date,SRC-0504,opening paragraph,supports,high,AR5 results published.
+CIT-004053,milestone,MIL-000154,milestone_date,SRC-0512,bullet 1 (commencement date),supports,high,"Commencement date of AR6, as set by the allocation round notice."
+CIT-004054,milestone,MIL-000155,milestone_date,SRC-0512,bullet 2 (application closing date),supports,high,"Application closing date of AR6, as set by the allocation round notice."
+CIT-004055,milestone,MIL-000156,milestone_date,SRC-0505,opening paragraph,supports,high,AR6 results published.
+CIT-004056,milestone,MIL-000157,milestone_date,SRC-0508,bullet 3 (end date of the round),supports,high,End date of the round as set by the allocation round notice (same day as the results).
+CIT-004057,milestone,MIL-000158,milestone_date,SRC-0509,bullet 3 (end date of the round),supports,high,End date of the round as set by the allocation round notice.
+CIT-004066,parameter_values,PAR-000300,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004067,parameter_values,PAR-000300,value,SRC-0502,table (E),supports,high,27.5 MW awarded at this price for delivery year 2023/24.
+CIT-004068,parameter_values,PAR-000301,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004069,parameter_values,PAR-000301,value,SRC-0502,table (E),supports,high,6.1 MW awarded at this price for delivery year 2024/25.
+CIT-004070,parameter_values,PAR-000302,value,SRC-0502,table (E),supports,high,Total across delivery years 2023/24 (27.50 MW) and 2024/25 (6.10 MW).
+CIT-004075,parameter_values,PAR-000303,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004076,parameter_values,PAR-000303,value,SRC-0502,table (E),supports,high,225.72 MW awarded at this price for delivery year 2023/24.
+CIT-004077,parameter_values,PAR-000304,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004078,parameter_values,PAR-000304,value,SRC-0502,table (E),supports,high,49.5 MW awarded at this price for delivery year 2024/25.
+CIT-004079,parameter_values,PAR-000305,value,SRC-0502,table (E),supports,high,Total across delivery years 2023/24 (225.72 MW) and 2024/25 (49.50 MW).
+CIT-004084,parameter_values,PAR-000306,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004085,parameter_values,PAR-000306,value,SRC-0502,table (E),supports,high,2612 MW awarded at this price for delivery year 2023/24.
+CIT-004086,parameter_values,PAR-000307,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004087,parameter_values,PAR-000307,value,SRC-0502,table (E),supports,high,2854 MW awarded at this price for delivery year 2024/25.
+CIT-004088,parameter_values,PAR-000308,value,SRC-0502,table (E),supports,high,Total across delivery years 2023/24 (2612.00 MW) and 2024/25 (2854.00 MW).
+CIT-004093,parameter_values,PAR-000309,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004094,parameter_values,PAR-000309,value,SRC-0503,table (E),supports,high,"Pot 1; 251.38 MW for delivery year 2023/24 and 1,958.03 MW for 2024/25."
+CIT-004095,parameter_values,PAR-000310,value,SRC-0503,table (E),supports,high,"Pot 1; 251.38 MW for delivery year 2023/24 and 1,958.03 MW for 2024/25."
+CIT-004098,parameter_values,PAR-000311,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004099,parameter_values,PAR-000311,value,SRC-0503,table (E),supports,high,Pot 1; all in delivery year 2024/25.
+CIT-004100,parameter_values,PAR-000312,value,SRC-0503,table (E),supports,high,Pot 1; all in delivery year 2024/25.
+CIT-004103,parameter_values,PAR-000313,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004104,parameter_values,PAR-000313,value,SRC-0503,table (E),supports,high,Pot 1; all in delivery year 2024/25.
+CIT-004105,parameter_values,PAR-000314,value,SRC-0503,table (E),supports,high,Pot 1; all in delivery year 2024/25.
+CIT-004108,parameter_values,PAR-000315,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004109,parameter_values,PAR-000315,value,SRC-0503,table (E),supports,high,Pot 2; 5.62 MW for delivery year 2025/26 and 35.20 MW for 2026/27.
+CIT-004110,parameter_values,PAR-000316,value,SRC-0503,table (E),supports,high,Pot 2; 5.62 MW for delivery year 2025/26 and 35.20 MW for 2026/27.
+CIT-004113,parameter_values,PAR-000317,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004114,parameter_values,PAR-000317,value,SRC-0503,table (E),supports,high,Pot 2; all in delivery year 2026/27.
+CIT-004115,parameter_values,PAR-000318,value,SRC-0503,table (E),supports,high,Pot 2; all in delivery year 2026/27.
+CIT-004118,parameter_values,PAR-000319,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004119,parameter_values,PAR-000319,value,SRC-0503,table (E),supports,high,Pot 2; all in delivery year 2026/27.
+CIT-004120,parameter_values,PAR-000320,value,SRC-0503,table (E),supports,high,Pot 2; all in delivery year 2026/27.
+CIT-004123,parameter_values,PAR-000321,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004124,parameter_values,PAR-000321,value,SRC-0503,table (E),supports,high,Pot 3; all in delivery year 2026/27.
+CIT-004125,parameter_values,PAR-000322,value,SRC-0503,table (E),supports,high,Pot 3; all in delivery year 2026/27.
+CIT-004128,parameter_values,PAR-000323,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004129,parameter_values,PAR-000323,value,SRC-0504,table (E),supports,high,"Pot 1; 393.96 MW for delivery year 2025/26, 150.74 MW for 2026/27 and 1,382.98 MW for 2027/28."
+CIT-004130,parameter_values,PAR-000324,value,SRC-0504,table (E),supports,high,"Pot 1; 393.96 MW for delivery year 2025/26, 150.74 MW for 2026/27 and 1,382.98 MW for 2027/28."
+CIT-004133,parameter_values,PAR-000325,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004134,parameter_values,PAR-000325,value,SRC-0504,table (E),supports,high,"Pot 1; 31.10 MW for 2025/26, 204.40 MW for 2026/27 and 1,245.24 MW for 2027/28."
+CIT-004135,parameter_values,PAR-000326,value,SRC-0504,table (E),supports,high,"Pot 1; 31.10 MW for 2025/26, 204.40 MW for 2026/27 and 1,245.24 MW for 2027/28."
+CIT-004138,parameter_values,PAR-000327,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004139,parameter_values,PAR-000327,value,SRC-0504,table (E),supports,high,Pot 1; all in delivery year 2027/28.
+CIT-004140,parameter_values,PAR-000328,value,SRC-0504,table (E),supports,high,Pot 1; all in delivery year 2027/28.
+CIT-004143,parameter_values,PAR-000329,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004144,parameter_values,PAR-000329,value,SRC-0504,table (E),supports,high,Pot 2; 4.50 MW for delivery year 2026/27 and 48.54 MW for 2027/28.
+CIT-004145,parameter_values,PAR-000330,value,SRC-0504,table (E),supports,high,Pot 2; 4.50 MW for delivery year 2026/27 and 48.54 MW for 2027/28.
+CIT-004148,parameter_values,PAR-000331,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004149,parameter_values,PAR-000331,value,SRC-0504,table (E),supports,high,Pot 2; 7.00 MW for delivery year 2026/27 and 5.00 MW for 2027/28.
+CIT-004150,parameter_values,PAR-000332,value,SRC-0504,table (E),supports,high,Pot 2; 7.00 MW for delivery year 2026/27 and 5.00 MW for 2027/28.
+CIT-004153,parameter_values,PAR-000333,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004154,parameter_values,PAR-000333,value,SRC-0505,table (E),supports,high,"Pot 1; 1,091.54 MW for delivery year 2026/27 and 2,196.77 MW for 2027/28."
+CIT-004155,parameter_values,PAR-000334,value,SRC-0505,table (E),supports,high,"Pot 1; 1,091.54 MW for delivery year 2026/27 and 2,196.77 MW for 2027/28."
+CIT-004158,parameter_values,PAR-000335,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004159,parameter_values,PAR-000335,value,SRC-0505,table (E),supports,high,Pot 1; 272.58 MW for delivery year 2026/27 and 717.79 MW for 2027/28.
+CIT-004160,parameter_values,PAR-000336,value,SRC-0505,table (E),supports,high,Pot 1; 272.58 MW for delivery year 2026/27 and 717.79 MW for 2027/28.
+CIT-004163,parameter_values,PAR-000337,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004164,parameter_values,PAR-000337,value,SRC-0505,table (E),supports,high,Pot 2; 10 MW for delivery year 2027/28 and 18 MW for 2028/29.
+CIT-004165,parameter_values,PAR-000338,value,SRC-0505,table (E),supports,high,Pot 2; 10 MW for delivery year 2027/28 and 18 MW for 2028/29.
+CIT-004168,parameter_values,PAR-000339,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004169,parameter_values,PAR-000339,value,SRC-0505,table (E),supports,high,Pot 2; all in delivery year 2028/29.
+CIT-004170,parameter_values,PAR-000340,value,SRC-0505,table (E),supports,high,Pot 2; all in delivery year 2028/29.
+CIT-004173,parameter_values,PAR-000341,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004174,parameter_values,PAR-000341,value,SRC-0505,table (E),supports,high,Pot 3; all in delivery year 2028/29.
+CIT-004175,parameter_values,PAR-000342,value,SRC-0505,table (E),supports,high,Pot 3; all in delivery year 2028/29.
+CIT-004178,parameter_values,PAR-000343,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004179,parameter_values,PAR-000343,value,SRC-0505,table (E),supports,high,"Pot 3; offshore wind awarded as a Permitted Reduction, all in delivery year 2027/28. The results table lists it as a separate line, with its own clearing price."
+CIT-004180,parameter_values,PAR-000344,value,SRC-0505,table (E),supports,high,"Pot 3; offshore wind awarded as a Permitted Reduction, all in delivery year 2027/28. The results table lists it as a separate line, with its own clearing price."
+CIT-004200,parameter_values,PAR-000523,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004201,parameter_values,PAR-000523,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2023/24.
+CIT-004202,parameter_values,PAR-000524,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004203,parameter_values,PAR-000524,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2024/25.
+CIT-004204,parameter_values,PAR-000525,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004205,parameter_values,PAR-000525,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2023/24.
+CIT-004206,parameter_values,PAR-000526,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004207,parameter_values,PAR-000526,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2024/25.
+CIT-004208,parameter_values,PAR-000527,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004209,parameter_values,PAR-000527,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2023/24.
+CIT-004210,parameter_values,PAR-000528,price_base_year,SRC-0502,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004211,parameter_values,PAR-000528,value,SRC-0502,table (F),supports,high,Administrative strike price for delivery year 2024/25.
+CIT-004212,parameter_values,PAR-000529,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004213,parameter_values,PAR-000529,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004214,parameter_values,PAR-000530,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004215,parameter_values,PAR-000530,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004216,parameter_values,PAR-000531,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004217,parameter_values,PAR-000531,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004218,parameter_values,PAR-000532,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004219,parameter_values,PAR-000532,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004220,parameter_values,PAR-000533,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004221,parameter_values,PAR-000533,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004222,parameter_values,PAR-000534,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004223,parameter_values,PAR-000534,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004224,parameter_values,PAR-000535,price_base_year,SRC-0503,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004225,parameter_values,PAR-000535,value,SRC-0503,table (F),supports,high,Administrative strike price for the round.
+CIT-004226,parameter_values,PAR-000536,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004227,parameter_values,PAR-000536,value,SRC-0504,table (F),supports,high,Administrative strike price for the round.
+CIT-004228,parameter_values,PAR-000537,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004229,parameter_values,PAR-000537,value,SRC-0504,table (F),supports,high,Administrative strike price for the round.
+CIT-004230,parameter_values,PAR-000538,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004231,parameter_values,PAR-000538,value,SRC-0504,table (F),supports,high,Administrative strike price for the round.
+CIT-004232,parameter_values,PAR-000539,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004233,parameter_values,PAR-000539,value,SRC-0504,table (F),supports,high,Administrative strike price for the round.
+CIT-004234,parameter_values,PAR-000540,price_base_year,SRC-0504,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004235,parameter_values,PAR-000540,value,SRC-0504,table (F),supports,high,Administrative strike price for the round.
+CIT-004236,parameter_values,PAR-000541,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004237,parameter_values,PAR-000541,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004238,parameter_values,PAR-000542,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004239,parameter_values,PAR-000542,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004240,parameter_values,PAR-000543,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004241,parameter_values,PAR-000543,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004242,parameter_values,PAR-000544,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004243,parameter_values,PAR-000544,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004244,parameter_values,PAR-000545,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004245,parameter_values,PAR-000545,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004246,parameter_values,PAR-000546,price_base_year,SRC-0505,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004247,parameter_values,PAR-000546,value,SRC-0505,table (F),supports,high,Administrative strike price for the round.
+CIT-004248,parameter_values,PAR-000500,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004249,parameter_values,PAR-000500,value,SRC-0500,"table (A), project rows",supports,medium,36 MW awarded at this price in 2 projects (sum of the project table); delivery year 2017-18.
+CIT-004250,parameter_values,PAR-000501,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004251,parameter_values,PAR-000501,value,SRC-0500,"table (A), project rows",supports,medium,26 MW awarded at this price in 1 project (sum of the project table); delivery year 2018-19.
+CIT-004252,parameter_values,PAR-000502,value,SRC-0500,"table (A), project rows",supports,medium,Sum of the project sizes in table (A); the document gives no technology total.
+CIT-004253,parameter_values,PAR-000503,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004254,parameter_values,PAR-000503,value,SRC-0500,"table (A), project rows",supports,medium,94.75 MW awarded at this price in 2 projects (sum of the project table); delivery year 2018-19.
+CIT-004255,parameter_values,PAR-000504,value,SRC-0500,"table (A), project rows",supports,medium,Sum of the project sizes in table (A); the document gives no technology total.
+CIT-004256,parameter_values,PAR-000505,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004257,parameter_values,PAR-000505,value,SRC-0500,"table (A), project rows",supports,medium,714 MW awarded at this price in 1 project (sum of the project table); delivery year 2017-18.
+CIT-004258,parameter_values,PAR-000506,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004259,parameter_values,PAR-000506,value,SRC-0500,"table (A), project rows",supports,medium,448 MW awarded at this price in 1 project (sum of the project table); delivery year 2018-19.
+CIT-004260,parameter_values,PAR-000507,value,SRC-0500,"table (A), project rows",supports,medium,Sum of the project sizes in table (A); the document gives no technology total.
+CIT-004261,parameter_values,PAR-000508,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004262,parameter_values,PAR-000508,value,SRC-0500,"table (A), project rows",supports,medium,45 MW awarded at this price in 1 project (sum of the project table); delivery year 2016-17.
+CIT-004263,parameter_values,PAR-000509,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004264,parameter_values,PAR-000509,value,SRC-0500,"table (A), project rows",supports,medium,77.5 MW awarded at this price in 2 projects (sum of the project table); delivery year 2017-18.
+CIT-004265,parameter_values,PAR-000510,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004266,parameter_values,PAR-000510,value,SRC-0500,"table (A), project rows",supports,medium,626.05 MW awarded at this price in 12 projects (sum of the project table); delivery year 2018-19.
+CIT-004267,parameter_values,PAR-000511,value,SRC-0500,"table (A), project rows",supports,medium,Sum of the project sizes in table (A); the document gives no technology total.
+CIT-004268,parameter_values,PAR-000512,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004269,parameter_values,PAR-000512,value,SRC-0500,"table (A), project rows",supports,medium,32.88 MW awarded at this price in 2 projects (sum of the project table); delivery year 2015-16.
+CIT-004270,parameter_values,PAR-000513,price_base_year,SRC-0500,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004271,parameter_values,PAR-000513,value,SRC-0500,"table (A), project rows",supports,medium,38.67 MW awarded at this price in 3 projects (sum of the project table); delivery year 2016-17.
+CIT-004272,parameter_values,PAR-000514,value,SRC-0500,"table (A), project rows",supports,medium,Sum of the project sizes in table (A); the document gives no technology total.
+CIT-004273,parameter_values,PAR-000515,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004274,parameter_values,PAR-000515,value,SRC-0501,table (D),supports,high,56.31 MW awarded at this price for delivery year 2021/22.
+CIT-004275,parameter_values,PAR-000516,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004276,parameter_values,PAR-000516,value,SRC-0501,table (D),supports,high,8 MW awarded at this price for delivery year 2022/23.
+CIT-004277,parameter_values,PAR-000517,value,SRC-0501,table (D),supports,high,Total across delivery years as published in table (D).
+CIT-004278,parameter_values,PAR-000547,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004279,parameter_values,PAR-000547,value,SRC-0501,table (E),supports,medium,"Administrative strike price for delivery year 2021/22, from table (E)."
+CIT-004280,parameter_values,PAR-000548,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004281,parameter_values,PAR-000548,value,SRC-0501,table (E),supports,medium,"Administrative strike price for delivery year 2022/23, from table (E)."
+CIT-004282,parameter_values,PAR-000518,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004283,parameter_values,PAR-000518,value,SRC-0501,table (D),supports,high,85.64 MW awarded at this price for delivery year 2021/22.
+CIT-004284,parameter_values,PAR-000519,value,SRC-0501,table (D),supports,high,Total across delivery years as published in table (D).
+CIT-004285,parameter_values,PAR-000549,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004286,parameter_values,PAR-000549,value,SRC-0501,table (E),supports,medium,"Administrative strike price for delivery year 2021/22, from table (E)."
+CIT-004287,parameter_values,PAR-000520,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004288,parameter_values,PAR-000520,value,SRC-0501,table (D),supports,high,860 MW awarded at this price for delivery year 2021/22.
+CIT-004289,parameter_values,PAR-000521,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004290,parameter_values,PAR-000521,value,SRC-0501,table (D),supports,high,2336 MW awarded at this price for delivery year 2022/23.
+CIT-004291,parameter_values,PAR-000522,value,SRC-0501,table (D),supports,high,Total across delivery years as published in table (D).
+CIT-004292,parameter_values,PAR-000550,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004293,parameter_values,PAR-000550,value,SRC-0501,table (E),supports,medium,"Administrative strike price for delivery year 2021/22, from table (E)."
+CIT-004294,parameter_values,PAR-000551,price_base_year,SRC-0501,heading of tables (A) and (E),supports,high,The results document states strike prices are in 2012 prices.
+CIT-004295,parameter_values,PAR-000551,value,SRC-0501,table (E),supports,medium,"Administrative strike price for delivery year 2022/23, from table (E)."
+CIT-004296,scheme_info,MEC-0031,indexation,SRC-0519,Key points on contract terms,supports,medium,"The standard CfD terms of 4 December 2013 index payments to inflation (CPI). The document is a 2013 policy decision; the strike prices of AR1 to AR6 are in 2012 prices and the AR6 core parameters give a CPI adjustor, so the indexation is CPI for these rounds."

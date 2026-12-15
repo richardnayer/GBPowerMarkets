@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-065 · Apply CfD allocation rounds AR1 to AR6 (main session)
+**Outcome:** done
+**Summary:** Applied R-065: 6 allocation-round sub-markets, 19 milestones, 97 parameter values (strike prices, capacities, administrative strike prices), 20 sources, 224 citations, new code administrative_strike_price, indexation cpi. Roles held back. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-15-R-065-cfd-allocation-rounds-ar1-ar6.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
 ## 2026-12-15 · R-065 · CfD allocation rounds AR1 to AR6 (MEC-0031)
 **Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 10 warnings, none new; the optional rows dry-run clean too).
 **Summary:** Drafted AR1..AR6 as `allocation_round` sub-markets (SUB-000200..205, closed, 15-year contract from each round's generic CfD Agreement), 19 milestones (round notice dates, application windows, results), 45 parameter values for AR3 to AR6 (strike prices in 2012 prices, capacity awarded by technology), 20 GOV.UK sources (SRC-0500..0519) and 127 citations (CIT-004000..). The PAR range (50) could not hold AR1/AR2 and the administrative strike prices, so those 52 rows, 4 AR3-AR6 delivery-body roles (they add X11 warnings), an `administrative_strike_price` lookup code and a SCHEME_INFO `indexation` cell are in `research/drafts/R-065/optional/` with a renumbering script. AR4 to AR6 results PDFs scramble when extracted, so figures were read from the GOV.UK accessible webpages.

@@ -56,3 +56,16 @@ Applied 2026-12-15 by `scripts/apply_r131.py`, backup `research/backups/2026-12-
 
 - **[structure]** MEC-0026/0061/0066 New MARKET_INFO column `gate_closure_lead_minutes` (minutes before each delivery period; not combined with a clock-time gate closure, validator X29). Values: BM 60, EPEX continuous 15 (medium), Nord Pool continuous 15 (half-hour product; longer products in the note).
 
+## R-065 · CfD allocation rounds AR1 to AR6 (MEC-0031)
+Applied 2026-12-15, tag `r065`, backup `research/backups/2026-12-15-pre-r065/`. Main drafts plus the optional AR1/AR2 and administrative strike price rows (renumbered PAR-000500..000551, CIT-004200..004297), the new lookup code and the indexation edit. Delivery-body roles held back. Spot-checked AR4 offshore 37.35, AR5 onshore 52.29 and AR6 offshore 58.87 GBP/MWh (2012 prices) against the published results.
+
+- **Q1 [judgement]** MEC-0031 AR1 and AR2 strike prices and capacities, and administrative strike prices, applied from the optional folder.
+- **Q2 [structure]** MEC-0031 New LK_PARAMETER code `administrative_strike_price` (ceiling price per technology per round), 29 rows for AR2 to AR6; AR1's ceilings left to R-144.
+- **Q3 [judgement]** MEC-0031 AR1 capacity totals per technology are sums of the project rows (AR1 results list projects only), medium confidence, each row says how it was built.
+- **Q4 [gap]** MEC-0031 Publisher of the AR1 to AR4 sources is set to DESNZ (ORG-0007), although DECC and BEIS published them; those departments are not yet in ORGANISATIONS. Fix under R-145.
+- **Q5 [gap]** MEC-0031 National Grid ESO delivery-body roles for AR3 to AR6 not applied (no source dates the role; former-name warnings). Under R-145.
+- **Q6 [judgement]** MEC-0031 `closed` milestones kept for the AR2 and AR3 round ends (MIL-000157/158), dates sourced.
+- **Q7 [judgement]** MEC-0031 SCHEME_INFO `indexation` set to `cpi` (medium); allocation method and price basis stay blank (R-146).
+- **Q8 [judgement]** MEC-0031 notes updated to list the rounds held.
+- **[gap]** MEC-0031 AR1 has no round-closed milestone (date not found); AR1 round notice of 29 August 2014 not found on GOV.UK, the date is cited from the budget notice.
+

@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+administrative_strike_price,Administrative strike price,The ceiling price per MWh that a CfD allocation round sets for a technology (and delivery year); bids above it are not accepted. A round result compares the clearing strike price with it.,SRC-0505

@@ -36,3 +36,4 @@ max_blocks_per_portfolio,Maximum blocks per portfolio,The most block orders one 
 max_exclusive_groups_per_portfolio,Maximum exclusive groups per portfolio,The most exclusive groups (sets of block orders of which at most one is accepted) one trading portfolio may hold.,SRC-0400
 max_blocks_per_exclusive_group,Maximum blocks per exclusive group,The most block orders one exclusive group may contain.,SRC-0400
 price_floor,Price floor,The lowest price an order may carry or an auction may clear at. Qualify by whether it is an order limit or a clearing limit.,SRC-0403
+administrative_strike_price,Administrative strike price,The ceiling price per MWh that a CfD allocation round sets for a technology (and delivery year); bids above it are not accepted. A round result compares the clearing strike price with it.,SRC-0505
