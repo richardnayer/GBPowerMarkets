@@ -1,0 +1,166 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-002051,mechanism,MEC-0019,name,SRC-0303,PDF p.2 (Overview),supports,high,NESO names the service the Local Constraint Market (LCM).
+CIT-002052,mechanism,MEC-0019,acronym,SRC-0303,PDF p.2 (Overview),supports,high,The guidance uses LCM.
+CIT-002053,mechanism,MEC-0019,mechanism_class,SRC-0303,PDF p.2 (Overview),supports,medium,NESO buys LCM as an option additional to the BM; fits so_ancillary_service.
+CIT-002054,mechanism,MEC-0019,category,SRC-0303,PDF p.2 (Overview),supports,high,LCM manages thermal constraints.
+CIT-002055,mechanism,MEC-0019,jurisdiction,SRC-0303,PDF p.2 (north of the B6 boundary),supports,medium,"The service is for assets north of the B6 boundary in Scotland, run by the GB system operator."
+CIT-002056,mechanism,MEC-0019,commodity,SRC-0302,"PDF p.4-5 (Generation Turn Down, Demand Turn Up, volumes in MW and MWh)",supports,high,LCM delivers active power (export curtailment or demand increase).
+CIT-002057,mechanism,MEC-0019,status,SRC-0036,Timeline (extension to January 2027),supports,medium,"The page reports LCM in service, extended with Piclo to January 2027 (17 July 2025); the replacement by DFS from 7 October 2026 is still in the future tense on the page read 2026-12-14."
+CIT-002058,mechanism,MEC-0019,status,SRC-0308,PDF p.5 (LCM transition into DFS),contradicts,medium,NESO will no longer procure constraint management actions through the LCM from 7 October 2026. Written before that date; no source read states it has happened. Contradicts live only if the plan was carried out (question 1).
+CIT-002059,mechanism,MEC-0019,direction,SRC-0302,PDF p.4 (para 1.2: Generation Turn Down or Demand Turn Up),supports,high,"Both delivery types reduce net export to the system (less generation, more demand): down."
+CIT-002060,mechanism,MEC-0020,acronym,SRC-0309,PDF p.1 and p.7 (DfC),supports,high,NESO writes the acronym DfC (not DFC).
+CIT-002061,mechanism,MEC-0020,name,SRC-0309,PDF p.1 and p.7 (title; high level design),supports,high,"NESO names the service Demand for Constraints (DfC, plural)."
+CIT-002062,mechanism,MEC-0020,mechanism_class,SRC-0309,PDF p.7 (definition),supports,medium,A NESO contract for demand flexibility in constrained areas; fits so_ancillary_service.
+CIT-002063,mechanism,MEC-0020,category,SRC-0309,PDF p.7 (purpose: thermal constraints),supports,high,Increases consumption during periods of thermal constraint.
+CIT-002064,mechanism,MEC-0020,jurisdiction,SRC-0309,PDF p.7 (eligibility: Scotland),supports,medium,"Eligible area is Scotland, so GB."
+CIT-002065,mechanism,MEC-0020,commodity,SRC-0309,PDF p.7 (increased electricity consumption),supports,high,Delivers extra demand: active power.
+CIT-002066,mechanism,MEC-0020,direction,SRC-0309,PDF p.7 (definition and purpose),supports,high,The service enables increased electricity consumption during constraints (demand turn up): down.
+CIT-002067,mechanism,MEC-0021,name,SRC-0162,Page title (Short-term day ahead (D-1)),supports,medium,NESO calls it the short-term day-ahead (D-1) reactive power market.
+CIT-002068,mechanism,MEC-0021,mechanism_class,SRC-0161,Overview (three timescales of the Reactive Power Market),supports,medium,A NESO market for reactive power; fits so_ancillary_service.
+CIT-002069,mechanism,MEC-0021,category,SRC-0161,Overview,supports,medium,The Reactive Power Market is a voltage-support market.
+CIT-002070,mechanism,MEC-0021,jurisdiction,SRC-0162,Page text (NESO assessment),supports,medium,Assessment by the GB system operator.
+CIT-002071,mechanism,MEC-0021,commodity,SRC-0161,Page title (Reactive Power Market),supports,high,The market is for reactive power.
+CIT-002072,mechanism,MEC-0022,name,SRC-0163,Page title,supports,high,NESO names it the Mid-term (Y-1) Stability Market.
+CIT-002073,mechanism,MEC-0022,mechanism_class,SRC-0163,Page text (tender rounds),supports,medium,NESO buys inertia by tender; fits so_ancillary_service.
+CIT-002074,mechanism,MEC-0022,jurisdiction,SRC-0310,PDF p.8 (Great Britain inertia requirements),supports,medium,The tender meets Great Britain inertia requirements.
+CIT-002075,mechanism,MEC-0023,name,SRC-0164,Page text (first long-term (Y-4) tender under the Stability Market),supports,medium,NESO calls it the long-term (Y-4) tender under the Stability Market.
+CIT-002076,mechanism,MEC-0023,mechanism_class,SRC-0164,Page text,supports,medium,NESO buys stability by tender; fits so_ancillary_service.
+CIT-002077,mechanism,MEC-0023,jurisdiction,SRC-0311,PDF p.8 (transmission-connected solutions; GB locations),supports,medium,Tender for GB transmission-connected solutions.
+CIT-002078,mechanism,MEC-0024,name,SRC-0172,Page title (Restoration Services),supports,high,"NESO names the service Restoration Services (formerly Black Start). No NESO page uses ""Electricity System Restoration Events""."
+CIT-002079,mechanism,MEC-0024,mechanism_class,SRC-0172,Page text,supports,medium,NESO buys restoration capability by tender; fits so_ancillary_service.
+CIT-002080,mechanism,MEC-0024,category,SRC-0172,Page text (process to restore power after a shutdown),supports,high,Restoration after a total or partial shutdown.
+CIT-002081,mechanism,MEC-0024,jurisdiction,SRC-0172,Page text (national electricity transmission system),supports,medium,Service for the GB national transmission system.
+CIT-002082,mechanism,MEC-0024,commodity,SRC-0172,"Page text (restart, energise, restore demand)",supports,medium,Providers restart and energise the system; active power.
+CIT-002083,mechanism,MEC-0024,status,SRC-0172,Page text (service dispatch; tests every three years),supports,medium,Providers are contracted and tested at least every three years; tenders and a 2026 information request listed: live.
+CIT-002084,mechanism,MEC-0024,status_as_of,SRC-0172,Whole page,supports,high,Date the page was read.
+CIT-002085,mechanism,MEC-0025,name,SRC-0171,Page title,supports,high,NESO names the project Distributed ReStart.
+CIT-002086,mechanism,MEC-0025,mechanism_class,SRC-0171,Project summary,supports,low,A NESO-led restoration innovation project; so_ancillary_service is the nearest class (question 6).
+CIT-002087,mechanism,MEC-0025,category,SRC-0171,Project summary,supports,high,The project tests restoration from distributed energy resources.
+CIT-002088,mechanism,MEC-0025,jurisdiction,SRC-0171,"Project summary (NESO, SP Energy Networks)",supports,medium,Run by NESO with SP Energy Networks in Great Britain.
+CIT-002089,mechanism,MEC-0025,commodity,SRC-0171,"Project summary (restart from wind, solar, hydro)",supports,medium,Generation restarts the system: active power.
+CIT-002090,mechanism,MEC-0026,name,SRC-0037,Page title (What is the Balancing Mechanism?),supports,high,"NESO and Elexon call it the Balancing Mechanism (BM). ""Bids & Offers"" is not their name."
+CIT-002091,mechanism,MEC-0026,acronym,SRC-0037,Page text,supports,high,NESO uses BM.
+CIT-002092,mechanism,MEC-0026,mechanism_class,SRC-0037,Page text (primary tool to balance supply and demand),supports,high,The BM is the balancing mechanism class itself.
+CIT-002093,mechanism,MEC-0026,category,SRC-0037,Page text (balance supply and demand),supports,medium,The BM trades energy to balance the system.
+CIT-002094,mechanism,MEC-0026,jurisdiction,SRC-0037,Page text (GB network),supports,medium,NESO balances the GB network.
+CIT-002095,mechanism,MEC-0026,commodity,SRC-0037,Page text (consume more or generate less),supports,high,Bids and offers change active power.
+CIT-002096,mechanism,MEC-0026,direction,SRC-0037,Page text (bids and offers),supports,high,Bids consume more or generate less; offers consume less or generate more: both directions.
+CIT-002097,mechanism,MEC-0027,name,SRC-0173,Page title,supports,high,NESO names the activity Trading.
+CIT-002098,mechanism,MEC-0027,mechanism_class,SRC-0173,Page text (trades ahead of the BM),supports,medium,NESO trades to balance and secure the system; fits so_ancillary_service.
+CIT-002099,mechanism,MEC-0027,category,SRC-0173,Page text (energy trades by half hour),supports,high,Trades are of energy.
+CIT-002100,mechanism,MEC-0027,jurisdiction,SRC-0173,"Page text (NESO trading, GB interconnectors)",supports,medium,Trading by the GB system operator.
+CIT-002101,mechanism,MEC-0027,commodity,SRC-0173,"Page text (energy trades, volumes in MW)",supports,high,Trades of energy to change output.
+CIT-002102,mechanism,MEC-0027,direction,SRC-0173,Page text (Schedule 7A: increase or decrease output),supports,high,NESO may trade to either increase or decrease a unit's output.
+CIT-002103,mechanism,MEC-0028,name,SRC-0160,Page title,supports,high,NESO names the Demand Flexibility Service.
+CIT-002104,mechanism,MEC-0028,acronym,SRC-0160,Page text,supports,high,NESO uses DFS.
+CIT-002105,mechanism,MEC-0028,mechanism_class,SRC-0307,PDF p.6 (NESO access to additional flexibility),supports,medium,A NESO service to buy flexibility; fits so_ancillary_service.
+CIT-002106,mechanism,MEC-0028,category,SRC-0305,PDF p.11 (Service Requirement: margin requirement),supports,medium,Service Requirements state NESO's margin requirement; energy is the nearest category. Constraint actions are added from 7 October 2026 (question 8).
+CIT-002107,mechanism,MEC-0028,jurisdiction,SRC-0307,PDF p.8 (Great Britain divided into 12 zones),supports,medium,DFS covers Great Britain.
+CIT-002108,mechanism,MEC-0028,commodity,SRC-0306,PDF p.14 (volumes in MW and MWh),supports,high,DFS pays for delivered active power in MWh.
+CIT-002109,mechanism,MEC-0028,direction,SRC-0307,PDF p.7 (bi-directional service),supports,high,"Positive Margin (demand turn down) and Negative Margin (demand turn up): both directions. NESO ""Upwards"" and ""Downwards"" Flexibility are named by the demand change, not by the database up/down."
+CIT-002110,mechanism,MEC-0028,direction,SRC-0305,PDF p.11 (para 10.3.5: Upwards or Downwards Flexibility),supports,medium,Each Service Requirement is for upwards or downwards flexibility.
+CIT-002111,market_info,MEC-0019,market_structure,SRC-0303,"PDF p.2 (additional option to the BM, instructed by NESO via PicloFlex)",supports,medium,NESO is the only buyer.
+CIT-002112,market_info,MEC-0019,gate_closure_offset_days,SRC-0302,PDF p.5 (para 5.2: declaration by 17:00 day-ahead),supports,medium,The declaration deadline is the day before the window.
+CIT-002113,market_info,MEC-0019,gate_closure_time,SRC-0302,PDF p.5 (para 5.2: 17:00 day-ahead),supports,medium,Declaration deadline 17:00 for Service Window 1.
+CIT-002114,market_info,MEC-0019,min_trading_period_minutes,SRC-0302,PDF p.6 (para 6.2: Instructed Service Period not shorter than thirty minutes),supports,high,An instructed period is at least 30 minutes.
+CIT-002115,market_info,MEC-0019,min_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,medium,The LCM declares and settles per Settlement Period (half hour).
+CIT-002116,market_info,MEC-0019,max_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,medium,Settlement Period is a half hour.
+CIT-002117,market_info,MEC-0019,delivery_window_start,SRC-0304,PDF p.13 (Service Window 1: 07:00 to 06:59),supports,high,Window 1 starts at 07:00.
+CIT-002118,market_info,MEC-0019,delivery_window_end,SRC-0304,PDF p.13 (Service Window 1: 07:00 to 06:59),supports,medium,"Window 1 runs to 06:59 on the next day, stored as 07:00 with offset 1."
+CIT-002119,market_info,MEC-0019,delivery_window_end_offset_days,SRC-0304,PDF p.13 (Service Window 1: 07:00 to 06:59),supports,medium,The window ends the following morning.
+CIT-002120,market_info,MEC-0019,pricing_rule,SRC-0303,PDF p.6 (Settlement: pay-as-bid),supports,high,The service is pay-as-bid.
+CIT-002121,market_info,MEC-0019,availability_payment,SRC-0303,PDF p.6 (Settlement: utilisation-based service fee),supports,high,Settled only on a utilisation-based fee; no availability payment.
+CIT-002122,market_info,MEC-0019,utilisation_payment,SRC-0302,PDF p.7 (para 7.1: Service Payment from delivered volume and utilisation fee),supports,high,Paid on delivered volume.
+CIT-002123,market_info,MEC-0019,utilisation_payment_unit,SRC-0302,PDF p.7 (para 7.1: fee in GBP/MWh),supports,medium,The payment formula uses a fee in GBP/MWh (para 5.2 and the guidance say GBP/MW/h).
+CIT-002124,market_info,MEC-0019,notes,SRC-0302,PDF p.5-7,supports,high,"Declaration and instruction deadlines, and the unit wording."
+CIT-002125,market_info,MEC-0020,market_structure,SRC-0309,PDF p.7 (a contract NESO procures),supports,medium,NESO procures the contract.
+CIT-002126,market_info,MEC-0020,availability_payment,SRC-0309,PDF p.7 (availability payment plus utilisation payment),supports,high,An availability payment is made.
+CIT-002127,market_info,MEC-0020,utilisation_payment,SRC-0309,"PDF p.7 (utilisation payment in the BM, capped)",supports,high,A utilisation payment is made through the BM.
+CIT-002128,market_info,MEC-0020,notes,SRC-0309,PDF p.7,supports,high,Tender from 2026 for delivery 2028 to 2037; utilisation cap proposed at tender.
+CIT-002129,market_info,MEC-0022,market_structure,SRC-0310,PDF p.8-9 (NESO tender for inertia),supports,medium,NESO tenders for the service.
+CIT-002130,market_info,MEC-0022,pricing_rule,SRC-0310,PDF p.9 (paid on a pay-as-bid basis),supports,high,The contract is paid pay-as-bid.
+CIT-002131,market_info,MEC-0022,availability_payment,SRC-0310,PDF p.9 (availability fee per settlement period),supports,high,An availability fee is paid.
+CIT-002132,market_info,MEC-0022,utilisation_payment,SRC-0310,PDF p.9 (GBGF-S utilisation payment when instructed),supports,medium,Paid to GBGF-S units; GBGF-I units have none.
+CIT-002133,market_info,MEC-0022,availability_payment_unit,SRC-0310,PDF p.9 (availability fee on a GBP per settlement period basis),supports,high,"The fee is per settlement period, not per MW (new unit code)."
+CIT-002134,market_info,MEC-0022,notes,SRC-0310,PDF p.9,supports,high,Payment structure by technology and the 90 percent availability requirement.
+CIT-002135,market_info,MEC-0023,market_structure,SRC-0311,PDF p.6 (NESO tender),supports,medium,NESO tenders for the services.
+CIT-002136,market_info,MEC-0023,availability_payment,SRC-0311,PDF p.9 (paid an availability fee per settlement period),supports,high,An availability fee is paid.
+CIT-002137,market_info,MEC-0023,utilisation_payment,SRC-0311,PDF p.9 (no payment for utilisation specifically),supports,high,No utilisation payment.
+CIT-002138,market_info,MEC-0023,availability_payment_unit,SRC-0311,PDF p.9 (GBP per settlement period),supports,high,The fee is per settlement period (new unit code).
+CIT-002139,market_info,MEC-0023,notes,SRC-0311,PDF p.6 and p.9,supports,high,Start date and availability requirements.
+CIT-002140,market_info,MEC-0024,market_structure,SRC-0172,Page text (restoration tenders),supports,medium,NESO procures through tenders.
+CIT-002141,market_info,MEC-0024,availability_payment,SRC-0172,Page text (Getting paid: availability payment),supports,high,An availability payment is paid.
+CIT-002142,market_info,MEC-0024,availability_payment_unit,SRC-0172,Page text (Availability payment in GBP per settlement period),supports,high,Stated in GBP per settlement period (new unit code).
+CIT-002143,market_info,MEC-0024,notes,SRC-0172,Page text (contribution sums),supports,high,Contribution sums for new or refurbishing plant.
+CIT-002144,market_info,MEC-0026,market_structure,SRC-0037,Page text (we use the BM to buy the electricity required),supports,medium,NESO is the buyer.
+CIT-002145,market_info,MEC-0026,min_trading_period_minutes,SRC-0037,Page text (each trading period is 30 minutes long),supports,high,Trading period 30 minutes.
+CIT-002146,market_info,MEC-0026,max_trading_period_minutes,SRC-0037,Page text (each trading period is 30 minutes long),supports,high,Trading period 30 minutes.
+CIT-002147,market_info,MEC-0026,min_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,high,Settlement Period is a half hour.
+CIT-002148,market_info,MEC-0026,max_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,high,Settlement Period is a half hour.
+CIT-002149,market_info,MEC-0026,notes,SRC-0312,Page text (Gate Closure one hour before),supports,high,Rolling one-hour gate closure.
+CIT-002150,market_info,MEC-0027,min_trading_period_minutes,SRC-0173,Page text (most granular tradable period is a half-hour block),supports,high,The smallest tradable period is a half hour.
+CIT-002151,market_info,MEC-0027,notes,SRC-0173,Page text (forward bilateral trades; GTMA),supports,medium,Trade timing and agreement.
+CIT-002152,market_info,MEC-0027,notes,SRC-0313,PDF p.1,supports,high,The 20 May 2026 within-day interconnector limit.
+CIT-002153,market_info,MEC-0028,market_structure,SRC-0305,PDF p.11 (NESO notifies a Service Requirement),supports,medium,NESO is the only buyer.
+CIT-002154,market_info,MEC-0028,min_trading_period_minutes,SRC-0305,PDF p.12 (each submission relates to one Settlement Period),supports,medium,Submissions are per half-hour Settlement Period.
+CIT-002155,market_info,MEC-0028,max_trading_period_minutes,SRC-0305,PDF p.12 (each submission relates to one Settlement Period),supports,medium,Submissions are per half-hour Settlement Period.
+CIT-002156,market_info,MEC-0028,min_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,medium,Settlement Period is a half hour.
+CIT-002157,market_info,MEC-0028,max_settlement_period_minutes,SRC-0312,Page text (each half hour is a Settlement Period),supports,medium,Settlement Period is a half hour.
+CIT-002158,market_info,MEC-0028,pricing_rule,SRC-0306,PDF p.14 (Schedule 1: payment from the Utilisation Price in the DFS Bid),supports,high,Each accepted submission is paid its own Utilisation Price: pay-as-bid.
+CIT-002159,market_info,MEC-0028,availability_payment,SRC-0306,PDF p.14 (Schedule 1: utilisation payments only),supports,high,Only utilisation payments are defined.
+CIT-002160,market_info,MEC-0028,utilisation_payment,SRC-0306,PDF p.14 (Schedule 1),supports,high,Utilisation payment per DFS Acceptance.
+CIT-002161,market_info,MEC-0028,utilisation_payment_unit,SRC-0305,PDF p.12 (Utilisation Price in GBP/MWh),supports,high,Utilisation Price in GBP/MWh.
+CIT-002162,market_info,MEC-0028,notes,SRC-0307,PDF p.7,supports,high,Procurement up to 24 hours ahead; margin directions.
+CIT-002163,technical,MEC-0019,min_capacity_mw,SRC-0303,PDF p.2 (sized at 1 kW or more),supports,high,Minimum 1 kW (0.001 MW).
+CIT-002164,technical,MEC-0019,aggregation_level,SRC-0303,PDF p.2 (aggregation behind the same GSP; each bid within a single GSP area),supports,medium,"Aggregation is within one GSP, inside a GSP group."
+CIT-002165,technical,MEC-0019,dispatcher,SRC-0302,PDF p.6 (para 6.2: NESO Service Instruction),supports,high,NESO instructs the delivery.
+CIT-002166,technical,MEC-0019,dispatch_method,SRC-0302,PDF p.6 (para 6.2-6.3: Service Instruction and Cease Instruction),supports,high,Dispatch is by instruction sent through the platform.
+CIT-002167,technical,MEC-0019,notes,SRC-0303,PDF p.2,supports,high,Minimum size and GSP rule.
+CIT-002168,technical,MEC-0020,dispatcher,SRC-0309,PDF p.15 (units dispatched via BOAs),supports,high,NESO dispatches through the BM.
+CIT-002169,technical,MEC-0020,dispatch_method,SRC-0309,PDF p.15 (units dispatched via BOAs),supports,high,Bid-Offer Acceptances are instructions.
+CIT-002170,technical,MEC-0020,notes,SRC-0309,PDF p.15,supports,high,BM registration and BOA dispatch.
+CIT-002171,technical,MEC-0024,dispatcher,SRC-0172,Page text (How will providers be dispatched?),supports,high,Instructed by the system operator control room.
+CIT-002172,technical,MEC-0024,dispatch_method,SRC-0172,Page text (instructed with a site-specific restoration plan),supports,high,Dispatch is by instruction.
+CIT-002173,technical,MEC-0026,dispatcher,SRC-0037,Page text (we issue Bid Offer Acceptances),supports,high,NESO issues the acceptances.
+CIT-002174,technical,MEC-0026,dispatch_method,SRC-0037,Page text (a BOA is an instruction to change output),supports,high,Bid-Offer Acceptances are instructions.
+CIT-002175,technical,MEC-0028,min_capacity_mw,SRC-0305,PDF p.3 (para 4.2: from 0.1 MW),supports,high,Minimum Registered Unit Capacity 0.1 MW.
+CIT-002176,technical,MEC-0028,max_capacity_mw,SRC-0305,PDF p.3 (para 4.2: up to 100 MW unless NESO specifies otherwise),supports,high,Maximum 100 MW unless NESO specifies otherwise.
+CIT-002177,technical,MEC-0028,aggregation_level,SRC-0305,PDF p.4 (a DFS Unit holds only Unit Meter Points in the same DFS Zone),supports,high,Aggregation within one DFS Zone (new aggregation code).
+CIT-002178,technical,MEC-0028,dispatcher,SRC-0306,PDF p.4 (para 1.3: DFS Acceptance binds the provider),supports,high,NESO issues the acceptance.
+CIT-002179,technical,MEC-0028,dispatch_method,SRC-0306,PDF p.4 (DFS Acceptance and initiation measures),supports,high,Delivery follows an instruction (DFS Acceptance).
+CIT-002180,technical,MEC-0028,notes,SRC-0305,PDF p.3,supports,high,Registered Unit Capacity range.
+CIT-002181,eligibility,ELG-000086,applies,SRC-0302,PDF p.4 (para 1.3 vi),supports,high,An eligible asset must not be registered as a BM Unit or active in the BM.
+CIT-002182,eligibility,ELG-000087,applies,SRC-0303,PDF p.2 (wider participation by non-BM assets),supports,high,LCM is for non-BM assets.
+CIT-002183,eligibility,ELG-000088,applies,SRC-0303,PDF p.2 (generating plant export curtailment),supports,high,Generation Turn Down is a delivery type.
+CIT-002184,eligibility,ELG-000089,applies,SRC-0303,PDF p.2 (site demand increase),supports,high,Demand Turn Up is a delivery type.
+CIT-002185,eligibility,ELG-000090,applies,SRC-0309,PDF p.15 (all units BM registered),supports,medium,All DfC units are BM registered.
+CIT-002186,eligibility,ELG-000091,applies,SRC-0309,PDF p.7 (eligibility: final demand),supports,high,The contract is for additional flexible final demand.
+CIT-002187,eligibility,ELG-000092,applies,SRC-0310,PDF p.9 (technology agnostic; synchronous and grid-forming solutions),supports,medium,Synchronous and grid-forming plant that generate can take part.
+CIT-002188,eligibility,ELG-000093,applies,SRC-0163,Round 3 results text (five grid-forming battery contracts),supports,medium,Grid-forming batteries won contracts in round 3.
+CIT-002189,eligibility,ELG-000094,applies,SRC-0172,Page text (Power Generating Modules or HVDC systems that can restart),supports,medium,Procured from power generating modules and HVDC systems.
+CIT-002190,eligibility,ELG-000095,applies,SRC-0193,Page body (BM Units are the units of trade),supports,medium,Participation is by BM Unit.
+CIT-002191,eligibility,ELG-000096,applies,SRC-0173,Page text (GTMA Schedule 7A: BM Unit Specific Transactions),supports,high,NESO trades with specific BM Units under Schedule 7A.
+CIT-002192,eligibility,ELG-000097,applies,SRC-0305,PDF p.6 (para 4.7.6: must not form part of a BM Unit except a Supplier Base BM Unit),supports,medium,"Unit Meter Points may not form part of a BM Unit, apart from a Supplier Base BM Unit."
+CIT-002193,eligibility,ELG-000098,applies,SRC-0305,PDF p.6 (para 4.7.6),supports,medium,Unit Meter Points outside BM Units take part.
+CIT-002194,eligibility,ELG-000099,applies,SRC-0305,PDF p.6 (para 4.7: Consumer Type Generation Asset),supports,high,Generation Asset is a permitted Consumer Type.
+CIT-002195,eligibility,ELG-000100,applies,SRC-0305,PDF p.6 (para 4.7: Domestic and Industrial & Commercial Consumer Types),supports,high,Domestic and I&C demand are permitted Consumer Types.
+CIT-002196,eligibility,ELG-000101,applies,SRC-0305,PDF p.5 (para 4.5: the Registered Service Provider may be the Relevant Supplier),supports,medium,A supplier may manage the Unit Meter Points.
+CIT-002197,parameter_values,PAR-000100,value,SRC-0313,PDF p.1,supports,high,"Total across IFA, IFA2, ElecLink, Viking, BritNed and NEMO. The notice calls it a short-term measure until the end of 2026; the end date is that stated intention, not a confirmed repeal."
+CIT-002198,parameter_values,PAR-000100,valid_from,SRC-0313,PDF p.1,supports,medium,"Total across IFA, IFA2, ElecLink, Viking, BritNed and NEMO. The notice calls it a short-term measure until the end of 2026; the end date is that stated intention, not a confirmed repeal."
+CIT-002199,parameter_values,PAR-000100,valid_to,SRC-0313,PDF p.1,supports,medium,"Total across IFA, IFA2, ElecLink, Viking, BritNed and NEMO. The notice calls it a short-term measure until the end of 2026; the end date is that stated intention, not a confirmed repeal."
+CIT-002200,parameter_values,PAR-000101,value,SRC-0313,PDF p.1,supports,high,Maximum on any one continental interconnector. Same end-date caveat.
+CIT-002201,parameter_values,PAR-000101,valid_from,SRC-0313,PDF p.1,supports,medium,Maximum on any one continental interconnector. Same end-date caveat.
+CIT-002202,parameter_values,PAR-000101,valid_to,SRC-0313,PDF p.1,supports,medium,Maximum on any one continental interconnector. Same end-date caveat.
+CIT-002203,milestone,MIL-000048,milestone_date,SRC-0163,Round 3 section and results documents table,supports,high,"Round 3 results table published on the page (27 November 2026): 15 contracts, nine providers, 18.1 GVA.s, delivery from 1 October 2027. The award announcement date itself is not stated."
+CIT-002204,milestone,MIL-000049,milestone_date,SRC-0163,Round 4 key dates,supports,high,"Round 4 (2028/29) expression-of-interest deadline, 12:00 on 29 January 2027; the page says dates are indicative."
+CIT-002205,milestone,MIL-000050,milestone_date,SRC-0164,"Tender timeline, step 2 key dates",supports,high,Expression-of-interest registration deadline for the long-term 2029 tender.
+CIT-002206,milestone,MIL-000007,milestone_date,SRC-0308,PDF p.5 (LCM transition into DFS),supports,medium,"Confirms the 7 October 2026 date for NESO to stop procuring constraint actions through the LCM; still future tense in the source, so date_status stays planned."
+CIT-002207,milestone,MIL-000007,date_status,SRC-0308,PDF p.5,supports,medium,Written before 7 October 2026; no later source read confirms the change happened.
+CIT-002208,mechanism_relationship,REL-0043,relationship_type,SRC-0308,PDF p.5 (first phase: selected Scottish constraint actions through DFS),supports,medium,"DFS takes over LCM constraint actions in phases, starting with selected Scottish actions."
+CIT-002209,mechanism_relationship,REL-0043,valid_from,SRC-0308,PDF p.5,supports,medium,Start date 7 October 2026 for the first phase.
+CIT-002210,mechanism_relationship,REL-0043,notes,SRC-0308,PDF p.5,supports,medium,Phased rollout wording.
+CIT-002211,milestone,MIL-000017,milestone_date,SRC-0171,Project summary (January 2019 to October 2023),supports,high,"Project start January 2019, re-read 2026-12-14."
+CIT-002212,milestone,MIL-000018,milestone_date,SRC-0171,Project summary (January 2019 to October 2023),supports,high,"Project end October 2023, re-read 2026-12-14."
+CIT-002213,mechanism_org_role,MOR-000302,role,SRC-0303,PDF p.2 (participate through the PicloFlex platform),supports,high,"Providers register, bid and receive instructions through PicloFlex (Open Utility Limited, Piclo)."
+CIT-002214,mechanism_org_role,MOR-000303,role,SRC-0160,Page text (register on the Single Markets Platform),supports,high,"DFS providers register on the NESO Single Markets Platform, where the contract is also submitted."
+CIT-002215,description,MEC-0022,summary_paragraph,SRC-0163,Round 3 section (contract award) and results documents table,supports,high,"Round 3 awarded 15 contracts across nine providers for 18.1 GVA.s, delivering from 1 October 2027; results table published 27 November 2026; Round 4 EOI in progress."

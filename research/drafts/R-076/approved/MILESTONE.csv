@@ -1,0 +1,4 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000048,MEC-0022,,results_published,2026-11-27,day,actual,SRC-0163,"Round 3 results table published on the page (27 November 2026): 15 contracts, nine providers, 18.1 GVA.s, delivery from 1 October 2027. The award announcement date itself is not stated.",proposed,,
+MIL-000049,MEC-0022,,application_window_closed,2027-01-29,day,planned,SRC-0163,"Round 4 (2028/29) expression-of-interest deadline, 12:00 on 29 January 2027; the page says dates are indicative.",proposed,,
+MIL-000050,MEC-0023,,application_window_closed,2025-04-28,day,actual,SRC-0164,Expression-of-interest registration deadline for the long-term 2029 tender.,proposed,,

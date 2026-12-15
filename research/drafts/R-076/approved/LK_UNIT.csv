@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+gbp_per_settlement_period,GBP per settlement period,"Pounds sterling per settlement period (half hour) for being available, as a fixed fee per unit and not scaled by MW.",SRC-0172

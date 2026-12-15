@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-076 · Apply NESO constraint, stability, restoration, BM, trading and DFS rows (main session)
+**Outcome:** done
+**Summary:** Applied R-076. Q1 decided by the human (LCM stays live). The human then switched to autonomous build mode: Q2-Q10 decided by the main session per the agent's recommendations and logged in research/review_queue.md (new). Validator 0 errors, 11 warnings.
+**Proposal:** research/proposals/2026-12-14-R-076-cite-neso-constraint-services.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
 ## 2026-12-14 · R-004 batch 9 · Apply charges, levies and taxes summaries (main session)
 **Outcome:** done
 **Summary:** Applied batch 9 (MEC-0123..0137) after review: 15 summaries, 16 parameter values, 1 milestone, 5 sources, 47 citations. TNUoS revenue figures set to `forecast`; future levy rates and budgets kept `draft`; the 92% CCA discount stored under the new parameter code `rate_discount`; CPS closure milestone accepted with MEC-0136 left `live`; the UK-EU ETS link stays a note in the summary. Validator 0 errors, 11 warnings.

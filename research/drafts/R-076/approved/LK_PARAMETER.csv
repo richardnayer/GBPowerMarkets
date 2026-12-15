@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+max_interconnector_reversal_total,"Maximum within-day reversal trading, all continental interconnectors","The most NESO may trade within day, in any hour, across all continental interconnectors in the opposite direction to the day-ahead schedule.",SRC-0313
+max_interconnector_reversal_per_link,"Maximum within-day reversal trading, one interconnector","The most NESO may trade within day, in any hour, on any one continental interconnector in the opposite direction to the day-ahead schedule.",SRC-0313

@@ -1,0 +1,13 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0019,direction,,down
+MEC-0020,name,Demand for Constraint,Demand for Constraints
+MEC-0020,acronym,DFC,DfC
+MEC-0020,direction,,down
+MEC-0024,name,Electricity System Restoration Events,Restoration Services
+MEC-0024,acronym,ESRE,
+MEC-0024,status_as_of,,2026-12-14
+MEC-0026,name,Bids & Offers,Balancing Mechanism
+MEC-0026,acronym,BOA,BM
+MEC-0026,direction,,both
+MEC-0027,direction,,both
+MEC-0028,direction,,both

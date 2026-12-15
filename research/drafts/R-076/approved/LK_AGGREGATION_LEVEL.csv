@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+dfs_zone,Within one DFS zone,"Assets can be combined into one unit only if all are in the same zone. NESO divides Great Britain into 12 zones for the Demand Flexibility Service, matching the most heavily loaded transmission boundaries.",SRC-0305

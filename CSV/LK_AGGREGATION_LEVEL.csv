@@ -1,3 +1,4 @@
 ﻿code,label,definition,source_id
 gsp_group,Within one GSP Group,Several assets can be combined into one unit only if they are all in the same Grid Supply Point Group (a regional group of grid supply points defined in the BSC). The operator may require a single grid supply point instead.,SRC-0047
 national,Anywhere in GB,Assets anywhere in Great Britain can be combined into one unit; the rules set no location limit.,SRC-0050
+dfs_zone,Within one DFS zone,"Assets can be combined into one unit only if all are in the same zone. NESO divides Great Britain into 12 zones for the Demand Flexibility Service, matching the most heavily loaded transmission boundaries.",SRC-0305

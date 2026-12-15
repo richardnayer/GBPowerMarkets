@@ -286,3 +286,5 @@ MOR-000296,MEC-0134,,ORG-0008,regulator,,,,SRC-0101,NESO reports to Ofgem under 
 MOR-000297,MEC-0135,,ORG-0038,operator,,,,SRC-0109,HMRC publishes the rates and collects the levy (the supplier charges the customer).,proposed,,
 MOR-000299,MEC-0136,,ORG-0038,operator,,,,SRC-0109,HMRC page lists the CPS rates and who is liable.,proposed,,
 MOR-000301,MEC-0137,,ORG-0040,operator,,,,SRC-0108,"The UK ETS Authority runs the scheme (members: UK, Scottish and Welsh governments and DAERA).",proposed,,
+MOR-000302,MEC-0019,,ORG-0036,market_platform,piclo_flex,,,SRC-0303,"Providers register, bid and receive instructions through PicloFlex (Open Utility Limited, Piclo).",proposed,,
+MOR-000303,MEC-0028,,ORG-0001,market_platform,neso_smp,,,SRC-0160,"DFS providers register on the NESO Single Markets Platform, where the contract is also submitted.",proposed,,

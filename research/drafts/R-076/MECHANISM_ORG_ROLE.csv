@@ -1,0 +1,3 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000302,MEC-0019,,ORG-0036,market_platform,piclo_flex,,,SRC-0303,"Providers register, bid and receive instructions through PicloFlex (Open Utility Limited, Piclo).",proposed,,
+MOR-000303,MEC-0028,,ORG-0001,market_platform,neso_smp,,,SRC-0160,"DFS providers register on the NESO Single Markets Platform, where the contract is also submitted.",proposed,,
