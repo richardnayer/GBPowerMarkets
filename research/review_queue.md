@@ -81,3 +81,18 @@ Applied 2026-12-15, tag `r070`, backup `research/backups/2026-12-15-pre-r070/`. 
 - **Q7 [judgement]** MEC-0089 `pay_as_bid` from a general pricing sentence, medium confidence.
 - **Q8 [judgement]** MEC-0091 Month-ahead launch milestone (June 2024) recorded on SU only.
 
+## R-069 · Northern Powergrid flexibility services (MEC-0075..0082)
+Applied 2026-12-15, tag `r069`, backup `research/backups/2026-12-15-pre-r069/`. Main drafts only.
+
+- **Q1 [judgement]** MEC-0075..0082 Drafts accepted: 136 citations, 12 eligibility rows, 15 parameter values, 2 milestones, 2 relationships, 43 sub-market edits.
+- **Q2 [judgement]** MEC-0075/0077/0078/0080 Family `direction` changed from `both` to `up`: every NPg source shows demand turn down / generation turn up only, and `both` was never sourced.
+- **Q3 [judgement]** MEC-0075/0077 SUB-000032 (Sub-market 2, LV SU month ahead) moved from MEC-0077 to MEC-0075 and renamed; `legacy_mechanism_id` cleared (lineage in notes and change log).
+- **Q4 [gap]** MEC-0075/0077 Legacy catalogue-name sub-markets SUB-000029/030/031/036/040/041 kept `live` with overlap notes; NPg's 2026/27 statement lists only 8 sub-markets. Settle with the Elexon catalogue (R-014).
+- **Q5 [gap]** MEC-0080 FlexAdvance left `live` with no `status_as_of`: no source shows the derogation approved or a tender held (R-149).
+- **Q6 [judgement]** MEC-0080 `min_capacity_mw` 0.01 from the 10 kW minimum bid.
+- **Q7 [structure]** MEC-0075/0080 New LK_PARAMETER codes `upfront_payment_share`, `fixed_availability_price`, `anticipated_dispatch_rate`.
+- **Q8 [judgement]** MEC-0075 "Probability Based Spend" (GBP 10,223.98, June 2026 outage tender) stored as `budget`, medium confidence.
+- **Q9 [gap]** MEC-0075/0080 Planned milestones whose dates have passed (April 2026 outage tender, July 2026 FlexAdvance tender; MIL-000160/161) kept; the validator warns until R-149 confirms them.
+- **Q10 [judgement, structure]** MEC-0077/0080 Parallel SAOU_WA and FlexAdvance competitions stored as `coupled_with` (loose fit, as R-068 Q8).
+- **Q11 [structure, deferred]** MEC-0075..0082 Service windows per zone not stored; need the `delivery_window` table (R-140).
+

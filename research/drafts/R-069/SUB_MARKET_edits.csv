@@ -1,0 +1,44 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000032,mechanism_id,MEC-0077,MEC-0075
+SUB-000032,legacy_mechanism_id,MEC-0076,
+SUB-000032,name,2) Reinforcement optimisation HV SAOU-WA winter+1 ahead,2) Reinforcement optimisation LV SU month ahead
+SUB-000032,notes,"R-008 Change 3 is on hold: this line may be NPg Sub-Market 2 (LV SU, month ahead). Grouped as labelled (SA OU-WA); move it to the NPg SU family if Change 3 is accepted.","NPg Sub-market 2: low-voltage Scheduled Utilisation, procured month ahead in monthly tenders (October to February) for delivery in the following month; short-term tenders accept only operational assets with a valid MPAN (SRC-0012 PDF p.16, p.21, p.29). Moved from the SA OU-WA family because Figure 2 shows this sub-market is SU; the earlier label was a mis-keyed copy of Sub-market 3 (this row came from the old, merged row MEC-0076, so legacy_mechanism_id is cleared: validator X20 needs it to point at a row merged into the family). SUB-000031 (""LV - SU Month Ahead"") looks like an older catalogue name for the same sub-market (R-014)."
+SUB-000032,contract_length_band,,week_to_month
+SUB-000032,direction,,up
+SUB-000032,procurement_lead_time,,P1M
+SUB-000032,procurement_frequency,,monthly
+SUB-000032,status_as_of,,2026-12-15
+SUB-000028,direction,,up
+SUB-000028,procurement_frequency,,annual
+SUB-000028,status_as_of,,2026-12-15
+SUB-000028,notes,,"NPg Sub-market 1: low-voltage SU procured winter ahead, in the July long-term tender, for delivery in Autumn/Winter 2026/27 (13 distribution substations, 0.765 MW in total) (SRC-0012 PDF p.13, p.16, p.21)."
+SUB-000033,direction,,up
+SUB-000033,procurement_frequency,,annual
+SUB-000033,status_as_of,,2026-12-15
+SUB-000033,notes,,"NPg Sub-market 3: HV SAOU with week-ahead dispatch, winter+1 ahead, i.e. delivery in 2027/28; tendered in the July long-term tender (SRC-0012 PDF p.11, p.16, p.21)."
+SUB-000034,direction,,up
+SUB-000034,procurement_frequency,,annual
+SUB-000034,status_as_of,,2026-12-15
+SUB-000034,notes,,"NPg Sub-market 4: HV SAOU with week-ahead dispatch, winter ahead, i.e. delivery in 2026/27; tendered in the July long-term tender (SRC-0012 PDF p.11, p.16, p.21)."
+SUB-000035,direction,,up
+SUB-000035,procurement_lead_time,,P1M
+SUB-000035,procurement_frequency,,monthly
+SUB-000035,status_as_of,,2026-12-15
+SUB-000035,notes,,"NPg Sub-market 5: HV SAOU with week-ahead dispatch, month ahead, for delivery in 2026/27; monthly tenders from October 2026 to February 2027 for delivery from November to March (SRC-0012 PDF p.11, p.16, p.21). In 2025/26 the same pattern ran under the name OUSA (SRC-0551 PDF p.6)."
+SUB-000037,direction,,up
+SUB-000037,procurement_frequency,,monthly
+SUB-000037,notes,,"NPg Sub-market 6: FlexAdvance (SU variant with an 80 percent up-front payment), winter+1 ahead, i.e. delivery in 2027/28; tendered each month from July 2026 to March 2027 in parallel with SAOU_WA for the same zone, with SAOU_WA bids accepted first (SRC-0012 PDF p.9, p.11, p.21, p.29). Procurement depends on a derogation from the Flexibility Market Rules (p.3)."
+SUB-000038,direction,,up
+SUB-000038,procurement_frequency,,monthly
+SUB-000038,notes,,"NPg Sub-market 7: FlexAdvance, winter ahead, i.e. delivery in 2026/27; tendered monthly from July to September 2026 (Table 9) in parallel with SAOU_WA for the same zone (SRC-0012 PDF p.9, p.11, p.21, p.29). Procurement depends on a derogation from the Flexibility Market Rules (p.3)."
+SUB-000039,direction,,up
+SUB-000039,procurement_lead_time,,P56D
+SUB-000039,procurement_frequency,,ad_hoc
+SUB-000039,status_as_of,,2026-12-15
+SUB-000039,notes,,"NPg Sub-market 8: HV SAOU with 15-minute dispatch to cover planned outages, procured about 8 weeks ahead; tender timing follows each outage, starting with an April 2026 tender (27 MW, six locations in the Northeast; SRC-0012 PDF p.14, p.17, p.21). A second tender, NPg26308, covered one zone (Tanfield-Spennymoor) for 29 June to 24 July 2026 (SRC-0550). Dispatch is within day and instructions are issued by telephone (SRC-0012 PDF p.10)."
+SUB-000029,notes,,"Catalogue name that overlaps Sub-market 1 (LV SU, winter ahead) of the 2026/27 statement (SRC-0012 PDF p.16); the statement does not use this name. Kept until the Elexon catalogue can be checked (R-014)."
+SUB-000030,notes,,"Catalogue name that overlaps Sub-market 3 of the 2026/27 statement (winter+1 ahead, HV, SAOU_WA or FlexAdvance) (SRC-0012 PDF p.16); the statement does not use this name or an SU variant at HV. Kept until the Elexon catalogue can be checked (R-014)."
+SUB-000031,notes,,"Catalogue name that overlaps Sub-market 2 (LV SU, month ahead; SUB-000032) of the 2026/27 statement (SRC-0012 PDF p.16). Kept until the Elexon catalogue can be checked (R-014)."
+SUB-000036,notes,,"Catalogue name that overlaps Sub-market 5 (HV SAOU, month ahead; SUB-000035) of the 2026/27 statement (SRC-0012 PDF p.16). Kept until the Elexon catalogue can be checked (R-014)."
+SUB-000040,notes,"R-008: NPg defines no Sub-Market 9. A further tender round of Sub-Market 8, or a duplicate.","R-008: NPg defines no Sub-Market 9. A further tender round of Sub-Market 8, or a duplicate. Figure 2 of the 2026/27 statement lists eight sub-markets and none is numbered 9 (SRC-0012 PDF p.16). Kept until the Elexon catalogue can be checked (R-014)."
+SUB-000041,notes,"R-008: NPg defines no Sub-Market 10. A further tender round of Sub-Market 8, or a duplicate.","R-008: NPg defines no Sub-Market 10. A further tender round of Sub-Market 8, or a duplicate. Figure 2 of the 2026/27 statement lists eight sub-markets and none is numbered 10 (SRC-0012 PDF p.16). Kept until the Elexon catalogue can be checked (R-014)."

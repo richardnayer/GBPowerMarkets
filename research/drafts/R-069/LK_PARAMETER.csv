@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+upfront_payment_share,Up-front payment share,"The share of the forecast flexibility value that a buyer pays to the provider up front, when the assets are built, with the rest paid at utilisation (Northern Powergrid FlexAdvance: 80 percent up front, 20 percent at utilisation, with a clawback for under-delivery).",SRC-0012
+fixed_availability_price,Fixed availability price,"An availability price set by the buyer in the invitation to tender, which bidders accept rather than bid (Northern Powergrid planned-outage tender, June 2026: GBP 38/MWh).",SRC-0550
+anticipated_dispatch_rate,Anticipated dispatch rate,"The share of the availability volume in a zone that the buyer expects to dispatch across all delivery weeks, used to compare bids on effective price. It is not a guarantee of dispatch to any bidder (Northern Powergrid, SAOU).",SRC-0550

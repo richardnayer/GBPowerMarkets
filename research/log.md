@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-069 · Apply Northern Powergrid flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-069 main drafts (136 citations, 15 parameter values, 12 eligibility rows, FlexAdvance market and technical rows, family direction up, SUB-000032 moved to MEC-0075). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-12-15-R-069-npg-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-069 · DSO details: Northern Powergrid (MEC-0075..0082)
+**Outcome:** done, pending review (CSV/ untouched; dry run: validator 0 errors, 12 warnings of which 2 are new X25 "planned date has passed" on the planned milestones; the three optional folders dry-run clean when merged).
+**Summary:** Read NPg's April 2026 statement (SRC-0012) in full and added the June 2026 outage invitation to tender NPg26308 (SRC-0550) and the 2025/26 statement (SRC-0551). Mapped Figure 2's eight sub-markets to rows (moved SUB-000032 to the SU family; bands, DTD/GTU direction, frequencies, lead times, notes), added FlexAdvance MARKET_INFO and TECHNICAL rows, eligibility, requirement volumes, the 80 percent up-front share, June 2026 outage tender prices, two planned milestones and two relationships (136 citations).
+**Proposal:** research/proposals/2026-12-15-R-069-npg-dso-details.md (drafts research/drafts/R-069/, builder build_r069.py)
+**Sources consulted:** https://www.northernpowergrid.com/sites/default/files/assets/Distribution%20Flexibility%20Services%20Procurement%20Statement%202026-27.pdf ; https://piclo-so-docs.s3.eu-west-2.amazonaws.com/Northern+Powergrid+/06.2026/Document+2+-+Scope+and+Specification.pdf ; https://www.northernpowergrid.com/sites/default/files/assets/Distribution%20Flexibility%20Services%20Procurement%20Statement%202025-26%20v2.pdf ; NPg procurement outcomes workbook (not aggregated)
+**Open questions for human:** twelve, in the proposal (direction `up`, SUB-000032 move, legacy-name rows, FlexAdvance status, 10 kW minimum, new codes, June tender values, past planned milestones, lead times, coupled_with, windows).
+**Suggested new backlog items:** R-148 (outcomes workbook), R-149 (FlexAdvance derogation, FLX CP003, 2026 tender outcomes), R-150 (service terms and dated platform roles)
+
 ## 2026-12-15 · R-070 · Apply SP Energy Networks flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-070 main drafts (58 citations, market and technical fields, 3 target capacities, 6 eligibility rows, 1 milestone). Decisions logged in research/review_queue.md. Validator 0 errors, 10 warnings.

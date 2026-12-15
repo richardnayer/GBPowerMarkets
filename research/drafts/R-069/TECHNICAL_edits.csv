@@ -1,0 +1,11 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0075,min_capacity_mw,,0.01
+MEC-0077,min_capacity_mw,,0.01
+MEC-0082,min_capacity_mw,,0.01
+MEC-0077,dispatcher,,operator
+MEC-0077,dispatch_method,,operator_instruction
+MEC-0082,dispatcher,,operator
+MEC-0082,dispatch_method,,operator_instruction
+MEC-0075,notes,,"For SU, dispatch is fixed when the contract is made, so there are no later dispatch decisions and dispatcher and dispatch_method are left blank (SRC-0012 PDF p.10). min_capacity_mw 0.01 is the 10 kW minimum bid capacity (SRC-0012 PDF p.19; for planned outages, 10 kW per zone in SRC-0550 PDF p.8); it is not a minimum asset size."
+MEC-0077,notes,,"NPg decides utilisation after trade award and instructs it a week ahead, ranking available flexibility by cost and effectiveness (SRC-0012 PDF p.8, p.10, p.15). Instructions go through Piclo Flex. min_capacity_mw 0.01 is the 10 kW minimum bid capacity (SRC-0012 PDF p.19; for planned outages, 10 kW per zone in SRC-0550 PDF p.8); it is not a minimum asset size."
+MEC-0082,notes,,"Dispatch is within day and instructions are issued by telephone, not through Piclo Flex (SRC-0012 PDF p.10). In the June 2026 tender the DER must be half-hourly metered; dispatchable assets only, so intermittent solar PV and wind are not eligible unless a battery provides the turn-up (SRC-0550 PDF p.3, p.8). min_capacity_mw 0.01 is the 10 kW minimum bid capacity (SRC-0012 PDF p.19; for planned outages, 10 kW per zone in SRC-0550 PDF p.8); it is not a minimum asset size."

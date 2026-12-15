@@ -1,0 +1,8 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0075,direction,both,up
+MEC-0077,direction,both,up
+MEC-0080,direction,both,up
+MEC-0082,direction,both,up
+MEC-0075,status_as_of,,2026-12-15
+MEC-0077,status_as_of,,2026-12-15
+MEC-0082,status_as_of,,2026-12-15
