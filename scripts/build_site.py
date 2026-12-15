@@ -69,6 +69,20 @@ def humanise(field):
     return s[:1].upper() + s[1:]
 
 
+def iso_duration(v):
+    """P15Y -> 15 years, PT30M -> 30 minutes; anything else unchanged."""
+    m = re.fullmatch(r"P(?:(\d+)Y)?(?:(\d+)M)?(?:(\d+)W)?(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?", v or "")
+    if not m or not any(m.groups()):
+        return v
+    names = ["year", "month", "week", "day", "hour", "minute"]
+    parts = [f"{int(n)} {u}{'s' if int(n) != 1 else ''}" for n, u in zip(m.groups(), names) if n]
+    return " ".join(parts)
+
+
+def natural_key(text):
+    return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", text or "")]
+
+
 def slug(mid):
     return mid.lower()
 
@@ -271,6 +285,8 @@ def render_value(d, page, table, key, field, value, section):
         return f'<span class="unknown" title="{esc(defn)}">Unknown</span>'
     if defn:
         return f'<span class="coded" title="{esc(defn)}">{esc(lab)}</span>'
+    if isinstance(value, str) and re.fullmatch(r"P[0-9YMWDTHS]+", value):
+        return f'<span title="{esc(value)}">{esc(iso_duration(value))}</span>'
     if isinstance(value, float):
         value = f"{value:g}"
     return esc(lab)
@@ -385,9 +401,9 @@ def market_page(d, mid):
               "gate_closure_time_zone": combine_gate, "gate_closure_lead_minutes": combine_gate,
               "delivery_window_start": combine_window, "delivery_window_end": combine_window,
               "delivery_window_end_offset_days": combine_window}
-    for table, title in [("market_info", "Market design"), ("technical", "Technical requirements"),
-                         ("scheme_info", "Scheme design"), ("charge_info", "Charge design"),
-                         ("instrument_info", "Instrument")]:
+    for table, title in [("market_info", "How it is traded and paid"), ("technical", "Technical requirements"),
+                         ("scheme_info", "Scheme design"), ("charge_info", "How the charge works"),
+                         ("instrument_info", "Contract specification")]:
         rows = d.q(f"select * from {table} where mechanism_id=?", (mid,))
         if not rows:
             continue
@@ -403,20 +419,25 @@ def market_page(d, mid):
     # Sub-markets
     subs = d.q("select * from sub_market where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
                "order by sub_market_id", (mid,))
+    subs.sort(key=lambda s: natural_key(s["name"] or s["sub_market_id"]))
+    sub_names = {s["sub_market_id"]: s["name"] or s["sub_market_id"] for s in subs}
     if subs:
         rows = []
         for s in subs:
-            sec = "Sub-markets"
+            sec = "Products, rounds and sub-markets"
             name = esc(s["name"] or s["sub_market_id"]) + page.cite("sub_market", s["sub_market_id"], "name", sec, "Sub-market name", s["name"], need=False)
             typ = render_value(d, page, "sub_market", s["sub_market_id"], "sub_market_type", s["sub_market_type"], sec) or ""
-            length = " to ".join(x for x in [s["min_contract_length"], s["max_contract_length"]] if x) or (
+            lens = [iso_duration(x) for x in [s["min_contract_length"], s["max_contract_length"]] if x]
+            if len(lens) == 2 and lens[0] == lens[1]:
+                lens = lens[:1]
+            length = " to ".join(lens) or (
                 render_value(d, page, "sub_market", s["sub_market_id"], "contract_length_band", s["contract_length_band"], sec) or "")
             dates = " to ".join(x for x in [s["delivery_start_date"], s["delivery_end_date"]] if x)
             st = render_value(d, page, "sub_market", s["sub_market_id"], "status", s["status"], sec) or ""
             st += page.cite("sub_market", s["sub_market_id"], "status", sec, "Sub-market status", s["status"], need=False)
             rows.append(f"<tr><td>{name}</td><td>{typ}</td><td>{length}</td><td>{esc(dates)}</td><td>{st}</td>"
                         f"<td class='small'>{esc(s['notes'] or '')}</td></tr>")
-        sections.append(("Sub-markets", '<table class="data"><tr><th>Name</th><th>Type</th><th>Contract length</th>'
+        sections.append(("Products, rounds and sub-markets", '<table class="data"><tr><th>Name</th><th>Type</th><th>Contract length</th>'
                          '<th>Delivery</th><th>Status</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
 
     # Order types
@@ -448,19 +469,27 @@ def market_page(d, mid):
         sections.append(("Who can take part", '<table class="data"><tr><th>Participant</th><th>Role</th><th>Eligible</th>'
                          '<th>Conditions and notes</th></tr>' + "".join(rows) + "</table>"))
 
-    # Parameters
+    # Parameters, grouped by sub-market when there are many
     pars = d.q("select * from parameter_values where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
                "order by parameter, qualifier, valid_from", (mid,))
+    if not subs:
+        sub_names = {}
     if pars:
-        rows = []
-        for p in pars:
-            sec = "Prices, rates and limits"
+        sec = "Prices, rates and limits"
+        groups = OrderedDict()
+        grouped = len(pars) > 15 and any(p["sub_market_id"] for p in pars)
+        order = sorted(pars, key=lambda p: (natural_key(sub_names.get(p["sub_market_id"], "~")) if grouped else 0,
+                                            p["parameter"], p["technology"] or "", p["qualifier"] or "",
+                                            p["valid_from"] or ""))
+        for p in order:
+            g = sub_names.get(p["sub_market_id"], "Whole market") if grouped else ""
             plab, pdef = d.lk["lk_parameter"].get(p["parameter"], (p["parameter"], ""))
             ulab = d.lk["lk_unit"].get(p["unit"], (p["unit"], ""))[0] if p["unit"] else ""
             val = p["value"]
             if isinstance(val, float):
                 val = f"{val:,.6g}"
-            vcell = f"{esc(val)} {esc(ulab)}" + page.cite("parameter_values", p["parameter_value_id"], "value", sec, plab, "x", need=False)
+            base = f" ({esc(p['price_base_year'])} prices)" if p.get("price_base_year") else ""
+            vcell = f"{esc(val)} {esc(ulab)}{base}" + page.cite("parameter_values", p["parameter_value_id"], "value", sec, plab, "x", need=False)
             vcell += page.row_cite("parameter_values", p["parameter_value_id"], sec, plab)
             stat = p["value_status"] or ""
             badge = ""
@@ -468,12 +497,22 @@ def market_page(d, mid):
                 slab, sdef = d.lk["lk_value_status"].get(stat, (stat, ""))
                 badge = f' <span class="badge badge-{esc(stat)}" title="{esc(sdef)}">{esc(slab)}</span>'
             period = " to ".join(x for x in [p["valid_from"] or "", p["valid_to"] or ""] if x) or (p["as_of_date"] or "")
-            scope = ", ".join(x for x in [p["qualifier"], p["technology"], p["zone"],
-                                          p["sub_market_id"] and esc(p["sub_market_id"])] if x)
-            rows.append(f'<tr><td><span class="coded" title="{esc(pdef)}">{esc(plab)}</span></td><td>{esc(scope)}</td>'
-                        f"<td class='num'>{vcell}{badge}</td><td>{esc(period)}</td><td class='small'>{esc(p['notes'] or '')}</td></tr>")
-        sections.append(("Prices, rates and limits", '<table class="data"><tr><th>Parameter</th><th>Scope</th><th>Value</th>'
-                         '<th>Valid</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
+            tech = d.lk.get("lk_technology", {}).get(p["technology"], (p["technology"], ""))[0] if p["technology"] else ""
+            scope_bits = [tech, p["qualifier"], p["zone"]]
+            if not grouped and p["sub_market_id"]:
+                scope_bits.append(sub_names.get(p["sub_market_id"], p["sub_market_id"]))
+            scope = ", ".join(x for x in scope_bits if x)
+            groups.setdefault(g, []).append(
+                f'<tr><td><span class="coded" title="{esc(pdef)}">{esc(plab)}</span></td><td>{esc(scope)}</td>'
+                f"<td class='num'>{vcell}{badge}</td><td>{esc(period)}</td><td class='small'>{esc(p['notes'] or '')}</td></tr>")
+        head = ('<table class="data"><tr><th>Parameter</th><th>Scope</th><th>Value</th>'
+                '<th>Valid</th><th>Notes</th></tr>')
+        html_out = ""
+        for g, rows in groups.items():
+            if g:
+                html_out += f"<h3>{esc(g)}</h3>"
+            html_out += head + "".join(rows) + "</table>"
+        sections.append((sec, html_out))
 
     # Organisations (full list incl. past)
     if roles:
@@ -507,7 +546,7 @@ def market_page(d, mid):
     if mils:
         items = []
         for ms in mils:
-            sec = "Timeline"
+            sec = "History"
             typ, tdef = d.lk["lk_milestone_type"].get(ms["milestone_type"], (ms["milestone_type"], ""))
             date = ms["milestone_date"] or ""
             if ms["date_precision"] == "month":
@@ -525,7 +564,7 @@ def market_page(d, mid):
             cite += page.cite("milestone", ms["milestone_id"], "date_status", sec, typ, None, need=False)
             items.append(f'<li><span class="date">{esc(date)}</span> <span class="coded" title="{esc(tdef)}">{esc(typ)}</span>'
                          f"{badge}{cite} <span class='small'>{esc(ms['notes'] or '')}</span></li>")
-        sections.append(("Timeline", '<ul class="timeline">' + "".join(items) + "</ul>"))
+        sections.append(("History", '<ul class="timeline">' + "".join(items) + "</ul>"))
 
     # Review queue
     for line in d.review.get(mid, []):
@@ -533,6 +572,15 @@ def market_page(d, mid):
 
     if m["record_status"] == "draft":
         page.flag("Overview", "This market's main record is still a <b>draft</b>: core fields have not been checked against a primary source.")
+
+    comp = compare_section(d, mid, prefix="")
+    if comp:
+        sections.append(("Compared with similar markets", comp))
+    order = ["Technical requirements", "How it is traded and paid", "Order types", "Scheme design",
+             "How the charge works", "Contract specification", "Who can take part",
+             "Products, rounds and sub-markets", "Prices, rates and limits", "Compared with similar markets",
+             "History", "Related markets", "Organisations"]
+    sections.sort(key=lambda x: order.index(x[0]) if x[0] in order else 99)
 
     page.finish()
     # Points of uncertainty box
@@ -592,6 +640,116 @@ def anchor(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
 
+COMPARE_FIELDS = [
+    ("technical", "max_time_to_full_delivery_s", "Time to full delivery (s)"),
+    ("technical", "delivery_duration_minutes", "Delivery duration (min)"),
+    ("technical", "min_capacity_mw", "Minimum size (MW)"),
+    ("technical", "aggregation_level", "Aggregation"),
+    ("technical", "dispatch_method", "Dispatch"),
+    ("market_info", "market_structure", "Market structure"),
+    ("market_info", "auction_type", "Auction"),
+    ("market_info", "pricing_rule", "Pricing"),
+    ("market_info", "@gate", "Gate closure"),
+    ("market_info", "availability_payment", "Paid for availability"),
+    ("market_info", "utilisation_payment", "Paid for utilisation"),
+    ("scheme_info", "allocation_method", "Allocation"),
+    ("scheme_info", "max_agreement_length", "Longest agreement"),
+    ("charge_info", "charging_basis", "Charging basis"),
+    ("charge_info", "locational", "Locational"),
+    ("instrument_info", "settlement_type", "Settlement"),
+]
+
+
+def compare_cell(d, table, mid, field):
+    """(text, cited) for one comparison cell, or None when empty."""
+    rows = d.q(f"select * from {table} where mechanism_id=?", (mid,))
+    if not rows:
+        return None
+    r = rows[0]
+    cites = {c["field_name"] for c in d.cites.get((table, mid), [])}
+    if field == "@gate":
+        if r.get("gate_closure_lead_minutes"):
+            return f"{r['gate_closure_lead_minutes']} min before delivery", "gate_closure_lead_minutes" in cites
+        if r.get("gate_closure_time"):
+            off = r.get("gate_closure_offset_days")
+            day = f"D{int(off):+d} " if off not in (None, "", 0) else ""
+            return f"{day}{r['gate_closure_time']}", "gate_closure_time" in cites
+        return None
+    v = r.get(field)
+    if v in (None, ""):
+        return None
+    lab, _ = d.label(table, field, v)
+    if isinstance(lab, float):
+        lab = f"{lab:g}"
+    if isinstance(lab, str) and re.fullmatch(r"P[0-9YMWDTHS]+", lab):
+        lab = iso_duration(lab)
+    return str(lab), field in cites
+
+
+def compare_table(d, mids, highlight=None, prefix=""):
+    data = {m: {f: compare_cell(d, t, m, f) for t, f, _ in COMPARE_FIELDS} for m in mids}
+    cols = [(t, f, lab) for t, f, lab in COMPARE_FIELDS if sum(1 for m in mids if data[m][f]) >= 2]
+    if not cols:
+        return ""
+    def cell(m, f):
+        c = data[m][f]
+        if not c:
+            return "<td></td>"
+        if c[1]:
+            return f"<td>{esc(c[0])}</td>"
+        return f'<td class="unsourced" title="No source cited yet">{esc(c[0])}&#x2020;</td>'
+
+    def name_link(m):
+        mm = d.mechs[m]
+        acr = f' <span class="small">({esc(mm["acronym"])})</span>' if mm["acronym"] else ""
+        return f'<a href="{prefix}{slug(m)}.html">{esc(mm["name"])}</a>{acr}'
+
+    note = ('<p class="small">&#x2020; No source cited yet for this value. Sourced values are cited on each '
+            "market's page.</p>")
+    if len(mids) <= 6:   # transposed: features down the side, markets across
+        head = "<tr><th></th>" + "".join(
+            f'<th{" class=hl" if m == highlight else ""}>{name_link(m)}</th>' for m in mids) + "</tr>"
+        body = "".join(f"<tr><th>{esc(lab)}</th>" + "".join(cell(m, f) for m in mids) + "</tr>"
+                       for _, f, lab in cols)
+        return '<div class="scroll"><table class="data compare tr">' + head + body + "</table></div>" + note
+    head = "<tr><th>Market</th>" + "".join(f"<th>{esc(lab)}</th>" for _, _, lab in cols) + "</tr>"
+    rows = []
+    for m in mids:
+        cls = ' class="hl"' if m == highlight else ""
+        rows.append(f'<tr{cls}><td class="mname">{name_link(m)}</td>' + "".join(cell(m, f) for _, f, _ in cols) + "</tr>")
+    return '<div class="scroll"><table class="data compare">' + head + "".join(rows) + "</table></div>" + note
+
+
+def category_members(d, cat):
+    return [m for m, r in d.mechs.items() if r["record_status"] != "deprecated" and r["category"] == cat]
+
+
+def compare_section(d, mid, prefix=""):
+    m = d.mechs[mid]
+    peers = category_members(d, m["category"])
+    if len(peers) > 14:
+        peers = [p for p in peers if d.mechs[p]["mechanism_class"] == m["mechanism_class"]]
+    if len(peers) > 14:
+        peers = sorted(peers, key=lambda p: abs(int(p[4:]) - int(mid[4:])))[:14]
+        peers.sort()
+    if len(peers) < 2:
+        return ""
+    t = compare_table(d, peers, highlight=mid, prefix=prefix)
+    if not t:
+        return ""
+    cat = d.lk["lk_category"].get(m["category"], (m["category"], ""))[0]
+    return (f'<p>Key features of this market beside others in the same category ({esc(cat)}). '
+            f'<a href="../compare-{esc(m["category"])}.html">All {esc(cat).lower()} markets compared</a>.</p>' + t)
+
+
+def compare_page(d, cat):
+    lab, defn = d.lk["lk_category"].get(cat, (cat, ""))
+    mids = sorted(category_members(d, cat), key=lambda m: natural_key(d.mechs[m]["name"]))
+    t = compare_table(d, mids, prefix="markets/")
+    return (f"<h1>{esc(lab)}: markets compared</h1><p class='lead'>{esc(defn)}</p>"
+            + (t or "<p>Not enough recorded detail to compare these markets yet.</p>"))
+
+
 def stub_page(d, mid):
     m = d.mechs[mid]
     target = m["merged_into_mechanism_id"]
@@ -634,7 +792,8 @@ def index_page(d, stats):
                         f'<td><span class="status status-{esc(m["status"])}">{esc(slab)}</span></td>'
                         f"<td class='num'>{st.get('refs', 0)}</td>"
                         f"<td class='num'>{'<span class=warn>' + str(u) + '</span>' if u else '0'}</td></tr>")
-        out.append(f'<h2 title="{esc(defn)}">{esc(lab)}</h2><table class="data index"><tr><th>Market</th><th>Acronym</th>'
+        cmp_link = (f' <a class="small" href="compare-{esc(cat)}.html">compare</a>' if cat and len(ms) > 1 else "")
+        out.append(f'<h2 title="{esc(defn)}">{esc(lab)}{cmp_link}</h2><table class="data index"><tr><th>Market</th><th>Acronym</th>'
                    "<th>Class</th><th>Status</th><th>Sources</th><th>Uncertain</th></tr>" + "".join(rows) + "</table>")
     out.append("""<script>
 function filterRows(q){q=q.toLowerCase();document.querySelectorAll('tr.mrow').forEach(function(r){
@@ -793,6 +952,12 @@ ul.timeline li{margin:.35em 0}
 #filter{font-size:1em;padding:.4em .6em;width:100%;max-width:400px;margin:1em 0}
 .org{border-bottom:1px solid #eaecf0;padding-bottom:.5em}
 code{font-size:.9em;background:#f0f0f0;padding:0 .2em}
+.scroll{overflow-x:auto}
+table.compare td,table.compare th{white-space:nowrap}
+table.compare tr.hl td,table.compare th.hl{background:#dbe9ff}
+table.compare td.mname,table.compare.tr th{white-space:normal;min-width:11em}
+table.compare.tr th:first-child{background:#eaecf0}
+td.unsourced{color:#72777d;font-style:italic}
 footer{text-align:center;font-family:system-ui,sans-serif;font-size:.8em;color:#72777d;margin:1em}
 @media (max-width:800px){.infobox{float:none;width:100%;margin:0 0 1em}main{padding:1em}}
 """
@@ -842,6 +1007,10 @@ def main():
             'href="sources.html', 'href="../sources.html')
         p.write_text(t, encoding="utf-8")
 
+    for cat in d.lk["lk_category"]:
+        if len(category_members(d, cat)) > 1:
+            (out / f"compare-{cat}.html").write_text(
+                wrap(d.lk["lk_category"][cat][0] + " compared", compare_page(d, cat)), encoding="utf-8")
     (out / "index.html").write_text(wrap("Markets", index_page(d, stats)), encoding="utf-8")
     (out / "sources.html").write_text(wrap("Sources", sources_page(d)), encoding="utf-8")
     (out / "organisations.html").write_text(wrap("Organisations", orgs_page(d)), encoding="utf-8")
