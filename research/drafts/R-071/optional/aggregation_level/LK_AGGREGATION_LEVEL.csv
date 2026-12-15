@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+constraint_management_zone,Within one constraint management zone,"Assets can be combined into one site or group only if the group sits in one constraint management zone, an area of a distribution network defined by the DNO for its flexibility tenders.",SRC-0701

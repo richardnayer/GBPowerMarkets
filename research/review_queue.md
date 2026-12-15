@@ -111,3 +111,19 @@ Applied 2026-12-15, tag `r067`, backup `research/backups/2026-12-15-pre-r067/`. 
 - **Q5 [gap]** MEC-0029 Pre-2023 Auction Monitor reports (DECC/BEIS) stored with publisher DESNZ (ORG-0007); repoint under R-145.
 - **Q6 [judgement]** MEC-0029 The three one-off sub-markets set `closed` (medium confidence, Ofgem history tables).
 
+## R-071 · SP Energy Networks North West (formerly Electricity North West) flexibility services (MEC-0094..0103)
+Applied 2026-12-15, tag `r071`, backup `research/backups/2026-12-15-pre-r071/`. Main drafts plus `optional/blank_long_term_bands`.
+
+- **Q1 [judgement]** MEC-0094..0103 Drafts accepted: 3 new sources (May 2026 procurement report, 2026 monthly tender technical specification, process note), 281 citations, 18 eligibility rows, 47 parameter values, 4 milestones, 68 edits.
+- **Q2 [judgement, structure]** MEC-0094..0103 Six families kept, split by declared response time (2 or 15 minutes) although SP ENW runs one OU and one VAOU tender; shared volumes sit on the 15-minute family with a qualifier. A parent-product grouping is proposed (R-160, opus).
+- **Q3 [judgement]** MEC-0094..0103 Direction changed from `both` to `up` on the six families (statement describes only demand reduction or export increase; `both` was unsourced).
+- **Q4 [gap]** MEC-0094..0103 Long-term sub-market contract-length bands blanked: the stored `month_to_year` conflicts with 2025 contracts running October 2025 to March 2028.
+- **Q5 [gap]** MEC-0094..0103 Summer 2026 round milestones (15 June open, 21 October awards) not added: dates passed and unconfirmed.
+- **Q6 [judgement]** MEC-0094..0103 Long-term `procurement_frequency` `seasonal`, medium confidence.
+- **Q7 [structure]** MEC-0094..0103 New LK_PARAMETER codes `availability_grace_factor`, `energy_dispatched`.
+- **Q8 [judgement]** MEC-0094..0103 Peak Reduction minimum capacity 0.005 MW (the lower of two thresholds), medium confidence.
+- **Q9 [judgement]** MEC-0094..0103 Peak Reduction and SU dispatch `self`/`self_dispatch` (SP ENW says the provider self-dispatches).
+- **Q10 [judgement]** MEC-0094..0103 Grace factors and multipliers from the 2026 monthly tender specification stored without validity dates.
+- **Q11 [judgement]** MEC-0094..0103 Peak Reduction requirement 608.47 MW kept with qualifier "not additive"; its tendered volumes not stored (they duplicate SU and VAOU).
+- **Q12 [judgement]** MEC-0094..0103 `aggregation_level` not filled (optional new code `constraint_management_zone` not applied).
+

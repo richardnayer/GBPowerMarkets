@@ -1,0 +1,5 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000048,contract_length_band,month_to_year,gt_year
+SUB-000050,contract_length_band,month_to_year,gt_year
+SUB-000052,contract_length_band,month_to_year,gt_year
+SUB-000054,contract_length_band,month_to_year,gt_year

@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+availability_grace_factor,Availability grace factor,"The share of a requested availability capacity that a provider may fall short of when it agrees its availability with the buyer, before the performance multiplier reduces the availability payment (SP Electricity North West: 5 percent for variable availability products).",SRC-0701
+energy_dispatched,Energy dispatched,"The energy delivered by providers under a mechanism or product in a period, as reported by the buyer (for example MWh dispatched by a DNO in a regulatory year).",SRC-0700

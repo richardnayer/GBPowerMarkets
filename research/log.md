@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-071 · Apply SP Energy Networks North West flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-071 (281 citations, 47 parameter values, 18 eligibility rows, 4 milestones, direction up, long-term bands blanked). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-12-15-R-071-spenw-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-071 · DSO details for SP Energy Networks North West (MEC-0094..0103)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new; each optional folder dry-run 0 errors).
+**Summary:** Read the April 2026 SP ENW statement (SRC-0014, from the Ofgem ZIP) in full and found three more SP ENW documents with the payment, settlement and dispatch detail the statement lacks: the May 2026 procurement report, the monthly-tender Appendix 2 technical specification and the January 2026 process-steps note. Drafted 281 citations, pay-as-bid and single-buyer fields, OU 24/7 window, minimum sizes, operator or self dispatch, grace factors and multipliers, 2026/27 requirements and 2025/26 tendered, contracted and dispatched volumes, 18 eligibility rows, monthly-launch milestones, monthly vs long-term sub-market naming, and direction both to up. R-011 settled (VA OU-2 name correct). Used build/scratch_r071 for the dry run so build/scratch_apply was not touched.
+**Proposal:** research/proposals/2026-12-15-R-071-spenw-dso-details.md (drafts research/drafts/R-071/, builder build_r071.py)
+**Sources consulted:** https://www.ofgem.gov.uk/sites/default/files/2026-06/Procurement-statements-2026-2027.zip (SP ENW statement); https://www.enwl.co.uk/globalassets/future-energy/flexibility-hub/document-library/ofgem-dfp-reporting/distribution-flexibility-services-procurement-report-2026.pdf; https://www.enwl.co.uk/globalassets/future-energy/flexibility-hub/monthly-tender/itt111546---sp-enw-flexibility-services-monthly-tenders-2026---appendix-2---technical-specification.pdf; https://www.enwl.co.uk/globalassets/future-energy/dso/reports/dso-governance/flexibility-procurement-and-dispatch-process-steps.pdf; FMR-PD v4.2 (SRC-0026, existing)
+**Open questions for human:** twelve, each with a recommendation, in the proposal (families kept per response time, direction up, long-term bands, round milestones, new codes, minimum capacity, others).
+**Suggested new backlog items:** R-160 (parent product grouping), R-161 (SP ENW tender appendices and agreement), R-162 (monthly tender calendar and results), R-163 (SP ENW document locations)
+
+---
+
 ## 2026-12-15 · R-067 · Apply Capacity Market auction history (main session)
 **Outcome:** done
 **Summary:** Applied R-067: 22 auctions before 2026 (70 parameter values, 22 milestones, 3 one-off sub-markets, 27 sources, 125 citations). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.
