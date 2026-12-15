@@ -1,0 +1,2 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-006900,mechanism,MEC-0104,status,SRC-0015,PDF p.6 (section 2.1.1) and p.11 (Table 5),supports,low,"OU is listed for 2026/27 but procured only if post-fault needs are identified; SSEN says it is not currently procuring post-fault services and Table 5 shows no planned OU volume; the 2025/26 OU round contracted 0 MW (SRC-0750 PDF p.6, p.9). `suspended` (not procuring, may resume) is the nearest code; medium-low confidence."

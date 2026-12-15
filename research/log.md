@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-072 · Apply SSEN Distribution flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-072 with the legacy Dynamic/Restore and Emergency Flex options: new mechanism rows MEC-0140..0144, settlement parameters from the July 2026 service terms, 2025/26 and 2026/27 volumes. Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-12-15-R-072-ssen-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-072 · DSO details for SSEN Distribution (MEC-0104..0109)
+**Outcome:** done, pending review (CSV/ untouched; dry run: validator 0 errors, 12 warnings, none new; the five optional folders dry-run clean when merged, `ou2_suspended` shows one more warning).
+**Summary:** Read SSEN's March 2026 Procurement Statement in full (figures as images) and added three SSEN documents (SRC-0750 the April 2026 procurement report, SRC-0751 the July 2026 service terms, SRC-0752 the 2023 payment calculations). Drafted 184 citations, market structure and notes, dispatch fields from the service terms, grace factors and performance multipliers (code `availability_grace_factor` already added by R-071), 2026/27 planned and 2025/26 contracted MW, sub-market frequency and lead times, eligibility, the November 2025 day-ahead launch milestone, and two new mechanism rows: MEC-0140 LMA Interim Payment and MEC-0141 Secure ("Legacy-Secure"). Options: OU-2 suspended, direction up, day-ahead trial, legacy Dynamic and Restore (MEC-0142, 0143), Emergency Flex (MEC-0144). OU-2 `status` left `live` (no planned volume, 0 MW contracted in 2025/26).
+**Proposal:** research/proposals/2026-12-15-R-072-ssen-dso-details.md (drafts research/drafts/R-072/, builder build_r072.py)
+**Sources consulted:** https://www.ssen.co.uk/globalassets/our-services/flexibility-services-document-library/slc31e-reports--statements/slc31e--ssen-2026-27-flexibility-services-procurement-statement.pdf ; https://www.ssen.co.uk/globalassets/our-services/flexibility-services-document-library/slc31e-reports--statements/slc31e--ssen-2025-26-flexibility-services-procurement-report.pdf ; https://www.ssen.co.uk/globalassets/our-services/flexibility-services-document-library/service-documentation/std-agreement-for-flex-services-ver-3.0--ssen-service-terms_july-26.pdf ; https://www.ssen.co.uk/globalassets/our-services/flexibility-services-document-library/service-documentation/ssen-flexible-power---payment-calculations.pdf ; Find a Tender LMA notices (403, logged in manual_sources)
+**Open questions for human:** ten, in the proposal (OU-2 status, direction, day-ahead trial, the two new rows, optional rows, new codes, blanks, SU mapping, dates).
+**Suggested new backlog items:** R-164 (SSEN other non-standard services), R-165 (SSEN tender requirements, prices, bid assessment), R-166 (LMA tender notices, day-ahead full capability), R-167 (structure: notice and response periods)
+
 ## 2026-12-15 · R-071 · Apply SP Energy Networks North West flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-071 (281 citations, 47 parameter values, 18 eligibility rows, 4 milestones, direction up, long-term bands blanked). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.

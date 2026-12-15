@@ -1,0 +1,11 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0104,dispatcher,,operator
+MEC-0104,dispatch_method,,operator_instruction
+MEC-0104,notes,,"Utilisation instructions are issued manually, by phone or email, at least two minutes ahead (SRC-0751 PDF p.32, p.41); 2 minutes is also the FMR-PD OU-2 response time already stored."
+MEC-0105,dispatcher,,operator
+MEC-0105,dispatch_method,,operator_instruction
+MEC-0105,notes,,"Availability is committed at trade and utilisation is instructed the day before, dispatched through Flexible Power API V2 (SRC-0751 PDF p.31-32, p.40)."
+MEC-0109,dispatcher,,operator
+MEC-0109,dispatch_method,,operator_instruction
+MEC-0109,notes,,"SSEN requests availability at least five working days ahead (provider replies within five working days) and issues utilisation instructions one week ahead; the availability agreement period is five weeks; dispatch is through Flexible Power by API or email notification (SRC-0751 PDF p.31-32, p.53)."
+MEC-0107,notes,,"Utilisation is fixed when the trade is agreed (instruction notification period ""at trade""), dispatched through Flexible Power (SRC-0751 PDF p.31-32, section 3.5), so dispatcher and dispatch_method are left blank, as for NGED and SPEN SU. min_capacity_mw is blank: the statement and service terms state no minimum size (a baseline is mandatory before bidding in day-ahead markets, SRC-0015 PDF p.16)."

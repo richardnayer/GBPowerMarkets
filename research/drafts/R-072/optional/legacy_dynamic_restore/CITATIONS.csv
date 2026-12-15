@@ -1,0 +1,25 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-006906,mechanism,MEC-0142,*,SRC-0750,PDF p.8 (Table 5) and p.9 (Table 6),supports,high,1.95 MW extended in 2025/26 and contracted in SHEPD; no instructions in 2025/26.
+CIT-006907,mechanism,MEC-0142,status,SRC-0015,PDF p.7 (Legacy Services),supports,medium,Legacy non-standard contracts still run and are planned to move to standard OU from 2026/27.
+CIT-006908,mechanism,MEC-0142,category,SRC-0750,PDF p.8-9,context,low,Constraint type not stated for this legacy product; thermal_constraint follows the other SSEN rows.
+CIT-006909,description,MEC-0142,summary_paragraph,SRC-0750,PDF p.8-9,supports,high,Extended legacy contract volume and instruction volumes.
+CIT-006910,description,MEC-0142,summary_paragraph,SRC-0752,PDF p.3 (section 1.1),supports,high,Payment structure under the older SSEN rules.
+CIT-006911,market_info,MEC-0142,availability_payment,SRC-0752,PDF p.3 (section 1.1),supports,high,Dynamic: availability and utilisation payments; Restore: utilisation only.
+CIT-006912,market_info,MEC-0142,utilisation_payment_unit,SRC-0752,PDF p.4 (section 2.2) and p.7 (section 3.1),supports,medium,Utilisation cost is a price per MWh.
+CIT-006913,market_info,MEC-0142,market_structure,SRC-0015,PDF p.14,supports,medium,SSEN contracts and pays providers.
+CIT-006914,mechanism_org_role,MOR-000780,*,SRC-0750,PDF p.8,supports,high,SSEN extended the legacy contracts in 2025/26.
+CIT-006915,parameter_values,PAR-000780,value,SRC-0750,PDF p.8 (Table 5) and p.9 (Table 6),supports,high,1.95 MW extended and contracted in SHEPD in 2025/26.
+CIT-006916,eligibility,ELG-000585,applies,SRC-0752,PDF p.4,supports,medium,Payment treats generator and demand-reduction sites alike.
+CIT-006917,eligibility,ELG-000586,applies,SRC-0752,PDF p.4,supports,medium,Payment treats generator and demand-reduction sites alike.
+CIT-006918,mechanism,MEC-0143,*,SRC-0750,PDF p.8 (Table 5) and p.9 (Table 6),supports,high,1.95 MW extended in 2025/26 and contracted in SHEPD; no instructions in 2025/26.
+CIT-006919,mechanism,MEC-0143,status,SRC-0015,PDF p.7 (Legacy Services),supports,medium,Legacy non-standard contracts still run and are planned to move to standard OU from 2026/27.
+CIT-006920,mechanism,MEC-0143,category,SRC-0750,PDF p.8-9,context,low,Constraint type not stated for this legacy product; thermal_constraint follows the other SSEN rows.
+CIT-006921,description,MEC-0143,summary_paragraph,SRC-0750,PDF p.8-9,supports,high,Extended legacy contract volume and instruction volumes.
+CIT-006922,description,MEC-0143,summary_paragraph,SRC-0752,PDF p.3 (section 1.1),supports,high,Payment structure under the older SSEN rules.
+CIT-006923,market_info,MEC-0143,availability_payment,SRC-0752,PDF p.3 (section 1.1),supports,high,Dynamic: availability and utilisation payments; Restore: utilisation only.
+CIT-006924,market_info,MEC-0143,utilisation_payment_unit,SRC-0752,PDF p.4 (section 2.2) and p.7 (section 3.1),supports,medium,Utilisation cost is a price per MWh.
+CIT-006925,market_info,MEC-0143,market_structure,SRC-0015,PDF p.14,supports,medium,SSEN contracts and pays providers.
+CIT-006926,mechanism_org_role,MOR-000781,*,SRC-0750,PDF p.8,supports,high,SSEN extended the legacy contracts in 2025/26.
+CIT-006927,parameter_values,PAR-000781,value,SRC-0750,PDF p.8 (Table 5) and p.9 (Table 6),supports,high,1.95 MW extended and contracted in SHEPD in 2025/26.
+CIT-006928,eligibility,ELG-000587,applies,SRC-0752,PDF p.4,supports,medium,Payment treats generator and demand-reduction sites alike.
+CIT-006929,eligibility,ELG-000588,applies,SRC-0752,PDF p.4,supports,medium,Payment treats generator and demand-reduction sites alike.

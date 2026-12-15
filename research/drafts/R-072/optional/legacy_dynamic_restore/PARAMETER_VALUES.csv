@@ -1,0 +1,3 @@
+﻿parameter_value_id,mechanism_id,sub_market_id,order_type_id,parameter,qualifier,technology,zone,value,unit,price_base_year,valid_from,valid_to,as_of_date,value_status,source_id,notes,record_status,last_verified_date,last_verified_by
+PAR-000780,MEC-0142,,,capacity_procured,SHEPD (north of Scotland); extended in 2025/26,,,1.95,mw,,2025-04-01,2026-03-31,2026-04-01,final,SRC-0750,"Table 5 (volume extended in 2025/26) and Table 6 (contracted, SHEPD).",proposed,,
+PAR-000781,MEC-0143,,,capacity_procured,SHEPD (north of Scotland); extended in 2025/26,,,1.95,mw,,2025-04-01,2026-03-31,2026-04-01,final,SRC-0750,"Table 5 (volume extended in 2025/26) and Table 6 (contracted, SHEPD).",proposed,,

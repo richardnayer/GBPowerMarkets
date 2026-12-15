@@ -1,0 +1,2 @@
+﻿mechanism_id,name,acronym,mechanism_class,category,jurisdiction,status,status_as_of,closed_to_new_entrants_from,commodity,direction,standard_variant,merged_into_mechanism_id,notes,record_status,last_verified_date,last_verified_by
+MEC-0144,SSEN Emergency Flex (non-standard),,dso_flexibility,thermal_constraint,gb,live,2026-12-15,,active_power,,ssen_emergency_flex,,Opt-in service in SSEN's July 2026 service terms; direction left blank (not stated).,proposed,,

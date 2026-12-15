@@ -1,0 +1,7 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000750,MEC-0140,,ORG-0020,operator,,,,SRC-0750,SSEN runs the LMA Interim Payment tenders and pays the suppliers (SRC-0750 PDF p.8).,proposed,,
+MOR-000751,MEC-0141,,ORG-0020,operator,,,,SRC-0750,SSEN holds and pays the legacy Secure contracts (SRC-0750 PDF p.8-9).,proposed,,
+MOR-000752,MEC-0141,,ORG-0014,dispatch_platform,flexible_power,,,SRC-0752,Legacy Secure payments are calculated for providers integrated with Flexible Power (SRC-0752 PDF p.2); SSEN also plans a Flexible Power self-declaration module for Legacy-Secure availability (SRC-0015 PDF p.12).,proposed,,
+MOR-000780,MEC-0142,,ORG-0020,operator,,,,SRC-0750,SSEN holds the legacy contract (SRC-0750 PDF p.8).,proposed,,
+MOR-000781,MEC-0143,,ORG-0020,operator,,,,SRC-0750,SSEN holds the legacy contract (SRC-0750 PDF p.8).,proposed,,
+MOR-000782,MEC-0144,,ORG-0020,operator,,,,SRC-0751,SSEN is the Company under the service terms.,proposed,,

@@ -127,3 +127,18 @@ Applied 2026-12-15, tag `r071`, backup `research/backups/2026-12-15-pre-r071/`. 
 - **Q11 [judgement]** MEC-0094..0103 Peak Reduction requirement 608.47 MW kept with qualifier "not additive"; its tendered volumes not stored (they duplicate SU and VAOU).
 - **Q12 [judgement]** MEC-0094..0103 `aggregation_level` not filled (optional new code `constraint_management_zone` not applied).
 
+## R-072 · SSEN Distribution flexibility services (MEC-0104..0109, new MEC-0140..0144)
+Applied 2026-12-15, tag `r072`, backup `research/backups/2026-12-15-pre-r072/`. Main drafts plus `optional/legacy_dynamic_restore` and `optional/emergency_flex` (merged with `scripts/merge_options.py`).
+
+- **Q1 [judgement]** MEC-0104..0109 Drafts accepted: 3 new sources, 184+ citations, 15 eligibility rows, 26 parameter values, 1 milestone, 3 roles.
+- **Q2 [gap]** MEC-0104 OU-2 kept `live` with no `status_as_of`: listed in the statement, but SSEN says it is not procuring post-fault services and the September 2025 tender contracted 0 MW (stored). Revisit after R-165.
+- **Q3 [gap]** MEC-0104..0109 Family direction left `both`: no source gives one (only a scheduling example suggests `up`).
+- **Q4 [judgement]** MEC-0107 Day-ahead SU sub-market left `live` although the statement calls it a pilot (regular rounds planned for 2026/27).
+- **Q5 [judgement, structure]** MEC-0140/0141 New rows: LMA Interim Payment (non-standard) and Secure (the statement's "Legacy-Secure"). Validator X4 forces a nearest standard product on the LMA variant, so `su` is recorded as a weak, inferred match (said in the definition). Consider relaxing X4.
+- **Q6 [judgement]** MEC-0142/0143/0144 New rows for legacy Dynamic and Restore (same 2025/26 evidence as Secure) and SSEN's opt-in Emergency Flex service (new variant code `ssen_emergency_flex`).
+- **Q7 [structure]** MEC-0140 New codes LK_UNIT `gbp_per_household` and LK_DSO_PRODUCT_VARIANT `ssen_lma_interim_payment`; GBP 120 per household stored as `rate` (medium: unclear whether all three bids were accepted at that price).
+- **Q8 [gap]** MEC-0104..0109 `pricing_rule`, `min_capacity_mw` and contract-length bands left blank (R-165).
+- **Q9 [judgement]** MEC-0107 SU contracted MW mapped to the season-ahead and day-ahead sub-markets, medium confidence.
+- **Q10 [judgement]** MEC-0104..0109 Settlement parameters dated `as_of_date` 2026-07-01 from the service terms' file name (the PDF has no issue date).
+- **[gap]** MEC-0105 SAOU: the text puts it in long-term rounds, Figure 6 only in monthly short-term rounds; recorded in notes, no value changed.
+

@@ -1,0 +1,5 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-000585,MEC-0142,generation,provider,yes,Providers with legacy contracts integrated with the Flexible Power platform (SRC-0752 PDF p.2); no difference between generator and demand-reduction sites in payment (PDF p.4).,,proposed,,
+ELG-000586,MEC-0142,demand,provider,yes,Providers with legacy contracts integrated with the Flexible Power platform (SRC-0752 PDF p.2); no difference between generator and demand-reduction sites in payment (PDF p.4).,,proposed,,
+ELG-000587,MEC-0143,generation,provider,yes,Providers with legacy contracts integrated with the Flexible Power platform (SRC-0752 PDF p.2); no difference between generator and demand-reduction sites in payment (PDF p.4).,,proposed,,
+ELG-000588,MEC-0143,demand,provider,yes,Providers with legacy contracts integrated with the Flexible Power platform (SRC-0752 PDF p.2); no difference between generator and demand-reduction sites in payment (PDF p.4).,,proposed,,

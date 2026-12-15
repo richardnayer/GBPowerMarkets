@@ -1,0 +1,15 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-006930,mechanism,MEC-0144,*,SRC-0751,PDF p.31-32 (Table 1) and p.45-46 (section 3.10.2),supports,high,"Emergency Flex is an opt-in, last-resort service: at short notice SSEN instructs all opted-in providers in the region to deliver at the same time; it is a bespoke fixed-rate Operational Utilisation with a 15-minute notification window."
+CIT-006931,mechanism,MEC-0144,status,SRC-0751,PDF p.31-32,supports,medium,"Listed in Table 1 of the July 2026 service terms; whether it has been used or tendered is not stated, so `live` means ""offered in the current terms"" (medium)."
+CIT-006932,mechanism,MEC-0144,category,SRC-0751,PDF p.45,context,low,"Described as a last resort for network emergencies; the constraint type is not stated (thermal_constraint is the database default, low)."
+CIT-006933,mechanism,MEC-0144,standard_variant,SRC-0751,PDF p.45,supports,high,Bespoke payment of an OU with a 15-minute notification window; new variant code ssen_emergency_flex.
+CIT-006934,description,MEC-0144,summary_paragraph,SRC-0751,PDF p.32 (Table 1) and p.45-46 (section 3.10.2),supports,high,"Opt-in, 15-minute notification, fixed rate linked to IIS, 12.5 percent of weekly customer interruption costs."
+CIT-006935,market_info,MEC-0144,pricing_rule,SRC-0751,"PDF p.32 (Table 1, Tariffs: ""Utilisation (Fixed Rate)"") and p.45-46",supports,high,Fixed-rate payment set by SSEN.
+CIT-006936,market_info,MEC-0144,utilisation_payment,SRC-0751,PDF p.32,supports,high,Tariff is utilisation at a fixed rate; no availability payment.
+CIT-006937,market_info,MEC-0144,market_structure,SRC-0751,PDF p.45,supports,medium,SSEN instructs opted-in providers; it is the only buyer.
+CIT-006938,market_info,MEC-0144,notes,SRC-0751,PDF p.45-46,supports,high,"Opt-in route, payment basis, instruction mode."
+CIT-006939,technical,MEC-0144,max_time_to_full_delivery_s,SRC-0751,PDF p.32 (Table 1) and p.45,supports,medium,15-minute utilisation instruction notification; the terms call it an OU with a 15-minute notification window (medium: notice is not strictly a response time).
+CIT-006940,technical,MEC-0144,dispatcher,SRC-0751,PDF p.32 and p.53,supports,high,SSEN instructs all opted-in providers; email and phone.
+CIT-006941,technical,MEC-0144,dispatch_method,SRC-0751,PDF p.32 and p.53,supports,high,Instruction by email and phone.
+CIT-006942,mechanism_org_role,MOR-000782,*,SRC-0751,PDF p.45,supports,high,SSEN instructs and pays the service.
+CIT-006943,parameter_values,PAR-000782,value,SRC-0751,PDF p.45-46 (section 3.10.2),supports,high,12.5 percent applied to weekly customer interruption costs.

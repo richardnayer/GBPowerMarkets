@@ -1,0 +1,2 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000240,MEC-0107,SUB-000060,launched,2025-11-01,month,actual,SRC-0750,"SSEN launched its day-ahead markets (a pilot) in November 2025. The 2025/26 day-ahead rounds in the report's Table 4 were SAOU (DA) zones, while the 2026/27 plan lists SU (DA); the market launched, not one product.",proposed,,

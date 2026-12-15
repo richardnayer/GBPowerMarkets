@@ -1,0 +1,15 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000057,notes,,"OU is not in the 2026/27 tendering plan (SRC-0015 PDF p.8, Figure 6); in 2025/26 three EHV OU requirements were in the September 2025 long-term round and 0 MW was contracted (SRC-0750 PDF p.6, p.9). The ""long-term"" label has no support for OU in 2026/27."
+SUB-000058,notes,,"The statement says long-term rounds use SAOU for within-year and month-ahead requirements (SRC-0015 PDF p.4), but Figure 6 shows only VAOU and SU in the May, September and January long-term rounds and SAOU (DA) in the monthly short-term rounds (PDF p.8). SSEN is reviewing the VAOU and SAOU mix for long-term markets (PDF p.6)."
+SUB-000059,procurement_frequency,,monthly
+SUB-000059,procurement_lead_time,,P1M
+SUB-000059,status_as_of,,2026-12-15
+SUB-000059,notes,,"Monthly short-term SAOU (DA) bidding rounds from September 2026 to March 2027 (SRC-0015 PDF p.8, Figure 6); eight monthly rounds ran from August 2025 to March 2026 (SRC-0750 PDF p.7). Month-ahead rounds cover a forecast shortfall for the coming month (SRC-0015 PDF p.4). Results are published the day after the round closes (PDF p.17). The lead time P1M follows the ""month ahead"" label. Baseline is not required before bidding for SAOU (DA) (PDF p.16)."
+SUB-000060,procurement_frequency,,ad_hoc
+SUB-000060,procurement_lead_time,,P1D
+SUB-000060,status_as_of,,2026-12-15
+SUB-000060,notes,,"Day-ahead SU covers the next day's forecast shortfall; rounds are held as required between September and March (SRC-0015 PDF p.3, p.5, p.8). SSEN launched day-ahead markets in November 2025, the second DSO to do so, and describes them as a pilot to scale and move to business as usual in 2026/27 (SRC-0015 PDF p.3, p.18; SRC-0750 PDF p.7, p.13). Pilot timings in 2025/26: open 10:00, close 12:00, cleared by 13:30 for dispatch the next day; 16 rounds ran in 2025/26 (SRC-0750 PDF p.7). Results at the end of the week of the tender, normally Friday (SRC-0015 PDF p.17). A baseline is mandatory before bidding (PDF p.16). The 2025/26 day-ahead rounds in Table 4 of the report were SAOU (DA) zones."
+SUB-000061,status_as_of,,2026-12-15
+SUB-000061,notes,,"SU is bought in the long-term rounds (May, September and January) for HV and LV requirements a season ahead of need (SRC-0015 PDF p.4, p.8, p.10-11); the requirement table is by season (winter, autumn/spring, summer; Table 4). Figure 6 labels it ""SU (MA)"", which the statement does not define; the text says ""season ahead"", which this row follows."
+SUB-000062,status_as_of,,2026-12-15
+SUB-000062,notes,,"VAOU (WA) is bought in the long-term rounds (May, September and January) for EHV requirements one to three years ahead of need, with requirements listed up to 2029/30 (SRC-0015 PDF p.6 Figure 5, p.8, p.10). The third round (January) adds new EHV requirements for delivery in 2029/30 and new LV requirements for 2027/28 (PDF p.8). SSEN is reviewing the VAOU and SAOU mix for long-term markets (PDF p.6)."
