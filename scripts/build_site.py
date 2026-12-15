@@ -440,6 +440,26 @@ def market_page(d, mid):
         sections.append(("Products, rounds and sub-markets", '<table class="data"><tr><th>Name</th><th>Type</th><th>Contract length</th>'
                          '<th>Delivery</th><th>Status</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
 
+    # Delivery windows (R-140)
+    try:
+        wins = d.q("select * from delivery_window where mechanism_id=? and coalesce(record_status,'')<>'deprecated' "
+                   "order by coalesce(valid_from,''), start_time", (mid,))
+    except sqlite3.OperationalError:
+        wins = []
+    if wins:
+        rows = []
+        for w in wins:
+            sec = "Delivery windows"
+            end = w["end_time"] + (" next day" if str(w["end_offset_days"] or "") == "1" else "")
+            cite = page.row_cite("delivery_window", w["window_id"], sec, w["window_name"])
+            valid = " to ".join(x for x in [w["valid_from"] or "", w["valid_to"] or ""] if x)
+            sub = sub_names.get(w["sub_market_id"], w["sub_market_id"] or "") if subs else (w["sub_market_id"] or "")
+            rows.append(f"<tr><td>{esc(w['window_name'])}{cite}</td><td>{esc(w['start_time'])} to {esc(end)}</td>"
+                        f"<td>{esc(w['days_applicable'] or 'every day')}</td><td>{esc(valid)}</td><td>{esc(sub)}</td>"
+                        f"<td class='small'>{esc(w['notes'] or '')}</td></tr>")
+        sections.append(("Delivery windows", '<table class="data"><tr><th>Window</th><th>Time (UK)</th><th>Days</th>'
+                         '<th>Valid</th><th>Sub-market</th><th>Notes</th></tr>' + "".join(rows) + "</table>"))
+
     # Order types
     ots = d.q("select * from order_types where mechanism_id=? order by order_type_id", (mid,))
     if ots:
@@ -576,7 +596,7 @@ def market_page(d, mid):
     comp = compare_section(d, mid, prefix="")
     if comp:
         sections.append(("Compared with similar markets", comp))
-    order = ["Technical requirements", "How it is traded and paid", "Order types", "Scheme design",
+    order = ["Technical requirements", "How it is traded and paid", "Delivery windows", "Order types", "Scheme design",
              "How the charge works", "Contract specification", "Who can take part",
              "Products, rounds and sub-markets", "Prices, rates and limits", "Compared with similar markets",
              "History", "Related markets", "Organisations"]

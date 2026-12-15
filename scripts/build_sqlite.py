@@ -589,6 +589,7 @@ ORDER BY p.code"""
                                                               ('scheme_info', 'mechanism_id'),
                                                               ('charge_info', 'mechanism_id'),
                                                               ('milestone', 'milestone_id'),
+                                                              ('delivery_window', 'window_id'),
                                                               ('mechanism_org_role', 'role_id'))))
     views['vh_record_mechanism'] += ("\nUNION ALL\nSELECT 'mechanism_relationship', relationship_id, "
                                      "from_mechanism_id FROM mechanism_relationship")
@@ -639,7 +640,8 @@ ORDER BY c.citation_id"""
     # carries no such detail). The mechanism comes from vh_record_mechanism (blank for organisations).
     rec_parts = []
     for t, pk in (('parameter_values', 'parameter_value_id'), ('mechanism_relationship', 'relationship_id'),
-                  ('mechanism_org_role', 'role_id'), ('organisations', 'org_id'), ('milestone', 'milestone_id')):
+                  ('mechanism_org_role', 'role_id'), ('organisations', 'org_id'), ('milestone', 'milestone_id'),
+                  ('delivery_window', 'window_id')):
         rec_parts.append(f"SELECT '{t}' AS table_name, {pk} AS record_key, 'source_id' AS field_name, source_id,"
                          f" 'record source' AS origin, NULL AS citation_id, NULL AS support, NULL AS confidence,"
                          f" NULL AS locator, NULL AS note FROM {t} WHERE source_id IS NOT NULL")
@@ -781,7 +783,7 @@ def build(csv_dir, out_path, export_dir=None, log=print):
                             ('v_all_citations', len(tables['citations'].records)
                              + sum(len(tables[t].records) for t in ('parameter_values', 'mechanism_relationship',
                                                                      'mechanism_org_role', 'organisations',
-                                                                     'milestone')))):
+                                                                     'milestone', 'delivery_window')))):
             nv = con.execute(f'SELECT COUNT(*) FROM {vname}').fetchone()[0]
             if nv != want:
                 raise BuildError(f'{vname} has {nv} rows but {want} were expected: '

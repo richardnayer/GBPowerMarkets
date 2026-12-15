@@ -2711,3 +2711,15 @@ CIT-004632,mechanism_org_role,MOR-000146,*,SRC-0012,PDF p.10,supports,high,April
 CIT-004633,mechanism_org_role,MOR-000155,*,SRC-0012,PDF p.10,supports,high,April 2026 statement confirms: Piclo Flex is used for dispatch and settlement (an end-to-end platform). No change.
 CIT-004634,mechanism_org_role,MOR-000140,*,SRC-0551,PDF p.6,context,medium,"The 2025/26 statement says dispatch and settlement then ran on the ""Flexible Power platform"" while a platform tender was under way, so the Piclo Flex dispatch role is current for 2026/27 and may not hold for 2025/26. No change made."
 CIT-004635,mechanism_org_role,MOR-000160,*,SRC-0012,PDF p.10,context,high,"Outage-support dispatch (MEC-0082) is within day by telephone, so there is no dispatch_platform role for it; none is added."
+CIT-003960,delivery_window,DWN-000001,*,SRC-0450,PDF p.12,supports,high,Night: 00:00 to 04:00.
+CIT-003961,delivery_window,DWN-000002,*,SRC-0450,PDF p.12,supports,high,Morning: 08:00 to 12:00.
+CIT-003962,delivery_window,DWN-000003,*,SRC-0450,PDF p.12,supports,high,Afternoon: 12:00 to 16:00.
+CIT-003963,delivery_window,DWN-000004,*,SRC-0450,PDF p.12,supports,high,Evening: 16:00 to 20:00.
+CIT-003964,delivery_window,DWN-000005,*,SRC-0450,PDF p.13,supports,high,Window 1: 00:00 to 08:00.
+CIT-003965,delivery_window,DWN-000006,*,SRC-0450,PDF p.13,supports,high,Window 2: 08:00 to 16:00.
+CIT-003966,delivery_window,DWN-000007,*,SRC-0450,PDF p.13,supports,high,Window 3: 16:00 to 24:00.
+CIT-003967,delivery_window,DWN-000008,*,SRC-0550,Tender NPg26308 service windows,supports,high,Midday (June 2026 tender NPg26308): 11:00 to 13:30 (weekdays).
+CIT-003968,delivery_window,DWN-000009,*,SRC-0550,Tender NPg26308 service windows,supports,high,Evening (June 2026 tender NPg26308): 16:30 to 19:30 (weekdays).
+CIT-003969,delivery_window,DWN-000010,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: morning: 06:00 to 10:30.
+CIT-003970,delivery_window,DWN-000011,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: midday: 10:30 to 15:00.
+CIT-003971,delivery_window,DWN-000012,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: evening: 15:00 to 21:00.

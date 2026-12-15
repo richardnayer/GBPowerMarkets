@@ -106,6 +106,8 @@ Import use (for example by the R-018 SQLite build):
   table = read_table(WorkingTree(), pkg, resource)           # Table: header, rows, records, typed
     X29 market_info rolling gate closure (R-131): gate_closure_lead_minutes is a whole number >= 1 and is not
         combined with gate_closure_time or gate_closure_offset_days.
+    X30 delivery_window (R-140): mechanism not deprecated; sub_market_id belongs to it; end after start
+        unless end_offset_days is 1 (then not over 24 hours); valid_to not before valid_from (error)
 """
 import argparse
 import csv
@@ -126,7 +128,7 @@ BOM = b'\xef\xbb\xbf'
 REQUIRE_BOM = True            # project convention (R-001 Question 6): every CSV starts with a BOM
 SUPPORTED_TYPES = {'string', 'integer', 'number', 'boolean', 'date', 'time', 'datetime', 'year',
                    'duration', 'list', 'any'}
-ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC|REL)-[0-9]{4}|(?:MOR|CIT|CHG|SUB|PAR|ORD|ELG|MIL)-[0-9]{6})\b')
+ID_TOKEN = re.compile(r'\b(?:(?:MEC|ORG|SRC|REL)-[0-9]{4}|(?:MOR|CIT|CHG|SUB|PAR|ORD|ELG|MIL|DWN)-[0-9]{6})\b')
 # X10: free-text columns that keep historical text verbatim, and polymorphic key columns checked by X14/X18
 X10_SKIP = {'change_log': {'old_value', 'new_value', 'reason', 'record_key'}, 'citations': {'record_key'}}
 RECORD_COLUMNS = ('record_status', 'last_verified_date', 'last_verified_by')
@@ -918,6 +920,31 @@ def cross_table_rules(tables, report):
                 elif off != '1' and _mins(en) <= _mins(st):
                     report.error(scope, 'X28 delivery window', f'{where}: end {en} is not after start {st}; '
                                  'a window that crosses midnight needs delivery_window_end_offset_days 1')
+
+        # X30 delivery windows (R-140)
+        if ok('delivery_window'):
+            def _m(t):
+                return int(t[:2]) * 60 + int(t[3:5])
+            subs = {r['sub_market_id']: r['mechanism_id'] for r in tables['sub_market'].records} if ok('sub_market') else {}
+            deprecated = {r['mechanism_id'] for r in tables['mechanism'].records if r.get('record_status') == 'deprecated'}
+            for r in tables['delivery_window'].records:
+                wid, m = r['window_id'], r['mechanism_id']
+                if m in deprecated:
+                    report.error(scope, 'X30 delivery window', f'{wid}: belongs to deprecated mechanism {m}')
+                if r.get('sub_market_id') and subs.get(r['sub_market_id']) not in (None, m):
+                    report.error(scope, 'X30 delivery window', f'{wid}: {r["sub_market_id"]} is not a sub-market of {m}')
+                st, en, off = r.get('start_time', ''), r.get('end_time', ''), r.get('end_offset_days', '')
+                if off not in ('', '0', '1'):
+                    report.error(scope, 'X30 delivery window', f'{wid}: offset {off!r} must be 0 or 1')
+                elif len(st) == 5 and len(en) == 5:
+                    if off == '1' and _m(en) > _m(st):
+                        report.error(scope, 'X30 delivery window', f'{wid}: {st} to {en} next day is over 24 hours')
+                    elif off != '1' and _m(en) <= _m(st):
+                        report.error(scope, 'X30 delivery window', f'{wid}: end {en} is not after start {st}; a window '
+                                     'that crosses midnight needs end_offset_days 1')
+                vf, vt = r.get('valid_from', ''), r.get('valid_to', '')
+                if vf and vt and vt < vf:
+                    report.error(scope, 'X30 delivery window', f'{wid}: valid_to {vt} is before valid_from {vf}')
 
         # X29 rolling gate closure (R-131)
         if ok('market_info'):

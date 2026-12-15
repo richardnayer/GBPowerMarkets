@@ -1,0 +1,13 @@
+﻿window_id,mechanism_id,sub_market_id,window_name,start_time,end_time,end_offset_days,days_applicable,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+DWN-000001,MEC-0072,,Night,00:00,04:00,,,,,SRC-0450,,proposed,,
+DWN-000002,MEC-0072,,Morning,08:00,12:00,,,,,SRC-0450,,proposed,,
+DWN-000003,MEC-0072,,Afternoon,12:00,16:00,,,,,SRC-0450,,proposed,,
+DWN-000004,MEC-0072,,Evening,16:00,20:00,,,,,SRC-0450,The source lists four fixed 4-hour windows; 04:00-08:00 and 20:00-24:00 are not among them.,proposed,,
+DWN-000005,MEC-0068,,Window 1,00:00,08:00,,,,,SRC-0450,,proposed,,
+DWN-000006,MEC-0068,,Window 2,08:00,16:00,,,,,SRC-0450,,proposed,,
+DWN-000007,MEC-0068,,Window 3,16:00,24:00,,,,,SRC-0450,,proposed,,
+DWN-000008,MEC-0082,,Midday (June 2026 tender NPg26308),11:00,13:30,,weekdays,,,SRC-0550,Windows of one planned-outage tender; other tenders set their own.,proposed,,
+DWN-000009,MEC-0082,,Evening (June 2026 tender NPg26308),16:30,19:30,,weekdays,,,SRC-0550,Windows of one planned-outage tender; other tenders set their own.,proposed,,
+DWN-000010,MEC-0012,,Linked block: morning,06:00,10:30,,,2026-02-24,,SRC-0301,Positive SR Flexible Group under the Linking Notice (transitional; end to be notified by NESO). Also SRC-0292 PDF p.13.,proposed,,
+DWN-000011,MEC-0012,,Linked block: midday,10:30,15:00,,,2026-02-24,,SRC-0301,As the morning block.,proposed,,
+DWN-000012,MEC-0012,,Linked block: evening,15:00,21:00,,,2026-02-24,,SRC-0301,As the morning block.,proposed,,

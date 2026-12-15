@@ -96,3 +96,8 @@ Applied 2026-12-15, tag `r069`, backup `research/backups/2026-12-15-pre-r069/`. 
 - **Q10 [judgement, structure]** MEC-0077/0080 Parallel SAOU_WA and FlexAdvance competitions stored as `coupled_with` (loose fit, as R-068 Q8).
 - **Q11 [structure, deferred]** MEC-0075..0082 Service windows per zone not stored; need the `delivery_window` table (R-140).
 
+## R-140 · Delivery window table
+Applied 2026-12-15 by `scripts/apply_r140.py`, backup `research/backups/2026-12-15-pre-r140/`.
+
+- **[structure]** MEC-0012/0068/0072/0082 New table DELIVERY_WINDOW (validator X30), back-filled with 12 windows already cited in notes: NGED SU four windows, NGED OU_15 three windows, NPg June 2026 outage tender two weekday windows, Positive SR three linked blocks (from 24 February 2026). EFA block times not back-filled (times not quoted in stored citations).
+
