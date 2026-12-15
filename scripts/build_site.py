@@ -727,6 +727,12 @@ def category_members(d, cat):
 def compare_section(d, mid, prefix=""):
     m = d.mechs[mid]
     peers = category_members(d, m["category"])
+    intro = "others in the same category"
+    if m.get("standard_variant"):
+        same = [p for p in peers if d.mechs[p].get("standard_variant") == m["standard_variant"]]
+        if len(same) >= 2:
+            peers = same
+            intro = "the same standard product from other network operators"
     if len(peers) > 14:
         peers = [p for p in peers if d.mechs[p]["mechanism_class"] == m["mechanism_class"]]
     if len(peers) > 14:
@@ -738,7 +744,7 @@ def compare_section(d, mid, prefix=""):
     if not t:
         return ""
     cat = d.lk["lk_category"].get(m["category"], (m["category"], ""))[0]
-    return (f'<p>Key features of this market beside others in the same category ({esc(cat)}). '
+    return (f'<p>Key features of this market beside {intro} ({esc(cat)}). '
             f'<a href="../compare-{esc(m["category"])}.html">All {esc(cat).lower()} markets compared</a>.</p>' + t)
 
 
