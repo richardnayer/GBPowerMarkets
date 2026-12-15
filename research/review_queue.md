@@ -101,3 +101,13 @@ Applied 2026-12-15 by `scripts/apply_r140.py`, backup `research/backups/2026-12-
 
 - **[structure]** MEC-0012/0068/0072/0082 New table DELIVERY_WINDOW (validator X30), back-filled with 12 windows already cited in notes: NGED SU four windows, NGED OU_15 three windows, NPg June 2026 outage tender two weekday windows, Positive SR three linked blocks (from 24 February 2026). EFA block times not back-filled (times not quoted in stored citations).
 
+## R-067 · Capacity Market auction history (MEC-0029)
+Applied 2026-12-15, tag `r067`, backup `research/backups/2026-12-15-pre-r067/`. Approved drafts plus the two Transitional Arrangements milestones, renumbered MIL-000260/261 and CIT-005623/5624. All 22 clearing prices agree with Ofgem's 2025/26 history tables (checked by the agent).
+
+- **Q1 [judgement]** MEC-0029 The two TA auction milestones applied with renumbered IDs.
+- **Q2 [judgement]** MEC-0029 New closed sub-markets for the one-off T-3 (SUB-000350), Early Auction (SUB-000351) and Transitional Arrangements (SUB-000352), rather than qualifiers on T-1/T-4.
+- **Q3 [gap]** MEC-0029 The February 2022 auctions' volumes are Ofgem's rounded figures (42.4 GW, 4.996 GW), medium confidence; exact MW under R-156.
+- **Q4 [judgement]** MEC-0029 Auction milestone date = the day the clearing round closed (as MIL-000040/41); opening day in the note. Ofgem's table 1 date for the first T-4 (2 Jan 2015) is the report date; 18 Dec 2014 used.
+- **Q5 [gap]** MEC-0029 Pre-2023 Auction Monitor reports (DECC/BEIS) stored with publisher DESNZ (ORG-0007); repoint under R-145.
+- **Q6 [judgement]** MEC-0029 The three one-off sub-markets set `closed` (medium confidence, Ofgem history tables).
+

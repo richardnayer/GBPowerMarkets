@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-15 · R-067 · Apply Capacity Market auction history (main session)
+**Outcome:** done
+**Summary:** Applied R-067: 22 auctions before 2026 (70 parameter values, 22 milestones, 3 one-off sub-markets, 27 sources, 125 citations). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.
+**Proposal:** research/proposals/2026-12-15-R-067-capacity-market-auction-history.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-067 · Capacity Market auction history (MEC-0029)
+**Outcome:** done, pending review (CSV/ untouched; dry-run passes, validator 0 errors, 12 warnings, none new).
+**Summary:** Drafted 22 pre-2026 auctions (T-4 2014 to 2024, one T-3, T-1 2017 to 2024, the Early Auction and two TA auctions) as 70 parameter values (clearing price and capacity awarded for all; target and GBP 75 price cap where an Ofgem report states them), 20 `auction_held` milestones, 3 closed sub-markets for the one-off auction types (SUB-000350..352), 27 sources (Deloitte Auction Monitor reports on GOV.UK, Ofgem annual reports) and 123 citations. All 22 prices agree with Ofgem's history tables. Two TA milestones are in optional/ (milestone range was 20 ids). The two February 2022 auctions have no monitor report on GOV.UK, so their volumes are Ofgem-rounded.
+**Proposal:** research/proposals/2026-12-15-R-067-capacity-market-auction-history.md (drafts research/drafts/R-067/, builder build_r067.py)
+**Sources consulted:** GOV.UK Auction Monitor report pages (T-4 2014 to 2028/29, T-3, T-1 2018/19 to 2025/26, Early Auction, TA 2016 and 2017); Ofgem annual reports on the operation of the Capacity Market 2017/18, 2018/19, 2020/21 and 2021/22, 2022/23, 2023/24, 2024/25, 2025/26
+**Open questions for human:** six, in the proposal (TA milestone ids, new sub-markets, rounded Ofgem volumes, auction date convention, publisher DESNZ, status closed).
+**Suggested new backlog items:** R-156 (missing targets, caps and exact volumes), R-157 (agreement lengths and capex thresholds before 2026)
+
 ## 2026-12-15 · R-069 · Apply Northern Powergrid flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-069 main drafts (136 citations, 15 parameter values, 12 eligibility rows, FlexAdvance market and technical rows, family direction up, SUB-000032 moved to MEC-0075). Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.

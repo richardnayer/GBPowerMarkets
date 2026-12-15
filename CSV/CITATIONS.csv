@@ -2723,3 +2723,128 @@ CIT-003968,delivery_window,DWN-000009,*,SRC-0550,Tender NPg26308 service windows
 CIT-003969,delivery_window,DWN-000010,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: morning: 06:00 to 10:30.
 CIT-003970,delivery_window,DWN-000011,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: midday: 10:30 to 15:00.
 CIT-003971,delivery_window,DWN-000012,*,SRC-0301,PDF p.1 (paragraph 1),supports,high,Linked block: evening: 15:00 to 21:00.
+CIT-005500,parameter_values,PAR-000600,value,SRC-0650,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 19.40 per kW per year, T-4 auction for delivery year 2018/19."
+CIT-005501,parameter_values,PAR-000600,as_of_date,SRC-0650,Clearing round close time,supports,high,Auction concluded on 2014-12-18.
+CIT-005502,parameter_values,PAR-000601,value,SRC-0650,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 49258.938 MW.
+CIT-005503,milestone,MIL-000200,milestone_date,SRC-0650,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2014-12-18.
+CIT-005504,parameter_values,PAR-000602,value,SRC-0651,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 18.00 per kW per year, T-4 auction for delivery year 2019/20."
+CIT-005505,parameter_values,PAR-000602,as_of_date,SRC-0651,Clearing round close time,supports,high,Auction concluded on 2015-12-10.
+CIT-005506,parameter_values,PAR-000603,value,SRC-0651,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 46353.569 MW.
+CIT-005507,milestone,MIL-000201,milestone_date,SRC-0651,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2015-12-10.
+CIT-005508,parameter_values,PAR-000604,value,SRC-0652,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 22.50 per kW per year, T-4 auction for delivery year 2020/21."
+CIT-005509,parameter_values,PAR-000604,as_of_date,SRC-0652,Clearing round close time,supports,high,Auction concluded on 2016-12-09.
+CIT-005510,parameter_values,PAR-000605,value,SRC-0652,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 52425.302 MW.
+CIT-005511,milestone,MIL-000202,milestone_date,SRC-0652,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2016-12-09.
+CIT-005512,parameter_values,PAR-000606,value,SRC-0653,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 8.40 per kW per year, T-4 auction for delivery year 2021/22."
+CIT-005513,parameter_values,PAR-000606,as_of_date,SRC-0653,Clearing round close time,supports,high,Auction concluded on 2018-02-08.
+CIT-005514,parameter_values,PAR-000607,value,SRC-0653,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 50410.119 MW.
+CIT-005515,milestone,MIL-000203,milestone_date,SRC-0653,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2018-02-08.
+CIT-005516,parameter_values,PAR-000608,value,SRC-0656,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 6.44 per kW per year, T-3 auction for delivery year 2022/23."
+CIT-005517,parameter_values,PAR-000608,as_of_date,SRC-0656,Clearing round close time,supports,high,Auction concluded on 2020-01-31.
+CIT-005518,parameter_values,PAR-000609,value,SRC-0656,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 45058.832 MW.
+CIT-005519,milestone,MIL-000204,milestone_date,SRC-0656,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2020-01-31.
+CIT-005520,parameter_values,PAR-000610,value,SRC-0658,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 15.97 per kW per year, T-4 auction for delivery year 2023/24."
+CIT-005521,parameter_values,PAR-000610,as_of_date,SRC-0658,Clearing round close time,supports,high,Auction concluded on 2020-03-06.
+CIT-005522,parameter_values,PAR-000611,value,SRC-0658,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 43748.988 MW.
+CIT-005523,milestone,MIL-000205,milestone_date,SRC-0658,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2020-03-06.
+CIT-005524,parameter_values,PAR-000612,value,SRC-0660,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 18.00 per kW per year, T-4 auction for delivery year 2024/25."
+CIT-005525,parameter_values,PAR-000612,as_of_date,SRC-0660,Clearing round close time,supports,high,Auction concluded on 2021-03-10.
+CIT-005526,parameter_values,PAR-000613,value,SRC-0660,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 40819.895 MW.
+CIT-005527,milestone,MIL-000206,milestone_date,SRC-0660,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2021-03-10.
+CIT-005528,parameter_values,PAR-000614,value,SRC-0672,"paras 4.26 and 4.27 (price, volume); date from the 2025/26 report table 1",supports,high,"Clearing price GBP 30.59 per kW per year, T-4 auction for delivery year 2025/26."
+CIT-005529,parameter_values,PAR-000614,as_of_date,SRC-0676,Table 1 or 2 (conclusion date),supports,medium,Auction concluded on 2022-02-22.
+CIT-005530,parameter_values,PAR-000615,value,SRC-0672,"paras 4.26 and 4.27 (price, volume); date from the 2025/26 report table 1",supports,medium,Capacity awarded: 42.4 GW as rounded by Ofgem.
+CIT-005531,milestone,MIL-000207,milestone_date,SRC-0676,Table 1 or 2,supports,medium,Auction concluded on 2022-02-22.
+CIT-005532,parameter_values,PAR-000616,value,SRC-0661,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 63.00 per kW per year, T-4 auction for delivery year 2026/27."
+CIT-005533,parameter_values,PAR-000616,as_of_date,SRC-0661,Clearing round close time,supports,high,Auction concluded on 2023-02-21.
+CIT-005534,parameter_values,PAR-000617,value,SRC-0661,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 43000.955 MW.
+CIT-005535,milestone,MIL-000208,milestone_date,SRC-0661,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2023-02-21.
+CIT-005536,parameter_values,PAR-000618,value,SRC-0663,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 65.00 per kW per year, T-4 auction for delivery year 2027/28."
+CIT-005537,parameter_values,PAR-000618,as_of_date,SRC-0663,Clearing round close time,supports,high,Auction concluded on 2024-02-27.
+CIT-005538,parameter_values,PAR-000619,value,SRC-0663,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 42830.829 MW.
+CIT-005539,milestone,MIL-000209,milestone_date,SRC-0663,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2024-02-27.
+CIT-005540,parameter_values,PAR-000620,value,SRC-0665,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 60.00 per kW per year, T-4 auction for delivery year 2028/29."
+CIT-005541,parameter_values,PAR-000620,as_of_date,SRC-0665,Clearing round close time,supports,high,Auction concluded on 2025-03-11.
+CIT-005542,parameter_values,PAR-000621,value,SRC-0665,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 43055.073 MW.
+CIT-005543,milestone,MIL-000210,milestone_date,SRC-0665,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2025-03-11.
+CIT-005544,parameter_values,PAR-000622,value,SRC-0654,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 6.00 per kW per year, T-1 auction for delivery year 2018/19."
+CIT-005545,parameter_values,PAR-000622,as_of_date,SRC-0654,Clearing round close time,supports,high,Auction concluded on 2018-02-01.
+CIT-005546,parameter_values,PAR-000623,value,SRC-0654,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 5782.892 MW.
+CIT-005547,milestone,MIL-000211,milestone_date,SRC-0654,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2018-02-01.
+CIT-005548,parameter_values,PAR-000624,value,SRC-0655,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 0.77 per kW per year, T-1 auction for delivery year 2019/20."
+CIT-005549,parameter_values,PAR-000624,as_of_date,SRC-0655,Clearing round close time,supports,high,Auction concluded on 2019-06-12.
+CIT-005550,parameter_values,PAR-000625,value,SRC-0655,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 3626.196 MW.
+CIT-005551,milestone,MIL-000212,milestone_date,SRC-0655,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2019-06-12.
+CIT-005552,parameter_values,PAR-000626,value,SRC-0657,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 1.00 per kW per year, T-1 auction for delivery year 2020/21."
+CIT-005553,parameter_values,PAR-000626,as_of_date,SRC-0657,Clearing round close time,supports,high,Auction concluded on 2020-02-07.
+CIT-005554,parameter_values,PAR-000627,value,SRC-0657,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 1024.409 MW.
+CIT-005555,milestone,MIL-000213,milestone_date,SRC-0657,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2020-02-07.
+CIT-005556,parameter_values,PAR-000628,value,SRC-0659,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 45.00 per kW per year, T-1 auction for delivery year 2021/22."
+CIT-005557,parameter_values,PAR-000628,as_of_date,SRC-0659,Clearing round close time,supports,high,Auction concluded on 2021-03-02.
+CIT-005558,parameter_values,PAR-000629,value,SRC-0659,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 2252.116 MW.
+CIT-005559,milestone,MIL-000214,milestone_date,SRC-0659,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2021-03-02.
+CIT-005560,parameter_values,PAR-000630,value,SRC-0672,paras 4.40 and 4.41; date from the 2025/26 report table 2,supports,high,"Clearing price GBP 75.00 per kW per year, T-1 auction for delivery year 2022/23."
+CIT-005561,parameter_values,PAR-000630,as_of_date,SRC-0676,Table 1 or 2 (conclusion date),supports,medium,Auction concluded on 2022-02-15.
+CIT-005562,parameter_values,PAR-000631,value,SRC-0672,paras 4.40 and 4.41; date from the 2025/26 report table 2,supports,medium,Capacity awarded: 4.996 GW as rounded by Ofgem.
+CIT-005563,milestone,MIL-000215,milestone_date,SRC-0676,Table 1 or 2,supports,medium,Auction concluded on 2022-02-15.
+CIT-005564,parameter_values,PAR-000632,value,SRC-0662,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 60.00 per kW per year, T-1 auction for delivery year 2023/24."
+CIT-005565,parameter_values,PAR-000632,as_of_date,SRC-0662,Clearing round close time,supports,high,Auction concluded on 2023-02-14.
+CIT-005566,parameter_values,PAR-000633,value,SRC-0662,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 5782.777 MW.
+CIT-005567,milestone,MIL-000216,milestone_date,SRC-0662,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2023-02-14.
+CIT-005568,parameter_values,PAR-000634,value,SRC-0664,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 35.79 per kW per year, T-1 auction for delivery year 2024/25."
+CIT-005569,parameter_values,PAR-000634,as_of_date,SRC-0664,Clearing round close time,supports,high,Auction concluded on 2024-02-20.
+CIT-005570,parameter_values,PAR-000635,value,SRC-0664,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 7639.609 MW.
+CIT-005571,milestone,MIL-000217,milestone_date,SRC-0664,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2024-02-20.
+CIT-005572,parameter_values,PAR-000636,value,SRC-0666,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 20.00 per kW per year, T-1 auction for delivery year 2025/26."
+CIT-005573,parameter_values,PAR-000636,as_of_date,SRC-0666,Clearing round close time,supports,high,Auction concluded on 2025-03-05.
+CIT-005574,parameter_values,PAR-000637,value,SRC-0666,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 7936.289 MW.
+CIT-005575,milestone,MIL-000218,milestone_date,SRC-0666,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2025-03-05.
+CIT-005576,parameter_values,PAR-000638,value,SRC-0667,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 6.95 per kW per year, Early Auction auction for delivery year 2017/18."
+CIT-005577,parameter_values,PAR-000638,as_of_date,SRC-0667,Clearing round close time,supports,high,Auction concluded on 2017-02-03.
+CIT-005578,parameter_values,PAR-000639,value,SRC-0667,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 54433.634 MW.
+CIT-005579,milestone,MIL-000219,milestone_date,SRC-0667,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2017-02-03.
+CIT-005580,parameter_values,PAR-000640,value,SRC-0668,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 27.50 per kW per year, Transitional Arrangements auction for delivery year 2016/17."
+CIT-005581,parameter_values,PAR-000640,as_of_date,SRC-0668,Clearing round close time,supports,high,Auction concluded on 2016-01-27.
+CIT-005582,parameter_values,PAR-000641,value,SRC-0668,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 802.710 MW.
+CIT-005583,parameter_values,PAR-000642,value,SRC-0669,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,"Clearing price GBP 45.00 per kW per year, Transitional Arrangements auction for delivery year 2017/18."
+CIT-005584,parameter_values,PAR-000642,as_of_date,SRC-0669,Clearing round close time,supports,high,Auction concluded on 2017-03-22.
+CIT-005585,parameter_values,PAR-000643,value,SRC-0669,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Capacity awarded: 312.171 MW.
+CIT-005586,parameter_values,PAR-000644,value,SRC-0670,para 3.1,supports,high,Final target volume for the 2017 T-4 auction.
+CIT-005587,parameter_values,PAR-000645,value,SRC-0672,para 3.6,supports,high,Target level of capacity for the March 2021 T-4 auction.
+CIT-005588,parameter_values,PAR-000646,value,SRC-0672,para 3.28,supports,high,Target level of capacity for the February 2022 T-4 auction.
+CIT-005589,parameter_values,PAR-000647,value,SRC-0673,para 3.6,supports,high,Target level of capacity for the February 2023 T-4 auction.
+CIT-005590,parameter_values,PAR-000648,value,SRC-0674,para 3.5,supports,high,Target level of capacity for the February 2024 T-4 auction.
+CIT-005591,parameter_values,PAR-000649,value,SRC-0675,para 3.5,supports,high,Central target capacity for the March 2025 T-4 auction.
+CIT-005592,parameter_values,PAR-000650,value,SRC-0670,para 4.1,supports,high,Final target volume for the 2017 T-1 auction.
+CIT-005593,parameter_values,PAR-000651,value,SRC-0671,para 3.7,supports,high,"Target capacity for the 2018 T-1 auction (3,684 MW)."
+CIT-005594,parameter_values,PAR-000652,value,SRC-0672,para 3.17,supports,high,Target level of capacity for the March 2021 T-1 auction.
+CIT-005595,parameter_values,PAR-000653,value,SRC-0672,para 4.41,supports,high,"Target set by the Secretary of State on 21 January 2022 (originally 4.5 GW, then 4.7 GW)."
+CIT-005596,parameter_values,PAR-000654,value,SRC-0673,para 3.16,supports,high,Target level of capacity for the February 2023 T-1 auction.
+CIT-005597,parameter_values,PAR-000655,value,SRC-0674,para 3.16,supports,high,Target level of capacity for the February 2024 T-1 auction.
+CIT-005598,parameter_values,PAR-000656,value,SRC-0675,para 3.16,supports,high,Target level of capacity for the March 2025 T-1 auction.
+CIT-005599,parameter_values,PAR-000657,value,SRC-0670,para 3.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005600,parameter_values,PAR-000658,value,SRC-0670,para 4.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005601,parameter_values,PAR-000659,value,SRC-0671,para 4.2,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005602,parameter_values,PAR-000660,value,SRC-0672,para 4.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005603,parameter_values,PAR-000661,value,SRC-0672,para 4.15,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005604,parameter_values,PAR-000662,value,SRC-0672,para 4.26,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005605,parameter_values,PAR-000663,value,SRC-0672,para 4.40,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005606,parameter_values,PAR-000664,value,SRC-0673,para 4.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005607,parameter_values,PAR-000665,value,SRC-0673,para 4.16,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005608,parameter_values,PAR-000666,value,SRC-0674,para 4.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005609,parameter_values,PAR-000667,value,SRC-0674,para 4.16,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005610,parameter_values,PAR-000668,value,SRC-0675,para 4.1,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005611,parameter_values,PAR-000669,value,SRC-0675,para 4.15,supports,high,Auction price cap GBP 75 per kW per year.
+CIT-005612,sub_market,SUB-000350,name,SRC-0656,title,supports,high,"Report is for the 2019 three-years-ahead (T-3) auction, delivery year 2022/23."
+CIT-005613,sub_market,SUB-000350,procurement_lead_time,SRC-0656,title,supports,high,Three years ahead of the delivery year.
+CIT-005614,sub_market,SUB-000350,status,SRC-0676,para 1.20 and table 1,supports,medium,Only one T-3 auction listed (delivery year 2022/23); none after.
+CIT-005615,sub_market,SUB-000350,notes,SRC-0676,para 1.20,supports,high,The 2018 T-4 auction was suspended and a T-3 auction scheduled in its place for 2022/23.
+CIT-005616,sub_market,SUB-000351,name,SRC-0667,title,supports,high,Report names the Early Auction (EA).
+CIT-005617,sub_market,SUB-000351,status,SRC-0676,para 1.23 and table 4,supports,medium,"One Early Auction, held 2017 for 2017/18."
+CIT-005618,sub_market,SUB-000351,notes,SRC-0676,para 1.23,supports,high,Introduced by BEIS in 2017 as an additional one-year-ahead auction for 2017/18.
+CIT-005619,sub_market,SUB-000351,notes,SRC-0667,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction started 31 January 2017; clearing round closed 3 February 2017.
+CIT-005620,sub_market,SUB-000352,name,SRC-0668,title,supports,high,Report is for the Transitional Arrangements (TA) auction 2016.
+CIT-005621,sub_market,SUB-000352,status,SRC-0676,para 1.22 and table 3,supports,medium,Two TA auctions listed (2016/17 and 2017/18); none since.
+CIT-005622,sub_market,SUB-000352,notes,SRC-0676,para 1.22,supports,high,Purpose: targeted support for DSR before full delivery in 2018/19.
+CIT-005623,milestone,MIL-000260,milestone_date,SRC-0668,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2016-01-27.
+CIT-005624,milestone,MIL-000261,milestone_date,SRC-0669,Confirmation of the list of Bidders to be awarded Capacity Agreements,supports,high,Auction concluded on 2017-03-22.
