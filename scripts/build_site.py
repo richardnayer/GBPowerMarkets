@@ -335,7 +335,8 @@ def combine_gate(d, page, row):
     if not t:
         return "Gate closure", None, members
     off = row.get("gate_closure_offset_days")
-    day = "" if off in (None, "", 0) else f"D-{int(off)} " if int(off) > 0 else f"D+{-int(off)} "
+    # gate_closure_offset_days is relative to the delivery day D: -1 = the day before (D-1), 0 = the day itself.
+    day = "" if off in (None, "") else f"D{int(off):+d} " if int(off) else "D "
     tz = row.get("gate_closure_time_zone") or ""
     return "Gate closure", esc(f"{day}{t} {tz}".strip()), members
 
@@ -692,7 +693,7 @@ def compare_cell(d, table, mid, field):
             return f"{r['gate_closure_lead_minutes']} min before delivery", "gate_closure_lead_minutes" in cites
         if r.get("gate_closure_time"):
             off = r.get("gate_closure_offset_days")
-            day = f"D{int(off):+d} " if off not in (None, "", 0) else ""
+            day = f"D{int(off):+d} " if off not in (None, "", 0) else ("D " if off == 0 else "")
             return f"{day}{r['gate_closure_time']}", "gate_closure_time" in cites
         return None
     v = r.get(field)
