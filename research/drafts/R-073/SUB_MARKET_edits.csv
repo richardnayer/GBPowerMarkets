@@ -1,0 +1,19 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000063,external_code,,SAOU
+SUB-000063,direction,,up
+SUB-000063,procurement_frequency,,seasonal
+SUB-000063,status_as_of,,2026-12-15
+SUB-000063,notes,,"Contracts are awarded in the long-term tenders (two a year, April and October). The provider commits availability in contracted seasons and windows and is paid an availability fee; utilisation is confirmed in the day-ahead auctions, where SAOU holders may lower their utilisation price up to an agreed cap (SRC-0016 PDF p.6, p.8; SRC-0800 PDF p.6). The ""Day Ahead"" in the name refers to that day-ahead utilisation instruction. Bids must be for whole service windows and delivery seasons, summer and winter are independent bids, and a portfolio may bid for SAOU or LTSU but not both (SRC-0800 PDF p.14-15). TR14 contracts address constraints up to Winter 2027/28 (SRC-0016 PDF p.6). No minimum or maximum contract length is stated, so none is stored. Direction up follows the 2026/27 statement (long-term tenders cover demand reduction and generation turn-up, PDF p.3); the guidance also allows generation-constrained zones (SRC-0800 PDF p.7)."
+SUB-000064,external_code,,SU
+SUB-000064,direction,,both
+SUB-000064,procurement_lead_time,,P1D
+SUB-000064,procurement_frequency,,daily
+SUB-000064,contract_length_band,,le_day
+SUB-000064,max_contract_length,,P1D
+SUB-000064,status_as_of,,2026-12-15
+SUB-000064,notes,,"Daily utilisation-only auction on Localflex for delivery the next day: UKPN publishes requirements by 10:00, providers submit one offer (MW and GBP/MWh) per portfolio per half-hourly period until 12:00, and results are confirmed by 13:30 (SRC-0016 PDF p.13; SRC-0800 PDF p.13-14). Only operational assets may take part (SRC-0800 PDF p.12). From 2026/27 the auctions also cover demand turn-up and generation turn-down in areas with abundant distributed generation (SRC-0016 PDF p.3); that is why direction is both. More than 500 auctions and over 11 GWh dispatched since April 2024 across 68 zones (PDF p.6, p.8). The 12:00 gate closure is from the May 2025 guidance and the March 2024 webinar; the 2026 statement confirms only the 10:00 and 13:30 times."
+SUB-000065,external_code,,LTSU
+SUB-000065,direction,,up
+SUB-000065,procurement_frequency,,seasonal
+SUB-000065,status_as_of,,2026-12-15
+SUB-000065,notes,,"Long-term Scheduled Utilisation: the provider commits to reduce demand (or increase generation) in contracted windows and is paid only a utilisation fee, with no regular dispatch instruction (SRC-0016 PDF p.6; SRC-0800 PDF p.5-6). Introduced in October 2024 (Tender Round 11) to replace Peak Reduction (SRC-0800 PDF p.3). For low-voltage constraints UKPN sets a fixed price per kW rather than taking bids (SRC-0016 PDF p.14; see PARAMETER_VALUES). Awarded in the same two tenders a year as SAOU. A performance factor with a 5 percent grace factor and multiplier 3 applies to the utilisation payment (SRC-0800 PDF p.19). The example bid assessment in Appendix B shows contract rows one winter at a time (1 December to 11 March); no contract length is stated, so none is stored."

@@ -1,0 +1,3 @@
+﻿milestone_id,mechanism_id,sub_market_id,milestone_type,milestone_date,date_precision,date_status,source_id,notes,record_status,last_verified_date,last_verified_by
+MIL-000270,MEC-0111,SUB-000064,launched,2024-04-01,month,actual,SRC-0016,"UKPN day-ahead SU auctions began in April 2024 (first day of the month stored): the statement counts dispatch through day-ahead utilisation since April 2024, and the launch webinar (27 March 2024) put the first auctions at end April 2024 (SRC-0801 slides 10 and 25).",proposed,,
+MIL-000271,MEC-0111,SUB-000065,launched,2024-10-01,month,actual,SRC-0800,"Long-term Scheduled Utilisation was introduced in October 2024 (Tender Round 11, guidance v1.1) to replace Peak Reduction.",proposed,,

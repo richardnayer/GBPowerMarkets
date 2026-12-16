@@ -1,2 +1,3 @@
 ﻿code,label,definition,source_id
 maximise_social_welfare,Maximise social welfare,"The clearing algorithm chooses the accepted orders that give the largest total surplus: what the accepted buyers were willing to pay minus what the accepted sellers asked, over the accepted volumes.",SRC-0046
+minimise_procurement_cost,Minimise procurement cost,"A single buyer clears its auction by choosing the accepted offers that meet the required volume at the lowest total cost, rejecting offers above a maximum price; there are no buy-side bids, so the objective is not social welfare (UK Power Networks long-term and day-ahead flexibility auctions).",SRC-0016

@@ -1,0 +1,14 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0110,market_structure,,single_buyer
+MEC-0110,co_optimised,,yes
+MEC-0110,market_objective,,minimise_procurement_cost
+MEC-0111,market_structure,,single_buyer
+MEC-0111,co_optimised,,yes
+MEC-0111,market_objective,,minimise_procurement_cost
+MEC-0111,gate_closure_offset_days,,-1
+MEC-0111,gate_closure_time,,12:00
+MEC-0111,min_trading_period_minutes,,30
+MEC-0111,max_trading_period_minutes,,30
+MEC-0111,pricing_rule,,pay_as_bid
+MEC-0110,notes,,"SAOU awards are made in two long-term tenders a year on EPEX SPOT Localflex (TR14 launched April 2026, TR15 October 2026; SRC-0016 PDF p.3-6, p.14). Offers are assessed on value, volume and budget with site-specific ceiling prices set from the value of deferred reinforcement (PDF p.12, p.14); the long-term tender is cleared by minimising cost, rejecting offers above the maximum price and bids under 10 kW (SRC-0800 PDF p.15). A provider may bid SAOU or LTSU for a portfolio, not both (SRC-0800 PDF p.15). The utilisation part is cleared with the other day-ahead bids, and SAOU and day-ahead SU are dispatched in order of increasing utilisation price (SRC-0016 PDF p.8, p.14). The availability fee is paid for all periods available and is reduced by a monthly performance factor (SRC-0800 PDF p.18). Whether long-term offers are paid as bid is not stated, so pricing_rule is left blank. Availability payment unit: the guidance gives GBP/MW/h (SRC-0800 PDF p.5), but Appendix C of the March 2026 statement shows GBP/MWh (PDF p.23), which looks like a slip; the FMR-PD value is kept. UKPN also runs ad hoc tenders for planned outages (pre- or post-fault) and a voltage-management trial; these use the same products and have no row (R-170)."
+MEC-0111,notes,,"Long-term (LTSU) and day-ahead SU share this family. Day-ahead: requirements published by 10:00, offers per portfolio per half-hourly period until 12:00, awards by 13:30 the day before delivery (SRC-0800 PDF p.13-14; SRC-0016 PDF p.13). Pay-as-bid is the guidance label for the day-ahead competitions; long-term offers are assessed on value, volume and budget, and for LV constraints UKPN sets a fixed price per kW (SRC-0016 PDF p.14). Day-ahead offers must be at least 10 kW, with one offer per portfolio per half-hourly period. Trading period 30 minutes is the day-ahead offer period; the long-term product has no such block. UKPN is trialling SU to manage voltage excursions on the LV network (PDF p.10). Settlement uses metered half-hourly data against a baseline, with over-delivery unpaid (SRC-0800 PDF p.17-18)."

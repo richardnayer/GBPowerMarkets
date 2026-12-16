@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+minimise_procurement_cost,Minimise procurement cost,"A single buyer clears its auction by choosing the accepted offers that meet the required volume at the lowest total cost, rejecting offers above a maximum price; there are no buy-side bids, so the objective is not social welfare (UK Power Networks long-term and day-ahead flexibility auctions).",SRC-0016

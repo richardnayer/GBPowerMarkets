@@ -142,3 +142,18 @@ Applied 2026-12-15, tag `r072`, backup `research/backups/2026-12-15-pre-r072/`. 
 - **Q10 [judgement]** MEC-0104..0109 Settlement parameters dated `as_of_date` 2026-07-01 from the service terms' file name (the PDF has no issue date).
 - **[gap]** MEC-0105 SAOU: the text puts it in long-term rounds, Figure 6 only in monthly short-term rounds; recorded in notes, no value changed.
 
+## R-073 · UK Power Networks flexibility services (MEC-0110..0111)
+Applied 2026-12-16, tag `r073`, backup `research/backups/2026-12-16-pre-r073/`. Main drafts only.
+
+- **Q1 [judgement]** MEC-0110/0111 Drafts accepted: 2 new sources, 106 citations, 18 sub-market edits, 13 market and 10 technical edits, 6 eligibility rows, 5 parameter values, 2 milestones, 1 relationship.
+- **Q2 [gap]** MEC-0111 Day-ahead gate closure 12:00 D-1 and `pay_as_bid` from the May 2025 guidance and 2024 webinar; the 2026 statement confirms only other times. Medium confidence; recheck under R-169.
+- **Q3 [structure]** MEC-0111 Family `pricing_rule` `pay_as_bid` (day ahead) although long-term LV tenders use a fixed price (~GBP 70/kW/year, new LK_PARAMETER code `fixed_price`); a sub-market-level pricing rule would need a structure change.
+- **Q4 [structure]** MEC-0110/0111 New codes `minimise_procurement_cost` (market objective) and `fixed_price` (parameter).
+- **Q5 [judgement]** MEC-0110 Family direction stays `both` (guidance allows generation-constrained zones); sub-markets SAOU and LTSU `up`, day-ahead SU `both`.
+- **Q6 [judgement]** MEC-0111 Day-ahead SU band `le_day`, max P1D, medium confidence; long-term contract lengths blank ("multi-year" only).
+- **Q7 [gap]** MEC-0110/0111 TR14/TR15 planned round milestones not added (dates passed, unconfirmed; R-168).
+- **Q8 [judgement]** MEC-0111 Worked-example service window 07:00-20:30 not stored as a delivery window.
+- **Q9 [judgement]** MEC-0110/0111 `min_capacity_mw` 0.01 and `delivery_duration_minutes` 30 from minimum bid values.
+- **Q10 [judgement]** MEC-0110/0111 Grace factor 5% and performance multiplier 3 (multiplier medium: guidance says "3% Penalisation Multiplier"; settlement agreement not read).
+- **[gap]** MEC-0110 Availability unit kept GBP/MW/h (guidance, FMR-PD) with a low-confidence contradicting citation to the statement's Appendix C (GBP/MWh).
+

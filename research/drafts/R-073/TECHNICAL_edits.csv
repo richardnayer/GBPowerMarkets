@@ -1,0 +1,11 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0110,min_capacity_mw,,0.01
+MEC-0110,delivery_duration_minutes,,30
+MEC-0110,dispatcher,,operator
+MEC-0110,dispatch_method,,operator_instruction
+MEC-0111,min_capacity_mw,,0.01
+MEC-0111,delivery_duration_minutes,,30
+MEC-0111,dispatcher,,operator
+MEC-0111,dispatch_method,,operator_instruction
+MEC-0110,notes,,"Availability is requested by UKPN and accepted at trade, cannot be refined or changed afterwards, and utilisation is instructed operationally day ahead (SRC-0016 PDF p.23). Utilisation is continuous with no response time and no payment during response (PDF p.23). min_capacity_mw 0.01 is the 10 kW minimum portfolio capacity per zone (SRC-0800 PDF p.7), and delivery_duration_minutes 30 is the minimum run time, not a fixed duration. Baselines are technology based: zero baseline for storage and schedulable generation, recent history (average of four eligible days) for commercial demand response, fixed profiles for home EVs and heat pumps (SRC-0800 PDF p.20-21). Time-variable availability volumes are not allowed (SRC-0016 PDF p.23)."
+MEC-0111,notes,,"Utilisation is fixed at trade: a long-term contract sets the windows, and a day-ahead auction award is instructed the day before (SRC-0016 PDF p.23-24). Time-variable utilisation volumes are allowed and partial utilisation instruction is possible (PDF p.24). Day-ahead baselines include last observation or meter-before/after for intermittent generation, zero baseline for storage and schedulable generation turn-up, recent history for commercial demand response (SRC-0800 PDF p.20-21). min_capacity_mw 0.01 is the 10 kW minimum portfolio capacity per zone; delivery_duration_minutes 30 is the minimum run time."

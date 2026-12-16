@@ -1,0 +1,2 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0260,MEC-0110,MEC-0111,co_optimised_with,,,SRC-0016,"The day-ahead market is cleared automatically by published logic that co-optimises across day-ahead bids and the availability contracts from long-term auctions; SAOU and SU utilisation are dispatched together in order of increasing utilisation price (PDF p.3, p.8, p.14; SRC-0800 PDF p.6).",proposed,,

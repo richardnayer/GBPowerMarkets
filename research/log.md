@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-073 · Apply UK Power Networks flexibility services (main session)
+**Outcome:** done
+**Summary:** Applied R-073 main drafts (106 citations, sub-market, market and technical edits, 5 parameter values, 2 milestones). This completes the per-DNO items R-068..R-073. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-15-R-073-ukpn-dso-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-15 · R-073 · DSO details: UK Power Networks (MEC-0110..0111)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new; no lookup duplicates after R-071/R-072).
+**Summary:** Cited and extended the two UKPN family rows and three sub-markets from the March 2026 statement (read in full with Appendix C) plus two new UKPN sources, the Participation Guidance v1.2 (SRC-0800) and the day-ahead launch webinar (SRC-0801). Added 106 citations, 18 sub-market edits (codes, directions, frequency, day-ahead lead time and band), market and technical values (single buyer, co-optimised, 12:00 gate closure, pay-as-bid day ahead, 10 kW and 30 minute minimums, operator dispatch), 6 eligibility rows, 5 parameter values (grace factor 5 percent, multiplier 3, LV fixed price GBP 70/kW/year), 2 milestones and a co_optimised_with link. Flagged a GBP/MWh versus GBP/MW/h availability unit discrepancy.
+**Proposal:** research/proposals/2026-12-15-R-073-ukpn-dso-details.md (drafts research/drafts/R-073/, builder build_r073.py)
+**Sources consulted:** Ofgem procurement statements ZIP (UKPN statement), https://files.dso.ukpowernetworks.co.uk/app/uploads/2024/10/Participation-Guidance-V1.2.pdf, https://files.dso.ukpowernetworks.co.uk/app/uploads/2024/04/Day-Ahead-Webinar-Slides-27.03.24.pdf
+**Open questions for human:** ten, in the proposal (gate closure and pay-as-bid recency, mixed pricing, new codes, directions, optional TR milestones and example window).
+**Suggested new backlog items:** R-168 (TR rounds and zones), R-169 (current guidance and clearing logic), R-170 (UKPN products without a row), R-171 (dispatch volumes)
+
 ## 2026-12-15 · R-072 · Apply SSEN Distribution flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-072 with the legacy Dynamic/Restore and Emergency Flex options: new mechanism rows MEC-0140..0144, settlement parameters from the July 2026 service terms, 2025/26 and 2026/27 volumes. Decisions logged in research/review_queue.md. Validator 0 errors, 12 warnings.

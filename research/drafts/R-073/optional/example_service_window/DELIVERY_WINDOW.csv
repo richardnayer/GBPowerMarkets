@@ -1,0 +1,2 @@
+﻿window_id,mechanism_id,sub_market_id,window_name,start_time,end_time,end_offset_days,days_applicable,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+DWN-000100,MEC-0110,SUB-000063,Example service window (Appendix B bid assessment),07:00,20:30,,,2021-12-01,2026-03-11,SRC-0016,"Service window shown for every bid in the Appendix B worked example (the Secure SAOU service at one zone, winters 1 December to 11 March, 2021/22 to 2025/26). Windows are set per tender and zone, so this is an example, not a standard window.",proposed,,

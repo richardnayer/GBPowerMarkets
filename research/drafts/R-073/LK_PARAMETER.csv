@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+fixed_price,Fixed price,"A price the buyer sets in advance and pays as stated, which providers accept rather than bid (UK Power Networks: a fixed price per kW per year for flexibility at low-voltage constraints, currently around GBP 70/kW/year). Use the unit for the basis.",SRC-0016
