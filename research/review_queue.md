@@ -188,3 +188,13 @@ Applied 2026-12-16, tag `r078`, backup `research/backups/2026-12-16-pre-r078/`. 
 - **Q6 [judgement]** MEC-0040/0047/0054 European Commodity Clearing AG added as ORG-0080 with 3 clearing-house roles.
 - **[gap]** MEC-0054 TB2 year horizon: specification says 10 years, an earlier note cites 6 from a webinar (R-179); MIL-000036 launch stays `planned`.
 
+## R-080 · NESO contract lengths, EFA blocks and clearing prices (MEC-0001..0016)
+Applied 2026-12-16, tag `r080`, backup `research/backups/2026-12-16-pre-r080/`.
+
+- **Q1 [judgement]** MEC-0001..0006 Monthly average clearing prices (August and September 2026) stored on both the High and Low rows of DC, DM and DR, with a qualifier: NESO's report does not split them.
+- **Q2 [gap]** MEC-0001..0006 Unit GBP/MW/h (Response Procurement Rules para 7.2.5), although the Monthly Balancing Cost Report prints "GBP/MWh"; medium confidence, noted on each row.
+- **Q3 [structure, deferred]** MEC-0001..0015 Only monthly averages stated in report text stored; a design for clearing-price time series is R-192, back-fill R-193.
+- **Q4 [judgement]** MEC-0001..0006/0009 EFA blocks 2 to 6 derived from the stated rule (six consecutive four-hour windows from 23:00); EFA 1 (23:00-03:00) is stated directly. EFA 2..6 citations are medium.
+- **Q5 [judgement]** MEC-0016 STOR auction-window sub-market added with status `closed` (last auction 30 March 2026).
+- **[judgement]** MEC-0001..0016 One `auction_window` sub-market per service: 4-hour contracts for response and Static FFR, 30-minute contracts for QR, SR and BR, daily contracts for STOR.
+

@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-080 · Apply NESO contract lengths, EFA blocks and clearing prices (main session)
+**Outcome:** done
+**Summary:** Applied R-080: 14 auction-window sub-markets, 42 EFA-block delivery windows, 12 monthly average clearing prices, 2 sources, 161 citations. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-16-R-080-neso-contract-lengths-and-clearing-prices.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-16 · R-080 · Contract lengths and clearing prices for NESO services
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new).
+**Summary:** Drafted 14 SUB_MARKET rows (daily auction windows for DC/DM/DR, Static FFR, QR, SR, BR and closed STOR), 42 DELIVERY_WINDOW rows for the six EFA blocks, 12 monthly average clearing prices (Aug and Sep 2026, NESO Monthly Balancing Cost Reports), 2 SOURCES and 161 citations. NESO publishes no administered price limits (notified in writing), so none are stored.
+**Proposal:** research/proposals/2026-12-16-R-080-neso-contract-lengths-and-clearing-prices.md
+**Sources consulted:** https://www.neso.energy/august-2026-monthly-balancing-cost-report ; https://www.neso.energy/september-2026-monthly-balancing-cost-report ; NESO documents 378246, 378266, 369921, 378251, 384306, 372476, 276606, 303546; STOR page
+**Open questions for human:** five, with recommendations, in the proposal.
+**Suggested new backlog items:** R-192, R-193, R-194, R-195
+
 ## 2026-12-16 · R-078 · Apply EEX GB power futures details (main session)
 **Outcome:** done
 **Summary:** Applied R-078: 3 INSTRUMENT_INFO rows, ECC (ORG-0080) with 3 clearing roles, 15 listed-maturity values, 2 peak sub-markets deprecated, venue-neutral load-shape definitions, 167 citations. Decisions logged in research/review_queue.md.
