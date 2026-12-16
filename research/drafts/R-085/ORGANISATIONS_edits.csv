@@ -1,0 +1,4 @@
+﻿org_id,field,old_value,new_value
+ORG-0007,valid_from,,2023-02-07
+ORG-0007,predecessor_org_id,,ORG-0106
+ORG-0007,notes,"UK ministerial department (SRC-0024). Publishes the CfD and Capacity Market policy pages (SRC-0021, SRC-0022) and tasked Ofgem with the LDES cap and floor regime (SRC-0023). Creation date not recorded: not checked in this run.","UK ministerial department (SRC-0024). Publishes the CfD and Capacity Market policy pages (SRC-0021, SRC-0022) and tasked Ofgem with the LDES cap and floor regime (SRC-0023). Created when the Prime Minister announced the new departments on 7 February 2023 (SRC-1153); the GOV.UK page for DESNZ was first published that day. Took over the energy portfolio of BEIS (ORG-0106), whose other functions went to DSIT and DBT."

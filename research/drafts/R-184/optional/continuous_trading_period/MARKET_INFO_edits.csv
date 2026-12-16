@@ -1,0 +1,3 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0061,min_trading_period_minutes,,30
+MEC-0061,max_trading_period_minutes,,60

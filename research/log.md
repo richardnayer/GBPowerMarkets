@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-184 · Re-check EPEX GB rows (MEC-0057..0061) and Nord Pool GB continuous (MEC-0066)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 11 warnings; merged option folders dry-run clean).
+**Summary:** The EPEX February 2026 trading brochure downloads directly from its old URL and repeats every GB value that rested on the 2024 brochure (gate closures 09:20 / 15:30 / 17:30 / 08:00, results times, limits, 15-minute continuous lead time), so citations and description/notes wording were refreshed and statuses stay `live`. No source newer than February 2026 could be read for MEC-0057, 0058, 0060, 0061 (MEC-0059 live as of 2026-12-14 already). MEC-0066: Nord Pool General Terms (17 Feb 2025) list the GB Continuous Intraday Market but nothing shows it trading, so it stays `live` with blank status_as_of and low-confidence citations. MEC-0061 description corrected: GB also has 60-minute contracts.
+**Proposal:** research/proposals/2026-12-16-R-184-epex-nordpool-gb-recheck.md (drafts research/drafts/R-184/, builder build_r184.py)
+**Sources consulted:** EPEX February 2026 brochure PDF; Nord Pool General Terms 17.02.2025, Intraday Market Regulations Sept 2025, Intraday trading page, mid-year review 2026 (no text layer); local manual sources (block parameters, GB DAA 1 results). epexspot.com web pages 403 or reset.
+**Open questions for human:** three, with recommendations, in the proposal (status_as_of bump, MEC-0061 trading period, MEC-0066 status_as_of).
+**Suggested new backlog items:** R-204 (EPEX auction rules for pricing rule and auction type), R-205 (late-2026 evidence for GB intraday auctions and Nord Pool GB continuous)
+
+## 2026-12-16 · R-085 / R-145 · Operator roles for the R-064 schemes; DECC, BEIS and NGET organisations
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 6 warnings, none new; optional folders dry-run clean).
+**Summary:** Added operator roles for MEC-0113, 0114, 0115 (LCCC), MEC-0124 (six DNO groups) and MEC-0129 (ESC), and an AR2 delivery-body role for the new ORG-0107 National Grid Electricity Transmission plc. Added DECC (ORG-0105) and BEIS (ORG-0106) with dates and predecessor links, gave DESNZ a start date and predecessor, and repointed the publisher of 29 sources (8 to DECC, 21 to BEIS). MEC-0121 and MEC-0122 have no body named in any source; rates were not drafted (left to R-045/050/051).
+**Proposal:** research/proposals/2026-12-16-R-085-roles-and-decc-beis.md (drafts research/drafts/R-085/, builder build_r085.py)
+**Sources consulted:** GOV.UK organisation pages (DECC, BEIS, DESNZ) and content API; BEIS Consumer-Funded Policies Report Nov 2016; BEIS Annual Report 2022-23; Companies House 02366977; HPC CfD (Nov 2022 copy); GOV.UK Sizewell C RAB page; DPA standard terms Nov 2022; Ofgem OFG1164 guidance; SI 2014/3354 reg 6; SI 2014/2011 regs 2 and 4; CfD AR1/AR2/AR3 notices and AR1 outcome; WCfD consultation and H2P factsheet. LCCC website returned 403 (added to manual_sources).
+**Open questions for human:** seven, each with a recommendation, in the proposal.
+**Suggested new backlog items:** R-196, R-197, R-198, R-199
+
 ## 2026-12-16 · R-099 · Re-check unconfirmed statuses and cite core fields (MEC-0018, 0019, 0033, 0034, 0035, 0037, 0054, 0063, 0066, 0069, 0080, 0089, 0104; R-006 remainder)
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 11 warnings, none new; the three option folders dry-run clean).
 **Summary:** Re-read current primary sources for the 13 rows still `draft` or without `status_as_of`. Settled: MW Dispatch live (NESO May 2026 slides), LCM closed and MIL-000007 actual (NESO Q&A Nov 2026), EEX GB TB2 launch MIL-000036 actual, Nord Pool GB Half Hour Auction live with replacement by N2EX IDA1 planned 20 Apr 2027 (new milestone), NPg FlexAdvance live (derogation obtained), ICE UBL/UBS options launched 28 Sept 2026 (two milestones), OTC physical live as of today (DESNZ report). MEC-0034, 0066, 0069, 0089, 0104 stay unconfirmed with context citations. 87 citations (CIT-009000..009086), 12 sources (SRC-1000..1011), 3 milestones, 7 description edits; core fields cited from primary sources.

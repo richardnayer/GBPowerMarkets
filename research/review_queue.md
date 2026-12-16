@@ -220,3 +220,15 @@ Applied 2026-12-16, tag `r099`, backup `research/backups/2026-12-16-pre-r099/`. 
 - **Q5 [gap]** MEC-0069 NGED Restore `category` `thermal_constraint` kept, though Restore is post-fault; category rule for DSO families in R-186.
 - **Q6 [gap]** MEC-0034/0066/0069/0089/0104 keep `live` with no `status_as_of`: no current source confirms or contradicts (R-184, R-186, R-187).
 - **[gap]** MEC-0035/0037/0069/0089/0104 `direction` has no citation: no source states it.
+
+## R-085 · Scheme roles, DECC and BEIS (MEC-0113..0129)
+Applied 2026-12-16, tag `r085`, backup `research/backups/2026-12-16-pre-r085/`. Main drafts only.
+
+- **Q1 [judgement]** MEC-0113/0114/0115 LCCC recorded as `operator` (sources call it the counterparty that settles or collects), matching MEC-0127/0133.
+- **Q2 [judgement]** MEC-0124 DUoS operators recorded per DNO group (6 rows), not per licensee (14).
+- **Q3 [structure]** New LK_ORG_TYPE `transmission_licensee` for NGET (ORG-0107); NGET is the AR2 delivery body.
+- **Q4 [judgement]** AR3..AR6 ESO delivery-body roles not applied: MOR-000059 already names NESO for the scheme.
+- **Q5 [gap]** AR1 delivery body not recorded: the budget notice says only "National Grid, EMR Delivery Body".
+- **Q6 [judgement]** DESNZ predecessor set to BEIS (energy functions only; BEIS also split into DSIT and DBT); DECC and BEIS added as ORG-0105/0106, DECC with no formation date.
+- **Q7 [judgement]** 29 source publishers repointed to DECC (8) or BEIS (21), some at medium confidence where GOV.UK now also tags DESNZ.
+- **[gap]** MEC-0121/0122 still have no operator in any source (R-197).

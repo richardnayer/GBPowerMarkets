@@ -1,0 +1,3 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-010579,mechanism_org_role,MOR-001161,*,SRC-0507,Addressee line,supports,low,"Names 'National Grid, EMR Delivery Body' without the company."
+CIT-010580,mechanism_org_role,MOR-001161,*,SRC-0500,First paragraph,context,low,National Grid notified applicants of the AR1 outcome.
