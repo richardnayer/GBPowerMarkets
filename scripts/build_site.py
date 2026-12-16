@@ -1051,7 +1051,7 @@ def wrap(title, body, depth=0):
 <a href="{up}sources.html">Sources</a><a href="{up}organisations.html">Organisations</a>
 <a href="{up}about.html">About</a></header>
 <main>{body}</main>
-<footer>Generated from the GB Power Markets database on {TODAY}. Values are as stated by the cited sources.</footer>
+<footer>Generated from the GB Power Markets database on {TODAY}. Values are as stated by the cited sources, summarised in our own words; each cited document remains under its publisher's terms. A licence for this dataset has not yet been chosen.</footer>
 </body></html>"""
 
 

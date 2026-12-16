@@ -1,0 +1,20 @@
+DATASET ATTRIBUTION (recommended; replace [version] and [rights holder])
+
+Short form (for the site footer, README and CITATION.cff abstract):
+  GB Power Markets database, [version], [rights holder]. Licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Contains public sector information
+  licensed under the Open Government Licence v3.0.
+
+What a re-user must do (CC BY 4.0): credit the project, link the licence, say if changes were made.
+What the project asks in addition (not a licence condition): keep the source_id / citation links with any
+value you reuse, because each value is only as good as its cited source.
+
+Third-party material: the database stores facts, our own short summaries and links. It does not store
+publishers' documents, logos or data series. Each publisher's own terms still govern its documents;
+see SOURCES.reuse_terms for each source.
+
+Open Government Licence v3.0 default attribution (use as the long form where the OGL material is prominent):
+  Contains public sector information licensed under the Open Government Licence v3.0.
+Only if NESO data portal data or BMRS data is ever stored (neither is today):
+  NESO: Supported by National Energy SO Open Data.
+  Elexon: Contains BMRS data (c) Elexon Limited copyright and database right [year].

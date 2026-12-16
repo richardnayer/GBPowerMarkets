@@ -240,3 +240,12 @@ Applied 2026-12-16, tag `r184`, backup `research/backups/2026-12-16-pre-r184/`. 
 - **Q2 [judgement]** MEC-0061 continuous trading period 30 to 60 minutes stored at medium confidence; the brochure mentions block contracts without saying whether GB has them.
 - **Q3 [gap]** MEC-0066 Nord Pool GB continuous kept `live` with no `status_as_of`: in the 2025 rulebook, but no source shows trading (R-205).
 - **[gap]** MEC-0057..0061 `pricing_rule`, `auction_type` and `market_structure` have no GB primary source (R-204).
+
+## R-019 · Publication readiness: licences and reuse terms (all sources)
+Applied 2026-12-16, tag `r019`, backup `research/backups/2026-12-16-pre-r019/`. Data edits only (105 `reuse_terms`, 25 rewordings); notices drafted in `research/drafts/R-019/notices/`, not yet applied.
+
+- **Q1 [structure, open — your decision]** Licence: recommended CC BY 4.0 for data and text, MIT for code. Not adopted yet; the site carries a placeholder notice until you decide. The attribution needs a rights-holder name.
+- **Q2 [judgement, open — your decision]** Publish facts, own-word summaries and links despite restrictive terms from Elexon, ICE, Nord Pool, EEX, EPEX and ECC; the researcher recommends a takedown route and courtesy notes to Elexon, Nord Pool and ICE before going public (R-200). I have not contacted anyone.
+- **Q3 [judgement, open — your decision]** Deep links kept as citation links despite link terms from EMR Settlement, Electricity North West, Northern Powergrid and ENA.
+- **Q4 [judgement]** Quotation cap of about 15 words, no whole-sentence quotes from restricted publishers (longest stored quote today 13 words). 25 near-verbatim cells (12-17 words) reworded; the 9-11 word pairs are left for R-203.
+- **[gap]** 15 sources' terms not established (pages blocked): EPEX legal notice, SPEN, UKPN, SSEN, DCUSA, UK Parliament, Electron (R-201).
