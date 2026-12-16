@@ -54,6 +54,9 @@ LABELS = {
 
 CATEGORY_ORDER = None  # filled from lk_category order
 
+# The database's own classification and bookkeeping: shown without demanding a citation.
+EDITORIAL_FIELDS = {"mechanism_class", "category", "jurisdiction", "commodity", "status_as_of", "standard_variant"}
+
 
 def esc(x):
     return html.escape("" if x is None else str(x))
@@ -277,6 +280,9 @@ def render_value(d, page, table, key, field, value, section):
                 page.flag(section, f"<b>{esc(humanise(field))}</b>: not stated in the sources read.")
             return f'<span class="na" title="{esc(defn)}">{esc(lab)}</span>'
         return None
+    if isinstance(value, float):
+        value = int(value) if value.is_integer() else value
+        value = f"{value:g}" if isinstance(value, float) else value
     lab, defn = d.label(table, field, value)
     if field.endswith("_mechanism_id") and value in d.mechs:
         return f'<a href="{slug(value)}.html">{esc(d.mech_name(value))}</a>'
@@ -305,8 +311,13 @@ def field_table(d, page, table, row, key, section, skip=(), combine=None):
             done.update(members)
             if html_val is None:
                 continue
-            cites = "".join(page.cite(table, key, m, section, label, row.get(m), need=False)
-                            for m in members if row.get(m) not in (None, ""))
+            parts = []
+            for m in members:
+                if row.get(m) not in (None, ""):
+                    for sup in re.findall(r'<sup.*?</sup>', page.cite(table, key, m, section, label, row.get(m), need=False)):
+                        if sup not in parts:
+                            parts.append(sup)
+            cites = "".join(parts)
             if not cites:
                 cites = page.cite(table, key, members[0], section, label, "x")
             lines.append((label, html_val + cites, d.field_desc.get((table, members[0]), "")))
@@ -369,7 +380,8 @@ def market_page(d, mid):
             if f == "status_as_of" and m["status"]:
                 page.flag("Overview", "<b>Status</b>: the date it was last checked is not recorded.")
             continue
-        info.append((humanise(f), v + page.cite("mechanism", mid, f, "Overview", humanise(f), m[f])))
+        need = f not in EDITORIAL_FIELDS
+        info.append((humanise(f), v + page.cite("mechanism", mid, f, "Overview", humanise(f), m[f], need=need)))
     by_role = OrderedDict()
     for r in roles:
         if r["Valid To"] and r["Valid To"] < TODAY:
@@ -604,22 +616,31 @@ def market_page(d, mid):
     sections.sort(key=lambda x: order.index(x[0]) if x[0] in order else 99)
 
     page.finish()
-    # Points of uncertainty box
-    if page.uncertain:
+    # Points of uncertainty box; decisions awaiting review go in a collapsible list of their own
+    real = [(sec, msg) for sec, msg in page.uncertain if sec != "Pending review"]
+    review = []
+    for sec, msg in page.uncertain:
+        if sec == "Pending review" and msg not in review:
+            review.append(msg)
+    unc = ""
+    if real or review:
         grouped = OrderedDict()
-        for sec, msg in page.uncertain:
+        for sec, msg in real:
             grouped.setdefault(sec, [])
             if msg not in grouped[sec]:
                 grouped[sec].append(msg)
-        unc = ('<div class="uncertainty" id="uncertainty"><h2>Points of uncertainty</h2>'
-               "<p>What the sources read so far do not settle. Contradictions and decisions taken without "
-               "human review are listed first.</p>")
-        order = sorted(grouped, key=lambda s: (s != "Pending review", s))
-        for sec in order:
-            unc += f"<h3>{esc(sec)}</h3><ul>" + "".join(f"<li>{x}</li>" for x in grouped[sec]) + "</ul>"
+        unc = '<div class="uncertainty" id="uncertainty"><h2>Points of uncertainty</h2>'
+        if grouped:
+            unc += "<p>What the sources read so far do not settle.</p>"
+            for sec in sorted(grouped):
+                unc += f"<h3>{esc(sec)}</h3><ul>" + "".join(f"<li>{x}</li>" for x in grouped[sec]) + "</ul>"
+        else:
+            unc += "<p>No open questions from the sources read so far.</p>"
+        if review:
+            unc += (f'<details class="review"><summary>Decisions awaiting human review ({len(review)})</summary>'
+                    "<p class='small'>Judgement calls made while building the database, applied but not yet "
+                    "confirmed by a reviewer.</p><ul>" + "".join(f"<li>{x}</li>" for x in review) + "</ul></details>")
         unc += "</div>"
-    else:
-        unc = ""
 
     # References
     refs = []
@@ -642,18 +663,20 @@ def market_page(d, mid):
         toc = '<li><a href="#uncertainty">Points of uncertainty</a></li>' + toc
     toc += '<li><a href="#references">References</a></li>'
 
-    n_unc = len({msg for _, msg in page.uncertain})
-    banner = ""
+    n_unc = len({msg for _, msg in real})
+    bits = []
     if n_unc:
-        banner = (f'<div class="banner">This page has <a href="#uncertainty">{n_unc} point'
-                  f'{"s" if n_unc != 1 else ""} of uncertainty</a>.</div>')
+        bits.append(f'<a href="#uncertainty">{n_unc} point{"s" if n_unc != 1 else ""} of uncertainty</a>')
+    if review:
+        bits.append(f'<a href="#uncertainty">{len(review)} decision{"s" if len(review) != 1 else ""} awaiting review</a>')
+    banner = f'<div class="banner">This page has {" and ".join(bits)}.</div>' if bits else ""
     body = (f'<h1>{esc(m["name"])}{" (" + esc(m["acronym"]) + ")" if m["acronym"] else ""}</h1>'
             f'<div class="sub">{esc(mid)} · from the GB Power Markets database</div>{banner}'
             f"{infobox}{lead}"
             f'<div class="toc"><b>Contents</b><ol>{toc}</ol></div>{unc}'
             + "".join(f'<h2 id="{anchor(t)}">{esc(t)}</h2>{h}' for t, h in sections)
             + f'<h2 id="references">References</h2>{refs_html}')
-    stats = {"refs": len(page.refs), "uncertain": n_unc}
+    stats = {"refs": len(page.refs), "uncertain": n_unc, "review": len(review)}
     return body, stats, page.uncertain
 
 
@@ -877,6 +900,9 @@ def uncertainty_page(d, all_unc):
     out = ["<h1>Points of uncertainty</h1><p>Everything the database does not yet settle, by market. "
            "Each item links to the market page, where the citation explains the issue.</p>"]
     counts = defaultdict(int)
+    all_unc = OrderedDict((m, [(s_, x) for s_, x in v if s_ != "Pending review"]) for m, v in all_unc.items())
+    out.append('<p>Decisions taken while building the database that await human review are listed on the '
+               '<a href="review.html">review page</a>.</p>')
     for mid, items in all_unc.items():
         for sec, msg in items:
             counts[sec] += 1
@@ -891,6 +917,24 @@ def uncertainty_page(d, all_unc):
         out.append(f'<h2><a href="markets/{slug(mid)}.html#uncertainty">{esc(d.mech_name(mid))}</a></h2><ul>'
                    + "".join(f"<li><i>{esc(s)}</i>: {m}</li>" for s, m in seen) + "</ul>")
     return "".join(out).replace('href="#ref-', 'href="#ref-')
+
+
+def review_page(d, all_unc):
+    out = ["<h1>Decisions awaiting review</h1><p>Judgement calls made while building the database without a "
+           "human reviewer: values chosen between readings of a source, structure added, gaps left open. Each is "
+           "applied and can be reversed. The full list with backups is in <code>research/review_queue.md</code>.</p>"]
+    n = 0
+    for mid, items in all_unc.items():
+        rev = []
+        for sec, msg in items:
+            if sec == "Pending review" and msg not in rev:
+                rev.append(msg)
+        if rev:
+            n += len(rev)
+            out.append(f'<h2><a href="markets/{slug(mid)}.html#uncertainty">{esc(d.mech_name(mid))}</a></h2><ul>'
+                       + "".join(f"<li>{m}</li>" for m in rev) + "</ul>")
+    out.insert(1, f"<p>{n} decision entries across markets (one decision can affect several markets).</p>")
+    return "".join(out)
 
 
 def about_page(d):
@@ -912,6 +956,9 @@ Hover for the page or section and a note.</li>
 <li><span class="badge badge-draft">Draft</span> <span class="badge badge-forecast">Forecast</span>
 <span class="badge badge-planned">Planned</span> The value or date is not yet final.</li>
 </ul>
+<p>Class, category, jurisdiction, commodity and the DSO standard variant are the database's own classification,
+so they are shown without a citation unless one exists. "Status checked" is the date the status was last read
+from the source cited for the status.</p>
 <p>"Pending review" items are decisions the research process took that a human reviewer has not yet confirmed.</p>
 <h2>Build</h2>
 <table class="facts"><tr><th>Built</th><td>{esc(bi.get('built_at_utc'))}</td></tr>
@@ -967,6 +1014,8 @@ sup.cn{color:#d33;font-style:italic;font-size:.75em}
 .uncertainty h2{border:none;margin-top:.4em;font-size:1.2em}
 .uncertainty h3{margin-bottom:.2em}
 .uncertainty li{font-size:.92em;margin:.2em 0}
+details.review{margin-top:.8em;font-family:system-ui,sans-serif;font-size:.9em}
+details.review summary{cursor:pointer;font-weight:600}
 .banner{font-family:system-ui,sans-serif;font-size:.9em;background:#fef6e7;border:1px solid #fc3;padding:.3em .8em;margin-bottom:1em;display:inline-block}
 .references{font-size:.88em;line-height:1.5}
 .references li:target{background:#eaf3ff}
@@ -998,7 +1047,7 @@ def wrap(title, body, depth=0):
 <title>{esc(title)} · GB Power Markets</title>
 <link rel="stylesheet" href="{up}style.css"></head><body>
 <header><a class="brand" href="{up}index.html">GB Power Markets</a>
-<a href="{up}index.html">Markets</a><a href="{up}uncertainty.html">Uncertainty</a>
+<a href="{up}index.html">Markets</a><a href="{up}uncertainty.html">Uncertainty</a><a href="{up}review.html">Review</a>
 <a href="{up}sources.html">Sources</a><a href="{up}organisations.html">Organisations</a>
 <a href="{up}about.html">About</a></header>
 <main>{body}</main>
@@ -1042,10 +1091,12 @@ def main():
     (out / "sources.html").write_text(wrap("Sources", sources_page(d)), encoding="utf-8")
     (out / "organisations.html").write_text(wrap("Organisations", orgs_page(d)), encoding="utf-8")
     (out / "uncertainty.html").write_text(wrap("Points of uncertainty", uncertainty_page(d, all_unc)), encoding="utf-8")
+    (out / "review.html").write_text(wrap("Decisions awaiting review", review_page(d, all_unc)), encoding="utf-8")
     (out / "about.html").write_text(wrap("About", about_page(d)), encoding="utf-8")
     n_unc = sum(s["uncertain"] for s in stats.values())
+    n_rev = sum(s["review"] for s in stats.values())
     print(f"Built {out}: {len(stats)} market pages, {len(d.mechs) - len(stats)} retired stubs, "
-          f"{n_unc} points of uncertainty.")
+          f"{n_unc} points of uncertainty, {n_rev} decisions awaiting review.")
 
 
 if __name__ == "__main__":
