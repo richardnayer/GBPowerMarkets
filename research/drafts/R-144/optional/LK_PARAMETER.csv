@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+contract_budget,Overall CfD budget,"The overall budget a CfD budget notice makes available for a delivery or valuation year of an allocation round, summed over its pots. Unit gbp_million; price base as stated.",SRC-1702

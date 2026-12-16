@@ -1,0 +1,12 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-016900,parameter_values,PAR-001930,value,SRC-1752,Table 1,supports,high,"Initial 2014 T-4 target (53,300 MW recommended less 2,500 MW set aside for a T-1); replaced on 13 October 2014 by 48,600 MW."
+CIT-016901,parameter_values,PAR-001931,value,SRC-1754,Table 1a,supports,high,Initial 2015 T-4 target (47.9 GW less 2.5 GW set aside); replaced on 12 October 2015 by 44.665 GW.
+CIT-016902,parameter_values,PAR-001932,value,SRC-1756,Table 1,supports,high,"Initial 2016 T-4 target (52,600 MW total less 600 MW set aside); replaced on 27 October 2016 by 51.7 GW."
+CIT-016903,parameter_values,PAR-001933,value,SRC-1756,Table 2,supports,high,Initial early auction target (no set-aside); replaced on 27 October 2016 by 53.6 GW.
+CIT-016904,parameter_values,PAR-001934,value,SRC-1754,Table 2,supports,high,Initial first TA auction target; replaced on 12 October 2015 by 900 MW.
+CIT-016905,parameter_values,PAR-001935,value,SRC-1756,Table 3,supports,high,Initial second TA auction target; unchanged at the 22 March 2017 auction (tolerance widened).
+CIT-016906,parameter_values,PAR-001936,value,SRC-1759,Table 1 and text,supports,high,"Initial 2017 T-4 target (50,500 MW less 400 MW set aside). The value stored on PAR-000644 (49.2 GW, Ofgem) is a later figure."
+CIT-016907,parameter_values,PAR-001937,value,SRC-1759,Table 1 and text,supports,high,Initial 2017 T-1 target; the final target stored on PAR-000650 is 4.9 GW.
+CIT-016908,parameter_values,PAR-001938,value,SRC-1762,Table 1,supports,high,Target confirmed on 18 July 2019 for the planned T-3 auction; replaced on 11 December 2019 by 44 GW.
+CIT-016909,parameter_values,PAR-001939,value,SRC-1761,text above Table 1,supports,high,"Target of 44,700 MW less 1,200 MW set aside; replaced on 11 December 2019 by 43.3 GW and on 11 February 2020 by 43.1 GW."
+CIT-016910,parameter_values,PAR-001940,value,SRC-1763,parameter table,supports,high,Intermediate target; replaced on 11 February 2020 by 43.1 GW.

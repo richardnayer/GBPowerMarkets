@@ -347,3 +347,14 @@ Applied 2026-12-16, tag `r219`, backup `research/backups/2026-12-16-pre-r219/`.
 - **Q6 [judgement]** MEC-0227/0229 EII 100% exemption dated 1 April 2024 (GOV.UK says 3 April, kept as contradicts); BICS year-one window 14 December 2026 (December guidance) over 8 January 2027 (July response).
 - **Q7 [judgement]** MEC-0229 BICS bands stored as three `exemption_level` rows, using the guidance wording for the 25% boundary.
 - **Q8 [gap]** MEC-0228 EII Support Levy has no row or rate; `relieves` links to DUoS and BSUoS deferred (R-236).
+
+## R-144/R-220 · CfD round budgets, applications and dates (MEC-0031)
+Applied 2026-12-16, tag `r144`, backup `research/backups/2026-12-16-pre-r144/`. Main drafts plus the 165 overflow rows (renumbered PAR-002050..002214).
+
+- **Q1 [judgement]** MEC-0031 Overflow rows applied: AR1 to AR5 results sections B to D, AR1 budget and revision, AR6 notional, 2012-price duplicates, overall budgets.
+- **Q2 [judgement]** MEC-0031 AR7 floating offshore wind strike price changed from 216.46 to 216.49 GBP/MWh (2024 prices), per the AR7 results document; the GOV.UK news item's 216.46 kept as contradicts.
+- **Q3 [judgement]** MEC-0031 AR8 qualification outcome, notice of auction, sealed-bid window and results dates stored `planned` at medium confidence from the delivery body's indicative timetable (longest of five scenarios, the only one matching the 19 November budget notice); three have passed unconfirmed, so X25 warns (R-240).
+- **Q4 [judgement]** MEC-0031 Sealed-bid window recorded as milestone type `auction_held`.
+- **Q5 [gap]** MEC-0031 AR8 timetable PDF names no publisher and carries no licence; NESO recorded as publisher by inference.
+- **[structure]** MEC-0031 New parameters `estimated_budget_impact`, `estimated_notional_budget_impact`, `applications_value_at_asp`, `budget_minimum`, `budget_maximum`; `pot_budget` unit widened to GBP or GBP million. An `allocation_pot` table is proposed (R-243).
+- **[gap]** MEC-0031 AR8 final pot budgets not yet published (R-240).

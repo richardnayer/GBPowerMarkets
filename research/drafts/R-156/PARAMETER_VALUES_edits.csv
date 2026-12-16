@@ -1,0 +1,12 @@
+﻿parameter_value_id,field,old_value,new_value
+PAR-000615,value,42.4,42364.314
+PAR-000615,unit,gw,mw
+PAR-000615,source_id,SRC-0672,SRC-1751
+PAR-000615,notes,Cleared in round 9; volume stated as approximately 42.4 GW awarded (Ofgem rounding; no Auction Monitor report found for this auction).,Cleared in round 9 (Ofgem). Exact MW from the NESO capacity-and-cost register (Ofgem rounds it to 42.4 GW); no Auction Monitor report found.
+PAR-000631,value,4.996,4996.224
+PAR-000631,unit,gw,mw
+PAR-000631,source_id,SRC-0672,SRC-1751
+PAR-000631,notes,"Cleared in round 1 at the price cap; 4.996 GW awarded, below the 5.361 GW target because less capacity entered than the target (no Auction Monitor report found for this auction).","Cleared in round 1 at the price cap (Ofgem). Exact MW from the NESO capacity-and-cost register (Ofgem rounds it to 4.996 GW), below the 5,361 MW target; no Auction Monitor report found."
+PAR-000651,value,3684,2700
+PAR-000651,source_id,SRC-0671,SRC-1760
+PAR-000651,notes,"Target capacity for the 2018 T-1 auction (3,684 MW).","Target for the replacement T-1 auction held 11 to 12 June 2019, set by the Secretary of State on 9 May 2019. Ofgem (SRC-0671) quotes 3,684 MW as the final target; the letter and the NESO register both say 2.7 GW, so Ofgem is not used."

@@ -15,6 +15,15 @@ Entry template:
 ```
 
 ---
+## 2026-12-16 · R-144 and R-220 · CfD round budgets, applications value, round dates and the AR8 timeline
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings: 3 new X25 for planned AR8 dates that have passed; main plus optional dry-run also 0 errors).
+**Summary:** Drafted pot budgets from the AR7 and AR7a Contract Budget Notices (with the AR7 revision, 30 GW maxima, GBP 160m minimum and 295m maximum), estimated budget impact and value of applications at the administrative strike price for AR6, AR7 and AR7a, AR7 and AR7a round dates, contract lengths, and the AR8 notice of auction, sealed bid window (3 to 9 Dec 2026) and results (15 to 17 Feb 2027) as planned milestones from the indicative timeline PDF (the microsite pages return 403; a manual-source row was added). AR8 final pot budgets are not yet published. 90 main parameter values, 15 milestones, 14 sources, 5 codes, 125 citations; AR1 to AR5 and extras (165 rows) in optional/ because the PAR range was full. Found a conflict: AR7 floating offshore wind strike price 216.49 in the results document against 216.46 in the news item.
+**Proposal:** research/proposals/2026-12-16-R-144-cfd-round-budgets-dates.md (drafts research/drafts/R-144/, builder build_r144.py)
+**Sources consulted:** GOV.UK AR7, AR7a and AR8 statutory notices pages and AR7, AR7a results; AR1 budget and revision notices; AR1 to AR6 results (HTML and PDF); NESO AR8 guidance documents 383346, 383351, 383356, 383361; indicative AR8 timetable PDF; DESNZ CfD and CM scheme update 2026.
+**Open questions for human:** eight, each with a recommendation, in the proposal.
+**Suggested new backlog items:** R-240 (AR8 results and confirm the window), R-241 (AR3 to AR6 budget notices, AR1 strike prices), R-242 (AR7/AR7a results detail), R-243 (structure: pots and year flags)
+
+---
 
 ## 2026-12-16 · R-219 · Industry relief schemes and RO to Exchequer
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new).

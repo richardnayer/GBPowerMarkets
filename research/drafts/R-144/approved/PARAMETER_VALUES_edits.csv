@@ -1,0 +1,4 @@
+﻿parameter_value_id,field,old_value,new_value
+PAR-000019,value,216.46,216.49
+PAR-000019,price_base_year,,2024
+PAR-000019,notes,The source does not state the price base year.,Floating offshore wind clearing price: 216.49 in 2024 prices (155.37 in 2012 prices) per the AR7 results document (section D); the GOV.UK news item of 14 January 2026 says 216.46. Both Pot 4 projects (Erebus and Pentland) take this price.
