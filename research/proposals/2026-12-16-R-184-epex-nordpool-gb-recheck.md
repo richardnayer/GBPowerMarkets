@@ -40,3 +40,7 @@ Status: drafted 2026-12-16, pending review. CSV/ untouched. Drafts: `research/dr
 ## Not settled (follow-up)
 - market_structure, auction_type and pricing_rule (pay_as_clear, sealed_double_sided) for MEC-0057..0060 and pay_as_bid for MEC-0061 have no GB-specific primary source: the brochure does not state them (R-137 follow-up; needs the EPEX Market Rules / GB auction operational rules).
 - GB-IDA1 and GB DAA 2 (30') results pages and the EPEX trading-products page (403) still wanted in `research/manual_sources/`.
+
+## Applied
+
+Applied 2026-12-16 with `scripts/apply_research.py` (tag `r184`, backup `research/backups/2026-12-16-pre-r184/`), main drafts plus options `bump_status_as_of` and `continuous_trading_period` (built with `scripts/merge_options.py`); Q1-Q3 decided by the main session as recommended (autonomous build mode).

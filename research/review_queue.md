@@ -232,3 +232,11 @@ Applied 2026-12-16, tag `r085`, backup `research/backups/2026-12-16-pre-r085/`. 
 - **Q6 [judgement]** DESNZ predecessor set to BEIS (energy functions only; BEIS also split into DSIT and DBT); DECC and BEIS added as ORG-0105/0106, DECC with no formation date.
 - **Q7 [judgement]** 29 source publishers repointed to DECC (8) or BEIS (21), some at medium confidence where GOV.UK now also tags DESNZ.
 - **[gap]** MEC-0121/0122 still have no operator in any source (R-197).
+
+## R-184 · EPEX and Nord Pool GB re-check (MEC-0057..0066)
+Applied 2026-12-16, tag `r184`, backup `research/backups/2026-12-16-pre-r184/`. Main drafts plus options `bump_status_as_of` and `continuous_trading_period`.
+
+- **Q1 [judgement]** MEC-0057/0058/0060/0061 `status_as_of` set to 2026-12-16 on the strength of EPEX's February 2026 brochure (current edition, nothing newer readable).
+- **Q2 [judgement]** MEC-0061 continuous trading period 30 to 60 minutes stored at medium confidence; the brochure mentions block contracts without saying whether GB has them.
+- **Q3 [gap]** MEC-0066 Nord Pool GB continuous kept `live` with no `status_as_of`: in the 2025 rulebook, but no source shows trading (R-205).
+- **[gap]** MEC-0057..0061 `pricing_rule`, `auction_type` and `market_structure` have no GB primary source (R-204).
