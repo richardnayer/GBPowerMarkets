@@ -1,0 +1,11 @@
+﻿code,label,definition,source_id
+consented_claim,Consented claim,"The amount Ofgem consents a Supplier of Last Resort to claim as a Last Resort Supply Payment for one failed supplier and one fuel (an upper limit, ""up to"").",SRC-1554
+recovery_return_share,Recovery return share,"The share of any money the Supplier of Last Resort later recovers from the failed supplier's liquidation that reduces its consented claim and is repaid, with interest, to the networks.",SRC-1554
+repayment_amount,Repayment amount,A sum a supplier must repay to network operators under an Ofgem repayment direction after recovering money already funded through the levy.,SRC-1558
+licence_fee_surplus,Licence fee surplus,The amount by which the licence fee collected from the sector exceeded Ofgem's costs for a year and is returned to licensees.,SRC-1560
+minimum_charge,Minimum charge,"The least amount a charged party pays in a year, however small its share of the cost.",SRC-1559
+fixed_charge,Fixed Charge (DCC),"The monthly Fixed Charge in the DCC Charging Statement per Mandated Smart Metering System for one charging group, excluding VAT (unit gbp_per_item_month; the qualifier names the group).",SRC-1563
+ch_fixed_charge,CH Fixed Charge (DCC),"The monthly Communications Hub Fixed Charge in the DCC Charging Statement per Enrolled Smart Metering System for one charging group, excluding VAT.",SRC-1563
+alt_han_fixed_charge,Alt HAN Fixed Charge (DCC),"The monthly Alternative Home Area Network Fixed Charge in the DCC Charging Statement per smart metering system for one charging group, excluding VAT.",SRC-1563
+required_revenue,Required Revenue,"The total forecast cost of DCC that Ofgem determines under the licence for a price control period, which DCC may recover through Service Charges.",SRC-1567
+total_cost_estimate,Total cost estimate,"The total DCC cost estimate shown in a Charging Statement for a regulatory year, as defined in that statement's footnote (excludes hub device revenue and correction factor).",SRC-1563

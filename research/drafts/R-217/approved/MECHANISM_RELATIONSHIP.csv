@@ -1,0 +1,2 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0500,MEC-0215,MEC-0124,funded_by,,,SRC-1550,Distributors pay consented claims first and recover the cost through adjustments to network charges (para 1.7); the electricity pass-through item is in the distribution special licence (SC 6.1).,proposed,,

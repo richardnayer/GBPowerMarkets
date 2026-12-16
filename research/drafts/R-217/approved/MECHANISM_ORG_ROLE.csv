@@ -1,0 +1,6 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-001350,MEC-0215,,ORG-0008,operator,,,,SRC-1554,"Ofgem assesses each claim, consults and gives consent under licence condition 9, and administers true-up agreements and repayment directions.",proposed,,
+MOR-001351,MEC-0216,,ORG-0008,operator,,,,SRC-1559,"Ofgem calculates the fee, sends invoices and credit notes and keeps the principles under review.",proposed,,
+MOR-001352,MEC-0217,,ORG-0141,operator,,2026-11-02,,SRC-1567,Licensee delivering the authorised business and issuing charging statements from the transfer date.,proposed,,
+MOR-001353,MEC-0217,,ORG-0140,operator,,,2026-11-01,SRC-1567,Licensee until the transfer date of 2 November 2026; issued the charging statement for RY2025/26 and the March 2026 notice for RY2026/27.,proposed,,
+MOR-001354,MEC-0217,,ORG-0008,regulator,,,,SRC-1567,Sets DCC Required Revenue and approves the form of each Charging Statement.,proposed,,

@@ -1,0 +1,9 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001180,MEC-0215,network_licensee,charged_party,yes,"Relevant distribution licensees (and gas transporters) pay each consented claim first, in proportion to premises; independent distribution network operators excluded",,proposed,,
+ELG-001181,MEC-0215,demand,charged_party,yes,Domestic customers ultimately pay through higher network charges,,proposed,,
+ELG-001182,MEC-0215,supplier,charged_party,yes,Since 1 October 2025 every licensed supplier must give a deed of undertaking to repay the networks the amount of any levy claim (except credit balances) if it fails,,proposed,,
+ELG-001183,MEC-0216,network_licensee,charged_party,yes,"Gas transporters, the electricity transmission licensee with system operator conditions, and electricity distributors",,proposed,,
+ELG-001184,MEC-0216,supplier,charged_party,no,Costs are recovered only from network licensees (para 2.3),,proposed,,
+ELG-001185,MEC-0216,generation,charged_party,no,Costs are recovered only from network licensees (para 2.3),,proposed,,
+ELG-001186,MEC-0217,supplier,charged_party,yes,"Import suppliers (g1), export suppliers (g2) and gas suppliers (g3)",,proposed,,
+ELG-001187,MEC-0217,network_licensee,charged_party,yes,Electricity distributors (g4) and gas transporters (g5),,proposed,,

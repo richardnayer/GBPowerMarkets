@@ -308,3 +308,17 @@ Applied 2026-12-16, tag `r051`, backup `research/backups/2026-12-16-pre-r051/`. 
 - **Q6 [gap]** MEC-0211 GBP 200/kW generation high-cost threshold dated from 2023-04-01, although it applied earlier; earlier start not found (R-224).
 - **[judgement]** MEC-0210 6% rate of return at medium confidence: explicit in CUSC 14.4.4 but illustrative in 14.11.
 - **[gap]** MEC-0124 No non-zonal DUoS headline rate in any primary source read; only ENWL's statement could be read (R-225).
+
+## R-217/R-218 · SoLR levy, Ofgem licence fee, DCC charges (MEC-0215..0217)
+Applied 2026-12-16, tag `r217`, backup `research/backups/2026-12-16-pre-r217/`. Main drafts plus options `solr_levy_duos_link` and `dcc_gas_groups`.
+
+- **[structure]** MEC-0215..0217 New mechanisms: Supplier of Last Resort levy (MEC-0215), Ofgem licence fee (MEC-0216), Smart DCC Service Charges (MEC-0217); organisations Smart DCC Ltd, DCC 2 Ltd and SECCo.
+- **Q1 [judgement]** MEC-0215/0216 Classed `policy_levy` although neither is charged on suppliers; payer shown as new participant type `network_licensee`.
+- **Q2 [structure]** MEC-0215..0217 Ten new lookup codes (categories, milestone type, participant type, industry code, org type, parameters).
+- **Q3 [judgement]** MEC-0217 DCC charges classed `system_charge`.
+- **Q4 [gap, open — your decision]** MEC-0217 DCC publishes no reuse licence; documents are marked "DCC Public". Only facts and figures stored. Researcher recommends asking DCC before publishing (R-228). I have not contacted DCC.
+- **Q5 [judgement]** MEC-0217 RY2027/28 indicative charges from Issue 3.0 only, stored `draft`; they differ a lot from Issue 2.0 (R-229).
+- **Q6 [judgement]** MEC-0215 SoLR levy `funded_by` DUoS (REL-0500), inferred from "recovered through network charges".
+- **Q7 [judgement]** MEC-0217 Gas charging-group values stored too, so the DCC statement table is complete.
+- **Q8 [judgement]** MEC-0217 SECCo given org type `code_company` at medium confidence (no source states it).
+- **Q9 [gap]** MEC-0216 2026-27 licence fee total not found; the GBP 177.2m figure is Ofgem's whole resource limit and is qualified as such (R-230).

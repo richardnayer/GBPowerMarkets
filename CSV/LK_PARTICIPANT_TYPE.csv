@@ -6,3 +6,4 @@ demand,Demand,"Assets or sites that import electricity from the system, includin
 storage,Storage,"Assets that import, store and later export electricity, such as batteries.",SRC-0042
 supplier,Supplier,A licensed electricity supplier.,SRC-0042
 bsc_party,BSC Party,"A party to the Balancing and Settlement Code, of any market role.",SRC-0115
+network_licensee,Network licensee,"A licensed owner or operator of a network or of the system: electricity distributor, electricity transmission or system operator licensee, or gas transporter. Used where a charge is paid by network businesses rather than suppliers.",SRC-1559

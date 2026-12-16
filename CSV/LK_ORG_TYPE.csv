@@ -20,3 +20,4 @@ clearing_house,Clearing house (CCP),"A company that acts as a central counterpar
 transmission_licensee,Transmission licensee,A company that holds an Ofgem electricity transmission licence (owns or operates part of the GB transmission network).,SRC-0003
 environmental_regulator,Environmental regulator,"A public body that issues environmental permits and regulates the emissions of installations in one part of the UK, for example for the UK Emissions Trading Scheme.",SRC-1313
 financial_regulator,Financial regulator,"A public body that supervises financial markets and trading venues, including their auction platforms.",SRC-1309
+smart_metering_licensee,Smart metering communications licensee,The company that holds the Smart Meter Communication Licence from Ofgem and provides the smart metering data and communications service (the Data Communications Company).,SRC-1567

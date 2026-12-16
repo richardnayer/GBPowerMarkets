@@ -5068,3 +5068,176 @@ CIT-014075,milestone,MIL-000565,milestone_date,SRC-1158,,supports,high,Ofgem pub
 CIT-014076,milestone,MIL-000566,milestone_date,SRC-0114,,supports,medium,Ofgem update: DUoS reform not to be prioritised until the REMA and Energy Cost Allocation and Recovery work is clearer.
 CIT-014077,milestone,MIL-000567,milestone_date,SRC-1506,,supports,high,"Ofgem decided CMP434 (WACM2) and CMP435 (Original), the CUSC changes for the TMO4+ connections reform (Gate 2 criteria and the Gate 2 to Whole Queue process). T"
 CIT-014078,milestone,MIL-000568,milestone_date,SRC-1506,,supports,high,Implementation date of CMP434 and CMP435 (see the 15 April 2025 entry).
+CIT-014500,mechanism,MEC-0215,name,SRC-1550,title / heading,supports,medium,Name composed from the term the source uses.
+CIT-014501,mechanism,MEC-0215,status,SRC-1550,foreword and chapter 1,supports,high,In operation on the accessed date (latest decision or statement is 2026).
+CIT-014502,mechanism,MEC-0215,status_as_of,SRC-1550,foreword and chapter 1,supports,high,Status read from the source on the accessed date.
+CIT-014503,mechanism,MEC-0215,mechanism_class,SRC-1550,,supports,medium,Judgement from the lookup definition (policy_levy: charge fixed by licence condition; system_charge: central-service cost recovery under an industry code).
+CIT-014504,mechanism,MEC-0215,category,SRC-1550,,supports,medium,Category chosen from the purpose the source gives; new category code added.
+CIT-014505,mechanism,MEC-0215,jurisdiction,SRC-1550,,supports,medium,Great Britain licensees and consumers (Ofgem regulates GB).
+CIT-014506,mechanism,MEC-0215,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-014507,mechanism,MEC-0215,commodity,SRC-0042,,supports,high,not_applicable: a charge trades no commodity (project convention).
+CIT-014508,mechanism,MEC-0215,notes,SRC-1550,see source,supports,high,Facts in the notes are stated by this source.
+CIT-014509,mechanism,MEC-0215,notes,SRC-1554,see source,supports,high,Facts in the notes are stated by this source.
+CIT-014510,description,MEC-0215,summary_paragraph,SRC-1550,whole source,supports,high,Summary restates the facts of this source in own words.
+CIT-014511,mechanism,MEC-0216,name,SRC-1559,title / heading,supports,medium,Name composed from the term the source uses.
+CIT-014512,mechanism,MEC-0216,status,SRC-1559,paras 1.1 to 2.4,supports,high,In operation on the accessed date (latest decision or statement is 2026).
+CIT-014513,mechanism,MEC-0216,status_as_of,SRC-1559,paras 1.1 to 2.4,supports,high,Status read from the source on the accessed date.
+CIT-014514,mechanism,MEC-0216,mechanism_class,SRC-1559,,supports,medium,Judgement from the lookup definition (policy_levy: charge fixed by licence condition; system_charge: central-service cost recovery under an industry code).
+CIT-014515,mechanism,MEC-0216,category,SRC-1559,,supports,medium,Category chosen from the purpose the source gives; new category code added.
+CIT-014516,mechanism,MEC-0216,jurisdiction,SRC-1559,,supports,medium,Great Britain licensees and consumers (Ofgem regulates GB).
+CIT-014517,mechanism,MEC-0216,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-014518,mechanism,MEC-0216,commodity,SRC-0042,,supports,high,not_applicable: a charge trades no commodity (project convention).
+CIT-014519,mechanism,MEC-0216,notes,SRC-1559,see source,supports,high,Facts in the notes are stated by this source.
+CIT-014520,description,MEC-0216,summary_paragraph,SRC-1559,whole source,supports,high,Summary restates the facts of this source in own words.
+CIT-014521,mechanism,MEC-0217,name,SRC-1568,title / heading,supports,medium,Name composed from the term the source uses.
+CIT-014522,mechanism,MEC-0217,status,SRC-1568,page text,supports,high,In operation on the accessed date (latest decision or statement is 2026).
+CIT-014523,mechanism,MEC-0217,status_as_of,SRC-1568,page text,supports,high,Status read from the source on the accessed date.
+CIT-014524,mechanism,MEC-0217,mechanism_class,SRC-1568,,supports,medium,Judgement from the lookup definition (policy_levy: charge fixed by licence condition; system_charge: central-service cost recovery under an industry code).
+CIT-014525,mechanism,MEC-0217,category,SRC-1568,,supports,medium,Category chosen from the purpose the source gives; new category code added.
+CIT-014526,mechanism,MEC-0217,jurisdiction,SRC-1568,,supports,medium,Great Britain licensees and consumers (Ofgem regulates GB).
+CIT-014527,mechanism,MEC-0217,direction,SRC-0042,,supports,high,not_applicable: a charge has no delivery direction (project convention).
+CIT-014528,mechanism,MEC-0217,commodity,SRC-0042,,supports,high,not_applicable: a charge trades no commodity (project convention).
+CIT-014529,mechanism,MEC-0217,notes,SRC-1563,see source,supports,high,Facts in the notes are stated by this source.
+CIT-014530,mechanism,MEC-0217,notes,SRC-1567,see source,supports,high,Facts in the notes are stated by this source.
+CIT-014531,description,MEC-0217,summary_paragraph,SRC-1568,whole source,supports,high,Summary restates the facts of this source in own words.
+CIT-014532,description,MEC-0215,summary_paragraph,SRC-1551,see source,supports,high,Further facts in the summary come from this source.
+CIT-014533,description,MEC-0215,summary_paragraph,SRC-1552,see source,supports,high,Further facts in the summary come from this source.
+CIT-014534,description,MEC-0215,summary_paragraph,SRC-1553,see source,supports,high,Further facts in the summary come from this source.
+CIT-014535,description,MEC-0215,summary_paragraph,SRC-1554,see source,supports,high,Further facts in the summary come from this source.
+CIT-014536,description,MEC-0216,summary_paragraph,SRC-1560,see source,supports,high,Further facts in the summary come from this source.
+CIT-014537,description,MEC-0216,summary_paragraph,SRC-1561,see source,supports,high,Further facts in the summary come from this source.
+CIT-014538,description,MEC-0217,summary_paragraph,SRC-1562,see source,supports,high,Further facts in the summary come from this source.
+CIT-014539,description,MEC-0217,summary_paragraph,SRC-1563,see source,supports,high,Further facts in the summary come from this source.
+CIT-014540,description,MEC-0217,summary_paragraph,SRC-1566,see source,supports,high,Further facts in the summary come from this source.
+CIT-014541,description,MEC-0217,summary_paragraph,SRC-1567,see source,supports,high,Further facts in the summary come from this source.
+CIT-014542,charge_info,MEC-0215,legal_basis,SRC-1550,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014543,charge_info,MEC-0215,governing_code,SRC-1550,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014544,charge_info,MEC-0215,charging_basis,SRC-1554,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014545,charge_info,MEC-0215,charging_unit,SRC-1554,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014546,charge_info,MEC-0215,single_published_rate,SRC-1554,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014547,charge_info,MEC-0215,locational,SRC-1554,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014548,charge_info,MEC-0215,exemptions_summary,SRC-1554,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014549,charge_info,MEC-0215,notes,SRC-1554,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014550,charge_info,MEC-0216,legal_basis,SRC-1559,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014551,charge_info,MEC-0216,governing_code,SRC-1559,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014552,charge_info,MEC-0216,charging_basis,SRC-1559,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014553,charge_info,MEC-0216,charging_unit,SRC-1559,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014554,charge_info,MEC-0216,tariff_period,SRC-1559,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014555,charge_info,MEC-0216,single_published_rate,SRC-1559,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014556,charge_info,MEC-0216,locational,SRC-1559,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014557,charge_info,MEC-0216,exemptions_summary,SRC-1559,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014558,charge_info,MEC-0216,notes,SRC-1559,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014559,charge_info,MEC-0217,legal_basis,SRC-1563,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014560,charge_info,MEC-0217,governing_code,SRC-1563,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014561,charge_info,MEC-0217,governing_code_section,SRC-1566,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014562,charge_info,MEC-0217,charging_basis,SRC-1566,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014563,charge_info,MEC-0217,charging_unit,SRC-1566,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014564,charge_info,MEC-0217,tariff_period,SRC-1566,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014565,charge_info,MEC-0217,single_published_rate,SRC-1566,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014566,charge_info,MEC-0217,locational,SRC-1566,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-014567,charge_info,MEC-0217,notes,SRC-1566,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-014568,charge_info,MEC-0215,exemptions_summary,SRC-1556,recital O,supports,high,Independent distribution network operators are excluded from relevant distributors.
+CIT-014569,charge_info,MEC-0215,charging_basis,SRC-1553,decision section,supports,high,"Claim of up to a stated sum from relevant distributors and gas transporters, allocated by premises (Schedule 1)."
+CIT-014570,charge_info,MEC-0217,legal_basis,SRC-1565,notice paragraph,supports,high,Notice under licence condition 19.9(a) of the first licence and SEC J4.2.
+CIT-014571,eligibility,ELG-001180,applies,SRC-1556,recital O; Schedule 1,supports,high,Charged party as stated by the source.
+CIT-014572,eligibility,ELG-001181,applies,SRC-1550,para 1.7,supports,high,Charged party as stated by the source.
+CIT-014573,eligibility,ELG-001182,applies,SRC-1550,foreword and para 1.11,supports,high,Charged party as stated by the source.
+CIT-014574,eligibility,ELG-001183,applies,SRC-1559,para 2.3,supports,high,Charged party as stated by the source.
+CIT-014575,eligibility,ELG-001184,applies,SRC-1559,para 2.3,supports,medium,Read as the negative of the source statement that costs are recovered only from network businesses.
+CIT-014576,eligibility,ELG-001185,applies,SRC-1559,para 2.3,supports,medium,Read as the negative of the source statement that costs are recovered only from network businesses.
+CIT-014577,eligibility,ELG-001186,applies,SRC-1566,K3 charging groups,supports,high,Charged party as stated by the source.
+CIT-014578,eligibility,ELG-001187,applies,SRC-1566,K3 charging groups,supports,high,Charged party as stated by the source.
+CIT-014579,mechanism_org_role,MOR-001350,role,SRC-1554,see source,supports,high,"Ofgem assesses each claim, consults and gives consent under licence condition 9, and administers true-up agreements and repayment directions."
+CIT-014580,mechanism_org_role,MOR-001351,role,SRC-1559,see source,supports,high,"Ofgem calculates the fee, sends invoices and credit notes and keeps the principles under review."
+CIT-014581,mechanism_org_role,MOR-001352,role,SRC-1567,see source,supports,high,Licensee delivering the authorised business and issuing charging statements from the transfer date.
+CIT-014582,mechanism_org_role,MOR-001353,role,SRC-1567,see source,supports,high,Licensee until the transfer date of 2 November 2026; issued the charging statement for RY2025/26 and the March 2026 notice for RY2026/27.
+CIT-014583,mechanism_org_role,MOR-001354,role,SRC-1567,see source,supports,high,Sets DCC Required Revenue and approves the form of each Charging Statement.
+CIT-014584,milestone,MIL-000580,*,SRC-1554,see source,supports,high,Ofgem published its decision to introduce a temporary multi-claim LRSP process (date from the consent recitals).
+CIT-014585,milestone,MIL-000581,*,SRC-1551,see source,supports,high,Ofgem decision on the true-up process for LRSP claims (a later Ofgem notice dates this policy 21 September 2022).
+CIT-014586,milestone,MIL-000582,*,SRC-1552,see source,supports,high,Ofgem decided to keep the temporary multi-claim process until at least after winter 2023/24 and to require an internal audit with claims.
+CIT-014587,milestone,MIL-000583,*,SRC-1550,see source,supports,high,Ofgem published its decision to implement the SoLR Levy Offset (the decision stage table says 4 August 2025).
+CIT-014588,milestone,MIL-000584,*,SRC-1550,see source,supports,high,SoLR Levy Offset licence changes take effect; the multi-claim process is also formalised in the supply licence from this date (SRC-1556).
+CIT-014589,milestone,MIL-000585,*,SRC-1559,see source,supports,high,Current licence fee cost recovery principles published; they apply from financial year 2024-25.
+CIT-014590,milestone,MIL-000586,*,SRC-1567,see source,supports,high,Smart Meter Communication Licence granted to Smart DCC Ltd by the Secretary of State; the charges began later.
+CIT-014591,milestone,MIL-000587,*,SRC-1567,see source,supports,high,Ofgem granted the new Smart Meter Communication Licence to DCC 2 Ltd.
+CIT-014592,milestone,MIL-000588,*,SRC-1567,see source,supports,high,"Ofgem determined DCC Required Revenue of GBP 1,163.035m for 2 November 2026 to 31 March 2028."
+CIT-014593,milestone,MIL-000589,*,SRC-1567,see source,supports,high,Transfer of the authorised business from Smart DCC Ltd to DCC 2 Ltd; charges unchanged by the transfer (SRC-1563).
+CIT-014594,organisations,ORG-0140,org_type,SRC-1567,introduction,supports,high,Role of the body as described in the Ofgem determination.
+CIT-014595,organisations,ORG-0140,name,SRC-1567,introduction,supports,high,Name as given by the source.
+CIT-014596,organisations,ORG-0141,org_type,SRC-1567,introduction,supports,high,Role of the body as described in the Ofgem determination.
+CIT-014597,organisations,ORG-0141,name,SRC-1567,introduction,supports,high,Name as given by the source.
+CIT-014598,organisations,ORG-0142,org_type,SRC-1567,introduction,supports,medium,Role of the body as described in the Ofgem determination.
+CIT-014599,organisations,ORG-0142,name,SRC-1567,introduction,supports,high,Name as given by the source.
+CIT-014600,parameter_values,PAR-001650,value,SRC-1550,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014601,parameter_values,PAR-001651,value,SRC-1554,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014602,parameter_values,PAR-001651,value,SRC-1553,decision,supports,medium,"Decision letter gives the combined GBP 7,016,925.65 consent; the fuel split is from the consent letters."
+CIT-014603,parameter_values,PAR-001652,value,SRC-1555,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014604,parameter_values,PAR-001652,value,SRC-1553,decision,supports,medium,"Decision letter gives the combined GBP 7,016,925.65 consent; the fuel split is from the consent letters."
+CIT-014605,parameter_values,PAR-001653,value,SRC-1556,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014606,parameter_values,PAR-001654,value,SRC-1554,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014607,parameter_values,PAR-001654,value,SRC-1556,recital N,supports,high,EDF Utility Point consent carries the same 55% condition.
+CIT-014608,parameter_values,PAR-001655,value,SRC-1558,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014609,parameter_values,PAR-001656,value,SRC-1560,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014610,parameter_values,PAR-001657,value,SRC-1560,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014611,parameter_values,PAR-001658,value,SRC-1560,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014612,parameter_values,PAR-001659,value,SRC-1560,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014613,parameter_values,PAR-001660,value,SRC-1561,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014614,parameter_values,PAR-001661,value,SRC-1561,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014615,parameter_values,PAR-001662,value,SRC-1559,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014616,parameter_values,PAR-001663,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014617,parameter_values,PAR-001664,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014618,parameter_values,PAR-001665,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014619,parameter_values,PAR-001666,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014620,parameter_values,PAR-001667,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014621,parameter_values,PAR-001668,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014622,parameter_values,PAR-001669,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014623,parameter_values,PAR-001670,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014624,parameter_values,PAR-001671,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014625,parameter_values,PAR-001672,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014626,parameter_values,PAR-001673,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014627,parameter_values,PAR-001674,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014628,parameter_values,PAR-001675,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014629,parameter_values,PAR-001676,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014630,parameter_values,PAR-001677,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014631,parameter_values,PAR-001678,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014632,parameter_values,PAR-001679,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014633,parameter_values,PAR-001680,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014634,parameter_values,PAR-001681,value,SRC-1562,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014635,parameter_values,PAR-001682,value,SRC-1563,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014636,parameter_values,PAR-001682,value,SRC-1565,page 2,supports,high,March 2026 notice gives the same GBP 645.4m.
+CIT-014637,parameter_values,PAR-001683,value,SRC-1564,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-014638,parameter_values,PAR-001684,value,SRC-1567,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014639,parameter_values,PAR-001685,value,SRC-1567,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014640,parameter_values,PAR-001686,value,SRC-1567,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-014641,sources,SRC-1550,reuse_terms,SRC-1550,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014642,sources,SRC-1551,reuse_terms,SRC-1551,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014643,sources,SRC-1552,reuse_terms,SRC-1552,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014644,sources,SRC-1553,reuse_terms,SRC-1553,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014645,sources,SRC-1554,reuse_terms,SRC-1554,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014646,sources,SRC-1555,reuse_terms,SRC-1555,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014647,sources,SRC-1556,reuse_terms,SRC-1556,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014648,sources,SRC-1557,reuse_terms,SRC-1557,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014649,sources,SRC-1558,reuse_terms,SRC-1558,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014650,sources,SRC-1559,reuse_terms,SRC-1559,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014651,sources,SRC-1560,reuse_terms,SRC-1560,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014652,sources,SRC-1561,reuse_terms,SRC-1561,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014653,sources,SRC-1562,reuse_terms,SRC-1562,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014654,sources,SRC-1563,reuse_terms,SRC-1563,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014655,sources,SRC-1564,reuse_terms,SRC-1564,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014656,sources,SRC-1565,reuse_terms,SRC-1565,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014657,sources,SRC-1566,reuse_terms,SRC-1566,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014658,sources,SRC-1567,reuse_terms,SRC-1567,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for Ofgem.
+CIT-014659,sources,SRC-1568,reuse_terms,SRC-1568,no reuse statement found,supports,medium,No licence found on the pages read; recorded as unlicensed (R-217).
+CIT-014672,mechanism_relationship,REL-0500,*,SRC-1550,para 1.7,supports,medium,The source says SoLR levy costs paid first by the networks are recovered through increases in network charges; naming DUoS (MEC-0124) as that charge for the electricity side is an inference.
+CIT-014660,parameter_values,PAR-001687,value,SRC-1562,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014661,parameter_values,PAR-001688,value,SRC-1562,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014662,parameter_values,PAR-001689,value,SRC-1562,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014663,parameter_values,PAR-001690,value,SRC-1562,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014664,parameter_values,PAR-001691,value,SRC-1563,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014665,parameter_values,PAR-001692,value,SRC-1563,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014666,parameter_values,PAR-001693,value,SRC-1563,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014667,parameter_values,PAR-001694,value,SRC-1563,see source,supports,high,Gas charging group value as stated by the source.
+CIT-014668,parameter_values,PAR-001695,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
+CIT-014669,parameter_values,PAR-001696,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
+CIT-014670,parameter_values,PAR-001697,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
+CIT-014671,parameter_values,PAR-001698,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
