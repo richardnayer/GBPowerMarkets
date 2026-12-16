@@ -35,6 +35,7 @@ When a file has been used, tick it off (keep the row, so the list records what w
 | [ ] not downloaded | `ssen-website-terms.pdf` | SSEN Distribution website terms (footer link) | https://www.ssen.co.uk (footer: Terms, or Cookie notice page links) | SRC-0015, SRC-0056, SRC-0750, SRC-0751, SRC-0752 (R-019, R-201) | The paths tried returned 404; the footer says only 'All rights reserved'. A browser may show the real terms link. |
 | [ ] not downloaded | `parliament-open-parliament-licence.pdf` | UK Parliament copyright page and Open Parliament Licence | https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/ (print to PDF) | SRC-0117 (R-019, R-096, R-201) | Connection fails to automated fetches; needed to state the reuse terms of Hansard material. |
 | [ ] not downloaded | `dcusa-website-terms.pdf` | DCUSA website terms (if any) | https://www.dcusa.co.uk (footer) | SRC-0113 (R-019, R-201) | /terms-and-conditions is a 404; the footer says 'Copyright DCUSA'. |
+| [ ] not downloaded | `cfdallocationround-timeline.pdf` (print of the AR8 timeline and Q&A pages) | CfD Allocation Round microsite: AR8 indicative timeline (notice of auction, sealed-bid window, results) | https://www.cfdallocationround.uk/ | SRC-0062, SUB-000068 (R-045, R-220) | HTTP 403 to automated fetches. The AR8 framework (rule 8.2) and NESO guidance both point to it for the key dates after 7 August 2026. |
 
 Not listed: the NESO document 365006 (password-protected PDF, R-089); a browser download won't help unless NESO
 publishes an open copy.

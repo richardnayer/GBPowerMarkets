@@ -15,3 +15,4 @@ solar_pv,Solar photovoltaic,Generation from solar radiation captured by photovol
 tidal_stream,Tidal stream,Generation from tidal stream currents. A CfD technology type.,SRC-0122
 wave,Wave,Generation from waves. A CfD technology type.,SRC-0122
 biomass_conversion,Biomass conversion,A coal-fired generating unit converted to burn biomass. A technology type in the FID Enabling for Renewables investment contracts and the CfD.,SRC-1350
+other_deepwater_offshore_wind,Other deepwater offshore wind (ODOW),"Offshore wind in at least 50 m of water whose foundations are not a conventional monopile, large jacket or gravity base (floating, tension-leg and similar designs). A CfD technology type introduced for AR8 with its own pot (Pot 4) and administrative strike price.",SRC-1450

@@ -286,3 +286,13 @@ Applied 2026-12-16, tag `r053`, backup `research/backups/2026-12-16-pre-r053/`. 
 - **Q6 [gap]** MEC-0201 GBIS legal basis and participant threshold left blank (no source read states them).
 - **[judgement]** MEC-0202 WHD spending caps (boiler replacement, debt write-off, financial assistance) stored from the optional folder: sourced data.
 - **[gap]** MEC-0131 Five R-053 items still have no row (SoLR levy, licence fees, DCC charges, CCAs, network charging compensation) and the RO-to-Exchequer funding change is not yet on MEC-0131 (R-217..R-219).
+
+## R-045 · CfD Allocation Round 8 framework (MEC-0031)
+Applied 2026-12-16, tag `r045`, backup `research/backups/2026-12-16-pre-r045/`. Main drafts only.
+
+- **Q1 [judgement]** MEC-0031 AR8 sub-market (SUB-000068) set `live` as of 2026-12-16: the application window has closed, but no auction or results have been reported.
+- **Q2 [judgement]** MEC-0031 Clean Industry Bonus window milestones (13 to 21 May 2026) kept `planned`: no source read shows the window ran.
+- **Q3 [judgement]** MEC-0031 Notional initial pot budgets of GBP 1 (pots 1 to 4) stored as stated, with a note that they are placeholders.
+- **Q4 [structure, deferred]** MEC-0031 Scheme-wide `allocation_method` `sealed_bid_auction` not applied until R-146 confirms AR1 to AR7 used the same rule.
+- **Q5 [structure, deferred]** MEC-0031 Round-specific rules (pot structure, bid visibility, Gate 1 exclusion) kept in SUB_MARKET notes pending a design (R-222).
+- **[gap]** MEC-0031 AR8 sealed-bid window, auction and results dates not found: the round timeline site returns 403 (R-220).

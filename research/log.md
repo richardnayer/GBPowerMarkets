@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-045 · CfD Allocation Round 8 framework, notices, budgets and ASPs
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new; optional folder dry-run clean).
+**Summary:** Read the primary AR8 documents (allocation framework, application window, pot and price and contract budget notices, CIB initial and final budget notices, CfD agreement and standard terms, government response, NESO guidance). Drafted SUB-000068 edits (live, 15 to 20 years, notes), 25 parameter values (16 administrative strike prices in 2024 prices, notional pot budgets GBP 1 / GBP 0, CIB GBP 200m then 515m, flexible bids, phased unit cap), 7 milestones, 15 sources (SRC-1450..1464), 86 citations, 3 parameter codes and the technology code other_deepwater_offshore_wind. Optional: SCHEME_INFO allocation method `sealed_bid_auction`. The sealed-bid window, auction and results dates are in no source read (microsite 403; manual-source row added).
+**Proposal:** research/proposals/2026-12-16-R-045-cfd-ar8-framework.md (drafts research/drafts/R-045/, builder build_r045.py)
+**Sources consulted:** GOV.UK AR8 collection, framework, statutory notices, standard terms, CIB pages (content API and asset PDFs); NESO document 383361; government response July 2026.
+**Open questions for human:** five, with recommendations, in the proposal.
+**Suggested new backlog items:** R-220, R-221, R-222, R-223
+
 ## 2026-12-16 · R-053 · Other policy costs, levies and taxes (ECO4, GBIS, WHD, EGL, VAT)
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 7 warnings, none new; optional folder dry-run clean).
 **Summary:** None of the ten listed items had a mechanism row. Drafted five with primary sources (MEC-0200..0204): ECO4, GBIS, Warm Home Discount, Electricity Generator Levy (45% to 55% from 1 July 2026, benchmark GBP 82.61/MWh for 2026/27) and VAT on electricity (temporary 0% in Great Britain from 1 October 2026 to 30 June 2027). 20 sources (SRC-1400..1419), 22 dated values, 13 milestones, 186 citations, 7 parameter codes, 2 categories, 2 milestone types. SoLR levy, licence fees, DCC, CCA/BIC/network compensation and RO to Exchequer left as R-217..R-219 (ID range limit).
