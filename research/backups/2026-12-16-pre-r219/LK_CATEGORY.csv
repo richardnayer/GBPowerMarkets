@@ -1,0 +1,18 @@
+﻿code,label,definition,source_id
+energy,Energy,"Buying, selling or hedging electrical energy (MWh) for delivery in a given period.",SRC-0041
+frequency_response,Frequency response,"Fast, automatic changes in active power that follow changes in system frequency, to contain and correct frequency deviations.",SRC-0032
+reserve,Reserve,"Extra active power, or a reduction, that the system operator can call on over minutes to hours to restore the balance between supply and demand.",SRC-0032
+thermal_constraint,Thermal constraint management,"Actions that keep power flows within the thermal limits of network circuits or boundaries, at transmission or distribution level.",SRC-0036
+voltage,Voltage,Absorbing or injecting reactive power to keep network voltages within their allowed range.,SRC-0035
+stability,Stability,"Services that help the system ride through disturbances, such as inertia and short-circuit level.",SRC-0033
+restoration,Restoration,Capability to restore electricity supplies after a total or partial shutdown of the system.,SRC-0034
+capacity_adequacy,Capacity adequacy,Making sure enough reliable capacity is available to meet demand at times of system stress.,SRC-0022
+investment_support,Investment support,"Encouraging investment in new low-carbon generation or storage, or in network assets such as interconnectors, by reducing long-term revenue risk.",SRC-0021
+decarbonisation,Decarbonisation,"Cutting, pricing or accounting for greenhouse-gas emissions linked to electricity supply, for example certificates that show electricity came from renewable sources, or a price or tax on carbon emissions that discourages high-carbon generation.",SRC-0082
+network_cost_recovery,Network cost recovery,"Recovering the cost of electricity networks, including schemes that spread distribution costs across a wider base of customers.",SRC-0098
+balancing_cost_recovery,Balancing cost recovery,"Recovering the cost of balancing supply and demand in real time and of running the central balancing and settlement arrangements, as distinct from the cost of the network assets.",SRC-0099
+consumer_support,Consumer support,"Schemes whose purpose is to cut household energy costs or fund energy-efficiency work for low-income or fuel-poor households, paid for through suppliers.",SRC-1405
+public_revenue,Public revenue,Taxes whose purpose is to raise or shape government revenue from electricity supply or generation.,SRC-1414
+supplier_failure_cost_recovery,Supplier failure cost recovery,"Recovery of the costs of a supplier failure (a Supplier of Last Resort's unrecoverable costs) from networks, then consumers, or from the failed supplier's insolvency.",SRC-1550
+regulatory_cost_recovery,Regulatory cost recovery,"Recovery of the running costs of the energy regulator from licensees, passed on to consumers.",SRC-1559
+smart_metering_cost_recovery,Smart metering cost recovery,Recovery of the cost of the smart metering communications network from suppliers and network operators under the Smart Energy Code.,SRC-1568

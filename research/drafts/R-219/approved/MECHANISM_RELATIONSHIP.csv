@@ -1,0 +1,11 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0520,MEC-0225,MEC-0131,relieves,,,SRC-1660,Meets 75% of the domestic share of RO costs.,proposed,,
+REL-0521,MEC-0226,MEC-0135,relieves,,,SRC-1654,"Reduced CCL rates for agreement holders meeting their targets, until March 2033.",proposed,,
+REL-0522,MEC-0227,MEC-0127,relieves,,,SRC-1651,Exempts eligible electricity from indirect CfD costs.,proposed,,
+REL-0523,MEC-0227,MEC-0131,relieves,,,SRC-1651,Exempts eligible electricity from indirect RO costs.,proposed,,
+REL-0524,MEC-0227,MEC-0132,relieves,,,SRC-1651,Exempts eligible electricity from indirect small-scale FiT costs.,proposed,,
+REL-0525,MEC-0227,MEC-0129,relieves,,,SRC-1650,Exempts eligible electricity from indirect Capacity Market costs.,proposed,,
+REL-0526,MEC-0228,MEC-0123,relieves,,,SRC-1650,Compensates TNUoS charges incurred (BSUoS and DUoS links deferred to R-236).,proposed,,
+REL-0527,MEC-0229,MEC-0131,relieves,,,SRC-1655,Exempts eligible electricity from indirect RO costs from April 2027.,proposed,,
+REL-0528,MEC-0229,MEC-0132,relieves,,,SRC-1655,Exempts eligible electricity from indirect FiT costs from April 2027.,proposed,,
+REL-0529,MEC-0229,MEC-0129,relieves,,,SRC-1655,Exempts eligible electricity from indirect Capacity Market costs from October 2027.,proposed,,

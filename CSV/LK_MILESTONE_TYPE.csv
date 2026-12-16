@@ -14,3 +14,4 @@ rate_changed,Rate changed,"A change to the headline rate, charge or tax rate of 
 funding_changed,Funding changed,"A change to who pays for a scheme or how it is funded, for example costs leaving consumer bills.",SRC-0111
 rules_changed,Rules changed,"A change to the rules, methodology or parameters of an existing mechanism takes effect; the date is the date it applies from. The announcement is an announced milestone.",SRC-0129
 operator_changed,Operator changed,The licensed or contracted body that runs or administers a mechanism changes to a different body.,SRC-1567
+compliance_deadline,Compliance deadline,"A date by which a legal, licence or regulatory standard that shapes the mechanism must be met, for example the Electricity System Restoration Standard.",SRC-0034

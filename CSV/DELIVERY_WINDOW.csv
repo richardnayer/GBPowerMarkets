@@ -53,3 +53,5 @@ DWN-000438,MEC-0009,SUB-000806,EFA 3,07:00,11:00,0,,,,SRC-0255,Each block is a f
 DWN-000439,MEC-0009,SUB-000806,EFA 4,11:00,15:00,0,,,,SRC-0255,Each block is a four-hour period; blocks run consecutively from 23:00 (the Service Day is 23:00 to 23:00).,proposed,,
 DWN-000440,MEC-0009,SUB-000806,EFA 5,15:00,19:00,0,,,,SRC-0255,Each block is a four-hour period; blocks run consecutively from 23:00 (the Service Day is 23:00 to 23:00).,proposed,,
 DWN-000441,MEC-0009,SUB-000806,EFA 6,19:00,23:00,0,,,,SRC-0255,Each block is a four-hour period; blocks run consecutively from 23:00 (the Service Day is 23:00 to 23:00).,proposed,,
+DWN-000700,MEC-0024,SUB-001110,"All day, year round",00:00,24:00,,,,,SRC-1610,Service period stated as 24/7 year round (service term 1 April 2022 to 31 March 2025).,proposed,,
+DWN-000701,MEC-0024,SUB-001111,"All day, year round",00:00,24:00,,,,,SRC-1611,Service period stated as 24/7 year round (service term 1 July 2022 to 30 June 2027).,proposed,,

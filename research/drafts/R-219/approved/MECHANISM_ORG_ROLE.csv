@@ -1,0 +1,12 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-001390,MEC-0225,,ORG-0007,operator,,,,SRC-1660,"DESNZ pays the monthly grant and oversees compliance, with a third-party auditor.",proposed,,
+MOR-001391,MEC-0225,,ORG-0007,policy_owner,,,,SRC-1659,DESNZ makes the direction and sponsors the Energy Independence Bill factsheet.,proposed,,
+MOR-001392,MEC-0225,,ORG-0008,regulator,,,,SRC-1660,Ofgem supplies supply volume data and monitors supplier compliance.,proposed,,
+MOR-001393,MEC-0226,,ORG-0115,operator,,,,SRC-1653,The Environment Agency administers the scheme under the 2012 Administration Regulations.,proposed,,
+MOR-001394,MEC-0226,,ORG-0007,policy_owner,,,,SRC-1653,DESNZ publishes the statutory guidance and advises on new entrant cases.,proposed,,
+MOR-001395,MEC-0227,,ORG-0150,operator,,,,SRC-1651,DBT handles applications and issues EII certificates.,proposed,,
+MOR-001396,MEC-0227,,ORG-0150,policy_owner,,,,SRC-1650,DBT publishes the guidance; the guidance refers to DBT as the Department.,proposed,,
+MOR-001397,MEC-0228,,ORG-0003,operator,,,,SRC-1650,Elexon administers the scheme and the EII Support Levy on behalf of DBT.,proposed,,
+MOR-001398,MEC-0228,,ORG-0150,policy_owner,,,,SRC-1650,DBT is the Department responsible for the scheme.,proposed,,
+MOR-001399,MEC-0229,,ORG-0150,operator,,,,SRC-1655,DBT runs applications and eligibility decisions.,proposed,,
+MOR-001400,MEC-0229,,ORG-0150,policy_owner,,,,SRC-1657,DBT consulted on and will implement the scheme.,proposed,,

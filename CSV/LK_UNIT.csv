@@ -31,3 +31,4 @@ gbp_per_litre,GBP per litre,Pounds sterling per litre of fuel.,SRC-1312
 month,months,A number of calendar months.,SRC-1310
 gbp_per_kva,GBP per kVA,Pounds sterling per kilovolt-ampere of capacity.,SRC-1500
 year,years,A number of years.,SRC-0129
+gva_s,GVA.s,Gigavolt-ampere-seconds: the unit in which NESO measures inertia (kinetic energy stored in rotating plant or provided by grid-forming equipment).,SRC-1603

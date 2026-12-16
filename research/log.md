@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-219 · Industry relief schemes and RO to Exchequer
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new).
+**Summary:** None of the schemes existed. Drafted MEC-0225 RO to Exchequer scheme, MEC-0226 Climate Change Agreements, MEC-0227 EII exemption (CfD, RO, FiT, CM), MEC-0228 Network Charging Compensation and MEC-0229 BICS under a new class `relief_scheme`, with descriptions, SCHEME_INFO, eligibility, roles, milestones, 10 `relieves` links, 18 dated values, ORG-0150 (DBT), 16 sources, 204 citations and 11 lookup additions. The existing 75% value on MEC-0131 (PAR-000077) kept and gained citations; MEC-0127, 0131 and 0132 exemption summaries edited.
+**Proposal:** research/proposals/2026-12-16-R-219-industry-relief-schemes-ro-exchequer.md (drafts research/drafts/R-219/, builder build_r219.py)
+**Sources consulted:** GOV.UK EII exemption page and May 2026 EII guidance PDF, NCC uplift consultation response, CCA statutory guidance 2026 and new-scheme response, BICS guidance, collection, July 2026 response and press release, DESNZ RO to Exchequer factsheet, supplier guidance and Q1 expenditure report, Supercharger release (April 2024), DESNZ RO 2024-25 revision page, legislation.gov.uk SI 2024/409 contents.
+**Open questions for human:** eight, each with a recommendation, in the proposal (class, new codes, RO row, department name, BICS status, date conflicts, BICS bands, EII Support Levy).
+**Suggested new backlog items:** R-236 (EII Support Levy and remaining links), R-237 (department name), R-238 (RO to Exchequer details), R-239 (CCA and EII follow-ups)
+
+## 2026-12-16 · R-134 and R-135 · NESO stability, DfC and restoration sub-markets and follow-ups
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new; optional folder dry-run clean).
+**Summary:** Read the Y-1 round ITTs and results, the Long-term 2029 ITT V5, the DfC slide pack (slide 15 read from a rendered image) and the restoration ITT Part 2 packages and results letters. Drafted 12 sub-markets with contract lengths and delivery dates, 32 values, 13 milestones, 2 delivery windows (24/7 for the two earlier restoration events), 1 relationship, 13 sources (SRC-1600..1612) and 132 citations. Findings: Round 3 awards were all one-year, the Y-4 ITT V5 contradicts itself on the end date (2039 versus 2040), the nationwide wind tender awarded no contract, Y-4 award and Y-1 Round 4 are still planned. SOURCES has no merge pointer, so the duplicate-source merge is only an optional citation re-point plus a structure item.
+**Proposal:** research/proposals/2026-12-16-R-134-nesostability-dfc-restoration-sub-markets.md (drafts research/drafts/R-134/approved/, builder build_r134.py)
+**Sources consulted:** https://www.neso.energy/industry-information/balancing-services/stability-market/mid-term-y-1-stability-market ; .../long-term-2029-tender ; .../system-security-services/restoration-services ; NESO documents 299646, 355656, 390696, 390711, 390716, 390756, 365156, 388931, 315541, 191171, 179711, 285631, 280516, 285626, 322536, 375156.
+**Open questions for human:** eight, with recommendations, in the proposal (sub-market type, Round 3 range, Y-4 end date, MEC-0025 class, new codes, duplicate sources, blank statuses, dropped DfC milestone).
+**Suggested new backlog items:** R-232 (SOURCES merge structure), R-233 (restoration outcomes and RFI), R-234 (re-check dates), R-235 (tender platforms)
+
 ## 2026-12-16 · R-217 and R-218 · SoLR levy, Ofgem licence fees and Smart DCC charges
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new; optional folders dry-run clean).
 **Summary:** None of the three existed. Drafted MEC-0215 (SoLR levy / Last Resort Supply Payment, with the 1 October 2025 SoLR Levy Offset), MEC-0216 (Ofgem licence fee, paid only by network licensees) and MEC-0217 (Smart DCC Service Charges, licensee change to DCC 2 Ltd on 2 November 2026). 19 sources (SRC-1550..1568), 37 dated values (consented claims, licence fee income, DCC Fixed, CH and Alt HAN charges for RY2025/26 to RY2027/28, DCC Required Revenue), 10 milestones, 8 eligibility rows, 5 roles, 3 organisations, 160 citations and 10 new lookup codes. DCC documents carry no reuse licence (recorded as such). Optional: SoLR levy funded_by DUoS (inference) and gas charging groups.

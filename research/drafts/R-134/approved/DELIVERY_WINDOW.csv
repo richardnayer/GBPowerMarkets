@@ -1,0 +1,3 @@
+﻿window_id,mechanism_id,sub_market_id,window_name,start_time,end_time,end_offset_days,days_applicable,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+DWN-000700,MEC-0024,SUB-001110,"All day, year round",00:00,24:00,,,,,SRC-1610,Service period stated as 24/7 year round (service term 1 April 2022 to 31 March 2025).,proposed,,
+DWN-000701,MEC-0024,SUB-001111,"All day, year round",00:00,24:00,,,,,SRC-1611,Service period stated as 24/7 year round (service term 1 July 2022 to 30 June 2027).,proposed,,

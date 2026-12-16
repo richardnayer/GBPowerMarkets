@@ -1,0 +1,2 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0510,MEC-0023,MEC-0024,coupled_with,,,SRC-0311,"The Long-term 2029 tender buys stability, voltage and restoration services in one bundled procurement; the restoration part seeks anchor (primary) and top-up services from 1 April 2029.",proposed,,

@@ -1,0 +1,2 @@
+﻿org_id,name,short_name,org_type,parent_org_id,url,valid_from,valid_to,predecessor_org_id,registry_id,source_id,notes,record_status,last_verified_date,last_verified_by
+ORG-0150,Department for Business and Trade,DBT,government_department,,,,,,,SRC-1650,"Named DBT in the EII guidance (May 2026) and the BICS consultation response (July 2026). Later GOV.UK pages from August to December 2026 show the publisher as the Department for Business, Innovation, Science and Trade; whether this is a rename is not confirmed in a source read.",proposed,,

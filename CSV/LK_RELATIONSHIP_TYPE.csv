@@ -8,3 +8,4 @@ replaces,replaces,The first mechanism took over the role of the second.,SRC-0042
 coupled_with,is coupled with,The two markets are cleared jointly across a border or between platforms.,SRC-0042,is coupled with,yes
 part_of,is part of,"The first mechanism is one component of the second, wider scheme, with its own rules or venue; for example the allowance auctions of an emissions trading scheme.",SRC-0129,has part,no
 price_derived_from,takes its price from,"The price of the first mechanism is calculated from prices or accepted actions in the second; for example an imbalance price from Balancing Mechanism bids and offers, or a contract's reference price from day-ahead auction prices.",SRC-0129,sets the price of,no
+relieves,relieves,"The first mechanism (a relief, exemption or compensation scheme) removes or repays part of the cost of the second (a charge, levy, tax or obligation) for those who qualify.",SRC-0042,is relieved by,no

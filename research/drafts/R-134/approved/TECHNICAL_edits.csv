@@ -1,0 +1,3 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0020,max_time_to_full_delivery_s,,1800
+MEC-0020,notes,"All units are BM registered and dispatched via Bid-Offer Acceptances. The slide technical-parameter table (notice, time to full delivery, recovery, minimum size) is not stored: its columns could not be read reliably.","All units are BM registered and dispatched via Bid-Offer Acceptances. The 20 October 2026 slides set a time to full delivery of 30 minutes or less (relaxed from 10 minutes). Other design parameters (notice, activation and recovery periods, minimum contract size) differ for units with a zero and a non-zero final physical notification and are in PARAMETER_VALUES."

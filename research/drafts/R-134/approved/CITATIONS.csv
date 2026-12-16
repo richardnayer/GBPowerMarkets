@@ -1,0 +1,133 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-015000,sub_market,SUB-001100,min_contract_length,SRC-1600,PDF p.6 and p.8,supports,medium,"One delivery year, 1 October 2025 to 30 September 2026. The contract covers one delivery year."
+CIT-015001,sub_market,SUB-001100,max_contract_length,SRC-1600,PDF p.6 and p.8,supports,medium,"One delivery year, 1 October 2025 to 30 September 2026. The contract covers one delivery year."
+CIT-015002,sub_market,SUB-001100,delivery_start_date,SRC-1600,PDF p.6 and p.8,supports,high,"One delivery year, 1 October 2025 to 30 September 2026."
+CIT-015003,sub_market,SUB-001100,delivery_end_date,SRC-1600,PDF p.6 and p.8,supports,high,"One delivery year, 1 October 2025 to 30 September 2026."
+CIT-015004,sub_market,SUB-001101,min_contract_length,SRC-1601,PDF p.6,supports,medium,Service delivery 1 October 2026 to 30 September 2027. The contract covers one delivery year.
+CIT-015005,sub_market,SUB-001101,max_contract_length,SRC-1601,PDF p.6,supports,medium,Service delivery 1 October 2026 to 30 September 2027. The contract covers one delivery year.
+CIT-015006,sub_market,SUB-001101,delivery_start_date,SRC-1601,PDF p.6,supports,high,Service delivery 1 October 2026 to 30 September 2027.
+CIT-015007,sub_market,SUB-001101,delivery_end_date,SRC-1601,PDF p.6,supports,high,Service delivery 1 October 2026 to 30 September 2027.
+CIT-015008,sub_market,SUB-001101,status,SRC-0163,"Round 2 section, step 4 complete",supports,medium,Awards announced; the delivery year 1 October 2026 to 30 September 2027 is running on 16 December 2026.
+CIT-015009,sub_market,SUB-001100,procurement_lead_time,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,medium,"Award about one year before the delivery year, stated as the design of the market."
+CIT-015010,sub_market,SUB-001100,procurement_frequency,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,high,The market runs annual tender rounds.
+CIT-015011,sub_market,SUB-001101,procurement_lead_time,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,medium,"Award about one year before the delivery year, stated as the design of the market."
+CIT-015012,sub_market,SUB-001101,procurement_frequency,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,high,The market runs annual tender rounds.
+CIT-015013,sub_market,SUB-001100,status,SRC-1600,PDF p.8,supports,medium,The delivery year 1 October 2025 to 30 September 2026 has ended on 16 December 2026; stored as closed.
+CIT-015014,sub_market,SUB-001102,min_contract_length,SRC-0310,PDF p.7 (section 1) and p.8 (table 1),supports,high,One delivery year (2027 to 2028) is the base bid.
+CIT-015015,sub_market,SUB-001102,max_contract_length,SRC-0310,PDF p.7 (section 1) and p.8 (table 1),supports,high,Bidders were also asked to price a two-year delivery period to 30 September 2029.
+CIT-015016,sub_market,SUB-001102,delivery_start_date,SRC-1602,"Results sheet, Start Date column",supports,high,Every solution row shows a start date of 1 October 2027.
+CIT-015017,sub_market,SUB-001102,delivery_start_date,SRC-0310,"PDF p.8, table 1",supports,high,Service delivery period from 1 October 2027.
+CIT-015018,sub_market,SUB-001102,delivery_end_date,SRC-0310,"PDF p.8, table 1",supports,medium,"One-year option ends 30 September 2028; the two-year option, not awarded, would have run to 30 September 2029."
+CIT-015019,sub_market,SUB-001102,delivery_end_date,SRC-1603,PDF p.2,supports,high,"The optimisation awarded only one-year contracts, so the end date is the one-year end."
+CIT-015020,sub_market,SUB-001102,status,SRC-0163,"Round 3 section, step 4 complete",supports,medium,Awarded; delivery has not started (from 1 October 2027).
+CIT-015021,sub_market,SUB-001102,procurement_lead_time,SRC-0310,PDF p.7,supports,medium,Award about one year before the delivery year.
+CIT-015022,sub_market,SUB-001102,procurement_frequency,SRC-0310,PDF p.7,supports,high,Annual tender rounds.
+CIT-015023,sub_market,SUB-001103,min_contract_length,SRC-1604,"PDF p.8, table 1",supports,medium,One-year option 1 October 2028 to 30 September 2029; proposed and under consultation.
+CIT-015024,sub_market,SUB-001103,max_contract_length,SRC-1604,"PDF p.8, table 1",supports,medium,Two-year option to 30 September 2030; proposed and under consultation.
+CIT-015025,sub_market,SUB-001103,delivery_start_date,SRC-1604,"PDF p.8, table 1",supports,high,Both options start on 1 October 2028.
+CIT-015026,sub_market,SUB-001103,status,SRC-0163,Round 4 section,supports,medium,"EOI stage in progress; ITT and award planned, so the round is planned."
+CIT-015027,sub_market,SUB-001103,procurement_lead_time,SRC-0310,PDF p.7,supports,medium,Award about one year before the delivery year (market design wording; the Round 4 timeline gives award in October 2027 for delivery from October 2028).
+CIT-015028,sub_market,SUB-001103,procurement_frequency,SRC-0310,PDF p.7,supports,high,Annual tender rounds.
+CIT-015029,sub_market,SUB-001104,max_contract_length,SRC-0311,PDF p.6,supports,medium,1 April 2029 to an initial contract end of 31 March 2040 (V5 extension) is 11 years.
+CIT-015030,sub_market,SUB-001104,max_contract_length,SRC-0311,"PDF p.8, summary table",contradicts,medium,The same document's summary table still reads service delivery 1 April 2029 to 31 March 2039 (10 years); it appears not to have been updated for V5.
+CIT-015031,sub_market,SUB-001104,delivery_start_date,SRC-0311,PDF p.6 and p.8,supports,high,Services from 1 April 2029; earlier starts may be offered and later starts accepted to a backstop of 31 March 2032.
+CIT-015032,sub_market,SUB-001104,delivery_end_date,SRC-0311,PDF p.6,supports,medium,Initial contract duration until 31 March 2040 (V5).
+CIT-015033,sub_market,SUB-001104,delivery_end_date,SRC-0311,"PDF p.8, summary table",contradicts,medium,Table still says 31 March 2039.
+CIT-015034,sub_market,SUB-001104,status,SRC-0164,"Tender timeline, steps 5 and 6",supports,high,Tender assessments ongoing; contract award planned (read 16 December 2026).
+CIT-015035,sub_market,SUB-001104,procurement_frequency,SRC-0164,Page text,supports,low,"Described as the first long-term tender, with future ones possible; stored as ad hoc."
+CIT-015036,sub_market,SUB-001105,max_contract_length,SRC-0309,PDF p.23,supports,medium,Contracts can be up to 10 years and must end by December 2037; contract-length options statement to follow the consultation launch.
+CIT-015037,sub_market,SUB-001105,delivery_end_date,SRC-0309,PDF p.23 and p.7,supports,medium,Must end by December 2037; delivery between 2028 and 2037.
+CIT-015038,sub_market,SUB-001105,status,SRC-0309,PDF p.26,supports,medium,Procurement planned: award April 2028 on the slide dates.
+CIT-015039,sub_market,SUB-001105,procurement_frequency,SRC-0309,PDF p.26,supports,low,A single procurement event is planned; stored as ad hoc.
+CIT-015040,sub_market,SUB-001106,min_contract_length,SRC-1606,PDF p.1,supports,high,Five-year contract for services commencing 1 November 2025.
+CIT-015041,sub_market,SUB-001106,max_contract_length,SRC-1606,PDF p.1,supports,high,Five-year contract for services commencing 1 November 2025.
+CIT-015042,sub_market,SUB-001107,min_contract_length,SRC-1607,PDF p.1-2,supports,high,"Five-year contract for services commencing 1 July 2025, until July 2030."
+CIT-015043,sub_market,SUB-001107,max_contract_length,SRC-1607,PDF p.1-2,supports,high,"Five-year contract for services commencing 1 July 2025, until July 2030."
+CIT-015044,sub_market,SUB-001108,min_contract_length,SRC-1609,PDF p.1 and p.9,supports,high,"Five-year contract from August 2027, expiry July 2032."
+CIT-015045,sub_market,SUB-001108,max_contract_length,SRC-1609,PDF p.1 and p.9,supports,high,"Five-year contract from August 2027, expiry July 2032."
+CIT-015046,sub_market,SUB-001106,delivery_start_date,SRC-1606,PDF p.1,supports,medium,Services commencing 1 November 2025 or earlier at NESO discretion; award not published so the date is the planned start.
+CIT-015047,sub_market,SUB-001107,delivery_start_date,SRC-1607,PDF p.1,supports,medium,Services commencing 1 July 2025 or earlier at NESO discretion; award not published so the date is the planned start.
+CIT-015048,sub_market,SUB-001106,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015049,sub_market,SUB-001107,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015050,sub_market,SUB-001108,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015051,sub_market,SUB-001109,min_contract_length,SRC-1608,PDF p.1,supports,high,"Service starting by December 2026 for up to 6.5 years, or by December 2028 for 5 years (five years at the low end)."
+CIT-015052,sub_market,SUB-001109,max_contract_length,SRC-1608,PDF p.1,supports,high,"Service starting by December 2026 for up to 6.5 years, or by December 2028 for 5 years (up to 6.5 years)."
+CIT-015053,sub_market,SUB-001109,status,SRC-1605,Letter p.1,supports,high,No contract awarded; tender completed 27 March 2024.
+CIT-015054,sub_market,SUB-001109,procurement_frequency,SRC-1608,PDF p.1,supports,medium,Described as a one-off competitive procurement event.
+CIT-015055,sub_market,SUB-001110,min_contract_length,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015056,sub_market,SUB-001110,max_contract_length,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015057,sub_market,SUB-001110,delivery_start_date,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015058,sub_market,SUB-001110,delivery_end_date,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015059,sub_market,SUB-001110,status,SRC-1610,Letter p.1,supports,medium,The service term ended on 31 March 2025.
+CIT-015060,sub_market,SUB-001110,procurement_frequency,SRC-0172,Archive section,supports,low,A single procurement event.
+CIT-015061,sub_market,SUB-001111,min_contract_length,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015062,sub_market,SUB-001111,max_contract_length,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015063,sub_market,SUB-001111,delivery_start_date,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015064,sub_market,SUB-001111,delivery_end_date,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015065,sub_market,SUB-001111,status,SRC-1611,Letter p.1,supports,medium,"The service term runs to 30 June 2027, so it is in delivery on 16 December 2026."
+CIT-015066,sub_market,SUB-001111,procurement_frequency,SRC-0172,Archive section,supports,low,A single procurement event.
+CIT-015067,parameter_values,PAR-001700,value,SRC-0163,Round 1 section,supports,high,Inertia awarded for 2025/26 (about 5 GVA.s).
+CIT-015068,parameter_values,PAR-001701,value,SRC-0163,Round 1 section,supports,high,Anticipated value of the contracts announced on 22 November 2024.
+CIT-015069,parameter_values,PAR-001702,value,SRC-0163,Round 1 section,supports,high,Five contracts to five providers (announcement of 22 November 2024).
+CIT-015070,parameter_values,PAR-001703,value,SRC-0163,Round 1 section,supports,high,Five providers (announcement of 22 November 2024).
+CIT-015071,parameter_values,PAR-001704,value,SRC-0163,Round 2 section,supports,high,The ITT sought 15 GVA.s of inertia for October 2026 to September 2027.
+CIT-015072,parameter_values,PAR-001705,value,SRC-0163,Round 2 section,supports,high,Inertia awarded on 24 February 2026.
+CIT-015073,parameter_values,PAR-001706,value,SRC-0163,Round 2 section,supports,high,Estimated cost of the five contracts.
+CIT-015074,parameter_values,PAR-001707,value,SRC-0163,Round 2 section,supports,high,Five contracts across four providers.
+CIT-015075,parameter_values,PAR-001708,value,SRC-0163,Round 2 section,supports,high,Five contracts across four providers.
+CIT-015076,parameter_values,PAR-001709,value,SRC-0310,"PDF p.8, table 1",supports,high,"Requirement of 15 GVA.s of inertia for 2027 to 2028, which NESO could exceed or fall short of by bids."
+CIT-015077,parameter_values,PAR-001710,value,SRC-1603,PDF p.1,supports,high,Procured against the 15 GVA.s target because an extra 3.1 GVA.s was economic.
+CIT-015078,parameter_values,PAR-001711,value,SRC-0163,"Round 3 section, step 4",supports,high,Estimated total contract cost.
+CIT-015079,parameter_values,PAR-001712,value,SRC-0163,"Round 3 section, step 4",supports,high,NESO expects consumer benefits of up to this amount from the contracted portfolio.
+CIT-015080,parameter_values,PAR-001713,value,SRC-0163,"Round 3 section, step 4",supports,high,"Fifteen contracts across nine providers, including five grid-forming battery contracts."
+CIT-015081,parameter_values,PAR-001714,value,SRC-0163,"Round 3 section, step 4",supports,high,Fifteen contracts across nine providers.
+CIT-015082,parameter_values,PAR-001715,value,SRC-1604,"PDF p.8, table 1",supports,medium,Current target for 1 October 2028 to 30 September 2029; the 2029/30 requirement is not yet set.
+CIT-015083,parameter_values,PAR-001716,value,SRC-1610,Letter p.1,supports,high,Total cost of eight providers over the three-year term.
+CIT-015084,parameter_values,PAR-001717,value,SRC-1610,Letter p.1,supports,high,Eight providers selected.
+CIT-015085,parameter_values,PAR-001718,value,SRC-1611,Letter p.1,supports,high,Total cost of six providers over the five-year term.
+CIT-015086,parameter_values,PAR-001719,value,SRC-1611,Letter p.1,supports,high,"Six providers selected, five of them new."
+CIT-015087,parameter_values,PAR-001720,value,SRC-1605,Letter p.1,supports,high,No contracts were awarded in the one-off wind tender.
+CIT-015088,parameter_values,PAR-001721,value,SRC-0309,PDF p.23 and p.25,supports,medium,Up to 150 MW in 2028; NESO proposes to procure up to 300 MW in total.
+CIT-015089,parameter_values,PAR-001722,value,SRC-0309,PDF p.23 and p.25,supports,medium,"Up to 300 MW thereafter, with contracts ending by December 2037."
+CIT-015090,parameter_values,PAR-001723,value,SRC-0309,PDF p.15,supports,medium,Final physical notification not zero: notice to offer or bid of 2 minutes or less.
+CIT-015091,parameter_values,PAR-001724,value,SRC-0309,PDF p.15 and p.9,supports,medium,Zero FPN: notice to deviate from zero of 15 minutes or less (set to 15 in the 20 October 2026 update).
+CIT-015092,parameter_values,PAR-001725,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: activation period of at least 1 minute (table wording: minimum 1 minute).
+CIT-015093,parameter_values,PAR-001726,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: recovery period of at most 1 minute.
+CIT-015094,parameter_values,PAR-001727,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: minimum non-zero time of 0 to 8 hours (longest declaration 8 hours).
+CIT-015095,parameter_values,PAR-001728,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: minimum zero time of 0 to 4 hours (longest declaration 4 hours).
+CIT-015096,parameter_values,PAR-001729,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: minimum contract size 1 MW.
+CIT-015097,parameter_values,PAR-001730,value,SRC-0309,PDF p.15,supports,medium,"Zero FPN: minimum contract size is set by the stable import limit, which must lie between -25 MW and 0 MW."
+CIT-015098,parameter_values,PAR-001731,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: stable import limit must lie between -25 MW and 0 MW.
+CIT-015099,milestone,MIL-000600,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,"Round 4 invitation to tender, planned for the week commencing 14 February 2027 (indicative)."
+CIT-015100,milestone,MIL-000601,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,Round 4 tender submission deadline (indicative).
+CIT-015101,milestone,MIL-000602,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,"Round 4 contract award, planned for October 2027 (indicative)."
+CIT-015102,milestone,MIL-000603,milestone_date,SRC-0311,PDF p.11 (V5),supports,high,"Tender submission deadline after NESO extended it twice (V4: 1 May 2026, V5: 1 June 2026, 12:00); the page shows the ITT stage complete."
+CIT-015103,milestone,MIL-000604,milestone_date,SRC-0311,PDF p.11 (V5),supports,medium,Contract award planned for July 2027 in the V5 timeline; the page still shows the award as planned.
+CIT-015104,milestone,MIL-000605,milestone_date,SRC-0309,PDF p.26,supports,medium,"EOI and technical qualification launch, planned June 2027."
+CIT-015105,milestone,MIL-000606,milestone_date,SRC-0309,PDF p.26,supports,medium,"Invitation to tender launch, planned October 2027."
+CIT-015106,milestone,MIL-000607,milestone_date,SRC-0309,PDF p.26,supports,medium,"Contract award, planned April 2028 after tender assessment in January and February 2028."
+CIT-015107,milestone,MIL-000608,milestone_date,SRC-0309,PDF p.23,supports,medium,Service delivery can start as early as 2028 (up to 150 MW in 2028).
+CIT-015108,milestone,MIL-000609,milestone_date,SRC-0034,Page text,supports,medium,"Deadline by which NESO must be able to meet the Electricity System Restoration Standard (restore 100% of demand within five days, 60% of regional demand within "
+CIT-015109,milestone,MIL-000610,milestone_date,SRC-1605,Letter p.1,supports,high,Results letter: no contract awarded in the one-off nationwide wind tender.
+CIT-015110,milestone,MIL-000611,milestone_date,SRC-1610,Letter p.1,supports,high,"Results letter for the Northern region 2022-25 event: eight providers, 53.8 million GBP."
+CIT-015111,milestone,MIL-000612,milestone_date,SRC-1611,Letter p.1,supports,high,"Results letter for the South West and Midlands 2022-27 event: six providers, 84.2 million GBP."
+CIT-015112,lk_milestone_type,compliance_deadline,definition,SRC-0034,Page text,supports,medium,The Restoration Standard compliance date is the example event.
+CIT-015113,lk_unit,gva_s,definition,SRC-1603,PDF p.1,supports,high,Inertia is procured and reported in GVA.s.
+CIT-015114,lk_mechanism_class,innovation_project,definition,SRC-0042,,context,medium,Internal vocabulary decision (R-134).
+CIT-015115,delivery_window,DWN-000700,*,SRC-1610,Letter p.1,supports,high,Service period stated as 24/7 year round (service term 1 April 2022 to 31 March 2025).
+CIT-015116,delivery_window,DWN-000701,*,SRC-1611,Letter p.1,supports,high,Service period stated as 24/7 year round (service term 1 July 2022 to 30 June 2027).
+CIT-015117,mechanism_relationship,REL-0510,*,SRC-0311,PDF p.6,supports,high,"The tender is a simultaneous procurement of stability, voltage and restoration services."
+CIT-015118,mechanism,MEC-0022,status_as_of,SRC-0163,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: Round 3 awarded, Round 4 at EOI."
+CIT-015119,mechanism,MEC-0023,status_as_of,SRC-0164,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: tender assessments ongoing, contract award still planned."
+CIT-015120,mechanism,MEC-0024,status_as_of,SRC-0172,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: regional tenders listed, ESR Standard deadline 31 December 2026."
+CIT-015121,mechanism,MEC-0025,mechanism_class,SRC-0171,Project page,supports,high,An innovation project that ran January 2019 to October 2023 and closed; not a service NESO buys.
+CIT-015122,mechanism,MEC-0025,mechanism_class,SRC-0191,Project page,supports,high,Funded through the Ofgem Network Innovation Competition; a project with workstreams and a closedown report.
+CIT-015123,description,MEC-0022,summary_paragraph,SRC-1603,PDF p.2,supports,high,Round 3 awards were all one-year contracts although two-year bids were invited.
+CIT-015124,description,MEC-0022,summary_paragraph,SRC-1604,"PDF p.8, p.12",supports,high,Round 4 one-year and two-year options and the indicative timeline.
+CIT-015125,description,MEC-0023,summary_paragraph,SRC-0311,"PDF p.6, p.11",supports,high,"Tender deadline 1 June 2026, award planned July 2027, contract end 31 March 2040 (V5)."
+CIT-015126,description,MEC-0023,summary_paragraph,SRC-0164,Tender timeline,supports,high,Award still shown as planned on 16 December 2026.
+CIT-015127,description,MEC-0024,summary_paragraph,SRC-1605,Letter p.1,supports,high,No contract awarded in the nationwide wind tender.
+CIT-015128,description,MEC-0024,summary_paragraph,SRC-1612,PDF p.3,supports,high,"Open tender since 2019, five-year typical contract period, Restoration Standard to be met by 31 December 2026."
+CIT-015129,description,MEC-0024,summary_paragraph,SRC-0034,Page text,supports,high,Compliance deadline 31 December 2026.
+CIT-015130,technical,MEC-0020,max_time_to_full_delivery_s,SRC-0309,PDF p.15 and p.9,supports,high,Time to full delivery 30 minutes or less (the earlier 10 minutes was struck out and replaced); a design proposal ahead of the consultation.
+CIT-015131,technical,MEC-0020,notes,SRC-0309,PDF p.15 (rendered slide image),supports,high,Slide 15 table read from the page image; the text layer loses the columns.

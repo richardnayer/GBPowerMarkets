@@ -1,0 +1,4 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0127,exemptions_summary,,"Energy Intensive Industries exemption: eligible electricity of EII certificate holders (MEC-0227); BICS exemption is for RO, FiT and CM only"
+MEC-0131,exemptions_summary,,Energy Intensive Industries exemption: up to 100% for EII certificate holders (MEC-0227); BICS exemption planned from April 2027 (MEC-0229); government meets 75% of domestic RO costs (MEC-0225)
+MEC-0132,exemptions_summary,,Energy Intensive Industries exemption: EII certificate holders (MEC-0227); BICS exemption planned from April 2027 (MEC-0229)

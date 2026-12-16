@@ -322,3 +322,28 @@ Applied 2026-12-16, tag `r217`, backup `research/backups/2026-12-16-pre-r217/`. 
 - **Q7 [judgement]** MEC-0217 Gas charging-group values stored too, so the DCC statement table is complete.
 - **Q8 [judgement]** MEC-0217 SECCo given org type `code_company` at medium confidence (no source states it).
 - **Q9 [gap]** MEC-0216 2026-27 licence fee total not found; the GBP 177.2m figure is Ofgem's whole resource limit and is qualified as such (R-230).
+
+## R-134/R-135 · NESO stability, DfC and restoration tenders (MEC-0020, MEC-0022..0025)
+Applied 2026-12-16, tag `r134`, backup `research/backups/2026-12-16-pre-r134/`. Main drafts plus the duplicate-source citation re-point.
+
+- **Q1 [judgement]** MEC-0022/0023/0024 Twelve tender rounds stored as sub-market type `allocation_round` (Y-1 rounds 1-4, Y-4 2029, DfC, six restoration tenders and events).
+- **Q2 [judgement]** MEC-0022 Y-1 Round 3 contract length stored as offered (P1Y to P2Y), although every award was one year.
+- **Q3 [judgement]** MEC-0023 Y-4 delivery end 31 March 2040 (ITT V5 p.6) over 2039 in the same document's p.8 table (kept as contradicts).
+- **Q4 [structure]** MEC-0025 Class changed to new `innovation_project` (was `so_ancillary_service`).
+- **Q5 [structure]** MEC-0020..0024 New codes: unit `gva_s`, milestone type `compliance_deadline`, eight parameters; two `stable_import_limit` codes work around a range (one value per row).
+- **Q6 [structure]** MEC-0024 Citations moved from duplicate sources SRC-0191/0190 to SRC-0171/0172; duplicate rows kept with a note until a merge design exists (R-232).
+- **Q7 [gap]** MEC-0024 Northern, South East and South West and Midlands restoration tender outcomes unpublished; status blank (R-233).
+- **Q8 [judgement]** MEC-0023 DfC "procurement initiated October 2026" milestone not stored: the date passed with no source saying it happened.
+- **[judgement]** MEC-0024 Nationwide wind restoration tender closed without award (NESO letter, 27 March 2024); summary corrected.
+
+## R-219 · Industry relief schemes and RO to Exchequer (MEC-0127/0131/0132, MEC-0225..0229)
+Applied 2026-12-16, tag `r219`, backup `research/backups/2026-12-16-pre-r219/`.
+
+- **Q1 [structure]** MEC-0225..0229 New class `relief_scheme` for schemes that remove cost: RO to Exchequer (MEC-0225), Climate Change Agreements (MEC-0226), EII exemption (MEC-0227), Network Charging Compensation (MEC-0228), British Industrial Competitiveness Scheme (MEC-0229).
+- **Q2 [structure]** MEC-0225..0229 New codes: relationship `relieves`, participation role `beneficiary`, category `industry_support`, six parameters.
+- **Q3 [judgement]** MEC-0131/0225 RO to Exchequer is its own row that `relieves` the RO; the 75% government-funded share stays on MEC-0131 only.
+- **Q4 [gap]** MEC-0229 Department named "Department for Business and Trade" (ORG-0150); later GOV.UK pages show a different name, rename unconfirmed (R-237).
+- **Q5 [judgement]** MEC-0229 BICS `planned`: amending legislation not confirmed as made.
+- **Q6 [judgement]** MEC-0227/0229 EII 100% exemption dated 1 April 2024 (GOV.UK says 3 April, kept as contradicts); BICS year-one window 14 December 2026 (December guidance) over 8 January 2027 (July response).
+- **Q7 [judgement]** MEC-0229 BICS bands stored as three `exemption_level` rows, using the guidance wording for the 25% boundary.
+- **Q8 [gap]** MEC-0228 EII Support Levy has no row or rate; `relieves` links to DUoS and BSUoS deferred (R-236).

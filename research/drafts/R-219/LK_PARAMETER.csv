@@ -1,0 +1,7 @@
+﻿code,label,definition,source_id
+volumetric_discount,Volumetric discount,A per-kWh reduction that a supplier must apply to customer unit rates because the government pays part of a scheme cost (RO to Exchequer).,SRC-1660
+exemption_level,Exemption level,"The share of a levy or supplier charge that a qualifying consumer does not have to bear, applied to the part of its electricity that qualifies (EII exemption, BICS).",SRC-1650
+compensation_rate,Compensation rate,The share of eligible charges that a scheme pays back to a qualifying consumer (Network Charging Compensation).,SRC-1650
+trade_intensity_threshold,Trade intensity threshold,The minimum share of a sector's output that is traded internationally for it to be eligible for a relief scheme (EII exemption sector test).,SRC-1650
+electricity_intensity_threshold,Electricity intensity threshold,"The minimum electricity cost as a share of gross value added, for a sector or business to be eligible for a relief scheme.",SRC-1650
+max_saving,Maximum saving,"The most that a relief scheme is expected to save an eligible business, as stated by the government (per MWh or as a share of electricity cost).",SRC-1656

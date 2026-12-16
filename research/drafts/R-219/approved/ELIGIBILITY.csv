@@ -1,0 +1,8 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001220,MEC-0225,supplier,beneficiary,yes,Domestic electricity suppliers with RO obligations that have signed the deed with DESNZ,,proposed,,
+ELG-001221,MEC-0225,demand,beneficiary,yes,"Domestic customers, including those on fixed-term contracts outside the price cap, through the pass-through direction",,proposed,,
+ELG-001222,MEC-0226,demand,beneficiary,yes,Operators of eligible industrial facilities meeting the 70% rule and their targets,,proposed,,
+ELG-001223,MEC-0227,demand,beneficiary,yes,Manufacturers holding an EII certificate,,proposed,,
+ELG-001224,MEC-0228,demand,beneficiary,yes,"Holders of a valid EII certificate, on charges they incurred and paid",,proposed,,
+ELG-001225,MEC-0228,supplier,charged_party,yes,Licensed electricity suppliers in Great Britain pay the EII Support Levy,,proposed,,
+ELG-001226,MEC-0229,demand,beneficiary,yes,Eligible manufacturers at sites using at least 33 MWh a year of grid electricity,,proposed,,

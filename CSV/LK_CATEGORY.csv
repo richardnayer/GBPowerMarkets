@@ -16,3 +16,4 @@ public_revenue,Public revenue,Taxes whose purpose is to raise or shape governmen
 supplier_failure_cost_recovery,Supplier failure cost recovery,"Recovery of the costs of a supplier failure (a Supplier of Last Resort's unrecoverable costs) from networks, then consumers, or from the failed supplier's insolvency.",SRC-1550
 regulatory_cost_recovery,Regulatory cost recovery,"Recovery of the running costs of the energy regulator from licensees, passed on to consumers.",SRC-1559
 smart_metering_cost_recovery,Smart metering cost recovery,Recovery of the cost of the smart metering communications network from suppliers and network operators under the Smart Energy Code.,SRC-1568
+industry_support,Industry support,"Schemes that reduce electricity, levy or network costs, or reward efficiency, for industrial and manufacturing businesses to protect their competitiveness.",SRC-1650

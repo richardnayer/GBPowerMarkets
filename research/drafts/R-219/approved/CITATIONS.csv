@@ -1,0 +1,205 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-015500,mechanism,MEC-0225,name,SRC-1661,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015501,mechanism,MEC-0225,status,SRC-1661,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015502,mechanism,MEC-0225,status_as_of,SRC-1661,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015503,mechanism,MEC-0225,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015504,mechanism,MEC-0225,category,SRC-1661,,supports,medium,Category from the purpose the source gives.
+CIT-015505,mechanism,MEC-0225,jurisdiction,SRC-1661,,supports,medium,Coverage as stated by the source.
+CIT-015506,mechanism,MEC-0225,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015507,mechanism,MEC-0225,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015508,mechanism,MEC-0225,notes,SRC-1660,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015509,mechanism,MEC-0225,notes,SRC-1659,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015510,mechanism,MEC-0225,notes,SRC-1661,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015511,description,MEC-0225,summary_paragraph,SRC-1660,see source,supports,high,Facts in the summary come from this source.
+CIT-015512,description,MEC-0225,summary_paragraph,SRC-1659,see source,supports,high,Facts in the summary come from this source.
+CIT-015513,description,MEC-0225,summary_paragraph,SRC-1661,see source,supports,high,Facts in the summary come from this source.
+CIT-015514,mechanism,MEC-0226,name,SRC-1653,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015515,mechanism,MEC-0226,status,SRC-1653,paragraphs 1-9,supports,high,Status as read from the source on 2026-12-16.
+CIT-015516,mechanism,MEC-0226,status_as_of,SRC-1653,paragraphs 1-9,supports,high,Status read from the source on the accessed date.
+CIT-015517,mechanism,MEC-0226,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015518,mechanism,MEC-0226,category,SRC-1653,,supports,medium,Category from the purpose the source gives.
+CIT-015519,mechanism,MEC-0226,jurisdiction,SRC-1653,,supports,medium,Coverage as stated by the source.
+CIT-015520,mechanism,MEC-0226,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015521,mechanism,MEC-0226,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015522,mechanism,MEC-0226,notes,SRC-1653,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015523,mechanism,MEC-0226,notes,SRC-1654,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015524,mechanism,MEC-0226,notes,SRC-0109,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015525,description,MEC-0226,summary_paragraph,SRC-1653,see source,supports,high,Facts in the summary come from this source.
+CIT-015526,description,MEC-0226,summary_paragraph,SRC-1654,see source,supports,high,Facts in the summary come from this source.
+CIT-015527,mechanism,MEC-0227,name,SRC-1651,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015528,mechanism,MEC-0227,status,SRC-1651,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015529,mechanism,MEC-0227,status_as_of,SRC-1651,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015530,mechanism,MEC-0227,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015531,mechanism,MEC-0227,category,SRC-1651,,supports,medium,Category from the purpose the source gives.
+CIT-015532,mechanism,MEC-0227,jurisdiction,SRC-1651,,supports,medium,Coverage as stated by the source.
+CIT-015533,mechanism,MEC-0227,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015534,mechanism,MEC-0227,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015535,mechanism,MEC-0227,notes,SRC-1650,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015536,mechanism,MEC-0227,notes,SRC-1664,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015537,mechanism,MEC-0227,notes,SRC-1663,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015538,description,MEC-0227,summary_paragraph,SRC-1650,see source,supports,high,Facts in the summary come from this source.
+CIT-015539,description,MEC-0227,summary_paragraph,SRC-1651,see source,supports,high,Facts in the summary come from this source.
+CIT-015540,description,MEC-0227,summary_paragraph,SRC-1664,see source,supports,high,Facts in the summary come from this source.
+CIT-015541,mechanism,MEC-0228,name,SRC-1650,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015542,mechanism,MEC-0228,status,SRC-1650,Network Charging Compensation Scheme chapter,supports,high,Status as read from the source on 2026-12-16.
+CIT-015543,mechanism,MEC-0228,status_as_of,SRC-1650,Network Charging Compensation Scheme chapter,supports,high,Status read from the source on the accessed date.
+CIT-015544,mechanism,MEC-0228,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015545,mechanism,MEC-0228,category,SRC-1650,,supports,medium,Category from the purpose the source gives.
+CIT-015546,mechanism,MEC-0228,jurisdiction,SRC-1650,,supports,medium,Coverage as stated by the source.
+CIT-015547,mechanism,MEC-0228,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015548,mechanism,MEC-0228,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015549,mechanism,MEC-0228,notes,SRC-1650,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015550,mechanism,MEC-0228,notes,SRC-1652,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015551,description,MEC-0228,summary_paragraph,SRC-1650,see source,supports,high,Facts in the summary come from this source.
+CIT-015552,description,MEC-0228,summary_paragraph,SRC-1652,see source,supports,high,Facts in the summary come from this source.
+CIT-015553,description,MEC-0228,summary_paragraph,SRC-1662,see source,supports,high,Facts in the summary come from this source.
+CIT-015554,mechanism,MEC-0229,name,SRC-1655,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015555,mechanism,MEC-0229,status,SRC-1655,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015556,mechanism,MEC-0229,status_as_of,SRC-1655,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015557,mechanism,MEC-0229,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015558,mechanism,MEC-0229,category,SRC-1655,,supports,medium,Category from the purpose the source gives.
+CIT-015559,mechanism,MEC-0229,jurisdiction,SRC-1655,,supports,medium,Coverage as stated by the source.
+CIT-015560,mechanism,MEC-0229,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015561,mechanism,MEC-0229,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015562,mechanism,MEC-0229,notes,SRC-1655,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015563,mechanism,MEC-0229,notes,SRC-1657,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015564,mechanism,MEC-0229,notes,SRC-1658,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015565,description,MEC-0229,summary_paragraph,SRC-1655,see source,supports,high,Facts in the summary come from this source.
+CIT-015566,description,MEC-0229,summary_paragraph,SRC-1656,see source,supports,high,Facts in the summary come from this source.
+CIT-015567,description,MEC-0229,summary_paragraph,SRC-1657,see source,supports,high,Facts in the summary come from this source.
+CIT-015568,description,MEC-0229,summary_paragraph,SRC-1658,see source,supports,high,Facts in the summary come from this source.
+CIT-015569,scheme_info,MEC-0225,legal_basis,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015570,scheme_info,MEC-0225,min_agreement_length,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015571,scheme_info,MEC-0225,max_agreement_length,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015572,scheme_info,MEC-0225,eligibility_summary,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015573,scheme_info,MEC-0225,notes,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015574,scheme_info,MEC-0226,legal_basis,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015575,scheme_info,MEC-0226,allocation_method,SRC-1653,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015576,scheme_info,MEC-0226,eligibility_summary,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015577,scheme_info,MEC-0226,notes,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015578,scheme_info,MEC-0227,legal_basis,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015579,scheme_info,MEC-0227,allocation_method,SRC-1650,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015580,scheme_info,MEC-0227,allocation_frequency,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015581,scheme_info,MEC-0227,min_agreement_length,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015582,scheme_info,MEC-0227,max_agreement_length,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015583,scheme_info,MEC-0227,eligibility_summary,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015584,scheme_info,MEC-0227,notes,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015585,scheme_info,MEC-0228,legal_basis,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015586,scheme_info,MEC-0228,allocation_method,SRC-1650,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015587,scheme_info,MEC-0228,allocation_frequency,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015588,scheme_info,MEC-0228,eligibility_summary,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015589,scheme_info,MEC-0228,notes,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015590,scheme_info,MEC-0229,legal_basis,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015591,scheme_info,MEC-0229,allocation_method,SRC-1655,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015592,scheme_info,MEC-0229,allocation_frequency,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015593,scheme_info,MEC-0229,min_agreement_length,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015594,scheme_info,MEC-0229,max_agreement_length,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015595,scheme_info,MEC-0229,eligibility_summary,SRC-1655,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015596,scheme_info,MEC-0229,notes,SRC-1655,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015597,eligibility,ELG-001220,applies,SRC-1660,eligibility section,supports,high,Role as stated by the source.
+CIT-015598,eligibility,ELG-001221,applies,SRC-1659,pass-through section,supports,high,Role as stated by the source.
+CIT-015599,eligibility,ELG-001222,applies,SRC-1653,eligibility paragraphs 8-15,supports,high,Role as stated by the source.
+CIT-015600,eligibility,ELG-001223,applies,SRC-1650,eligibility chapter,supports,high,Role as stated by the source.
+CIT-015601,eligibility,ELG-001224,applies,SRC-1650,NCC chapter paras 93-96,supports,high,Role as stated by the source.
+CIT-015602,eligibility,ELG-001225,applies,SRC-1650,"EII Support Levy, para 125",supports,high,Role as stated by the source.
+CIT-015603,eligibility,ELG-001226,applies,SRC-1655,eligibility section,supports,high,Role as stated by the source.
+CIT-015604,mechanism_org_role,MOR-001390,role,SRC-1660,see source,supports,high,"DESNZ pays the monthly grant and oversees compliance, with a third-party auditor."
+CIT-015605,mechanism_org_role,MOR-001391,role,SRC-1659,see source,supports,high,DESNZ makes the direction and sponsors the Energy Independence Bill factsheet.
+CIT-015606,mechanism_org_role,MOR-001392,role,SRC-1660,see source,supports,high,Ofgem supplies supply volume data and monitors supplier compliance.
+CIT-015607,mechanism_org_role,MOR-001393,role,SRC-1653,see source,supports,high,The Environment Agency administers the scheme under the 2012 Administration Regulations.
+CIT-015608,mechanism_org_role,MOR-001394,role,SRC-1653,see source,supports,high,DESNZ publishes the statutory guidance and advises on new entrant cases.
+CIT-015609,mechanism_org_role,MOR-001395,role,SRC-1651,see source,supports,high,DBT handles applications and issues EII certificates.
+CIT-015610,mechanism_org_role,MOR-001396,role,SRC-1650,see source,supports,high,DBT publishes the guidance; the guidance refers to DBT as the Department.
+CIT-015611,mechanism_org_role,MOR-001397,role,SRC-1650,see source,supports,high,Elexon administers the scheme and the EII Support Levy on behalf of DBT.
+CIT-015612,mechanism_org_role,MOR-001398,role,SRC-1650,see source,supports,high,DBT is the Department responsible for the scheme.
+CIT-015613,mechanism_org_role,MOR-001399,role,SRC-1655,see source,supports,high,DBT runs applications and eligibility decisions.
+CIT-015614,mechanism_org_role,MOR-001400,role,SRC-1657,see source,supports,high,DBT consulted on and will implement the scheme.
+CIT-015615,milestone,MIL-000620,*,SRC-1661,see source,supports,high,Announced at Autumn Budget 2025 (November 2025).
+CIT-015616,milestone,MIL-000621,*,SRC-1661,see source,supports,high,The measure came into effect on 1 April 2026.
+CIT-015617,milestone,MIL-000622,*,SRC-1660,see source,supports,high,Scheme close and end of the supplier discount.
+CIT-015618,milestone,MIL-000623,*,SRC-1661,see source,supports,high,Government pays 75% of domestic RO costs through the RO to Exchequer scheme (MEC-0225).
+CIT-015619,milestone,MIL-000624,*,SRC-1654,see source,supports,high,Government response confirming a new six-year scheme.
+CIT-015620,milestone,MIL-000625,*,SRC-1653,see source,supports,high,New scheme: first target period (target period 7) starts.
+CIT-015621,milestone,MIL-000626,*,SRC-1653,see source,supports,high,New entrant window opens 1 January each year from 2026 to 2029.
+CIT-015622,milestone,MIL-000627,*,SRC-1653,see source,supports,high,New entrant window closes 31 August each year from 2026 to 2029.
+CIT-015623,milestone,MIL-000628,*,SRC-1653,see source,supports,high,"Administration and CCL reduced rates run to 31 March 2033; end of the scheme period, not necessarily of the scheme."
+CIT-015624,milestone,MIL-000629,*,SRC-1664,see source,supports,high,Exemption level rises from up to 85% to up to 100%.
+CIT-015625,milestone,MIL-000630,*,SRC-1663,see source,supports,high,"Capacity Market costs added to the exemption alongside CfD, RO and FiT."
+CIT-015626,milestone,MIL-000631,*,SRC-1663,see source,supports,high,Network charge reduction of 60% begins as part of the Supercharger.
+CIT-015627,milestone,MIL-000632,*,SRC-1650,see source,supports,high,Compensation rate rises from 60% to 90%; not backdated.
+CIT-015628,milestone,MIL-000633,*,SRC-1652,see source,supports,high,Q2 2026 claim window opens on this date and is two months long instead of one.
+CIT-015629,milestone,MIL-000634,*,SRC-1658,see source,supports,high,Year-one applications open.
+CIT-015630,milestone,MIL-000635,*,SRC-1655,see source,supports,high,"Closes 11:59pm on 14 December 2026; the 1 October press release gave 30 November, so the close was extended."
+CIT-015631,milestone,MIL-000636,*,SRC-1655,see source,supports,high,RO and FiT exemption starts (April 2027).
+CIT-015632,milestone,MIL-000637,*,SRC-1655,see source,supports,high,Capacity Market exemption starts (October 2027).
+CIT-015633,mechanism_relationship,REL-0520,*,SRC-1660,see source,supports,high,Meets 75% of the domestic share of RO costs.
+CIT-015634,mechanism_relationship,REL-0521,*,SRC-1654,see source,supports,high,"Reduced CCL rates for agreement holders meeting their targets, until March 2033."
+CIT-015635,mechanism_relationship,REL-0522,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect CfD costs.
+CIT-015636,mechanism_relationship,REL-0523,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect RO costs.
+CIT-015637,mechanism_relationship,REL-0524,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect small-scale FiT costs.
+CIT-015638,mechanism_relationship,REL-0525,*,SRC-1650,see source,supports,high,Exempts eligible electricity from indirect Capacity Market costs.
+CIT-015639,mechanism_relationship,REL-0526,*,SRC-1650,see source,supports,high,Compensates TNUoS charges incurred (BSUoS and DUoS links deferred to R-236).
+CIT-015640,mechanism_relationship,REL-0527,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect RO costs from April 2027.
+CIT-015641,mechanism_relationship,REL-0528,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect FiT costs from April 2027.
+CIT-015642,mechanism_relationship,REL-0529,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect Capacity Market costs from October 2027.
+CIT-015643,parameter_values,PAR-001750,value,SRC-1660,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015644,parameter_values,PAR-001751,value,SRC-1661,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015645,parameter_values,PAR-001752,value,SRC-1664,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015646,parameter_values,PAR-001753,value,SRC-1651,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015647,parameter_values,PAR-001754,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015648,parameter_values,PAR-001755,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015649,parameter_values,PAR-001756,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015650,parameter_values,PAR-001757,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015651,parameter_values,PAR-001758,value,SRC-1652,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015652,parameter_values,PAR-001759,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015653,parameter_values,PAR-001760,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015654,parameter_values,PAR-001761,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015655,parameter_values,PAR-001762,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015656,parameter_values,PAR-001763,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015657,parameter_values,PAR-001764,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015658,parameter_values,PAR-001765,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015659,parameter_values,PAR-001766,value,SRC-1656,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-015660,parameter_values,PAR-001767,value,SRC-1658,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-015661,parameter_values,PAR-001753,value,SRC-1664,effective date statement,supports,high,Also states 100% from 1 April 2024 for RO costs.
+CIT-015662,parameter_values,PAR-001753,valid_from,SRC-1663,measures start date,supports,high,Supercharger measures roll out on 1 April 2024.
+CIT-015663,parameter_values,PAR-001753,valid_from,SRC-1651,key dates,contradicts,low,Page text says the 100% level applies since 3 April 2024.
+CIT-015664,parameter_values,PAR-001758,valid_from,SRC-1663,network charges bullet,supports,medium,Press release gives the 60% reduction from the 1 April 2024 roll-out.
+CIT-015665,parameter_values,PAR-001759,value,SRC-1652,uplift section,supports,high,Consultation response confirms the uplift to 90% from 1 April 2026.
+CIT-015666,parameter_values,PAR-001750,value,SRC-1659,pass-through section,context,medium,Factsheet states the saving is passed to all domestic contracts but gives no p/kWh figure.
+CIT-015667,parameter_values,PAR-001763,value,SRC-1657,executive summary,context,medium,Response confirms the targeting of frontier and foundational sectors that meet an electricity intensity threshold.
+CIT-015668,parameter_values,PAR-000077,value,SRC-1661,scheme description,supports,high,"DESNZ expenditure report: 75% of RO costs removed from domestic electricity bills from 1 April 2026, three years."
+CIT-015669,parameter_values,PAR-000077,valid_to,SRC-1660,period section,supports,high,Supplier discount applies until scheme close on 31 March 2029.
+CIT-015670,parameter_values,PAR-000077,valid_from,SRC-1660,period section,supports,high,Discount applies from 1 April 2026.
+CIT-015671,charge_info,MEC-0127,exemptions_summary,SRC-1650,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015672,charge_info,MEC-0131,exemptions_summary,SRC-1650,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015673,charge_info,MEC-0131,exemptions_summary,SRC-1657,executive summary,supports,high,BICS exemption for RO and FiT costs planned from April 2027.
+CIT-015674,charge_info,MEC-0131,exemptions_summary,SRC-1660,scheme section,supports,high,Government meets 75% of domestic RO costs.
+CIT-015675,charge_info,MEC-0132,exemptions_summary,SRC-1651,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015676,charge_info,MEC-0132,exemptions_summary,SRC-1657,executive summary,supports,high,BICS exemption for RO and FiT costs planned from April 2027.
+CIT-015677,sources,SRC-1650,reuse_terms,SRC-1650,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015678,sources,SRC-1651,reuse_terms,SRC-1651,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015679,sources,SRC-1652,reuse_terms,SRC-1652,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015680,sources,SRC-1653,reuse_terms,SRC-1653,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015681,sources,SRC-1654,reuse_terms,SRC-1654,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015682,sources,SRC-1655,reuse_terms,SRC-1655,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015683,sources,SRC-1656,reuse_terms,SRC-1656,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015684,sources,SRC-1657,reuse_terms,SRC-1657,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015685,sources,SRC-1658,reuse_terms,SRC-1658,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015686,sources,SRC-1659,reuse_terms,SRC-1659,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015687,sources,SRC-1660,reuse_terms,SRC-1660,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015688,sources,SRC-1661,reuse_terms,SRC-1661,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015689,sources,SRC-1662,reuse_terms,SRC-1662,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015690,sources,SRC-1663,reuse_terms,SRC-1663,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015691,sources,SRC-1664,reuse_terms,SRC-1664,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015692,sources,SRC-1665,reuse_terms,SRC-1665,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015693,organisations,ORG-0150,org_type,SRC-1650,guidance front page / text,supports,high,Government department that runs the EII exemption and publishes the guidance.
+CIT-015694,lk_parameter,volumetric_discount,definition,SRC-1660,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015695,lk_parameter,exemption_level,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015696,lk_parameter,compensation_rate,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015697,lk_parameter,trade_intensity_threshold,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015698,lk_parameter,electricity_intensity_threshold,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015699,lk_parameter,max_saving,definition,SRC-1656,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015700,lk_category,industry_support,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015701,lk_mechanism_class,relief_scheme,definition,SRC-0042,design decision,supports,high,Project-defined class; schemes cite SCHEME_INFO.
+CIT-015702,lk_relationship_type,relieves,definition,SRC-0042,design decision,supports,high,Project-defined link type for relief schemes.
+CIT-015703,lk_participation_role,beneficiary,definition,SRC-0042,design decision,supports,high,Project-defined role for relief schemes.

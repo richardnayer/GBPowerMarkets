@@ -85,3 +85,17 @@ ch_fixed_charge,CH Fixed Charge (DCC),"The monthly Communications Hub Fixed Char
 alt_han_fixed_charge,Alt HAN Fixed Charge (DCC),"The monthly Alternative Home Area Network Fixed Charge in the DCC Charging Statement per smart metering system for one charging group, excluding VAT.",SRC-1563
 required_revenue,Required Revenue,"The total forecast cost of DCC that Ofgem determines under the licence for a price control period, which DCC may recover through Service Charges.",SRC-1567
 total_cost_estimate,Total cost estimate,"The total DCC cost estimate shown in a Charging Statement for a regulatory year, as defined in that statement's footnote (excludes hub device revenue and correction factor).",SRC-1563
+awarded_contract_value,Awarded contract value,"The total value NESO states for the contracts it awarded in one tender round, usually an anticipated or estimated figure over the contract term. Unit gbp_million. Qualify by round and basis.",SRC-1603
+contracts_awarded,Contracts awarded,The number of contracts NESO states it awarded in one tender round. Unit count.,SRC-0163
+providers_awarded,Providers awarded,"The number of providers that received a contract in one tender round, as NESO states it. Unit count.",SRC-0163
+estimated_consumer_benefit,Estimated consumer benefit,"The benefit to consumers that NESO expects from a contracted portfolio, stated as an upper figure. Unit gbp_million.",SRC-0163
+notice_period,Notice period,"The time between NESO issuing an instruction and the provider having to start to act on it, as the service design states it. The value stored is the longest notice the service allows. Qualify by instruction type.",SRC-0309
+min_contract_size,Minimum contract size,The smallest capacity the service will contract from one unit. Unit mw.,SRC-0309
+stable_import_limit_min,"Stable import limit, lower end","The lower end of the range in which a unit's stable import limit (its lowest stable demand, a negative number for import) must fall to qualify for a demand-side service. Unit mw.",SRC-0309
+stable_import_limit_max,"Stable import limit, upper end",The upper end of the range in which a unit's stable import limit must fall to qualify for a demand-side service. Unit mw.,SRC-0309
+volumetric_discount,Volumetric discount,A per-kWh reduction that a supplier must apply to customer unit rates because the government pays part of a scheme cost (RO to Exchequer).,SRC-1660
+exemption_level,Exemption level,"The share of a levy or supplier charge that a qualifying consumer does not have to bear, applied to the part of its electricity that qualifies (EII exemption, BICS).",SRC-1650
+compensation_rate,Compensation rate,The share of eligible charges that a scheme pays back to a qualifying consumer (Network Charging Compensation).,SRC-1650
+trade_intensity_threshold,Trade intensity threshold,The minimum share of a sector's output that is traded internationally for it to be eligible for a relief scheme (EII exemption sector test).,SRC-1650
+electricity_intensity_threshold,Electricity intensity threshold,"The minimum electricity cost as a share of gross value added, for a sector or business to be eligible for a relief scheme.",SRC-1650
+max_saving,Maximum saving,"The most that a relief scheme is expected to save an eligible business, as stated by the government (per MWh or as a share of electricity cost).",SRC-1656

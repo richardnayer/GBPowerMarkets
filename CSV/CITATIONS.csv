@@ -809,12 +809,12 @@ CIT-000934,description,MEC-0021,summary_paragraph,SRC-0161,Overview of the three
 CIT-000935,description,MEC-0022,summary_paragraph,SRC-0163,Tender rounds table,supports,high,"Inertia in GVA.s; rounds 1 to 3, delivery years October to September, awards 22 Nov 2024 and 24 Feb 2026 (7.3 GVA.s, four providers); round 3 for 2027/28 at tender stage; EOI then ITT."
 CIT-000936,description,MEC-0022,summary_paragraph,SRC-0165,News item 22 November 2024,supports,high,"Five contracts, 5 GVA.s, delivery October 2025 to September 2026."
 CIT-000937,description,MEC-0023,summary_paragraph,SRC-0164,Overview and status steps,supports,high,"First long-term tender for services from 2029; simultaneous procurement; EOI deadline 28 April 2025; ITT launch notice 18 July 2025; assessment ongoing, award planned. Bundling of stability, voltage and restoration is read from the tender document listing."
-CIT-000938,description,MEC-0025,summary_paragraph,SRC-0191,Project overview and funding,supports,high,"Partners, January 2019 to October 2023, bottom-up DER approach, Ofgem NIC funding of 10.3 of 11.7 million GBP."
-CIT-000939,description,MEC-0025,summary_paragraph,SRC-0190,Distributed ReStart paragraph,supports,medium,Described as an initiative informing the 2022 restoration tenders and later regional procurements.
+CIT-000938,description,MEC-0025,summary_paragraph,SRC-0171,Project overview and funding,supports,high,"Partners, January 2019 to October 2023, bottom-up DER approach, Ofgem NIC funding of 10.3 of 11.7 million GBP."
+CIT-000939,description,MEC-0025,summary_paragraph,SRC-0172,Distributed ReStart paragraph,supports,medium,Described as an initiative informing the 2022 restoration tenders and later regional procurements.
 CIT-000940,description,MEC-0027,summary_paragraph,SRC-0192,"Overview, GTMA and schedule sections",supports,high,"Trading before the BM for three purposes; half-hour blocks; forward trades day ahead to one hour ahead; GTMA, Schedule 7A (BMU) and Schedule 8 (PELI interconnector)."
 CIT-000941,description,MEC-0028,summary_paragraph,SRC-0160,Overview and key dates,supports,high,Launch winter 2022/23 after Ofgem approval 4 Nov 2022; year-round from 27 Nov 2024; 9 April 2026 changes including 0.1 MW; constraint management from 7 Oct 2026; Single Markets Platform registration.
 CIT-000942,milestone,MIL-000025,milestone_date,SRC-0036,Launch section,supports,high,Trials through 2023 and service live in December 2023.
-CIT-000943,milestone,MIL-000026,milestone_date,SRC-0191,Project dates,supports,high,Project ran January 2019 to October 2023.
+CIT-000943,milestone,MIL-000026,milestone_date,SRC-0171,Project dates,supports,high,Project ran January 2019 to October 2023.
 CIT-001000,mechanism,MEC-0036,status,SRC-0215,"Circular 25/144, UBL row of the contract table",supports,medium,"ICE Futures Europe notice of 1 Dec 2025 amends the UBL minimum trade size from 30 Jan 2026, so the contract was trading and continuing at that date; no later withdrawal notice was found. The notice is a schedule, so medium."
 CIT-001001,mechanism,MEC-0036,status,SRC-0010,Whole page,context,low,"ICE product page lists UBL with up to 156 consecutive monthly contracts but states no status (the page for the delisted UK Spark Spread also still shows), so context only."
 CIT-001002,mechanism,MEC-0036,status_as_of,SRC-0215,"Circular 25/144, UBL row of the contract table",supports,medium,Date the source was read.
@@ -5241,3 +5241,339 @@ CIT-014668,parameter_values,PAR-001695,value,SRC-1564,see source,supports,medium
 CIT-014669,parameter_values,PAR-001696,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
 CIT-014670,parameter_values,PAR-001697,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
 CIT-014671,parameter_values,PAR-001698,value,SRC-1564,see source,supports,medium,Gas charging group value as stated by the source.
+CIT-015000,sub_market,SUB-001100,min_contract_length,SRC-1600,PDF p.6 and p.8,supports,medium,"One delivery year, 1 October 2025 to 30 September 2026. The contract covers one delivery year."
+CIT-015001,sub_market,SUB-001100,max_contract_length,SRC-1600,PDF p.6 and p.8,supports,medium,"One delivery year, 1 October 2025 to 30 September 2026. The contract covers one delivery year."
+CIT-015002,sub_market,SUB-001100,delivery_start_date,SRC-1600,PDF p.6 and p.8,supports,high,"One delivery year, 1 October 2025 to 30 September 2026."
+CIT-015003,sub_market,SUB-001100,delivery_end_date,SRC-1600,PDF p.6 and p.8,supports,high,"One delivery year, 1 October 2025 to 30 September 2026."
+CIT-015004,sub_market,SUB-001101,min_contract_length,SRC-1601,PDF p.6,supports,medium,Service delivery 1 October 2026 to 30 September 2027. The contract covers one delivery year.
+CIT-015005,sub_market,SUB-001101,max_contract_length,SRC-1601,PDF p.6,supports,medium,Service delivery 1 October 2026 to 30 September 2027. The contract covers one delivery year.
+CIT-015006,sub_market,SUB-001101,delivery_start_date,SRC-1601,PDF p.6,supports,high,Service delivery 1 October 2026 to 30 September 2027.
+CIT-015007,sub_market,SUB-001101,delivery_end_date,SRC-1601,PDF p.6,supports,high,Service delivery 1 October 2026 to 30 September 2027.
+CIT-015008,sub_market,SUB-001101,status,SRC-0163,"Round 2 section, step 4 complete",supports,medium,Awards announced; the delivery year 1 October 2026 to 30 September 2027 is running on 16 December 2026.
+CIT-015009,sub_market,SUB-001100,procurement_lead_time,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,medium,"Award about one year before the delivery year, stated as the design of the market."
+CIT-015010,sub_market,SUB-001100,procurement_frequency,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,high,The market runs annual tender rounds.
+CIT-015011,sub_market,SUB-001101,procurement_lead_time,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,medium,"Award about one year before the delivery year, stated as the design of the market."
+CIT-015012,sub_market,SUB-001101,procurement_frequency,SRC-0310,"PDF p.7, section 1 (Round 3 ITT, same design)",supports,high,The market runs annual tender rounds.
+CIT-015013,sub_market,SUB-001100,status,SRC-1600,PDF p.8,supports,medium,The delivery year 1 October 2025 to 30 September 2026 has ended on 16 December 2026; stored as closed.
+CIT-015014,sub_market,SUB-001102,min_contract_length,SRC-0310,PDF p.7 (section 1) and p.8 (table 1),supports,high,One delivery year (2027 to 2028) is the base bid.
+CIT-015015,sub_market,SUB-001102,max_contract_length,SRC-0310,PDF p.7 (section 1) and p.8 (table 1),supports,high,Bidders were also asked to price a two-year delivery period to 30 September 2029.
+CIT-015016,sub_market,SUB-001102,delivery_start_date,SRC-1602,"Results sheet, Start Date column",supports,high,Every solution row shows a start date of 1 October 2027.
+CIT-015017,sub_market,SUB-001102,delivery_start_date,SRC-0310,"PDF p.8, table 1",supports,high,Service delivery period from 1 October 2027.
+CIT-015018,sub_market,SUB-001102,delivery_end_date,SRC-0310,"PDF p.8, table 1",supports,medium,"One-year option ends 30 September 2028; the two-year option, not awarded, would have run to 30 September 2029."
+CIT-015019,sub_market,SUB-001102,delivery_end_date,SRC-1603,PDF p.2,supports,high,"The optimisation awarded only one-year contracts, so the end date is the one-year end."
+CIT-015020,sub_market,SUB-001102,status,SRC-0163,"Round 3 section, step 4 complete",supports,medium,Awarded; delivery has not started (from 1 October 2027).
+CIT-015021,sub_market,SUB-001102,procurement_lead_time,SRC-0310,PDF p.7,supports,medium,Award about one year before the delivery year.
+CIT-015022,sub_market,SUB-001102,procurement_frequency,SRC-0310,PDF p.7,supports,high,Annual tender rounds.
+CIT-015023,sub_market,SUB-001103,min_contract_length,SRC-1604,"PDF p.8, table 1",supports,medium,One-year option 1 October 2028 to 30 September 2029; proposed and under consultation.
+CIT-015024,sub_market,SUB-001103,max_contract_length,SRC-1604,"PDF p.8, table 1",supports,medium,Two-year option to 30 September 2030; proposed and under consultation.
+CIT-015025,sub_market,SUB-001103,delivery_start_date,SRC-1604,"PDF p.8, table 1",supports,high,Both options start on 1 October 2028.
+CIT-015026,sub_market,SUB-001103,status,SRC-0163,Round 4 section,supports,medium,"EOI stage in progress; ITT and award planned, so the round is planned."
+CIT-015027,sub_market,SUB-001103,procurement_lead_time,SRC-0310,PDF p.7,supports,medium,Award about one year before the delivery year (market design wording; the Round 4 timeline gives award in October 2027 for delivery from October 2028).
+CIT-015028,sub_market,SUB-001103,procurement_frequency,SRC-0310,PDF p.7,supports,high,Annual tender rounds.
+CIT-015029,sub_market,SUB-001104,max_contract_length,SRC-0311,PDF p.6,supports,medium,1 April 2029 to an initial contract end of 31 March 2040 (V5 extension) is 11 years.
+CIT-015030,sub_market,SUB-001104,max_contract_length,SRC-0311,"PDF p.8, summary table",contradicts,medium,The same document's summary table still reads service delivery 1 April 2029 to 31 March 2039 (10 years); it appears not to have been updated for V5.
+CIT-015031,sub_market,SUB-001104,delivery_start_date,SRC-0311,PDF p.6 and p.8,supports,high,Services from 1 April 2029; earlier starts may be offered and later starts accepted to a backstop of 31 March 2032.
+CIT-015032,sub_market,SUB-001104,delivery_end_date,SRC-0311,PDF p.6,supports,medium,Initial contract duration until 31 March 2040 (V5).
+CIT-015033,sub_market,SUB-001104,delivery_end_date,SRC-0311,"PDF p.8, summary table",contradicts,medium,Table still says 31 March 2039.
+CIT-015034,sub_market,SUB-001104,status,SRC-0164,"Tender timeline, steps 5 and 6",supports,high,Tender assessments ongoing; contract award planned (read 16 December 2026).
+CIT-015035,sub_market,SUB-001104,procurement_frequency,SRC-0164,Page text,supports,low,"Described as the first long-term tender, with future ones possible; stored as ad hoc."
+CIT-015036,sub_market,SUB-001105,max_contract_length,SRC-0309,PDF p.23,supports,medium,Contracts can be up to 10 years and must end by December 2037; contract-length options statement to follow the consultation launch.
+CIT-015037,sub_market,SUB-001105,delivery_end_date,SRC-0309,PDF p.23 and p.7,supports,medium,Must end by December 2037; delivery between 2028 and 2037.
+CIT-015038,sub_market,SUB-001105,status,SRC-0309,PDF p.26,supports,medium,Procurement planned: award April 2028 on the slide dates.
+CIT-015039,sub_market,SUB-001105,procurement_frequency,SRC-0309,PDF p.26,supports,low,A single procurement event is planned; stored as ad hoc.
+CIT-015040,sub_market,SUB-001106,min_contract_length,SRC-1606,PDF p.1,supports,high,Five-year contract for services commencing 1 November 2025.
+CIT-015041,sub_market,SUB-001106,max_contract_length,SRC-1606,PDF p.1,supports,high,Five-year contract for services commencing 1 November 2025.
+CIT-015042,sub_market,SUB-001107,min_contract_length,SRC-1607,PDF p.1-2,supports,high,"Five-year contract for services commencing 1 July 2025, until July 2030."
+CIT-015043,sub_market,SUB-001107,max_contract_length,SRC-1607,PDF p.1-2,supports,high,"Five-year contract for services commencing 1 July 2025, until July 2030."
+CIT-015044,sub_market,SUB-001108,min_contract_length,SRC-1609,PDF p.1 and p.9,supports,high,"Five-year contract from August 2027, expiry July 2032."
+CIT-015045,sub_market,SUB-001108,max_contract_length,SRC-1609,PDF p.1 and p.9,supports,high,"Five-year contract from August 2027, expiry July 2032."
+CIT-015046,sub_market,SUB-001106,delivery_start_date,SRC-1606,PDF p.1,supports,medium,Services commencing 1 November 2025 or earlier at NESO discretion; award not published so the date is the planned start.
+CIT-015047,sub_market,SUB-001107,delivery_start_date,SRC-1607,PDF p.1,supports,medium,Services commencing 1 July 2025 or earlier at NESO discretion; award not published so the date is the planned start.
+CIT-015048,sub_market,SUB-001106,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015049,sub_market,SUB-001107,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015050,sub_market,SUB-001108,procurement_frequency,SRC-0172,Tender sections of the page,supports,low,Regional one-off events; stored as ad hoc.
+CIT-015051,sub_market,SUB-001109,min_contract_length,SRC-1608,PDF p.1,supports,high,"Service starting by December 2026 for up to 6.5 years, or by December 2028 for 5 years (five years at the low end)."
+CIT-015052,sub_market,SUB-001109,max_contract_length,SRC-1608,PDF p.1,supports,high,"Service starting by December 2026 for up to 6.5 years, or by December 2028 for 5 years (up to 6.5 years)."
+CIT-015053,sub_market,SUB-001109,status,SRC-1605,Letter p.1,supports,high,No contract awarded; tender completed 27 March 2024.
+CIT-015054,sub_market,SUB-001109,procurement_frequency,SRC-1608,PDF p.1,supports,medium,Described as a one-off competitive procurement event.
+CIT-015055,sub_market,SUB-001110,min_contract_length,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015056,sub_market,SUB-001110,max_contract_length,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015057,sub_market,SUB-001110,delivery_start_date,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015058,sub_market,SUB-001110,delivery_end_date,SRC-1610,Letter p.1,supports,high,Service term 1 April 2022 to 31 March 2025 (three years).
+CIT-015059,sub_market,SUB-001110,status,SRC-1610,Letter p.1,supports,medium,The service term ended on 31 March 2025.
+CIT-015060,sub_market,SUB-001110,procurement_frequency,SRC-0172,Archive section,supports,low,A single procurement event.
+CIT-015061,sub_market,SUB-001111,min_contract_length,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015062,sub_market,SUB-001111,max_contract_length,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015063,sub_market,SUB-001111,delivery_start_date,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015064,sub_market,SUB-001111,delivery_end_date,SRC-1611,Letter p.1,supports,high,Service term 1 July 2022 to 30 June 2027 (five years).
+CIT-015065,sub_market,SUB-001111,status,SRC-1611,Letter p.1,supports,medium,"The service term runs to 30 June 2027, so it is in delivery on 16 December 2026."
+CIT-015066,sub_market,SUB-001111,procurement_frequency,SRC-0172,Archive section,supports,low,A single procurement event.
+CIT-015067,parameter_values,PAR-001700,value,SRC-0163,Round 1 section,supports,high,Inertia awarded for 2025/26 (about 5 GVA.s).
+CIT-015068,parameter_values,PAR-001701,value,SRC-0163,Round 1 section,supports,high,Anticipated value of the contracts announced on 22 November 2024.
+CIT-015069,parameter_values,PAR-001702,value,SRC-0163,Round 1 section,supports,high,Five contracts to five providers (announcement of 22 November 2024).
+CIT-015070,parameter_values,PAR-001703,value,SRC-0163,Round 1 section,supports,high,Five providers (announcement of 22 November 2024).
+CIT-015071,parameter_values,PAR-001704,value,SRC-0163,Round 2 section,supports,high,The ITT sought 15 GVA.s of inertia for October 2026 to September 2027.
+CIT-015072,parameter_values,PAR-001705,value,SRC-0163,Round 2 section,supports,high,Inertia awarded on 24 February 2026.
+CIT-015073,parameter_values,PAR-001706,value,SRC-0163,Round 2 section,supports,high,Estimated cost of the five contracts.
+CIT-015074,parameter_values,PAR-001707,value,SRC-0163,Round 2 section,supports,high,Five contracts across four providers.
+CIT-015075,parameter_values,PAR-001708,value,SRC-0163,Round 2 section,supports,high,Five contracts across four providers.
+CIT-015076,parameter_values,PAR-001709,value,SRC-0310,"PDF p.8, table 1",supports,high,"Requirement of 15 GVA.s of inertia for 2027 to 2028, which NESO could exceed or fall short of by bids."
+CIT-015077,parameter_values,PAR-001710,value,SRC-1603,PDF p.1,supports,high,Procured against the 15 GVA.s target because an extra 3.1 GVA.s was economic.
+CIT-015078,parameter_values,PAR-001711,value,SRC-0163,"Round 3 section, step 4",supports,high,Estimated total contract cost.
+CIT-015079,parameter_values,PAR-001712,value,SRC-0163,"Round 3 section, step 4",supports,high,NESO expects consumer benefits of up to this amount from the contracted portfolio.
+CIT-015080,parameter_values,PAR-001713,value,SRC-0163,"Round 3 section, step 4",supports,high,"Fifteen contracts across nine providers, including five grid-forming battery contracts."
+CIT-015081,parameter_values,PAR-001714,value,SRC-0163,"Round 3 section, step 4",supports,high,Fifteen contracts across nine providers.
+CIT-015082,parameter_values,PAR-001715,value,SRC-1604,"PDF p.8, table 1",supports,medium,Current target for 1 October 2028 to 30 September 2029; the 2029/30 requirement is not yet set.
+CIT-015083,parameter_values,PAR-001716,value,SRC-1610,Letter p.1,supports,high,Total cost of eight providers over the three-year term.
+CIT-015084,parameter_values,PAR-001717,value,SRC-1610,Letter p.1,supports,high,Eight providers selected.
+CIT-015085,parameter_values,PAR-001718,value,SRC-1611,Letter p.1,supports,high,Total cost of six providers over the five-year term.
+CIT-015086,parameter_values,PAR-001719,value,SRC-1611,Letter p.1,supports,high,"Six providers selected, five of them new."
+CIT-015087,parameter_values,PAR-001720,value,SRC-1605,Letter p.1,supports,high,No contracts were awarded in the one-off wind tender.
+CIT-015088,parameter_values,PAR-001721,value,SRC-0309,PDF p.23 and p.25,supports,medium,Up to 150 MW in 2028; NESO proposes to procure up to 300 MW in total.
+CIT-015089,parameter_values,PAR-001722,value,SRC-0309,PDF p.23 and p.25,supports,medium,"Up to 300 MW thereafter, with contracts ending by December 2037."
+CIT-015090,parameter_values,PAR-001723,value,SRC-0309,PDF p.15,supports,medium,Final physical notification not zero: notice to offer or bid of 2 minutes or less.
+CIT-015091,parameter_values,PAR-001724,value,SRC-0309,PDF p.15 and p.9,supports,medium,Zero FPN: notice to deviate from zero of 15 minutes or less (set to 15 in the 20 October 2026 update).
+CIT-015092,parameter_values,PAR-001725,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: activation period of at least 1 minute (table wording: minimum 1 minute).
+CIT-015093,parameter_values,PAR-001726,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: recovery period of at most 1 minute.
+CIT-015094,parameter_values,PAR-001727,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: minimum non-zero time of 0 to 8 hours (longest declaration 8 hours).
+CIT-015095,parameter_values,PAR-001728,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: minimum zero time of 0 to 4 hours (longest declaration 4 hours).
+CIT-015096,parameter_values,PAR-001729,value,SRC-0309,PDF p.15,supports,medium,Non-zero FPN: minimum contract size 1 MW.
+CIT-015097,parameter_values,PAR-001730,value,SRC-0309,PDF p.15,supports,medium,"Zero FPN: minimum contract size is set by the stable import limit, which must lie between -25 MW and 0 MW."
+CIT-015098,parameter_values,PAR-001731,value,SRC-0309,PDF p.15,supports,medium,Zero FPN: stable import limit must lie between -25 MW and 0 MW.
+CIT-015099,milestone,MIL-000600,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,"Round 4 invitation to tender, planned for the week commencing 14 February 2027 (indicative)."
+CIT-015100,milestone,MIL-000601,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,Round 4 tender submission deadline (indicative).
+CIT-015101,milestone,MIL-000602,milestone_date,SRC-1604,PDF p.12 timeline,supports,medium,"Round 4 contract award, planned for October 2027 (indicative)."
+CIT-015102,milestone,MIL-000603,milestone_date,SRC-0311,PDF p.11 (V5),supports,high,"Tender submission deadline after NESO extended it twice (V4: 1 May 2026, V5: 1 June 2026, 12:00); the page shows the ITT stage complete."
+CIT-015103,milestone,MIL-000604,milestone_date,SRC-0311,PDF p.11 (V5),supports,medium,Contract award planned for July 2027 in the V5 timeline; the page still shows the award as planned.
+CIT-015104,milestone,MIL-000605,milestone_date,SRC-0309,PDF p.26,supports,medium,"EOI and technical qualification launch, planned June 2027."
+CIT-015105,milestone,MIL-000606,milestone_date,SRC-0309,PDF p.26,supports,medium,"Invitation to tender launch, planned October 2027."
+CIT-015106,milestone,MIL-000607,milestone_date,SRC-0309,PDF p.26,supports,medium,"Contract award, planned April 2028 after tender assessment in January and February 2028."
+CIT-015107,milestone,MIL-000608,milestone_date,SRC-0309,PDF p.23,supports,medium,Service delivery can start as early as 2028 (up to 150 MW in 2028).
+CIT-015108,milestone,MIL-000609,milestone_date,SRC-0034,Page text,supports,medium,"Deadline by which NESO must be able to meet the Electricity System Restoration Standard (restore 100% of demand within five days, 60% of regional demand within "
+CIT-015109,milestone,MIL-000610,milestone_date,SRC-1605,Letter p.1,supports,high,Results letter: no contract awarded in the one-off nationwide wind tender.
+CIT-015110,milestone,MIL-000611,milestone_date,SRC-1610,Letter p.1,supports,high,"Results letter for the Northern region 2022-25 event: eight providers, 53.8 million GBP."
+CIT-015111,milestone,MIL-000612,milestone_date,SRC-1611,Letter p.1,supports,high,"Results letter for the South West and Midlands 2022-27 event: six providers, 84.2 million GBP."
+CIT-015112,lk_milestone_type,compliance_deadline,definition,SRC-0034,Page text,supports,medium,The Restoration Standard compliance date is the example event.
+CIT-015113,lk_unit,gva_s,definition,SRC-1603,PDF p.1,supports,high,Inertia is procured and reported in GVA.s.
+CIT-015114,lk_mechanism_class,innovation_project,definition,SRC-0042,,context,medium,Internal vocabulary decision (R-134).
+CIT-015115,delivery_window,DWN-000700,*,SRC-1610,Letter p.1,supports,high,Service period stated as 24/7 year round (service term 1 April 2022 to 31 March 2025).
+CIT-015116,delivery_window,DWN-000701,*,SRC-1611,Letter p.1,supports,high,Service period stated as 24/7 year round (service term 1 July 2022 to 30 June 2027).
+CIT-015117,mechanism_relationship,REL-0510,*,SRC-0311,PDF p.6,supports,high,"The tender is a simultaneous procurement of stability, voltage and restoration services."
+CIT-015118,mechanism,MEC-0022,status_as_of,SRC-0163,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: Round 3 awarded, Round 4 at EOI."
+CIT-015119,mechanism,MEC-0023,status_as_of,SRC-0164,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: tender assessments ongoing, contract award still planned."
+CIT-015120,mechanism,MEC-0024,status_as_of,SRC-0172,Page re-read 16 December 2026,supports,medium,"Status re-checked on 16 December 2026: regional tenders listed, ESR Standard deadline 31 December 2026."
+CIT-015121,mechanism,MEC-0025,mechanism_class,SRC-0171,Project page,supports,high,An innovation project that ran January 2019 to October 2023 and closed; not a service NESO buys.
+CIT-015122,mechanism,MEC-0025,mechanism_class,SRC-0191,Project page,supports,high,Funded through the Ofgem Network Innovation Competition; a project with workstreams and a closedown report.
+CIT-015123,description,MEC-0022,summary_paragraph,SRC-1603,PDF p.2,supports,high,Round 3 awards were all one-year contracts although two-year bids were invited.
+CIT-015124,description,MEC-0022,summary_paragraph,SRC-1604,"PDF p.8, p.12",supports,high,Round 4 one-year and two-year options and the indicative timeline.
+CIT-015125,description,MEC-0023,summary_paragraph,SRC-0311,"PDF p.6, p.11",supports,high,"Tender deadline 1 June 2026, award planned July 2027, contract end 31 March 2040 (V5)."
+CIT-015126,description,MEC-0023,summary_paragraph,SRC-0164,Tender timeline,supports,high,Award still shown as planned on 16 December 2026.
+CIT-015127,description,MEC-0024,summary_paragraph,SRC-1605,Letter p.1,supports,high,No contract awarded in the nationwide wind tender.
+CIT-015128,description,MEC-0024,summary_paragraph,SRC-1612,PDF p.3,supports,high,"Open tender since 2019, five-year typical contract period, Restoration Standard to be met by 31 December 2026."
+CIT-015129,description,MEC-0024,summary_paragraph,SRC-0034,Page text,supports,high,Compliance deadline 31 December 2026.
+CIT-015130,technical,MEC-0020,max_time_to_full_delivery_s,SRC-0309,PDF p.15 and p.9,supports,high,Time to full delivery 30 minutes or less (the earlier 10 minutes was struck out and replaced); a design proposal ahead of the consultation.
+CIT-015131,technical,MEC-0020,notes,SRC-0309,PDF p.15 (rendered slide image),supports,high,Slide 15 table read from the page image; the text layer loses the columns.
+CIT-015500,mechanism,MEC-0225,name,SRC-1661,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015501,mechanism,MEC-0225,status,SRC-1661,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015502,mechanism,MEC-0225,status_as_of,SRC-1661,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015503,mechanism,MEC-0225,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015504,mechanism,MEC-0225,category,SRC-1661,,supports,medium,Category from the purpose the source gives.
+CIT-015505,mechanism,MEC-0225,jurisdiction,SRC-1661,,supports,medium,Coverage as stated by the source.
+CIT-015506,mechanism,MEC-0225,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015507,mechanism,MEC-0225,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015508,mechanism,MEC-0225,notes,SRC-1660,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015509,mechanism,MEC-0225,notes,SRC-1659,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015510,mechanism,MEC-0225,notes,SRC-1661,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015511,description,MEC-0225,summary_paragraph,SRC-1660,see source,supports,high,Facts in the summary come from this source.
+CIT-015512,description,MEC-0225,summary_paragraph,SRC-1659,see source,supports,high,Facts in the summary come from this source.
+CIT-015513,description,MEC-0225,summary_paragraph,SRC-1661,see source,supports,high,Facts in the summary come from this source.
+CIT-015514,mechanism,MEC-0226,name,SRC-1653,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015515,mechanism,MEC-0226,status,SRC-1653,paragraphs 1-9,supports,high,Status as read from the source on 2026-12-16.
+CIT-015516,mechanism,MEC-0226,status_as_of,SRC-1653,paragraphs 1-9,supports,high,Status read from the source on the accessed date.
+CIT-015517,mechanism,MEC-0226,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015518,mechanism,MEC-0226,category,SRC-1653,,supports,medium,Category from the purpose the source gives.
+CIT-015519,mechanism,MEC-0226,jurisdiction,SRC-1653,,supports,medium,Coverage as stated by the source.
+CIT-015520,mechanism,MEC-0226,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015521,mechanism,MEC-0226,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015522,mechanism,MEC-0226,notes,SRC-1653,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015523,mechanism,MEC-0226,notes,SRC-1654,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015524,mechanism,MEC-0226,notes,SRC-0109,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015525,description,MEC-0226,summary_paragraph,SRC-1653,see source,supports,high,Facts in the summary come from this source.
+CIT-015526,description,MEC-0226,summary_paragraph,SRC-1654,see source,supports,high,Facts in the summary come from this source.
+CIT-015527,mechanism,MEC-0227,name,SRC-1651,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015528,mechanism,MEC-0227,status,SRC-1651,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015529,mechanism,MEC-0227,status_as_of,SRC-1651,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015530,mechanism,MEC-0227,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015531,mechanism,MEC-0227,category,SRC-1651,,supports,medium,Category from the purpose the source gives.
+CIT-015532,mechanism,MEC-0227,jurisdiction,SRC-1651,,supports,medium,Coverage as stated by the source.
+CIT-015533,mechanism,MEC-0227,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015534,mechanism,MEC-0227,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015535,mechanism,MEC-0227,notes,SRC-1650,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015536,mechanism,MEC-0227,notes,SRC-1664,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015537,mechanism,MEC-0227,notes,SRC-1663,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015538,description,MEC-0227,summary_paragraph,SRC-1650,see source,supports,high,Facts in the summary come from this source.
+CIT-015539,description,MEC-0227,summary_paragraph,SRC-1651,see source,supports,high,Facts in the summary come from this source.
+CIT-015540,description,MEC-0227,summary_paragraph,SRC-1664,see source,supports,high,Facts in the summary come from this source.
+CIT-015541,mechanism,MEC-0228,name,SRC-1650,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015542,mechanism,MEC-0228,status,SRC-1650,Network Charging Compensation Scheme chapter,supports,high,Status as read from the source on 2026-12-16.
+CIT-015543,mechanism,MEC-0228,status_as_of,SRC-1650,Network Charging Compensation Scheme chapter,supports,high,Status read from the source on the accessed date.
+CIT-015544,mechanism,MEC-0228,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015545,mechanism,MEC-0228,category,SRC-1650,,supports,medium,Category from the purpose the source gives.
+CIT-015546,mechanism,MEC-0228,jurisdiction,SRC-1650,,supports,medium,Coverage as stated by the source.
+CIT-015547,mechanism,MEC-0228,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015548,mechanism,MEC-0228,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015549,mechanism,MEC-0228,notes,SRC-1650,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015550,mechanism,MEC-0228,notes,SRC-1652,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015551,description,MEC-0228,summary_paragraph,SRC-1650,see source,supports,high,Facts in the summary come from this source.
+CIT-015552,description,MEC-0228,summary_paragraph,SRC-1652,see source,supports,high,Facts in the summary come from this source.
+CIT-015553,description,MEC-0228,summary_paragraph,SRC-1662,see source,supports,high,Facts in the summary come from this source.
+CIT-015554,mechanism,MEC-0229,name,SRC-1655,page title / heading,supports,high,Scheme name as given by the source.
+CIT-015555,mechanism,MEC-0229,status,SRC-1655,scheme description,supports,high,Status as read from the source on 2026-12-16.
+CIT-015556,mechanism,MEC-0229,status_as_of,SRC-1655,scheme description,supports,high,Status read from the source on the accessed date.
+CIT-015557,mechanism,MEC-0229,mechanism_class,SRC-0042,,supports,medium,"Project class relief_scheme (R-219): a scheme that relieves a defined group of consumers of part of a charge, levy or tax."
+CIT-015558,mechanism,MEC-0229,category,SRC-1655,,supports,medium,Category from the purpose the source gives.
+CIT-015559,mechanism,MEC-0229,jurisdiction,SRC-1655,,supports,medium,Coverage as stated by the source.
+CIT-015560,mechanism,MEC-0229,direction,SRC-0042,,supports,high,not_applicable: a relief scheme has no delivery direction (project convention).
+CIT-015561,mechanism,MEC-0229,commodity,SRC-0042,,supports,high,not_applicable: a relief scheme trades no commodity (project convention).
+CIT-015562,mechanism,MEC-0229,notes,SRC-1655,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015563,mechanism,MEC-0229,notes,SRC-1657,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015564,mechanism,MEC-0229,notes,SRC-1658,see source,supports,high,Facts in the notes are stated by this source.
+CIT-015565,description,MEC-0229,summary_paragraph,SRC-1655,see source,supports,high,Facts in the summary come from this source.
+CIT-015566,description,MEC-0229,summary_paragraph,SRC-1656,see source,supports,high,Facts in the summary come from this source.
+CIT-015567,description,MEC-0229,summary_paragraph,SRC-1657,see source,supports,high,Facts in the summary come from this source.
+CIT-015568,description,MEC-0229,summary_paragraph,SRC-1658,see source,supports,high,Facts in the summary come from this source.
+CIT-015569,scheme_info,MEC-0225,legal_basis,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015570,scheme_info,MEC-0225,min_agreement_length,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015571,scheme_info,MEC-0225,max_agreement_length,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015572,scheme_info,MEC-0225,eligibility_summary,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015573,scheme_info,MEC-0225,notes,SRC-1660,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015574,scheme_info,MEC-0226,legal_basis,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015575,scheme_info,MEC-0226,allocation_method,SRC-1653,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015576,scheme_info,MEC-0226,eligibility_summary,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015577,scheme_info,MEC-0226,notes,SRC-1653,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015578,scheme_info,MEC-0227,legal_basis,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015579,scheme_info,MEC-0227,allocation_method,SRC-1650,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015580,scheme_info,MEC-0227,allocation_frequency,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015581,scheme_info,MEC-0227,min_agreement_length,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015582,scheme_info,MEC-0227,max_agreement_length,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015583,scheme_info,MEC-0227,eligibility_summary,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015584,scheme_info,MEC-0227,notes,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015585,scheme_info,MEC-0228,legal_basis,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015586,scheme_info,MEC-0228,allocation_method,SRC-1650,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015587,scheme_info,MEC-0228,allocation_frequency,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015588,scheme_info,MEC-0228,eligibility_summary,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015589,scheme_info,MEC-0228,notes,SRC-1650,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015590,scheme_info,MEC-0229,legal_basis,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015591,scheme_info,MEC-0229,allocation_method,SRC-1655,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-015592,scheme_info,MEC-0229,allocation_frequency,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015593,scheme_info,MEC-0229,min_agreement_length,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015594,scheme_info,MEC-0229,max_agreement_length,SRC-1657,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015595,scheme_info,MEC-0229,eligibility_summary,SRC-1655,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015596,scheme_info,MEC-0229,notes,SRC-1655,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-015597,eligibility,ELG-001220,applies,SRC-1660,eligibility section,supports,high,Role as stated by the source.
+CIT-015598,eligibility,ELG-001221,applies,SRC-1659,pass-through section,supports,high,Role as stated by the source.
+CIT-015599,eligibility,ELG-001222,applies,SRC-1653,eligibility paragraphs 8-15,supports,high,Role as stated by the source.
+CIT-015600,eligibility,ELG-001223,applies,SRC-1650,eligibility chapter,supports,high,Role as stated by the source.
+CIT-015601,eligibility,ELG-001224,applies,SRC-1650,NCC chapter paras 93-96,supports,high,Role as stated by the source.
+CIT-015602,eligibility,ELG-001225,applies,SRC-1650,"EII Support Levy, para 125",supports,high,Role as stated by the source.
+CIT-015603,eligibility,ELG-001226,applies,SRC-1655,eligibility section,supports,high,Role as stated by the source.
+CIT-015604,mechanism_org_role,MOR-001390,role,SRC-1660,see source,supports,high,"DESNZ pays the monthly grant and oversees compliance, with a third-party auditor."
+CIT-015605,mechanism_org_role,MOR-001391,role,SRC-1659,see source,supports,high,DESNZ makes the direction and sponsors the Energy Independence Bill factsheet.
+CIT-015606,mechanism_org_role,MOR-001392,role,SRC-1660,see source,supports,high,Ofgem supplies supply volume data and monitors supplier compliance.
+CIT-015607,mechanism_org_role,MOR-001393,role,SRC-1653,see source,supports,high,The Environment Agency administers the scheme under the 2012 Administration Regulations.
+CIT-015608,mechanism_org_role,MOR-001394,role,SRC-1653,see source,supports,high,DESNZ publishes the statutory guidance and advises on new entrant cases.
+CIT-015609,mechanism_org_role,MOR-001395,role,SRC-1651,see source,supports,high,DBT handles applications and issues EII certificates.
+CIT-015610,mechanism_org_role,MOR-001396,role,SRC-1650,see source,supports,high,DBT publishes the guidance; the guidance refers to DBT as the Department.
+CIT-015611,mechanism_org_role,MOR-001397,role,SRC-1650,see source,supports,high,Elexon administers the scheme and the EII Support Levy on behalf of DBT.
+CIT-015612,mechanism_org_role,MOR-001398,role,SRC-1650,see source,supports,high,DBT is the Department responsible for the scheme.
+CIT-015613,mechanism_org_role,MOR-001399,role,SRC-1655,see source,supports,high,DBT runs applications and eligibility decisions.
+CIT-015614,mechanism_org_role,MOR-001400,role,SRC-1657,see source,supports,high,DBT consulted on and will implement the scheme.
+CIT-015615,milestone,MIL-000620,*,SRC-1661,see source,supports,high,Announced at Autumn Budget 2025 (November 2025).
+CIT-015616,milestone,MIL-000621,*,SRC-1661,see source,supports,high,The measure came into effect on 1 April 2026.
+CIT-015617,milestone,MIL-000622,*,SRC-1660,see source,supports,high,Scheme close and end of the supplier discount.
+CIT-015618,milestone,MIL-000623,*,SRC-1661,see source,supports,high,Government pays 75% of domestic RO costs through the RO to Exchequer scheme (MEC-0225).
+CIT-015619,milestone,MIL-000624,*,SRC-1654,see source,supports,high,Government response confirming a new six-year scheme.
+CIT-015620,milestone,MIL-000625,*,SRC-1653,see source,supports,high,New scheme: first target period (target period 7) starts.
+CIT-015621,milestone,MIL-000626,*,SRC-1653,see source,supports,high,New entrant window opens 1 January each year from 2026 to 2029.
+CIT-015622,milestone,MIL-000627,*,SRC-1653,see source,supports,high,New entrant window closes 31 August each year from 2026 to 2029.
+CIT-015623,milestone,MIL-000628,*,SRC-1653,see source,supports,high,"Administration and CCL reduced rates run to 31 March 2033; end of the scheme period, not necessarily of the scheme."
+CIT-015624,milestone,MIL-000629,*,SRC-1664,see source,supports,high,Exemption level rises from up to 85% to up to 100%.
+CIT-015625,milestone,MIL-000630,*,SRC-1663,see source,supports,high,"Capacity Market costs added to the exemption alongside CfD, RO and FiT."
+CIT-015626,milestone,MIL-000631,*,SRC-1663,see source,supports,high,Network charge reduction of 60% begins as part of the Supercharger.
+CIT-015627,milestone,MIL-000632,*,SRC-1650,see source,supports,high,Compensation rate rises from 60% to 90%; not backdated.
+CIT-015628,milestone,MIL-000633,*,SRC-1652,see source,supports,high,Q2 2026 claim window opens on this date and is two months long instead of one.
+CIT-015629,milestone,MIL-000634,*,SRC-1658,see source,supports,high,Year-one applications open.
+CIT-015630,milestone,MIL-000635,*,SRC-1655,see source,supports,high,"Closes 11:59pm on 14 December 2026; the 1 October press release gave 30 November, so the close was extended."
+CIT-015631,milestone,MIL-000636,*,SRC-1655,see source,supports,high,RO and FiT exemption starts (April 2027).
+CIT-015632,milestone,MIL-000637,*,SRC-1655,see source,supports,high,Capacity Market exemption starts (October 2027).
+CIT-015633,mechanism_relationship,REL-0520,*,SRC-1660,see source,supports,high,Meets 75% of the domestic share of RO costs.
+CIT-015634,mechanism_relationship,REL-0521,*,SRC-1654,see source,supports,high,"Reduced CCL rates for agreement holders meeting their targets, until March 2033."
+CIT-015635,mechanism_relationship,REL-0522,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect CfD costs.
+CIT-015636,mechanism_relationship,REL-0523,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect RO costs.
+CIT-015637,mechanism_relationship,REL-0524,*,SRC-1651,see source,supports,high,Exempts eligible electricity from indirect small-scale FiT costs.
+CIT-015638,mechanism_relationship,REL-0525,*,SRC-1650,see source,supports,high,Exempts eligible electricity from indirect Capacity Market costs.
+CIT-015639,mechanism_relationship,REL-0526,*,SRC-1650,see source,supports,high,Compensates TNUoS charges incurred (BSUoS and DUoS links deferred to R-236).
+CIT-015640,mechanism_relationship,REL-0527,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect RO costs from April 2027.
+CIT-015641,mechanism_relationship,REL-0528,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect FiT costs from April 2027.
+CIT-015642,mechanism_relationship,REL-0529,*,SRC-1655,see source,supports,high,Exempts eligible electricity from indirect Capacity Market costs from October 2027.
+CIT-015643,parameter_values,PAR-001750,value,SRC-1660,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015644,parameter_values,PAR-001751,value,SRC-1661,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015645,parameter_values,PAR-001752,value,SRC-1664,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015646,parameter_values,PAR-001753,value,SRC-1651,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015647,parameter_values,PAR-001754,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015648,parameter_values,PAR-001755,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015649,parameter_values,PAR-001756,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015650,parameter_values,PAR-001757,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015651,parameter_values,PAR-001758,value,SRC-1652,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015652,parameter_values,PAR-001759,value,SRC-1650,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015653,parameter_values,PAR-001760,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015654,parameter_values,PAR-001761,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015655,parameter_values,PAR-001762,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015656,parameter_values,PAR-001763,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015657,parameter_values,PAR-001764,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015658,parameter_values,PAR-001765,value,SRC-1655,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-015659,parameter_values,PAR-001766,value,SRC-1656,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-015660,parameter_values,PAR-001767,value,SRC-1658,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-015661,parameter_values,PAR-001753,value,SRC-1664,effective date statement,supports,high,Also states 100% from 1 April 2024 for RO costs.
+CIT-015662,parameter_values,PAR-001753,valid_from,SRC-1663,measures start date,supports,high,Supercharger measures roll out on 1 April 2024.
+CIT-015663,parameter_values,PAR-001753,valid_from,SRC-1651,key dates,contradicts,low,Page text says the 100% level applies since 3 April 2024.
+CIT-015664,parameter_values,PAR-001758,valid_from,SRC-1663,network charges bullet,supports,medium,Press release gives the 60% reduction from the 1 April 2024 roll-out.
+CIT-015665,parameter_values,PAR-001759,value,SRC-1652,uplift section,supports,high,Consultation response confirms the uplift to 90% from 1 April 2026.
+CIT-015666,parameter_values,PAR-001750,value,SRC-1659,pass-through section,context,medium,Factsheet states the saving is passed to all domestic contracts but gives no p/kWh figure.
+CIT-015667,parameter_values,PAR-001763,value,SRC-1657,executive summary,context,medium,Response confirms the targeting of frontier and foundational sectors that meet an electricity intensity threshold.
+CIT-015668,parameter_values,PAR-000077,value,SRC-1661,scheme description,supports,high,"DESNZ expenditure report: 75% of RO costs removed from domestic electricity bills from 1 April 2026, three years."
+CIT-015669,parameter_values,PAR-000077,valid_to,SRC-1660,period section,supports,high,Supplier discount applies until scheme close on 31 March 2029.
+CIT-015670,parameter_values,PAR-000077,valid_from,SRC-1660,period section,supports,high,Discount applies from 1 April 2026.
+CIT-015671,charge_info,MEC-0127,exemptions_summary,SRC-1650,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015672,charge_info,MEC-0131,exemptions_summary,SRC-1650,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015673,charge_info,MEC-0131,exemptions_summary,SRC-1657,executive summary,supports,high,BICS exemption for RO and FiT costs planned from April 2027.
+CIT-015674,charge_info,MEC-0131,exemptions_summary,SRC-1660,scheme section,supports,high,Government meets 75% of domestic RO costs.
+CIT-015675,charge_info,MEC-0132,exemptions_summary,SRC-1651,see source,supports,high,Exemption stated by the source for this levy.
+CIT-015676,charge_info,MEC-0132,exemptions_summary,SRC-1657,executive summary,supports,high,BICS exemption for RO and FiT costs planned from April 2027.
+CIT-015677,sources,SRC-1650,reuse_terms,SRC-1650,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015678,sources,SRC-1651,reuse_terms,SRC-1651,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015679,sources,SRC-1652,reuse_terms,SRC-1652,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015680,sources,SRC-1653,reuse_terms,SRC-1653,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015681,sources,SRC-1654,reuse_terms,SRC-1654,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015682,sources,SRC-1655,reuse_terms,SRC-1655,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015683,sources,SRC-1656,reuse_terms,SRC-1656,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015684,sources,SRC-1657,reuse_terms,SRC-1657,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015685,sources,SRC-1658,reuse_terms,SRC-1658,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015686,sources,SRC-1659,reuse_terms,SRC-1659,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015687,sources,SRC-1660,reuse_terms,SRC-1660,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015688,sources,SRC-1661,reuse_terms,SRC-1661,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015689,sources,SRC-1662,reuse_terms,SRC-1662,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015690,sources,SRC-1663,reuse_terms,SRC-1663,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015691,sources,SRC-1664,reuse_terms,SRC-1664,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015692,sources,SRC-1665,reuse_terms,SRC-1665,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-015693,organisations,ORG-0150,org_type,SRC-1650,guidance front page / text,supports,high,Government department that runs the EII exemption and publishes the guidance.
+CIT-015694,lk_parameter,volumetric_discount,definition,SRC-1660,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015695,lk_parameter,exemption_level,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015696,lk_parameter,compensation_rate,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015697,lk_parameter,trade_intensity_threshold,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015698,lk_parameter,electricity_intensity_threshold,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015699,lk_parameter,max_saving,definition,SRC-1656,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015700,lk_category,industry_support,definition,SRC-1650,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-015701,lk_mechanism_class,relief_scheme,definition,SRC-0042,design decision,supports,high,Project-defined class; schemes cite SCHEME_INFO.
+CIT-015702,lk_relationship_type,relieves,definition,SRC-0042,design decision,supports,high,Project-defined link type for relief schemes.
+CIT-015703,lk_participation_role,beneficiary,definition,SRC-0042,design decision,supports,high,Project-defined role for relief schemes.

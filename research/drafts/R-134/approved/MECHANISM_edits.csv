@@ -1,0 +1,5 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0022,status_as_of,2026-11-24,2026-12-16
+MEC-0023,status_as_of,2026-11-24,2026-12-16
+MEC-0024,status_as_of,2026-12-14,2026-12-16
+MEC-0025,mechanism_class,so_ancillary_service,innovation_project
