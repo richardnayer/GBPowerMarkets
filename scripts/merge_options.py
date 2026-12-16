@@ -22,6 +22,11 @@ def wr(p, rows):
 
 base = sys.argv[1].rstrip('/\\')
 out = os.path.join(base, 'approved')
+if not any(f.endswith('.csv') for f in os.listdir(base)):
+    sys.exit(f'{base} has no main-draft CSVs at its top level (are they only in approved/?); nothing changed.')
+for opt in sys.argv[2:]:
+    if not os.path.isdir(os.path.join(base, 'optional', opt)):
+        sys.exit(f'optional/{opt} is not a folder; nothing changed.')
 shutil.rmtree(out, ignore_errors=True)
 os.makedirs(out)
 for f in os.listdir(base):
