@@ -26,29 +26,31 @@ CIT-016523,parameter_values,PAR-001914,value,SRC-1764,parameter table,supports,h
 CIT-016524,parameter_values,PAR-001915,value,SRC-1763,parameter table,supports,high,Price cap for the T-1 auction held February 2020.
 CIT-016525,parameter_values,PAR-001916,value,SRC-1754,Table 2,supports,high,Price cap for the first Transitional Arrangements auction (set lower than the main auctions; the 12 October 2015 letter left it unchanged).
 CIT-016526,parameter_values,PAR-001917,value,SRC-1758,parameter table,supports,high,"Price cap for the second Transitional Arrangements auction (also in the 6 July 2016 letter, Table 3)."
-CIT-016527,parameter_values,PAR-000645,value,SRC-1750,"row 2024-25 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (40100 MW).
-CIT-016528,parameter_values,PAR-000646,value,SRC-1750,"row 2025-26 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (42100 MW).
-CIT-016529,parameter_values,PAR-000647,value,SRC-1750,"row 2026-27 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (43900 MW).
-CIT-016530,parameter_values,PAR-000648,value,SRC-1750,"row 2027-28 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (44000 MW).
-CIT-016531,parameter_values,PAR-000649,value,SRC-1750,"row 2028-29 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (43700 MW).
-CIT-016532,parameter_values,PAR-000650,value,SRC-1750,"row 2018-19 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (4900 MW).
-CIT-016533,parameter_values,PAR-000652,value,SRC-1750,"row 2021-22 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (2400 MW).
-CIT-016534,parameter_values,PAR-000653,value,SRC-1750,"row 2022-23 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (5361 MW).
-CIT-016535,parameter_values,PAR-000654,value,SRC-1750,"row 2023-24 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (5800 MW).
-CIT-016536,parameter_values,PAR-000655,value,SRC-1750,"row 2024-25 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (7700 MW).
-CIT-016537,parameter_values,PAR-000656,value,SRC-1750,"row 2025-26 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (7500 MW).
-CIT-016538,parameter_values,PAR-000646,value,SRC-1765,Table 1 and text,supports,high,Secretary of State set the T-4 2025/26 target at 42.1 GW (43.6 GW less 1.5 GW set aside for the later T-1).
-CIT-016539,parameter_values,PAR-000653,value,SRC-1765,Table 1 and text,supports,high,"Secretary of State set the T-1 2022/23 target at 5.361 GW, above the 4.7 GW the Delivery Body recommended."
-CIT-016540,parameter_values,PAR-000662,value,SRC-1765,Table 1,supports,high,Price cap GBP 75/kW/yr for the T-4 2025/26 auction.
-CIT-016541,parameter_values,PAR-000663,value,SRC-1765,Table 1,supports,high,Price cap GBP 75/kW/yr for the T-1 2022/23 auction.
-CIT-016542,parameter_values,PAR-000644,value,SRC-1750,"row 2021-22 (T-4), column Auction Target Capacity_MW",contradicts,medium,"NESO register gives 49,500 MW, not the 49.2 GW Ofgem quotes from the auction guidance."
-CIT-016543,parameter_values,PAR-000644,value,SRC-1759,Table 1 and text,context,medium,"The July 2017 letter set 50,100 MW to be auctioned (50,500 MW total less 400 MW set aside); the figure was later refined, but no document read gives 49.2 or 49.5 GW."
-CIT-016544,parameter_values,PAR-000607,value,SRC-1751,"row 2021-22 (T-4), 2021/2022",contradicts,medium,"NESO register gives 50,415.403 MW awarded, 5.284 MW more than the Auction Monitor figure stored; the two primary sources are not reconciled."
-CIT-016545,parameter_values,PAR-000623,value,SRC-1751,"row 2018-19 (T-1), 2018/2019",contradicts,medium,"NESO register gives 5,798.214 MW awarded, 15.322 MW more than the Auction Monitor figure stored; the two primary sources are not reconciled."
-CIT-016546,parameter_values,PAR-000615,value,SRC-1751,"row 2025-26 (T-4), 2025/2026",supports,high,"Register gives 42,364.314 MW awarded in the first delivery year; forecast cost 1,295,924,365 GBP divided by GBP 30.59 gives the same MW."
-CIT-016547,parameter_values,PAR-000615,value,SRC-1750,"row 2025-26 (T-4), column Total Volume of Agreements Awarded",supports,high,"Second NESO register dataset gives the same 42,364.314 MW."
-CIT-016548,parameter_values,PAR-000631,value,SRC-1751,"row 2022-23 (T-1), 2022/2023",supports,high,"Register gives 4,996.224 MW awarded; forecast cost 374,716,800 GBP divided by GBP 75 gives the same MW."
-CIT-016549,parameter_values,PAR-000631,value,SRC-1750,"row 2022-23 (T-1), column Total Volume of Agreements Awarded",supports,high,"Second NESO register dataset gives the same 4,996.224 MW."
-CIT-016550,parameter_values,PAR-000651,value,SRC-1760,table,supports,high,Secretary of State confirmed a 2.7 GW target for the replacement T-1 auction.
-CIT-016551,parameter_values,PAR-000651,value,SRC-1750,"row 2019-20 (T-1), column Auction Target Capacity_MW",supports,high,"NESO register gives a 2,700 MW target."
-CIT-016552,parameter_values,PAR-000651,value,SRC-0671,"para 3.7 (target 3,684 MW)",contradicts,medium,"Ofgem states 3,684 MW as the target capacity (and 3.68 GW final in para 4.2); this conflicts with the letter and the register. The 3,684 figure may be an earlier target for the postponed January 2019 auction, but no source read says so."
+CIT-016527,parameter_values,PAR-001906,value,SRC-1761,Table 1 (T-1 column),supports,medium,"The 9 July 2019 letter already set this T-1 target (300 mw); table text layer is jumbled, read against the 11 December 2019 letter."
+CIT-016528,parameter_values,PAR-001915,value,SRC-1761,Table 1 (T-1 column),supports,medium,"The 9 July 2019 letter already set this T-1 price cap (75 gbp_per_kw_year); table text layer is jumbled, read against the 11 December 2019 letter."
+CIT-016529,parameter_values,PAR-000645,value,SRC-1750,"row 2024-25 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (40100 MW).
+CIT-016530,parameter_values,PAR-000646,value,SRC-1750,"row 2025-26 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (42100 MW).
+CIT-016531,parameter_values,PAR-000647,value,SRC-1750,"row 2026-27 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (43900 MW).
+CIT-016532,parameter_values,PAR-000648,value,SRC-1750,"row 2027-28 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (44000 MW).
+CIT-016533,parameter_values,PAR-000649,value,SRC-1750,"row 2028-29 (T-4), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (43700 MW).
+CIT-016534,parameter_values,PAR-000650,value,SRC-1750,"row 2018-19 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (4900 MW).
+CIT-016535,parameter_values,PAR-000652,value,SRC-1750,"row 2021-22 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (2400 MW).
+CIT-016536,parameter_values,PAR-000653,value,SRC-1750,"row 2022-23 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (5361 MW).
+CIT-016537,parameter_values,PAR-000654,value,SRC-1750,"row 2023-24 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (5800 MW).
+CIT-016538,parameter_values,PAR-000655,value,SRC-1750,"row 2024-25 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (7700 MW).
+CIT-016539,parameter_values,PAR-000656,value,SRC-1750,"row 2025-26 (T-1), column Auction Target Capacity_MW",supports,high,NESO register gives the same target (7500 MW).
+CIT-016540,parameter_values,PAR-000646,value,SRC-1765,Table 1 and text,supports,high,Secretary of State set the T-4 2025/26 target at 42.1 GW (43.6 GW less 1.5 GW set aside for the later T-1).
+CIT-016541,parameter_values,PAR-000653,value,SRC-1765,Table 1 and text,supports,high,"Secretary of State set the T-1 2022/23 target at 5.361 GW, above the 4.7 GW the Delivery Body recommended."
+CIT-016542,parameter_values,PAR-000662,value,SRC-1765,Table 1,supports,high,Price cap GBP 75/kW/yr for the T-4 2025/26 auction.
+CIT-016543,parameter_values,PAR-000663,value,SRC-1765,Table 1,supports,high,Price cap GBP 75/kW/yr for the T-1 2022/23 auction.
+CIT-016544,parameter_values,PAR-000644,value,SRC-1750,"row 2021-22 (T-4), column Auction Target Capacity_MW",contradicts,medium,"NESO register gives 49,500 MW, not the 49.2 GW Ofgem quotes from the auction guidance."
+CIT-016545,parameter_values,PAR-000644,value,SRC-1759,Table 1 and text,context,medium,"The July 2017 letter set 50,100 MW to be auctioned (50,500 MW total less 400 MW set aside); the figure was later refined, but no document read gives 49.2 or 49.5 GW."
+CIT-016546,parameter_values,PAR-000607,value,SRC-1751,"row 2021-22 (T-4), 2021/2022",contradicts,medium,"NESO register gives 50,415.403 MW awarded, 5.284 MW more than the Auction Monitor figure stored; the two primary sources are not reconciled."
+CIT-016547,parameter_values,PAR-000623,value,SRC-1751,"row 2018-19 (T-1), 2018/2019",contradicts,medium,"NESO register gives 5,798.214 MW awarded, 15.322 MW more than the Auction Monitor figure stored; the two primary sources are not reconciled."
+CIT-016548,parameter_values,PAR-000615,value,SRC-1751,"row 2025-26 (T-4), 2025/2026",supports,high,"Register gives 42,364.314 MW awarded in the first delivery year; forecast cost 1,295,924,365 GBP divided by GBP 30.59 gives the same MW."
+CIT-016549,parameter_values,PAR-000615,value,SRC-1750,"row 2025-26 (T-4), column Total Volume of Agreements Awarded",supports,high,"Second NESO register dataset gives the same 42,364.314 MW."
+CIT-016550,parameter_values,PAR-000631,value,SRC-1751,"row 2022-23 (T-1), 2022/2023",supports,high,"Register gives 4,996.224 MW awarded; forecast cost 374,716,800 GBP divided by GBP 75 gives the same MW."
+CIT-016551,parameter_values,PAR-000631,value,SRC-1750,"row 2022-23 (T-1), column Total Volume of Agreements Awarded",supports,high,"Second NESO register dataset gives the same 4,996.224 MW."
+CIT-016552,parameter_values,PAR-000651,value,SRC-1760,table,supports,high,Secretary of State confirmed a 2.7 GW target for the replacement T-1 auction.
+CIT-016553,parameter_values,PAR-000651,value,SRC-1750,"row 2019-20 (T-1), column Auction Target Capacity_MW",supports,high,"NESO register gives a 2,700 MW target."
+CIT-016554,parameter_values,PAR-000651,value,SRC-0671,"para 3.7 (target 3,684 MW)",contradicts,medium,"Ofgem states 3,684 MW as the target capacity (and 3.68 GW final in para 4.2); this conflicts with the letter and the register. The 3,684 figure may be an earlier target for the postponed January 2019 auction, but no source read says so."

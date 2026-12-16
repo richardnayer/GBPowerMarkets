@@ -358,3 +358,13 @@ Applied 2026-12-16, tag `r144`, backup `research/backups/2026-12-16-pre-r144/`. 
 - **Q5 [gap]** MEC-0031 AR8 timetable PDF names no publisher and carries no licence; NESO recorded as publisher by inference.
 - **[structure]** MEC-0031 New parameters `estimated_budget_impact`, `estimated_notional_budget_impact`, `applications_value_at_asp`, `budget_minimum`, `budget_maximum`; `pot_budget` unit widened to GBP or GBP million. An `allocation_pot` table is proposed (R-243).
 - **[gap]** MEC-0031 AR8 final pot budgets not yet published (R-240).
+
+## R-156 · Capacity Market targets, price caps and exact volumes (MEC-0029)
+Applied 2026-12-16, tag `r156`, backup `research/backups/2026-12-16-pre-r156/`. Main drafts plus option `target_history`.
+
+- **Q1 [judgement]** MEC-0029 T-1 2019/20 target changed from 3,684 MW (Ofgem) to 2,700 MW: the Secretary of State letter of 9 May 2019 and the NESO register agree; Ofgem's figure kept as contradicts (R-244).
+- **Q2 [judgement]** MEC-0029 February 2022 auction volumes replaced with the NESO register's exact figures (42,364.314 MW and 4,996.224 MW).
+- **Q3 [structure]** MEC-0029 Eleven superseded earlier targets stored with new value status `superseded`.
+- **Q4 [judgement]** MEC-0029 New targets in MW; letters' publisher DECC or BEIS by date.
+- **[gap]** MEC-0029 T-4 2021/22 target 49.2 GW (Ofgem) left unchanged although the register says 49,500 MW; awarded volumes for T-4 2021/22 and T-1 2018/19 differ slightly between the Auction Monitor and the register (R-244).
+- **[structure, open]** MEC-0029 Whether to store the register's termination fees, penalty caps, base period and per-delivery-year volumes (R-246).

@@ -1,0 +1,5 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0550,MEC-0072,MEC-0240,replaces,,,SRC-1800,"Sustain and Secure become variants of Scheduled Utilisation (specific and settlement periods); Sustain, with common windows across zones, is the basis of the specific-periods variant (PDF p.9-10). No start date is stated.",proposed,,
+REL-0551,MEC-0072,MEC-0071,replaces,,,SRC-1800,"NGED: ""Our Secure product transitions to Scheduled Utilisation - Settlement Periods"", dropping the arming fee (PDF p.9). No start date is stated.",proposed,,
+REL-0552,MEC-0070,MEC-0067,replaces,,,SRC-1800,"NGED: Dynamic transitions to Scheduled Availability + Operational Utilisation, day ahead, so the dispatch instruction moves from 15 minutes ahead to the day before (PDF p.9). No start date is stated.",proposed,,
+REL-0553,MEC-0068,MEC-0069,replaces,,,SRC-1800,"Figure 7 (PDF p.9) maps NGED Restore to Operational Utilisation, 15 minutes; the text does not describe this transition in words (medium). No start date is stated.",proposed,,

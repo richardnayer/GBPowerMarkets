@@ -228,6 +228,13 @@ for sub, y, v, s, loc, note in CAP:
     p = par(sub, 'price_cap', y, v, 'gbp_per_kw_year', s, note)
     cit('parameter_values', p, 'value', s, loc, 'supports', 'high', note)
 
+# T-1 2020/21: the 9 July 2019 letter gave the same target and cap
+for p in PARS:
+    if p['sub_market_id'] == 'SUB-000001' and p['qualifier'] == 'delivery year 2020/21':
+        cit('parameter_values', p['parameter_value_id'], 'value', L['skid_jul19'], 'Table 1 (T-1 column)', 'supports', 'medium',
+            'The 9 July 2019 letter already set this T-1 %s (%s %s); table text layer is jumbled, read against the 11 December 2019 letter.'
+            % ('target' if p['parameter'] == 'target_capacity' else 'price cap', p['value'], p['unit']))
+
 # ----- existing rows: second primary source (the register) agreeing with the stored target
 EXIST_TGT = [  # (PAR id, register row, MW)
     ('PAR-000645', '2024-25 (T-4)', '40100'), ('PAR-000646', '2025-26 (T-4)', '42100'), ('PAR-000647', '2026-27 (T-4)', '43900'),

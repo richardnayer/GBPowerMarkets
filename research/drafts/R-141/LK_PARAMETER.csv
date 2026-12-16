@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+whole_system_benefit,Whole-system benefit value,"The value per MWh that a network operator attributes to the whole-system benefit of a service, and uses as the basis for pricing it (NGED prices FlexUp from the value of extra distributed generation access found in its Headroom project).",SRC-0011

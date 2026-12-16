@@ -1,0 +1,3 @@
+﻿milestone_id,field,old_value,new_value
+MIL-000124,record_status,proposed,deprecated
+MIL-000124,notes,"The report says NGED still dispatches some non-standard, long-term legacy products and that they ""will cease in 2029"" (year stored as 1 January). It does not name them; the legacy ENA products (Sustain, Secure, Dynamic, Restore) are the non-standard ones.","The report says NGED still dispatches some non-standard, long-term legacy products and that they ""will cease in 2029"" (year stored as 1 January). It does not name them; the legacy ENA products (Sustain, Secure, Dynamic, Restore) are the non-standard ones. Deprecated in R-141: Restore has no volume in 2025/26 and is recorded as closed on its row, so a planned 2029 closure no longer applies."

@@ -1,0 +1,2 @@
+﻿mechanism_id,name,acronym,mechanism_class,category,jurisdiction,status,status_as_of,closed_to_new_entrants_from,commodity,direction,standard_variant,merged_into_mechanism_id,notes,record_status,last_verified_date,last_verified_by
+MEC-0240,NGED Sustain (legacy ENA product),,dso_flexibility,thermal_constraint,gb,live,2026-12-16,,active_power,up,legacy_sustain,,,proposed,,

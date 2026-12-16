@@ -1,0 +1,5 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000022,status,live,closed
+SUB-000022,status_as_of,,2026-12-16
+SUB-000027,external_code,,SU_LV
+SUB-000151,notes,"SAOU_DA for Demand Turn Up and Generation Turn Down (SRC-0450 p.20; 3 zones and 2.30 MW in SRC-0451 Table 4). NGED also describes FlexUp, a new DTU-based service for 23 zones secured in the latest long-term tender (52 GWh; SRC-0011 p.17); its FMR-PD product code is not stated, so FlexUp is not a separate row here (R-141).","SAOU_DA for Demand Turn Up and Generation Turn Down (SRC-0450 p.20; 3 zones and 2.30 MW in SRC-0451 Table 4). FlexUp is NGED's DTU-based use case for reducing curtailment of low-carbon generation (23 zones, 52 GWh secured in the latest DTU tender, SRC-0011 p.17). NGED states no product code for FlexUp, but the 2025 long-term (T10A) trade results show a single product for DTU/GTD zones, ""Scheduled Availability, Operational Utilisation - Day Ahead Notice - DTU/GTD Only"", in 28 zones (SRC-1804), and 28 is the 5 DTU plus 23 FlexUp zones named in SRC-0450 p.26 and SRC-0011. FlexUp is therefore recorded as a use case of this sub-market, not a separate row (R-141)."

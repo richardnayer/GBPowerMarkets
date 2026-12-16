@@ -1,0 +1,3 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-001450,MEC-0240,,ORG-0014,operator,,,,SRC-1800,NGED buys and operates the service (SRC-1800 PDF p.7-8).,proposed,,
+MOR-001451,MEC-0240,,ORG-0014,market_platform,nged_market_gateway,,,SRC-1800,NGED launched the Market Gateway in 2023 as the entry point for registration and trading (SRC-1800 PDF p.7).,proposed,,

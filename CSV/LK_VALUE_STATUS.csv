@@ -3,3 +3,4 @@ final,Final,Published as the value that applies.,SRC-0042
 draft,Draft,Published as a draft or indicative value that may change before it applies.,SRC-0042
 forecast,Forecast,A forecast published by the operator or another body.,SRC-0042
 proposed,Proposed,"Proposed in a consultation or minded-to decision, not yet decided.",SRC-0042
+superseded,Superseded,A value that was published as applying and was later replaced by another published value before the event it governs.,SRC-0042

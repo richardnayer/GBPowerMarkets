@@ -1,0 +1,3 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001280,MEC-0240,generation,provider,yes,No contractual minimum capacity; low-voltage assets can take part (SRC-1800 PDF p.10 and p.15).,,proposed,,
+ELG-001281,MEC-0240,demand,provider,yes,No contractual minimum capacity; low-voltage assets can take part (SRC-1800 PDF p.10 and p.15).,,proposed,,
