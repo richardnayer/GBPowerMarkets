@@ -1,0 +1,14 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0018,status,,live
+MEC-0018,status_as_of,,2026-12-16
+MEC-0019,status_as_of,,2026-12-16
+MEC-0033,status_as_of,,2026-12-16
+MEC-0034,record_status,draft,proposed
+MEC-0035,status_as_of,2026-12-15,2026-12-16
+MEC-0037,status_as_of,2026-12-15,2026-12-16
+MEC-0063,status_as_of,,2026-12-16
+MEC-0066,record_status,draft,proposed
+MEC-0069,record_status,draft,proposed
+MEC-0080,status_as_of,,2026-12-16
+MEC-0089,record_status,draft,proposed
+MEC-0104,record_status,draft,proposed

@@ -1,0 +1,4 @@
+﻿milestone_id,field,old_value,new_value
+MIL-000036,date_status,planned,actual
+MIL-000036,source_id,SRC-0216,SRC-1004
+MIL-000036,notes,EEX confirmed on 11 September 2026 that the TB power futures suite goes live on 21 September 2026 (the press release of 22 July said subject to regulatory approval). No source read reports the launch as done.,EEX confirmed on 11 September 2026 (SRC-0216) that the TB power futures suite would go live on 21 September 2026. EEX's September 2026 volume release (SRC-1004) reports the TBx futures launched in September with trading from the first week; its webinar (SRC-1005 p.7) shows GB TB2 live from 21 September 2026; the current specification lists the contract (SRC-0228 p.9).

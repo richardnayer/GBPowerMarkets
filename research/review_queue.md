@@ -209,3 +209,14 @@ Applied 2026-12-16, tag `r052`, backup `research/backups/2026-12-16-pre-r052/`. 
 - **[judgement]** MEC-0129 2025/26 capacity payment total and high-demand gross demand stored `draft` (revised at the January 2027 reconciliation).
 - **[gap]** MEC-0126/0127/0132 Reuse terms: Elexon's IPR notice allows participation and non-commercial use only; EMRS terms unchecked (R-019).
 
+
+## R-099 · Status re-check and core-field citations (MEC-0018..0104)
+Applied 2026-12-16, tag `r099`, backup `research/backups/2026-12-16-pre-r099/`. Main drafts only.
+
+- **Q1 [judgement]** MEC-0019 LCM set `closed`, MIL-000007 `actual`: NESO's November 2026 Q&A says LCM merged into DFS from 7 October 2026, though NESO's LCM and DFS pages still use the future tense.
+- **Q2 [judgement]** MEC-0063 GB Half Hour Auction: planned `closed` milestone MIL-000360 at 20 April 2027, which is the N2EX IDA1 go-live date, not a confirmed last-auction date.
+- **Q3 [judgement]** MEC-0035 ICE UBS options launch MIL-000361 `actual` (28 September 2026): the circulars name it, ICE's press release does not.
+- **Q4 [judgement]** MEC-0033 OTC physical `live` dated 2026-12-16 at medium confidence (DESNZ aggregate volumes to June 2026); MEC-0034 OTC financial left undated.
+- **Q5 [gap]** MEC-0069 NGED Restore `category` `thermal_constraint` kept, though Restore is post-fault; category rule for DSO families in R-186.
+- **Q6 [gap]** MEC-0034/0066/0069/0089/0104 keep `live` with no `status_as_of`: no current source confirms or contradicts (R-184, R-186, R-187).
+- **[gap]** MEC-0035/0037/0069/0089/0104 `direction` has no citation: no source states it.

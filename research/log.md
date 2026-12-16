@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-099 · Re-check unconfirmed statuses and cite core fields (MEC-0018, 0019, 0033, 0034, 0035, 0037, 0054, 0063, 0066, 0069, 0080, 0089, 0104; R-006 remainder)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 11 warnings, none new; the three option folders dry-run clean).
+**Summary:** Re-read current primary sources for the 13 rows still `draft` or without `status_as_of`. Settled: MW Dispatch live (NESO May 2026 slides), LCM closed and MIL-000007 actual (NESO Q&A Nov 2026), EEX GB TB2 launch MIL-000036 actual, Nord Pool GB Half Hour Auction live with replacement by N2EX IDA1 planned 20 Apr 2027 (new milestone), NPg FlexAdvance live (derogation obtained), ICE UBL/UBS options launched 28 Sept 2026 (two milestones), OTC physical live as of today (DESNZ report). MEC-0034, 0066, 0069, 0089, 0104 stay unconfirmed with context citations. 87 citations (CIT-009000..009086), 12 sources (SRC-1000..1011), 3 milestones, 7 description edits; core fields cited from primary sources.
+**Proposal:** research/proposals/2026-12-16-R-099-recheck-statuses-core-citations.md (drafts research/drafts/R-099/, builder build_r099.py)
+**Sources consulted:** NESO documents 381836 and 389511 and the MW Dispatch and LCM pages; Nord Pool support article 8000130426, June 2026 monthly report, Intraday Market Regulations; EEX Sept 2026 volumes release, TBx webinar, Release 0106a specification; ICE circulars 26/136, 26/138, C26/058, the 29 Sept 2026 release and product specifications; DESNZ Statutory Security of Supply Report 2026; Ofgem liquidity call for input and summary of responses; Ofgem SLC31E procurement statements and reports ZIPs (NPg, SPEN, NGED, SSEN). UKPN news pages and the SPEN and ENA sites returned 403 (manual sources README updated).
+**Open questions for human:** seven, each with a recommendation, in the proposal (LCM `closed`, HHA closed milestone, UBS launch actual, OTC statuses, Restore category, keep unconfirmed `live` statuses, description edits).
+**Suggested new backlog items:** R-184 (EPEX and Nord Pool GB continuous statuses), R-185 (N2EX IDA1/IDA2 and April 2027 changes), R-186 (DSO statuses and Restore category rule), R-187 (OTC rows)
+
 ## 2026-12-16 · R-052 · Apply rate histories for charges and levies (main session)
 **Outcome:** done
 **Summary:** Applied R-052: 77 dated rates and totals (FiT levelisation, CfD and Nuclear RAB levies, CM supplier charge, BSC charges, TNUoS, AAHEDC, RO), 17 sources, 83 citations, 7 new lookup codes. Decisions logged in research/review_queue.md.

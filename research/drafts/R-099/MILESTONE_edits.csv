@@ -1,0 +1,7 @@
+﻿milestone_id,field,old_value,new_value
+MIL-000007,date_status,planned,actual
+MIL-000007,source_id,SRC-0160,SRC-1001
+MIL-000007,notes,"NESO stops procuring constraint actions through the Local Constraint Market when DFS takes over (replacement from 7 October 2026). The source is in the future tense, so date_status is planned until a post-date source confirms it.","NESO stopped procuring constraint actions through the Local Constraint Market when DFS took over on 7 October 2026. NESO's November 2026 Q&A (SRC-1001) says LCM has been merged into DFS from that date; the NESO web pages (SRC-0036, SRC-0160) still use the future tense."
+MIL-000036,date_status,planned,actual
+MIL-000036,source_id,SRC-0216,SRC-1004
+MIL-000036,notes,EEX confirmed on 11 September 2026 that the TB power futures suite goes live on 21 September 2026 (the press release of 22 July said subject to regulatory approval). No source read reports the launch as done.,EEX confirmed on 11 September 2026 (SRC-0216) that the TB power futures suite would go live on 21 September 2026. EEX's September 2026 volume release (SRC-1004) reports the TBx futures launched in September with trading from the first week; its webinar (SRC-1005 p.7) shows GB TB2 live from 21 September 2026; the current specification lists the contract (SRC-0228 p.9).
