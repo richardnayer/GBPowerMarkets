@@ -124,6 +124,7 @@ class Data:
                         for r in self.q("select * from missing_value_codes")}
         self.build_info = {r["item"]: r["value"] for r in self.q("select * from build_info")}
         self.review = load_review_queue(ROOT / "research" / "review_queue.md")
+        self.review_general = load_general_review(ROOT / "research" / "review_queue.md")
 
     def q(self, sql, args=()):
         return [dict(r) for r in self.con.execute(sql, args)]
@@ -161,6 +162,20 @@ def load_review_queue(path):
             text = re.sub(r"\*\*", "", line[2:])
             for m in mecs:
                 out[m].append(text)
+    return out
+
+
+def load_general_review(path):
+    """Review-queue bullets that name no mechanism: list of (section title, text)."""
+    out = []
+    if not path.exists():
+        return out
+    section = ""
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line[3:].strip()
+        elif line.startswith("- **") and not expand_mec_refs(line):
+            out.append((section, re.sub(r"\*\*", "", line[2:])))
     return out
 
 
@@ -934,6 +949,17 @@ def review_page(d, all_unc):
             out.append(f'<h2><a href="markets/{slug(mid)}.html#uncertainty">{esc(d.mech_name(mid))}</a></h2><ul>'
                        + "".join(f"<li>{m}</li>" for m in rev) + "</ul>")
     out.insert(1, f"<p>{n} decision entries across markets (one decision can affect several markets).</p>")
+    if d.review_general:
+        gen = ['<h2 id="general">Decisions not tied to one market</h2><p>Licensing, publication and '
+               'structure decisions that apply to the whole database.</p>']
+        last = None
+        for sec, msg in d.review_general:
+            if sec != last:
+                gen.append(("</ul>" if last is not None else "") + f"<h3>{esc(sec)}</h3><ul>")
+                last = sec
+            gen.append("<li>" + re.sub(r"`([^`]+)`", r"<code>\1</code>", esc(msg)) + "</li>")
+        gen.append("</ul>")
+        out[2:2] = gen
     return "".join(out)
 
 
