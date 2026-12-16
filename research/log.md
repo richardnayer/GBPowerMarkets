@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-078 · Apply EEX GB power futures details (main session)
+**Outcome:** done
+**Summary:** Applied R-078: 3 INSTRUMENT_INFO rows, ECC (ORG-0080) with 3 clearing roles, 15 listed-maturity values, 2 peak sub-markets deprecated, venue-neutral load-shape definitions, 167 citations. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-15-R-078-eex-gb-power-futures-instrument-details.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
 ## 2026-12-16 · R-111 · Apply reserve and restoration summaries (main session)
 **Outcome:** done
 **Summary:** Applied R-111: summaries for MEC-0010..0013 and MEC-0024 (every live market now has one), rewritten BR summaries, 8 reserve platform roles, 39 citations. Decisions logged in research/review_queue.md.

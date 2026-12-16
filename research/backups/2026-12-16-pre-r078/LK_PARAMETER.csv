@@ -1,0 +1,46 @@
+﻿code,label,definition,source_id
+max_block_size,Maximum block order size,The largest quantity one block order may have.,SRC-0042
+max_parent_child_generations,Maximum parent-child generations,The most levels a chain of linked parent and child orders may have.,SRC-0042
+max_children_per_parent,Maximum children per parent,The most child orders one parent order may have.,SRC-0042
+max_parents_per_child,Maximum parents per child,The most parent orders one child order may have.,SRC-0042
+strike_price,Strike price,"The price per MWh a CfD generator is guaranteed, as set in the contract or in the allocation round result. Qualify by technology or zone.",SRC-0095
+capacity_awarded,Capacity awarded,Generation or storage capacity that won contracts or support in a round.,SRC-0063
+clearing_price,Clearing price,The price at which an auction cleared and that every winner receives.,SRC-0071
+capacity_procured,Capacity procured,Capacity that was awarded agreements in an auction.,SRC-0071
+target_capacity,Target capacity,"The capacity the government sets as the aim for an auction, before the auction runs.",SRC-0068
+price_cap,Price cap,The highest price an auction may clear at.,SRC-0068
+multi_year_capex_threshold,Capital spend threshold for a multi-year agreement,The minimum capital spend per kW that a Capacity Market unit must show to qualify for an agreement of a given multi-year length.,SRC-0068
+capacity_limit,Capacity limit,"The largest installed capacity that may take part in a scheme, in the stated unit.",SRC-0080
+projects_selected,Projects selected,"The number of projects chosen, or minded to be chosen, in a round or window.",SRC-0090
+rate,Rate,"A published tariff or charge rate. Qualify by fuel, customer group or zone; the unit gives the basis.",SRC-0099
+interim_levy_rate,Interim levy rate,"The rate per MWh of supplier demand that suppliers pay for a quarter towards a scheme, set by the counterparty ahead of the quarter.",SRC-0104
+operational_cost_levy_rate,Operational costs levy rate,The rate per MWh that suppliers pay towards the running costs of a scheme body.,SRC-0112
+total_reserve_amount,Total reserve amount,"The credit cover, in money, that the counterparty requires suppliers to lodge as a whole for a period.",SRC-0104
+budget,Budget,The sum the charging body sets itself to recover in the period.,SRC-0112
+total_revenue,Total revenue,"The total sum a charge is set to recover in the period, in the stated unit. Qualify by the part of the charge it covers.",SRC-0098
+average_tariff,Average tariff,"The average of a charge's tariffs across zones or users, as published by the charging body. Qualify by user group.",SRC-0098
+demand_residual_tariff,Demand residual tariff,A fixed charge per site per day that recovers the part of network revenue not tied to location. Qualify by band.,SRC-0098
+obligation_level,Obligation level,The number of certificates a supplier must present per MWh of electricity supplied in an obligation period.,SRC-0074
+buy_out_price,Buy-out price,"The price a supplier pays for each certificate it is short of, instead of presenting it.",SRC-0075
+mutualisation_threshold,Mutualisation threshold,The level of shortfall in buy-out payments above which the cost of a supplier default is shared among all suppliers.,SRC-0075
+government_funded_share,Government-funded share,The share of a scheme's cost that the government pays instead of bill payers.,SRC-0111
+min_activation_period,Minimum activation period,"The shortest time a unit must deliver once instructed, including ramping, declared by the provider (for a BM unit, its minimum non-zero time). The value stored is the longest declaration the service allows.",SRC-0300
+recovery_period,Recovery period,"The time after one instruction ends before the unit can be instructed again, declared by the provider (for a BM unit, its minimum zero time). The value stored is the longest declaration the service allows.",SRC-0300
+min_continuous_delivery,Minimum continuous delivery duration,"The shortest continuous delivery, including ramping, that a unit must be able to sustain when instructed: the shortest maximum utilisation period the service accepts at registration.",SRC-0301
+rate_discount,Rate discount,Percentage reduction to a published rate for qualifying users. Qualify by scheme or customer group.,SRC-0109
+max_interconnector_reversal_total,"Maximum within-day reversal trading, all continental interconnectors","The most NESO may trade within day, in any hour, across all continental interconnectors in the opposite direction to the day-ahead schedule.",SRC-0313
+max_interconnector_reversal_per_link,"Maximum within-day reversal trading, one interconnector","The most NESO may trade within day, in any hour, on any one continental interconnector in the opposite direction to the day-ahead schedule.",SRC-0313
+utilisation_grace_factor,Utilisation grace factor,"The share of an instructed volume that a provider may under-deliver before the performance multiplier is applied to its utilisation payment (NGED: 5 percent for SU and SAOU_DA, 10 percent for OU_15).",SRC-0011
+performance_multiplier,Performance multiplier,"The factor by which a utilisation payment is reduced for each 1 percent of under-delivery beyond the grace factor (NGED: 3 for SU and SAOU_DA, 2 for OU_15).",SRC-0011
+max_blocks_per_portfolio,Maximum blocks per portfolio,The most block orders one trading portfolio may hold in an auction for one delivery date. Qualify by what is counted.,SRC-0400
+max_exclusive_groups_per_portfolio,Maximum exclusive groups per portfolio,The most exclusive groups (sets of block orders of which at most one is accepted) one trading portfolio may hold.,SRC-0400
+max_blocks_per_exclusive_group,Maximum blocks per exclusive group,The most block orders one exclusive group may contain.,SRC-0400
+price_floor,Price floor,The lowest price an order may carry or an auction may clear at. Qualify by whether it is an order limit or a clearing limit.,SRC-0403
+administrative_strike_price,Administrative strike price,The ceiling price per MWh that a CfD allocation round sets for a technology (and delivery year); bids above it are not accepted. A round result compares the clearing strike price with it.,SRC-0505
+upfront_payment_share,Up-front payment share,"The share of the forecast flexibility value that a buyer pays to the provider up front, when the assets are built, with the rest paid at utilisation (Northern Powergrid FlexAdvance: 80 percent up front, 20 percent at utilisation, with a clawback for under-delivery).",SRC-0012
+fixed_availability_price,Fixed availability price,"An availability price set by the buyer in the invitation to tender, which bidders accept rather than bid (Northern Powergrid planned-outage tender, June 2026: GBP 38/MWh).",SRC-0550
+anticipated_dispatch_rate,Anticipated dispatch rate,"The share of the availability volume in a zone that the buyer expects to dispatch across all delivery weeks, used to compare bids on effective price. It is not a guarantee of dispatch to any bidder (Northern Powergrid, SAOU).",SRC-0550
+availability_grace_factor,Availability grace factor,"The share of a requested availability capacity that a provider may fall short of when it agrees its availability with the buyer, before the performance multiplier reduces the availability payment (SP Electricity North West: 5 percent for variable availability products).",SRC-0701
+energy_dispatched,Energy dispatched,"The energy delivered by providers under a mechanism or product in a period, as reported by the buyer (for example MWh dispatched by a DNO in a regulatory year).",SRC-0700
+fixed_price,Fixed price,"A price the buyer sets in advance and pays as stated, which providers accept rather than bid (UK Power Networks: a fixed price per kW per year for flexibility at low-voltage constraints, currently around GBP 70/kW/year). Use the unit for the basis.",SRC-0016
+min_trade_size,Minimum trade size,"The smallest quantity the exchange accepts for one trade or block trade in a contract (for the ICE UK electricity futures, expressed in MW because one lot is 1 MW).",SRC-0215

@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+baseload,Baseload,"Delivery at the same rate in every hour of the delivery period. For the ICE UK contracts, every day from 23:00 to 22:59 UK local time.",SRC-0010
+peakload,Peakload,"Delivery at the same rate in each hour from 07:00 to 19:00 UK local time, Monday to Friday, as in the ICE UK peak contracts.",SRC-0125

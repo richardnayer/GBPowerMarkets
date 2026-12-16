@@ -177,3 +177,14 @@ Applied 2026-12-16, tag `r111`, backup `research/backups/2026-12-16-pre-r111/`. 
 - **Q3 [judgement]** MEC-0010..0015 Summaries say "NESO's OBP system" without expanding the acronym (R-182).
 - **Q4 [gap]** MEC-0024 Restoration Services status and tender dates unchanged (R-135).
 
+## R-078 · EEX GB power futures: instrument details and clearing house (MEC-0040, 0047, 0054)
+Applied 2026-12-16, tag `r078`, backup `research/backups/2026-12-16-pre-r078/`. Main drafts plus `optional/venue_neutral_load_shapes`.
+
+- **Q1 [judgement]** MEC-0047 Peak Day and Peak Weekend sub-markets (SUB-000010/011) deprecated: not in the EEX GB peak list or ISIN table (contradicts citations).
+- **Q2 [judgement]** MEC-0040/0047/0054 `settlement_type` `financial` from the contract specification; EEX's web page says "cash/physical" (kept as a contradicts citation).
+- **Q3 [gap]** MEC-0054 TB2 `load_shape` left blank (no `not_applicable` code added: a TB2 contract has a shape, just not base or peak).
+- **Q4 [structure]** MEC-0035..0040/0047/0054 `baseload` and `peakload` definitions made venue-neutral (ICE peak 07:00-19:00, EEX peak 08:00-20:00).
+- **Q5 [structure]** MEC-0040/0047/0054 New LK_PARAMETER code `listed_maturities` with 15 values (one per tenor).
+- **Q6 [judgement]** MEC-0040/0047/0054 European Commodity Clearing AG added as ORG-0080 with 3 clearing-house roles.
+- **[gap]** MEC-0054 TB2 year horizon: specification says 10 years, an earlier note cites 6 from a webinar (R-179); MIL-000036 launch stays `planned`.
+

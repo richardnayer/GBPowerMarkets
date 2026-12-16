@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+listed_maturities,Listed maturities,"How many maturities of one contract tenor an exchange lists for trading at the same time, counted forward from the current or next delivery period (the qualifier says which). Unit count.",SRC-0228

@@ -1,0 +1,5 @@
+﻿sub_market_id,field,old_value,new_value
+SUB-000010,notes,"Was MEC-0047 ""EEX GB Power Peak Day Futures"".","Was MEC-0047 ""EEX GB Power Peak Day Futures"". Not in the EEX specification list of GB peak tenors (release 0106a s1.1.6.2: Week, Month, Quarter, Season, Year); no peak exchange code in the ISIN table either (R-078)."
+SUB-000010,record_status,draft,deprecated
+SUB-000011,notes,"Was MEC-0048 ""EEX GB Power Peak Weekend Futures"".","Was MEC-0048 ""EEX GB Power Peak Weekend Futures"". Not in the EEX specification list of GB peak tenors (release 0106a s1.1.6.2: Week, Month, Quarter, Season, Year); no peak exchange code in the ISIN table either (R-078)."
+SUB-000011,record_status,draft,deprecated

@@ -3590,3 +3590,170 @@ CIT-008535,mechanism_org_role,MOR-000954,platform_code,SRC-0295,PDF p.17 (auctio
 CIT-008536,mechanism_org_role,MOR-000955,platform_code,SRC-0295,PDF p.18,supports,high,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.18).
 CIT-008537,mechanism_org_role,MOR-000956,platform_code,SRC-0295,PDF p.17 (auction) and p.18 (order submission),supports,high,"Orders are submitted and cleared on EAC with response, QR and the other reserve products (PDF p.17 (auction) and p.18 (order submission))."
 CIT-008538,mechanism_org_role,MOR-000957,platform_code,SRC-0295,PDF p.18,supports,high,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.18).
+CIT-008000,mechanism,MEC-0040,name,SRC-0228,s1.1.6.2 (p.9),supports,high,"The specification lists the product as ""EEX GB Power Base Day/Weekend/Week/Month/Quarter/Season/Year Futures""."
+CIT-008001,mechanism,MEC-0040,mechanism_class,SRC-0228,s1.1 (p.6): Power Futures with financial fulfilment,supports,high,"A standardised exchange-listed futures contract, cleared through ECC: an exchange-traded derivative."
+CIT-008002,mechanism,MEC-0040,category,SRC-0228,s1.1 Power (financial and physical),supports,medium,Power (energy) futures; the category is the database's own grouping.
+CIT-008003,mechanism,MEC-0040,jurisdiction,SRC-0228,s1.1.2.2 (p.6): Great Britain (EEX GB Power Futures),supports,high,The market area is Great Britain; the contract is GB-only.
+CIT-008004,mechanism,MEC-0040,commodity,SRC-0228,s1.1.1.1 (p.6),supports,high,"The underlying is electricity delivered at a constant 1 MW (active power), settled financially."
+CIT-008005,mechanism,MEC-0040,direction,SRC-0228,"s1.1.2.2, s2.2.3 (p.6, 37)",supports,medium,"Financially fulfilled by cash settlement, so there is no physical delivery direction."
+CIT-008006,mechanism,MEC-0040,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a of 20 November 2026",supports,high,Still listed as tradable in the current specification release (SRC-0901 shows 0106a as current on 16 December 2026).
+CIT-008007,mechanism,MEC-0040,status_as_of,SRC-0228,s1.1.6.2; SRC-0901 page read 2026-12-16,supports,high,"Release 0106a, current on 16 December 2026, lists the product."
+CIT-008008,mechanism,MEC-0047,name,SRC-0228,s1.1.6.2 (p.9),supports,high,"The specification lists the product as ""EEX GB Power Peak Week/Month/Quarter/Season/Year Futures""."
+CIT-008009,mechanism,MEC-0047,mechanism_class,SRC-0228,s1.1 (p.6): Power Futures with financial fulfilment,supports,high,"A standardised exchange-listed futures contract, cleared through ECC: an exchange-traded derivative."
+CIT-008010,mechanism,MEC-0047,category,SRC-0228,s1.1 Power (financial and physical),supports,medium,Power (energy) futures; the category is the database's own grouping.
+CIT-008011,mechanism,MEC-0047,jurisdiction,SRC-0228,s1.1.2.2 (p.6): Great Britain (EEX GB Power Futures),supports,high,The market area is Great Britain; the contract is GB-only.
+CIT-008012,mechanism,MEC-0047,commodity,SRC-0228,s1.1.1.1 (p.6),supports,high,"The underlying is electricity delivered at a constant 1 MW (active power), settled financially."
+CIT-008013,mechanism,MEC-0047,direction,SRC-0228,"s1.1.2.2, s2.2.3 (p.6, 37)",supports,medium,"Financially fulfilled by cash settlement, so there is no physical delivery direction."
+CIT-008014,mechanism,MEC-0047,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a of 20 November 2026",supports,high,Still listed as tradable in the current specification release (SRC-0901 shows 0106a as current on 16 December 2026).
+CIT-008015,mechanism,MEC-0047,status_as_of,SRC-0228,s1.1.6.2; SRC-0901 page read 2026-12-16,supports,high,"Release 0106a, current on 16 December 2026, lists the product."
+CIT-008016,mechanism,MEC-0054,name,SRC-0228,s1.1.6.2 (p.9),supports,high,"The specification lists the product as ""EEX GB TB2 Power Month/Quarter/Year Future""."
+CIT-008017,mechanism,MEC-0054,mechanism_class,SRC-0228,s1.1 (p.6): Power Futures with financial fulfilment,supports,high,"A standardised exchange-listed futures contract, cleared through ECC: an exchange-traded derivative."
+CIT-008018,mechanism,MEC-0054,category,SRC-0228,s1.1 Power (financial and physical),supports,medium,Power (energy) futures; the category is the database's own grouping.
+CIT-008019,mechanism,MEC-0054,jurisdiction,SRC-0228,s1.1.2.2 (p.6): Great Britain (EEX GB Power Futures),supports,high,The market area is Great Britain; the contract is GB-only.
+CIT-008020,mechanism,MEC-0054,commodity,SRC-0228,s1.1.1.1 (p.6),supports,high,"The underlying is electricity delivered at a constant 1 MW (active power), settled financially."
+CIT-008021,mechanism,MEC-0054,direction,SRC-0228,"s1.1.2.2, s2.2.3 (p.6, 37)",supports,medium,"Financially fulfilled by cash settlement, so there is no physical delivery direction."
+CIT-008022,mechanism,MEC-0054,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a of 20 November 2026",supports,high,Still listed as tradable in the current specification release (SRC-0901 shows 0106a as current on 16 December 2026).
+CIT-008023,mechanism,MEC-0054,status_as_of,SRC-0228,s1.1.6.2; SRC-0901 page read 2026-12-16,supports,high,"Release 0106a, current on 16 December 2026, lists the product."
+CIT-008024,mechanism,MEC-0054,status,SRC-0228,"s1.1.6.2: ""EEX GB TB2 Power Month/Quarter/Year Future""",context,medium,"The specification lists the contract but does not report that trading began; the launch milestone MIL-000036 stays planned (EEX notice, SRC-0216)."
+CIT-008025,instrument_info,MEC-0040,instrument_type,SRC-0228,"s1.1.1.1, 1.1.6.2",supports,high,Futures contracts on power.
+CIT-008026,instrument_info,MEC-0040,exercise_style,SRC-0228,s1.1.6.2,supports,medium,Futures have no exercise; not_applicable follows the database rule for futures.
+CIT-008027,instrument_info,MEC-0040,contract_size,SRC-0228,s1.1.1.1 (constant output of 1 MW) and s1.1.7,supports,high,Lot is a constant 1 MW; minimum trade 1 contract.
+CIT-008028,instrument_info,MEC-0040,contract_size_unit,SRC-0228,s1.1.1.1,supports,high,The unit of the lot is MW.
+CIT-008029,instrument_info,MEC-0040,tick_size,SRC-0228,s B.2 (GBP denominated products),supports,high,Minimum price move GBP 0.01 per MWh for EEX GB Power Futures.
+CIT-008030,instrument_info,MEC-0040,tick_size_unit,SRC-0228,s B.2,supports,high,Quoted in GBP per MWh.
+CIT-008031,instrument_info,MEC-0040,currency,SRC-0228,s B.2,supports,high,GBP denominated; priced to two decimals.
+CIT-008032,instrument_info,MEC-0040,settlement_type,SRC-0228,"s1.1.2.1, 1.1.2.2, 2.2.3",supports,high,"Financial fulfilment only; ""no physically fulfilled EEX Power Futures can be traded via the order book"". Cash settlement of the difference to the final settlement price."
+CIT-008033,instrument_info,MEC-0040,last_trading_rule,SRC-0228,s C.1.1.2 (p.32),supports,high,Last trading day by tenor; paraphrased.
+CIT-008034,instrument_info,MEC-0040,notes,SRC-0228,"s1.1.3, 1.1.4, 1.1.7, 2.1, 2.2.1.2, 2.2.3.1",supports,high,"Delivery hours, volume per day, cascade and settlement timing; trading hours from the EEX web page."
+CIT-008035,instrument_info,MEC-0040,load_shape,SRC-0228,"s1.1.3.1 (base), 1.1.3.2 (peak)",supports,high,Base: 00:00 to 24:00 local time every day.
+CIT-008036,instrument_info,MEC-0040,settlement_type,SRC-0009,"GB Power Future row: Fulfilment ""Cash settlement/ Physical fulfilment""",contradicts,medium,"The web page lists both fulfilments in one generic cell for all EEX power futures; the specification says no physical power future is tradable via the order book, so the specification is followed."
+CIT-008037,instrument_info,MEC-0040,tick_size,SRC-0009,"GB Power Future row, Tick size GBP 0.01 per MWh",supports,high,Agrees with the specification.
+CIT-008038,instrument_info,MEC-0040,contract_size,SRC-0009,"GB Power Future row, Delivery rate 1 MW",supports,high,Agrees with the specification.
+CIT-008039,instrument_info,MEC-0040,notes,SRC-0009,Power Futures page: Exchange trading and Trade Registration 8:00 am to 6:00 pm (CET),supports,medium,"Trading hours are stated for the page's EEX power futures, including the GB row."
+CIT-008040,instrument_info,MEC-0047,instrument_type,SRC-0228,"s1.1.1.1, 1.1.6.2",supports,high,Futures contracts on power.
+CIT-008041,instrument_info,MEC-0047,exercise_style,SRC-0228,s1.1.6.2,supports,medium,Futures have no exercise; not_applicable follows the database rule for futures.
+CIT-008042,instrument_info,MEC-0047,contract_size,SRC-0228,s1.1.1.1 (constant output of 1 MW) and s1.1.7,supports,high,Lot is a constant 1 MW; minimum trade 1 contract.
+CIT-008043,instrument_info,MEC-0047,contract_size_unit,SRC-0228,s1.1.1.1,supports,high,The unit of the lot is MW.
+CIT-008044,instrument_info,MEC-0047,tick_size,SRC-0228,s B.2 (GBP denominated products),supports,high,Minimum price move GBP 0.01 per MWh for EEX GB Power Futures.
+CIT-008045,instrument_info,MEC-0047,tick_size_unit,SRC-0228,s B.2,supports,high,Quoted in GBP per MWh.
+CIT-008046,instrument_info,MEC-0047,currency,SRC-0228,s B.2,supports,high,GBP denominated; priced to two decimals.
+CIT-008047,instrument_info,MEC-0047,settlement_type,SRC-0228,"s1.1.2.1, 1.1.2.2, 2.2.3",supports,high,"Financial fulfilment only; ""no physically fulfilled EEX Power Futures can be traded via the order book"". Cash settlement of the difference to the final settlement price."
+CIT-008048,instrument_info,MEC-0047,last_trading_rule,SRC-0228,s C.1.1.2 (p.32),supports,high,Last trading day by tenor; paraphrased.
+CIT-008049,instrument_info,MEC-0047,notes,SRC-0228,"s1.1.3, 1.1.4, 1.1.7, 2.1, 2.2.1.2, 2.2.3.1",supports,high,"Delivery hours, volume per day, cascade and settlement timing; trading hours from the EEX web page."
+CIT-008050,instrument_info,MEC-0047,load_shape,SRC-0228,"s1.1.3.1 (base), 1.1.3.2 (peak)",supports,high,Peak: 08:00 to 20:00 local time on peak delivery days (differs from the ICE 07:00 to 19:00 definition in LK_LOAD_SHAPE).
+CIT-008051,instrument_info,MEC-0047,settlement_type,SRC-0009,"GB Power Future row: Fulfilment ""Cash settlement/ Physical fulfilment""",contradicts,medium,"The web page lists both fulfilments in one generic cell for all EEX power futures; the specification says no physical power future is tradable via the order book, so the specification is followed."
+CIT-008052,instrument_info,MEC-0047,tick_size,SRC-0009,"GB Power Future row, Tick size GBP 0.01 per MWh",supports,high,Agrees with the specification.
+CIT-008053,instrument_info,MEC-0047,contract_size,SRC-0009,"GB Power Future row, Delivery rate 1 MW",supports,high,Agrees with the specification.
+CIT-008054,instrument_info,MEC-0047,notes,SRC-0009,Power Futures page: Exchange trading and Trade Registration 8:00 am to 6:00 pm (CET),supports,medium,"Trading hours are stated for the page's EEX power futures, including the GB row."
+CIT-008055,instrument_info,MEC-0054,instrument_type,SRC-0228,"s1.1.1.1, 1.1.6.2",supports,high,Futures contracts on power.
+CIT-008056,instrument_info,MEC-0054,exercise_style,SRC-0228,s1.1.6.2,supports,medium,Futures have no exercise; not_applicable follows the database rule for futures.
+CIT-008057,instrument_info,MEC-0054,contract_size,SRC-0228,s1.1.1.1 (constant output of 1 MW) and s1.1.7,supports,high,Lot is a constant 1 MW; minimum trade 1 contract.
+CIT-008058,instrument_info,MEC-0054,contract_size_unit,SRC-0228,s1.1.1.1,supports,high,The unit of the lot is MW.
+CIT-008059,instrument_info,MEC-0054,tick_size,SRC-0228,s B.2 (GBP denominated products),supports,high,Minimum price move GBP 0.01 per MWh for EEX GB Power Futures.
+CIT-008060,instrument_info,MEC-0054,tick_size_unit,SRC-0228,s B.2,supports,high,Quoted in GBP per MWh.
+CIT-008061,instrument_info,MEC-0054,currency,SRC-0228,s B.2,supports,high,GBP denominated; priced to two decimals.
+CIT-008062,instrument_info,MEC-0054,settlement_type,SRC-0228,"s1.1.2.1, 1.1.2.2, 2.2.3",supports,high,"Financial fulfilment only; ""no physically fulfilled EEX Power Futures can be traded via the order book"". Cash settlement of the difference to the final settlement price."
+CIT-008063,instrument_info,MEC-0054,last_trading_rule,SRC-0228,s C.1.1.2 (p.32),supports,high,Last trading day by tenor; paraphrased.
+CIT-008064,instrument_info,MEC-0054,notes,SRC-0228,"s1.1.3, 1.1.4, 1.1.7, 2.1, 2.2.1.2, 2.2.3.1",supports,high,"Delivery hours, volume per day, cascade and settlement timing; trading hours from the EEX web page."
+CIT-008065,instrument_info,MEC-0054,settlement_type,SRC-0009,"GB Power Future row: Fulfilment ""Cash settlement/ Physical fulfilment""",contradicts,medium,"The web page lists both fulfilments in one generic cell for all EEX power futures; the specification says no physical power future is tradable via the order book, so the specification is followed."
+CIT-008066,instrument_info,MEC-0054,tick_size,SRC-0009,"GB Power Future row, Tick size GBP 0.01 per MWh",supports,high,Agrees with the specification.
+CIT-008067,instrument_info,MEC-0054,contract_size,SRC-0009,"GB Power Future row, Delivery rate 1 MW",supports,high,Agrees with the specification.
+CIT-008068,instrument_info,MEC-0054,notes,SRC-0009,Power Futures page: Exchange trading and Trade Registration 8:00 am to 6:00 pm (CET),supports,medium,"Trading hours are stated for the page's EEX power futures, including the GB row."
+CIT-008069,parameter_values,PAR-000900,value,SRC-0228,s1.1.8.1 (p.11): next 34 days,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008070,parameter_values,PAR-000900,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""next 11 days""); the dated specification is followed."
+CIT-008071,parameter_values,PAR-000901,value,SRC-0228,s1.1.8.1 (p.11): next 5 weekends,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008072,parameter_values,PAR-000901,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""next 2 weekends""); the dated specification is followed."
+CIT-008073,parameter_values,PAR-000902,value,SRC-0228,s1.1.8.1 (p.11): current plus next 4 weeks,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008074,parameter_values,PAR-000903,value,SRC-0228,s1.1.8.1 (p.11): current plus next 6 months,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008075,parameter_values,PAR-000903,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""current plus next 3 months""); the dated specification is followed."
+CIT-008076,parameter_values,PAR-000904,value,SRC-0228,s1.1.8.1 (p.11): next 7 full quarters,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008077,parameter_values,PAR-000904,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""4 quarters""); the dated specification is followed."
+CIT-008078,parameter_values,PAR-000905,value,SRC-0228,s1.1.8.1 (p.11): next 6 full seasons,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008079,parameter_values,PAR-000905,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""4 seasons""); the dated specification is followed."
+CIT-008080,parameter_values,PAR-000906,value,SRC-0228,s1.1.8.1 (p.11): next 10 full calendar years,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008081,parameter_values,PAR-000906,value,SRC-0009,"GB Power Future row, Tradable Maturities",contradicts,medium,"The web page gives a shorter horizon (""2 years""); the dated specification is followed."
+CIT-008082,parameter_values,PAR-000907,value,SRC-0228,s1.1.8.1 (p.11): current plus next 4 weeks,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008083,parameter_values,PAR-000908,value,SRC-0228,s1.1.8.1 (p.11): current plus next 6 months,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008084,parameter_values,PAR-000909,value,SRC-0228,s1.1.8.1 (p.11): next 7 full quarters,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008085,parameter_values,PAR-000910,value,SRC-0228,s1.1.8.1 (p.11): next 6 full seasons,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008086,parameter_values,PAR-000911,value,SRC-0228,s1.1.8.1 (p.11): next 10 full calendar years,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008087,parameter_values,PAR-000912,value,SRC-0228,s1.1.8.1 (p.11): current plus next 9 months,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008088,parameter_values,PAR-000913,value,SRC-0228,s1.1.8.1 (p.11): next 11 full quarters,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008089,parameter_values,PAR-000914,value,SRC-0228,s1.1.8.1 (p.11): next 10 full calendar years,supports,high,Maximum maturities that can be traded; EEX's Management Board fixes the exact number.
+CIT-008090,parameter_values,PAR-000915,value,SRC-0228,s1.1.7 (p.11) Minimum lot size,supports,high,Minimum lot size is one contract or a multiple.
+CIT-008091,mechanism,MEC-0040,status_as_of,SRC-0901,"EEX Rules and Regulations page, read 2026-12-16",context,medium,"Shows release 0106a (20 November 2026) as the current specification, so the listing in it is current."
+CIT-008092,parameter_values,PAR-000916,value,SRC-0228,s1.1.7 (p.11) Minimum lot size,supports,high,Minimum lot size is one contract or a multiple.
+CIT-008093,mechanism,MEC-0047,status_as_of,SRC-0901,"EEX Rules and Regulations page, read 2026-12-16",context,medium,"Shows release 0106a (20 November 2026) as the current specification, so the listing in it is current."
+CIT-008094,parameter_values,PAR-000917,value,SRC-0228,s1.1.7 (p.11) Minimum lot size,supports,high,Minimum lot size is one contract or a multiple.
+CIT-008095,mechanism,MEC-0054,status_as_of,SRC-0901,"EEX Rules and Regulations page, read 2026-12-16",context,medium,"Shows release 0106a (20 November 2026) as the current specification, so the listing in it is current."
+CIT-008096,sub_market,SUB-000003,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Day tenor is listed for this contract.
+CIT-008097,sub_market,SUB-000003,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1D (season = six months, year = calendar year; day and week as stated)."
+CIT-008098,sub_market,SUB-000003,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008099,sub_market,SUB-000003,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008100,sub_market,SUB-000004,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Weekend tenor is listed for this contract.
+CIT-008101,sub_market,SUB-000004,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P2D (season = six months, year = calendar year; day and week as stated)."
+CIT-008102,sub_market,SUB-000004,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008103,sub_market,SUB-000004,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008104,sub_market,SUB-000005,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Week tenor is listed for this contract.
+CIT-008105,sub_market,SUB-000005,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P7D (season = six months, year = calendar year; day and week as stated)."
+CIT-008106,sub_market,SUB-000005,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008107,sub_market,SUB-000005,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008108,sub_market,SUB-000006,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Month tenor is listed for this contract.
+CIT-008109,sub_market,SUB-000006,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1M (season = six months, year = calendar year; day and week as stated)."
+CIT-008110,sub_market,SUB-000006,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008111,sub_market,SUB-000006,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008112,sub_market,SUB-000007,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Quarter tenor is listed for this contract.
+CIT-008113,sub_market,SUB-000007,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P3M (season = six months, year = calendar year; day and week as stated)."
+CIT-008114,sub_market,SUB-000007,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008115,sub_market,SUB-000007,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008116,sub_market,SUB-000008,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Season tenor is listed for this contract.
+CIT-008117,sub_market,SUB-000008,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P6M (season = six months, year = calendar year; day and week as stated)."
+CIT-008118,sub_market,SUB-000008,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008119,sub_market,SUB-000008,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008120,sub_market,SUB-000009,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Year tenor is listed for this contract.
+CIT-008121,sub_market,SUB-000009,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1Y (season = six months, year = calendar year; day and week as stated)."
+CIT-008122,sub_market,SUB-000009,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008123,sub_market,SUB-000009,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008124,sub_market,SUB-000012,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Week tenor is listed for this contract.
+CIT-008125,sub_market,SUB-000012,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P7D (season = six months, year = calendar year; day and week as stated)."
+CIT-008126,sub_market,SUB-000012,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008127,sub_market,SUB-000012,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008128,sub_market,SUB-000013,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Month tenor is listed for this contract.
+CIT-008129,sub_market,SUB-000013,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1M (season = six months, year = calendar year; day and week as stated)."
+CIT-008130,sub_market,SUB-000013,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008131,sub_market,SUB-000013,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008132,sub_market,SUB-000014,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Quarter tenor is listed for this contract.
+CIT-008133,sub_market,SUB-000014,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P3M (season = six months, year = calendar year; day and week as stated)."
+CIT-008134,sub_market,SUB-000014,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008135,sub_market,SUB-000014,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008136,sub_market,SUB-000015,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Season tenor is listed for this contract.
+CIT-008137,sub_market,SUB-000015,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P6M (season = six months, year = calendar year; day and week as stated)."
+CIT-008138,sub_market,SUB-000015,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008139,sub_market,SUB-000015,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008140,sub_market,SUB-000016,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Year tenor is listed for this contract.
+CIT-008141,sub_market,SUB-000016,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1Y (season = six months, year = calendar year; day and week as stated)."
+CIT-008142,sub_market,SUB-000016,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008143,sub_market,SUB-000016,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008144,sub_market,SUB-000017,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Month tenor is listed for this contract.
+CIT-008145,sub_market,SUB-000017,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1M (season = six months, year = calendar year; day and week as stated)."
+CIT-008146,sub_market,SUB-000017,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008147,sub_market,SUB-000017,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008148,sub_market,SUB-000018,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Quarter tenor is listed for this contract.
+CIT-008149,sub_market,SUB-000018,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P3M (season = six months, year = calendar year; day and week as stated)."
+CIT-008150,sub_market,SUB-000018,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008151,sub_market,SUB-000018,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008152,sub_market,SUB-000019,name,SRC-0228,"s1.1.6.2 (p.9), s1.1.5",supports,high,The Year tenor is listed for this contract.
+CIT-008153,sub_market,SUB-000019,min_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,"Delivery period length P1Y (season = six months, year = calendar year; day and week as stated)."
+CIT-008154,sub_market,SUB-000019,max_contract_length,SRC-0228,s1.1.5 (p.9) delivery periods,supports,high,Same as the minimum: a fixed-length delivery period.
+CIT-008155,sub_market,SUB-000019,status,SRC-0228,"s1.1.6.2 (p.9), release 0106a",supports,high,Listed as tradable in the current release.
+CIT-008156,sub_market,SUB-000010,*,SRC-0228,"s1.1.6.2 (p.9): ""EEX GB Power Peak Week/Month/Quarter/Season/Year Futures""",contradicts,high,The specification lists no peak day or weekend tenor for GB; the row came from the legacy dataset.
+CIT-008157,sub_market,SUB-000011,*,SRC-0228,"s1.1.6.2 (p.9): ""EEX GB Power Peak Week/Month/Quarter/Season/Year Futures""",contradicts,high,The specification lists no peak day or weekend tenor for GB; the row came from the legacy dataset.
+CIT-008158,mechanism_org_role,MOR-000900,org_id,SRC-0228,s D.1.1 (p.36): Clearing Members settle with ECC AG under the Clearing Conditions,supports,high,ECC AG is the clearing house for the contract.
+CIT-008159,mechanism_org_role,MOR-000900,role,SRC-0900,Company page: ECC acts as central counterparty for EEX Group venues,supports,high,ECC's own description of its central-counterparty role.
+CIT-008160,mechanism_org_role,MOR-000901,org_id,SRC-0228,s D.1.1 (p.36): Clearing Members settle with ECC AG under the Clearing Conditions,supports,high,ECC AG is the clearing house for the contract.
+CIT-008161,mechanism_org_role,MOR-000901,role,SRC-0900,Company page: ECC acts as central counterparty for EEX Group venues,supports,high,ECC's own description of its central-counterparty role.
+CIT-008162,mechanism_org_role,MOR-000902,org_id,SRC-0228,s D.1.1 (p.36): Clearing Members settle with ECC AG under the Clearing Conditions,supports,high,ECC AG is the clearing house for the contract.
+CIT-008163,mechanism_org_role,MOR-000902,role,SRC-0900,Company page: ECC acts as central counterparty for EEX Group venues,supports,high,ECC's own description of its central-counterparty role.
+CIT-008164,organisations,ORG-0080,name,SRC-0900,Company page heading,supports,high,European Commodity Clearing AG (ECC).
+CIT-008165,organisations,ORG-0080,org_type,SRC-0900,Company page: operates a clearing house,supports,high,A clearing house.
+CIT-008166,sources,SRC-0228,reuse_terms,SRC-0228,"Cover page: ""Public""",context,low,The classification label is not a licence.
