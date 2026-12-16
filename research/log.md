@@ -16,6 +16,22 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-052 · Apply rate histories for charges and levies (main session)
+**Outcome:** done
+**Summary:** Applied R-052: 77 dated rates and totals (FiT levelisation, CfD and Nuclear RAB levies, CM supplier charge, BSC charges, TNUoS, AAHEDC, RO), 17 sources, 83 citations, 7 new lookup codes. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-16-R-052-rate-histories-charges.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md (zonal tariffs in scope?)
+**Suggested new backlog items:** none
+
+## 2026-12-16 · R-052 · Rate histories for charges, levies and taxes (MEC-0123..0137)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new).
+**Summary:** Drafted 77 `proposed` PARAMETER_VALUES rows (PAR-001050..001126) with 83 citations and 17 new primary sources (SRC-1050..1066): FiT levelisation fund, supply and EII-exempt supply for 7 quarters (Ofgem XLSX parsed directly), CfD and Nuclear RAB interim levy rates and reserve amounts (2024/25 to Q3 2026, including in-period adjustments), BSC Main and SVA Specified Charges 2026/27, TNUoS and AAHEDC 2025/26, RO 2025/26 level and EII exemption, and CM payment totals. 5 new LK_PARAMETER codes, 2 LK_UNIT codes, 2 SOURCES notes edits. Zonal and banded tariffs deliberately not stored (storage question in the proposal). One optional folder (2025/26 HH average tariff).
+**Proposal:** research/proposals/2026-12-16-R-052-rate-histories-charges.md (drafts research/drafts/R-052/, builder build_r052.py)
+**Sources consulted:** Ofgem FIT levelisation report pages and XLSX; https://www.emrsettlement.co.uk/document/settlement-data/key-figures-for-payments-2024-25/ and -2025-26/; EMRS CfD and Nuclear RAB ILR notices; https://bscdocs.elexon.co.uk/guidance-notes/schedule-of-main-and-sva-specified-charges ; https://www.neso.energy/document/356306/download ; /362106/download ; /364856/download ; GOV.UK RO level calculations 2024 to 2025 and 2025 to 2026
+**Open questions for human:** five, each with a recommendation, in the proposal (new codes, BSC year dates, Q3 2026 original CfD rate, optional HH tariff, zonal storage).
+**Suggested new backlog items:** R-188 (LCCC pages via manual source), R-189 (TNUoS history, zonal storage), R-190 (older rate histories), R-191 (BSC detail, UK ETS prices)
+
 ## 2026-12-16 · R-080 · Apply NESO contract lengths, EFA blocks and clearing prices (main session)
 **Outcome:** done
 **Summary:** Applied R-080: 14 auction-window sub-markets, 42 EFA-block delivery windows, 12 monthly average clearing prices, 2 sources, 161 citations. Decisions logged in research/review_queue.md.

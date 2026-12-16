@@ -3918,3 +3918,86 @@ CIT-010157,parameter_values,PAR-001160,value,SRC-1101,"Response Costs/Volumes se
 CIT-010158,parameter_values,PAR-001160,unit,SRC-0047,Para 7.2.5: Bid Price in GBP/MW/h,context,medium,Response products are priced per MW per hour.
 CIT-010159,parameter_values,PAR-001161,value,SRC-1101,"Response Costs/Volumes section, paragraph on average clearing prices (September 2026)",supports,medium,Report gives the DR average clearing price for September 2026 as 5.67; High/Low not separated and unit printed as GBP/MWh.
 CIT-010160,parameter_values,PAR-001161,unit,SRC-0047,Para 7.2.5: Bid Price in GBP/MW/h,context,medium,Response products are priced per MW per hour.
+CIT-009500,parameter_values,PAR-001050,value,SRC-1050,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 January to 31 March 2025.
+CIT-009501,parameter_values,PAR-001051,value,SRC-1050,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 January to 31 March 2025.
+CIT-009502,parameter_values,PAR-001052,value,SRC-1050,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 January to 31 March 2025.
+CIT-009503,parameter_values,PAR-001053,value,SRC-1051,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 April to 30 June 2025.
+CIT-009504,parameter_values,PAR-001054,value,SRC-1051,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 April to 30 June 2025.
+CIT-009505,parameter_values,PAR-001055,value,SRC-1051,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 April to 30 June 2025.
+CIT-009506,parameter_values,PAR-001056,value,SRC-1052,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 July to 30 September 2025.
+CIT-009507,parameter_values,PAR-001057,value,SRC-1052,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 July to 30 September 2025.
+CIT-009508,parameter_values,PAR-001058,value,SRC-1052,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 July to 30 September 2025.
+CIT-009509,parameter_values,PAR-001059,value,SRC-1053,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 October to 31 December 2025.
+CIT-009510,parameter_values,PAR-001060,value,SRC-1053,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 October to 31 December 2025.
+CIT-009511,parameter_values,PAR-001061,value,SRC-1053,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 October to 31 December 2025.
+CIT-009512,parameter_values,PAR-001062,value,SRC-1054,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 January to 31 March 2026.
+CIT-009513,parameter_values,PAR-001063,value,SRC-1054,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 January to 31 March 2026.
+CIT-009514,parameter_values,PAR-001064,value,SRC-1054,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 January to 31 March 2026.
+CIT-009515,parameter_values,PAR-001065,value,SRC-0116,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 April to 30 June 2026.
+CIT-009516,parameter_values,PAR-001066,value,SRC-0116,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 April to 30 June 2026.
+CIT-009517,parameter_values,PAR-001067,value,SRC-0116,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 April to 30 June 2026.
+CIT-009518,parameter_values,PAR-001068,value,SRC-1055,"XLSX sheet 2, ""Total levelisation fund""",supports,high,Total levelisation fund for 1 July to 30 September 2026.
+CIT-009519,parameter_values,PAR-001069,value,SRC-1055,"XLSX sheet 2, ""Total electricity supplied (MWh)""",supports,high,Total electricity supplied used in the levelisation for 1 July to 30 September 2026.
+CIT-009520,parameter_values,PAR-001070,value,SRC-1055,"XLSX sheet 2, ""Total electricity exempt from Energy Intensive Industries (MWh)""",supports,high,Electricity exempt as Energy Intensive Industries in the levelisation for 1 July to 30 September 2026.
+CIT-009521,parameter_values,PAR-001071,value,SRC-1056,"Table 3, Interim Levy Rate",supports,high,"CfD interim levy rate for the quarter, confirmed 7 Feb 2024."
+CIT-009522,parameter_values,PAR-001072,value,SRC-1056,"Table 4, Total Reserve Amount",supports,high,"CfD total reserve amount for the quarter, confirmed 7 Feb 2024."
+CIT-009523,parameter_values,PAR-001073,value,SRC-1056,"Table 3, Interim Levy Rate",supports,high,"CfD interim levy rate for the quarter, confirmed 29 Feb 2024."
+CIT-009524,parameter_values,PAR-001074,value,SRC-1056,"Table 4, Total Reserve Amount",supports,high,"CfD total reserve amount for the quarter, confirmed 29 Feb 2024."
+CIT-009525,parameter_values,PAR-001075,value,SRC-1056,"Table 3, Interim Levy Rate",supports,high,"CfD interim levy rate for the quarter, confirmed 18 Jun 2024."
+CIT-009526,parameter_values,PAR-001076,value,SRC-1056,"Table 4, Total Reserve Amount",supports,high,"CfD total reserve amount for the quarter, confirmed 18 Jun 2024."
+CIT-009527,parameter_values,PAR-001077,value,SRC-1056,"Table 3, Interim Levy Rate",supports,high,"CfD interim levy rate for the quarter, confirmed 11 Sep 2024."
+CIT-009528,parameter_values,PAR-001078,value,SRC-1056,"Table 4, Total Reserve Amount",supports,high,"CfD total reserve amount for the quarter, confirmed 11 Sep 2024."
+CIT-009529,parameter_values,PAR-001079,value,SRC-0103,"Table 3, Interim Levy Rate",supports,high,Rate confirmed 17 December 2024; an in-period adjustment took effect 23 May 2025.
+CIT-009530,parameter_values,PAR-001080,value,SRC-0103,"Table 3, Interim Levy Rate (adjusted rate)",supports,high,Adjusted rate effective 23 May 2025.
+CIT-009531,parameter_values,PAR-001081,value,SRC-0103,"Table 3, Interim Levy Rate",supports,high,Rate confirmed 18 March 2025.
+CIT-009532,parameter_values,PAR-001082,value,SRC-0103,"Table 3, Interim Levy Rate",supports,high,Rate confirmed 17 June 2025.
+CIT-009533,parameter_values,PAR-001083,value,SRC-0103,"Table 3, Interim Levy Rate",supports,high,Rate confirmed 16 September 2025.
+CIT-009534,parameter_values,PAR-001084,value,SRC-0103,"Table 4, Total Reserve Amount",supports,high,Reserve amount confirmed 17 Dec 2024.
+CIT-009535,parameter_values,PAR-001085,value,SRC-0103,"Table 4, Total Reserve Amount",supports,high,Reserve amount confirmed 18 Mar 2025.
+CIT-009536,parameter_values,PAR-001086,value,SRC-0103,"Table 4, Total Reserve Amount",supports,high,Reserve amount confirmed 17 Jun 2025.
+CIT-009537,parameter_values,PAR-001087,value,SRC-0103,"Table 4, Total Reserve Amount",supports,high,Reserve amount confirmed 16 Sep 2025.
+CIT-009538,parameter_values,PAR-001088,value,SRC-1057,News item body,supports,high,LCCC bulletin of 16 December 2025.
+CIT-009539,parameter_values,PAR-001089,value,SRC-1057,News item body,supports,high,LCCC bulletin of 16 December 2025.
+CIT-009540,parameter_values,PAR-001090,value,SRC-1059,"Bulletin text, 17 August to 30 September 2026 item (""from"")",supports,medium,"The rate before the in-period adjustment, as quoted by EMRS."
+CIT-009541,parameter_values,PAR-001091,value,SRC-1059,"Bulletin text, 17 August to 30 September 2026 item (""to"")",supports,high,In-period adjustment from 17 August 2026 because of elevated market prices.
+CIT-009542,parameter_values,PAR-001092,value,SRC-1058,News item body,supports,high,Total reserve amount confirmed 17 March 2026; the August adjustment changed only the interim rate.
+CIT-009543,parameter_values,PAR-001093,value,SRC-1056,"Table 1, Operational Costs Levy Rate",supports,high,Confirmed 28 March 2024.
+CIT-009544,parameter_values,PAR-001094,value,SRC-1056,"Table 6, Settlement Costs Levy",supports,high,"Amount of GBP 7,734,000.00 confirmed 28 March 2024."
+CIT-009545,parameter_values,PAR-001095,value,SRC-1060,News item body,supports,high,LCCC bulletin of 26 January 2026.
+CIT-009546,parameter_values,PAR-001096,value,SRC-1060,News item body,supports,high,LCCC bulletin of 26 January 2026.
+CIT-009547,parameter_values,PAR-001097,value,SRC-1061,News item body,supports,high,LCCC bulletin of 28 April 2026.
+CIT-009548,parameter_values,PAR-001098,value,SRC-1061,News item body,supports,high,LCCC bulletin of 28 April 2026.
+CIT-009549,parameter_values,PAR-001099,value,SRC-0103,"Table 8, Nuclear RAB Total Reserve Amount",supports,high,Confirmed 7 November 2025.
+CIT-009550,parameter_values,PAR-001100,value,SRC-1056,"Table 5, Total Annual Capacity Payments (third row)",supports,high,"Updated 28 January 2026 at the first annual reconciliation; earlier updates 1,311,259,613.08 (31 Jul 2024) and 1,263,843,403.99 (28 Mar 2025)."
+CIT-009551,parameter_values,PAR-001101,value,SRC-0103,"Table 9, Total Annual Capacity Payments (third row)",supports,high,"Updated 19 May 2026; earlier 1,924,547,185.77 (31 Jul 2025) and 1,892,087,521.17 (31 Mar 2026). Footnote: updated again at the first annual reconciliation (January after the delivery year)."
+CIT-009552,parameter_values,PAR-001102,value,SRC-1056,"Table 8, Total Gross Demand for Periods of High Demand",supports,high,Gross demand 4pm to 7pm on working days in Nov to Feb; updated 28 January 2026.
+CIT-009553,parameter_values,PAR-001103,value,SRC-0103,"Table 12, Total Gross Demand for Periods of High Demand",supports,high,Updated 31 March 2026; revised again at the January reconciliation.
+CIT-009554,parameter_values,PAR-001104,value,SRC-1062,"Section ""Base Monthly Charge"", column 2026/27 Charge",supports,medium,Base Monthly Charge: 2026/27 charge in schedule version 24.0.
+CIT-009555,parameter_values,PAR-001105,value,SRC-1062,"Section ""CVA Metering System Charge"", column 2026/27 Charge",supports,medium,CVA Metering System Charge: 2026/27 charge in schedule version 24.0.
+CIT-009556,parameter_values,PAR-001106,value,SRC-1062,"Section ""CVA BM Unit Charge"", column 2026/27 Charge",supports,medium,CVA BM Unit Charge (original charge GBP 100): 2026/27 charge in schedule version 24.0.
+CIT-009557,parameter_values,PAR-001107,value,SRC-1062,"Section ""Notified Volume Charge"", column 2026/27 Charge",supports,medium,Notified Volume Charge: 2026/27 charge in schedule version 24.0.
+CIT-009558,parameter_values,PAR-001108,value,SRC-1062,"Section ""Additional BM Unit Charge"", column 2026/27 Charge",supports,medium,Additional BM Unit Charge (original charge GBP 100): 2026/27 charge in schedule version 24.0.
+CIT-009559,parameter_values,PAR-001109,value,SRC-1062,"Section ""Base VLP or AMVLP Monthly Charge"", column 2026/27 Charge",supports,medium,Base VLP or AMVLP Monthly Charge: 2026/27 charge in schedule version 24.0.
+CIT-009560,parameter_values,PAR-001110,value,SRC-1062,"Section ""Secondary BM Unit Monthly Charge"", column 2026/27 Charge",supports,medium,Secondary BM Unit Monthly Charge: 2026/27 charge in schedule version 24.0.
+CIT-009561,parameter_values,PAR-001111,value,SRC-1062,"Section ""SVA Metering System Charge"", column 2026/27 Charge",supports,medium,SVA Metering System Charge (original charge GBP 0.35): 2026/27 charge in schedule version 24.0.
+CIT-009562,parameter_values,PAR-001112,value,SRC-1062,"Section ""MHHS Implementation Management charge"", column 2026/27 Charge",supports,medium,MHHS Implementation Management charge (original GBP 0.03847): 2026/27 charge in schedule version 24.0.
+CIT-009563,parameter_values,PAR-001113,value,SRC-1062,"Section ""RTS Monthly Charge"", column 2026/27 Charge",supports,medium,RTS Monthly Charge (original charge GBP 7.99): 2026/27 charge in schedule version 24.0.
+CIT-009564,parameter_values,PAR-001114,value,SRC-1063,"Slide ""Summary of Revenue to be Recovered"", MAR, January Final column",supports,high,"Total allowed revenue 5,087.0m in the final tariffs."
+CIT-009565,parameter_values,PAR-001115,value,SRC-1063,"Same slide, G.R row",supports,high,"Revenue recovered from generation, final."
+CIT-009566,parameter_values,PAR-001116,value,SRC-1063,"Same slide, D.R row",supports,high,"Revenue recovered from demand, final."
+CIT-009567,parameter_values,PAR-001117,value,SRC-1063,"Slide ""Generation Tariffs"", Average Generation Tariff, 2025/26 Final",supports,high,Average generation tariff (includes local charges).
+CIT-009568,parameter_values,PAR-001118,value,SRC-1063,"Slide ""NHH Tariffs""",supports,medium,"Average NHH tariff, as rounded on the slide."
+CIT-009569,parameter_values,PAR-001119,value,SRC-1063,"Slide ""Embedded Export""",supports,medium,"Final average embedded export tariff, as rounded on the slide."
+CIT-009570,parameter_values,PAR-001120,value,SRC-1064,"TDR table, Domestic row",supports,high,"Demand residual charge for the domestic band, final."
+CIT-009571,parameter_values,PAR-001121,value,SRC-1065,Schedule 1,supports,high,Total Scheme Energy Consumption Tariff for 2025/26.
+CIT-009572,parameter_values,PAR-001122,value,SRC-1065,"Schedule 1, composition",supports,high,Shetland component of the 2025/26 tariff.
+CIT-009573,parameter_values,PAR-001123,value,SRC-1065,"Schedule 1, composition",supports,high,AAHEDC tariff excluding the Shetland Assistance Amount.
+CIT-009574,parameter_values,PAR-001124,value,SRC-1066,"Section ""The level of the obligation""",supports,high,"GB level for 2025/26 (0.193 in Northern Ireland), on a 100% EII exemption basis."
+CIT-009575,parameter_values,PAR-001125,value,SRC-1066,"Section ""Support for Energy Intensive Industries""",supports,high,Exemption up to 85% introduced for 2018/19 and continued up to and including 2023/24.
+CIT-009576,parameter_values,PAR-001126,value,SRC-1066,"Section ""Support for Energy Intensive Industries""",supports,high,Exemption raised to up to 100% from 2024/25 onwards (obligation level applies to 0% of EII supply).
+CIT-009577,parameter_values,PAR-001120,value,SRC-1063,"Slide ""TDR Banded Charges"", Domestic row, January Final TDR charge",supports,high,Same value in the final-tariffs webinar.
+CIT-009578,lk_parameter,levelisation_fund,definition,SRC-1054,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-009579,lk_parameter,electricity_supplied,definition,SRC-1054,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-009580,lk_parameter,eii_exempt_supply,definition,SRC-1054,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-009581,lk_parameter,total_capacity_payments,definition,SRC-1056,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.
+CIT-009582,lk_parameter,high_demand_gross_demand,definition,SRC-1056,see source,supports,medium,Definition paraphrased from the cited source; code chosen for this project.

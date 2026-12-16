@@ -198,3 +198,14 @@ Applied 2026-12-16, tag `r080`, backup `research/backups/2026-12-16-pre-r080/`.
 - **Q5 [judgement]** MEC-0016 STOR auction-window sub-market added with status `closed` (last auction 30 March 2026).
 - **[judgement]** MEC-0001..0016 One `auction_window` sub-market per service: 4-hour contracts for response and Static FFR, 30-minute contracts for QR, SR and BR, daily contracts for STOR.
 
+## R-052 · Rate histories for charges and levies (MEC-0123..0134)
+Applied 2026-12-16, tag `r052`, backup `research/backups/2026-12-16-pre-r052/`. Main drafts only (77 values, 17 sources).
+
+- **Q1 [structure]** MEC-0129/0132 New LK_PARAMETER codes `levelisation_fund`, `electricity_supplied`, `eii_exempt_supply`, `total_capacity_payments`, `high_demand_gross_demand`; LK_UNIT `gbp_per_month`, `gbp_per_item_month`.
+- **Q2 [gap]** MEC-0126 BSC Specified Charges dated 1 April 2026 to 31 March 2027 (column says "2026/27 Charge", intro text says "2025/26 BSC Year"); medium confidence until the BSC year definition is read.
+- **Q3 [gap]** MEC-0127 Q3 2026 original CfD interim levy rate 10.599 GBP/MWh (EMRS, twice); a search snippet of the LCCC site showed 10.559 but the page could not be opened (R-188).
+- **Q4 [gap]** MEC-0123 2025/26 average half-hourly TNUoS tariff (8.49) not stored: may not be comparable with the 2026/27 row (R-189).
+- **Q5 [structure, open]** MEC-0123/0124/0125 Zonal and banded tariffs (TNUoS zones, residual bands, DUoS) not stored. Decide whether zonal data is in scope; if so, zones via PARAMETER_VALUES.zone plus LK_ZONE, residual bands in a small band table.
+- **[judgement]** MEC-0129 2025/26 capacity payment total and high-demand gross demand stored `draft` (revised at the January 2027 reconciliation).
+- **[gap]** MEC-0126/0127/0132 Reuse terms: Elexon's IPR notice allows participation and non-commercial use only; EMRS terms unchecked (R-019).
+

@@ -24,3 +24,5 @@ minute,minutes,A duration in minutes.,SRC-0042
 gbp_per_settlement_period,GBP per settlement period,"Pounds sterling per settlement period (half hour) for being available, as a fixed fee per unit and not scaled by MW.",SRC-0172
 multiplier,multiplier (dimensionless),"A dimensionless factor applied to a quantity, for example the performance multiplier applied to under-delivery.",SRC-0011
 gbp_per_household,GBP per household,Pounds sterling paid once for each participating household (SSEN Load Managed Area Interim Payment).,SRC-0750
+gbp_per_month,GBP per month,"Pounds sterling per month, a flat monthly charge per party (BSC Base Monthly Charge).",SRC-1062
+gbp_per_item_month,GBP per item per month,"Pounds sterling per month for each item charged (a metering system, BM Unit or premises); the qualifier names the item (BSC Main and SVA Specified Charges).",SRC-1062

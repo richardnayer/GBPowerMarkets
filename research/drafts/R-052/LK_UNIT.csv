@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+gbp_per_month,GBP per month,"Pounds sterling per month, a flat monthly charge per party (BSC Base Monthly Charge).",SRC-1062
+gbp_per_item_month,GBP per item per month,"Pounds sterling per month for each item charged (a metering system, BM Unit or premises); the qualifier names the item (BSC Main and SVA Specified Charges).",SRC-1062
