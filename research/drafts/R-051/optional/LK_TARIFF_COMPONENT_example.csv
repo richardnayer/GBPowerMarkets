@@ -1,0 +1,8 @@
+﻿code,label,definition,source_id
+unit_rate_red,Red (or black) unit charge,Charge per kWh in the highest-priced time band of a DUoS tariff (red for half-hourly and black for some unrestricted tariffs).,SRC-1505
+unit_rate_amber,Amber (or yellow) unit charge,Charge per kWh in the middle time band of a DUoS tariff.,SRC-1505
+unit_rate_green,Green unit charge,Charge per kWh in the lowest-priced time band of a DUoS tariff.,SRC-1505
+fixed_charge,Fixed charge,Daily charge per metering point or metering system (p/MPAN/day); carries the residual charge for final demand sites.,SRC-1505
+capacity_charge,Capacity charge,Daily charge per kVA of maximum import or export capacity.,SRC-1505
+exceeded_capacity_charge,Exceeded capacity charge,Daily charge per kVA of capacity used above the agreed maximum.,SRC-1505
+reactive_power_charge,Reactive power charge,Charge per kVArh for reactive power above the threshold.,SRC-1505

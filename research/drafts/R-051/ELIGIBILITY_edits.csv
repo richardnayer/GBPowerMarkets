@@ -1,0 +1,2 @@
+﻿eligibility_id,field,old_value,new_value
+ELG-000048,conditions,"Not confirmed from a source: suppliers, and some generators and licensed distribution network operators (R-051)","Users with a use of system agreement with the DNO, which the charging statement lists as suppliers, generators and other licensed distribution network operators; charges are invoiced to the User for each metering point it supplies"

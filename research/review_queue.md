@@ -296,3 +296,15 @@ Applied 2026-12-16, tag `r045`, backup `research/backups/2026-12-16-pre-r045/`. 
 - **Q4 [structure, deferred]** MEC-0031 Scheme-wide `allocation_method` `sealed_bid_auction` not applied until R-146 confirms AR1 to AR7 used the same rule.
 - **Q5 [structure, deferred]** MEC-0031 Round-specific rules (pot structure, bid visibility, Gate 1 exclusion) kept in SUB_MARKET notes pending a design (R-222).
 - **[gap]** MEC-0031 AR8 sealed-bid window, auction and results dates not found: the round timeline site returns 403 (R-220).
+
+## R-051 · Connection charging and DUoS (MEC-0123/0124, MEC-0210/0211)
+Applied 2026-12-16, tag `r051`, backup `research/backups/2026-12-16-pre-r051/`. Main drafts only; zonal tariff design left in `research/drafts/R-051/optional/`.
+
+- **Q1 [structure]** MEC-0210/0211 Two connection-charge mechanisms: transmission (CUSC Section 14) and distribution (DCUSA CCCM after the Access SCR), each `coupled_with` its use-of-system charge.
+- **Q2 [judgement]** MEC-0124/0211 DNO operator roles kept per DNO group (6), not per licensee (14).
+- **Q3 [judgement]** MEC-0210 CMP434/435 connections-reform milestones (MIL-000567/568) kept, against the researcher's advice to drop them: they are sourced and concern the connection process. Revisit if a connections-reform mechanism is created (R-226).
+- **Q4 [structure, open — your decision]** MEC-0123/0124 Zonal and banded tariffs: not stored. Worked example (ENWL 2026/27, 167 rates) and a TARIFF_RATE table proposal are in the optional folder; researcher recommends zone codes plus links, and a headline set only if the site needs it. ENWL's terms allow facts and links only.
+- **Q5 [structure]** MEC-0210/0211 New milestone type `rules_changed`; parameters `high_cost_project_threshold`, `rate_of_return`, `depreciation_period`; units `gbp_per_kva`, `year`.
+- **Q6 [gap]** MEC-0211 GBP 200/kW generation high-cost threshold dated from 2023-04-01, although it applied earlier; earlier start not found (R-224).
+- **[judgement]** MEC-0210 6% rate of return at medium confidence: explicit in CUSC 14.4.4 but illustrative in 14.11.
+- **[gap]** MEC-0124 No non-zonal DUoS headline rate in any primary source read; only ENWL's statement could be read (R-225).

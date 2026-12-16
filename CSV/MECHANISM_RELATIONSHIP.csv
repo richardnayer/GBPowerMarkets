@@ -100,3 +100,5 @@ REL-0462,MEC-0196,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR cost
 REL-0463,MEC-0197,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).,proposed,,
 REL-0464,MEC-0198,MEC-0120,variant_of,,,SRC-1362,The pilot uses the cap and floor model; Ofgem proposes the Third Window framework for the two pilot projects.,proposed,,
 REL-0470,MEC-0200,MEC-0201,coupled_with,,,SRC-1403,Mid-scheme changes let suppliers meet up to 75% of their GBIS target through ECO4 delivery.,proposed,,
+REL-0490,MEC-0123,MEC-0210,coupled_with,,,SRC-1502,CUSC 14.2.4: the first step in setting connection charges is to define the boundary between single-user connection assets (charged here) and shared infrastructure assets (recovered through use of system charges).,proposed,,
+REL-0491,MEC-0124,MEC-0211,coupled_with,,,SRC-1500,Network reinforcement costs are split between the connecting customer (connection charge) and DUoS payers; the connection charging boundary decides the split.,proposed,,

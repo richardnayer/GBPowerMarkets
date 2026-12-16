@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+high_cost_project_threshold,High-cost project threshold (high-cost cap),The reinforcement cost per kW (generation) or per kVA (demand) above which a connecting customer pays the whole reinforcement cost instead of sharing it with DUoS payers; called the high-cost cap in Ofgem decisions and the high-cost project threshold in the CCCM. Qualify by connection type.,SRC-1500
+rate_of_return,Rate of return,"The return applied to the capital cost or net asset value of assets in a charge, as a percentage. Qualify by charge and formula.",SRC-1502
+depreciation_period,Depreciation period,The asset life over which capital cost is recovered in an annual charge. Qualify by charge and asset type.,SRC-1502

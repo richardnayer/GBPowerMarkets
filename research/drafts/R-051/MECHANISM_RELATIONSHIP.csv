@@ -1,0 +1,3 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0490,MEC-0123,MEC-0210,coupled_with,,,SRC-1502,CUSC 14.2.4: the first step in setting connection charges is to define the boundary between single-user connection assets (charged here) and shared infrastructure assets (recovered through use of system charges).,proposed,,
+REL-0491,MEC-0124,MEC-0211,coupled_with,,,SRC-1500,Network reinforcement costs are split between the connecting customer (connection charge) and DUoS payers; the connection charging boundary decides the split.,proposed,,

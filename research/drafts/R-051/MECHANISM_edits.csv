@@ -1,0 +1,2 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0124,notes,"Charges by each distribution network operator for use of its network, under the DCUSA charging methodologies. Rates differ by DNO area. No operator role is recorded until each DNO charging statement is read (R-051).","Charges by each distribution network operator for use of its network, under the DCUSA charging methodologies. Rates differ by DNO area (14 areas) and by tariff; each DNO publishes its own charging statement every year. The six DNO group operator rows are in MECHANISM_ORG_ROLE."

@@ -1,0 +1,15 @@
+﻿code,label,definition,source_id
+dno_area_10_east_of_england,East of England (distributor ID 10),"Distribution services area East of England, run by UK Power Networks; distributor ID 10 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_11_east_midlands,East Midlands (distributor ID 11),"Distribution services area East Midlands, run by National Grid Electricity; distributor ID 11 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_12_london,London (distributor ID 12),"Distribution services area London, run by UK Power Networks; distributor ID 12 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_13_merseyside_and_north_wales,Merseyside and North Wales (distributor ID 13),"Distribution services area Merseyside and North Wales, run by Scottish Power; distributor ID 13 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_14_midlands,Midlands (distributor ID 14),"Distribution services area Midlands, run by National Grid Electricity; distributor ID 14 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_15_northern,Northern (distributor ID 15),"Distribution services area Northern, run by Northern Powergrid; distributor ID 15 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_16_north_western,North Western (distributor ID 16),"Distribution services area North Western, run by Electricity North West; distributor ID 16 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_17_scottish_hydro_electric,Scottish Hydro Electric (distributor ID 17),"Distribution services area Scottish Hydro Electric, run by Scottish Hydro Electric Power Distribution plc; distributor ID 17 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_18_south_scotland,South Scotland (distributor ID 18),"Distribution services area South Scotland, run by Scottish Power; distributor ID 18 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_19_south_east_england,South East England (distributor ID 19),"Distribution services area South East England, run by UK Power Networks; distributor ID 19 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_20_southern_electric,Southern Electric (distributor ID 20),"Distribution services area Southern Electric, run by Southern Electric Power Distribution plc; distributor ID 20 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_21_south_wales,South Wales (distributor ID 21),"Distribution services area South Wales, run by National Grid Electricity; distributor ID 21 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_22_south_western,South Western (distributor ID 22),"Distribution services area South Western, run by National Grid Electricity; distributor ID 22 in the DCUSA and the DNO charging statements.",SRC-1505
+dno_area_23_yorkshire,Yorkshire (distributor ID 23),"Distribution services area Yorkshire, run by Northern Powergrid; distributor ID 23 in the DCUSA and the DNO charging statements.",SRC-1505

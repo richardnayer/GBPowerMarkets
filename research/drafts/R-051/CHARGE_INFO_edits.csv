@@ -1,0 +1,8 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0124,legal_basis,,Each DNO publishes its charges in a charging statement prepared under Standard Licence Condition 14 of its electricity distribution licence; the charges are calculated with the DCUSA methodologies
+MEC-0124,charging_basis,,"Per metering point or site: a fixed charge (p/MPAN/day, with residual charge bands for final demand sites), unit charges in three time bands (p/kWh) and, for half-hourly site-specific tariffs, capacity, excess capacity and reactive power charges"
+MEC-0124,charging_unit,,p_per_kwh
+MEC-0124,tariff_period,,financial_year
+MEC-0124,single_published_rate,,no
+MEC-0124,exemptions_summary,,"Non-final demand sites with a valid certificate, and qualifying back-up connections, are placed on No Residual tariffs"
+MEC-0124,notes,Ofgem is not prioritising DUoS reform until REMA and the Energy Cost Allocation and Recovery review progress. Rates not collected: a DNO 2026/27 charging statement is the first source to read (R-051).,"Ofgem is not prioritising DUoS reform until REMA and the Energy Cost Allocation and Recovery review progress. Rates differ by DNO area and tariff, so they are not stored in PARAMETER_VALUES; a worked example for one area and year, with a schema proposal, is in research/drafts/R-051/optional/ (R-051)."

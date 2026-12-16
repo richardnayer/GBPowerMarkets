@@ -16,6 +16,15 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-051 · Connection charging and DUoS
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new).
+**Summary:** The six DUoS operator roles and the CM supplier charge operator already existed (R-085), so the work was new connection charge mechanisms and DUoS details. Drafted MEC-0210 (transmission connection charges, CUSC Section 14 Part 1) and MEC-0211 (distribution connection charges, DCUSA CCCM after the Access SCR) with descriptions, CHARGE_INFO, roles, charged parties, relationships, 9 milestones, 4 parameters (high-cost thresholds GBP 200/kW and 1,720/kVA, 6% return, 40-year depreciation), 8 sources, 79 citations and 3 lookup codes plus 2 units. MEC-0124 got CHARGE_INFO and charged-party fixes from Electricity North West's 2026/27 statement. Zonal DUoS tariffs are only in optional/: 167 ENWL rates, 14 zone codes, component lookup and a schema proposal.
+**Proposal:** research/proposals/2026-12-16-R-051-connection-charging-duos.md (drafts research/drafts/R-051/, builder build_r051.py)
+**Sources consulted:** Ofgem Access SCR Final Decision and DCP406 decision; CUSC Section 14 v1.48a and NESO Connection Charges guide; Ofgem DUoS SCR launch and April 2025 update; ENWL 2026/27 charging statement; Ofgem CMP434/CMP435 decisions.
+**Open questions for human:** six, with recommendations, in the proposal.
+**Suggested new backlog items:** R-224, R-225, R-226, R-227
+
+---
 ## 2026-12-16 · R-045 · CfD Allocation Round 8 framework, notices, budgets and ASPs
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings, none new; optional folder dry-run clean).
 **Summary:** Read the primary AR8 documents (allocation framework, application window, pot and price and contract budget notices, CIB initial and final budget notices, CfD agreement and standard terms, government response, NESO guidance). Drafted SUB-000068 edits (live, 15 to 20 years, notes), 25 parameter values (16 administrative strike prices in 2024 prices, notional pot budgets GBP 1 / GBP 0, CIB GBP 200m then 515m, flexible bids, phased unit cap), 7 milestones, 15 sources (SRC-1450..1464), 86 citations, 3 parameter codes and the technology code other_deepwater_offshore_wind. Optional: SCHEME_INFO allocation method `sealed_bid_auction`. The sealed-bid window, auction and results dates are in no source read (microsite 403; manual-source row added).

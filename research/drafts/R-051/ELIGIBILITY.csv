@@ -1,0 +1,6 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001160,MEC-0210,generation,charged_party,yes,Users with a connection agreement for single-user connection assets,,proposed,,
+ELG-001161,MEC-0210,demand,charged_party,yes,Users with a connection agreement for single-user connection assets,,proposed,,
+ELG-001162,MEC-0211,generation,charged_party,yes,Customers connecting generation or storage to a distribution network; paid reinforcement share at the voltage of connection,,proposed,,
+ELG-001163,MEC-0211,demand,charged_party,yes,"Customers connecting final demand sites to a distribution network; no reinforcement share, extension assets only",,proposed,,
+ELG-001164,MEC-0124,generation,charged_party,yes,Users with a use of system agreement with the DNO; generation tariffs carry capacity and reactive charges and unit credits for export,,proposed,,

@@ -4989,3 +4989,82 @@ CIT-013582,lk_parameter,clean_industry_bonus_budget,*,SRC-1456,,supports,high,Co
 CIT-013583,lk_parameter,pot_budget,*,SRC-1453,,supports,high,Code defined from the cited AR8 document.
 CIT-013584,lk_parameter,max_flexible_bids,*,SRC-1450,,supports,high,Code defined from the cited AR8 document.
 CIT-013585,lk_technology,other_deepwater_offshore_wind,*,SRC-1450,"Schedule 1, ODOW conditions",supports,high,"Conditions: not a conventional monopile, jacket or gravity base; water depth of at least 50 m."
+CIT-014000,mechanism,MEC-0210,name,SRC-1502,Section 14 Part 1 title and 14.2.1,supports,high,Part 1 is the Connection Charging Methodology; connection charges recover the cost of connection assets.
+CIT-014001,mechanism,MEC-0210,mechanism_class,SRC-1502,14.2.1 to 14.2.3,supports,medium,A charge on users for single-user assets; class and category are judgements against the lookup definitions.
+CIT-014002,mechanism,MEC-0210,category,SRC-1502,14.2.1,supports,medium,Charge recovers network asset costs with a rate of return.
+CIT-014003,mechanism,MEC-0210,notes,SRC-1503,Connection Charges section,supports,high,NESO invoices one twelfth monthly; capital plus operation and maintenance components.
+CIT-014004,mechanism,MEC-0210,notes,SRC-1502,14.2.4 to 14.2.6,supports,high,Single-user connection assets versus infrastructure assets recovered elsewhere.
+CIT-014005,mechanism,MEC-0210,status,SRC-1502,"v1.48a, 1 April 2026",supports,medium,"The current CUSC version, in force from 1 April 2026, carries the methodology."
+CIT-014006,mechanism,MEC-0210,jurisdiction,SRC-1502,14.2.3,supports,medium,Applies to the GB national electricity transmission system.
+CIT-014007,mechanism,MEC-0210,commodity,SRC-0042,,supports,high,Charges have commodity not applicable by project rule.
+CIT-014008,mechanism,MEC-0210,direction,SRC-0042,,supports,high,Charges have direction not applicable by project rule.
+CIT-014009,mechanism,MEC-0210,status_as_of,SRC-1502,,supports,medium,Date the current text was checked.
+CIT-014010,description,MEC-0210,summary_paragraph,SRC-1502,14.2.1 to 14.2.6; 14.3.9 to 14.3.12; 14.3.21,supports,high,"Principles, boundary, standard 40-year terms, options and the annual charge formula."
+CIT-014011,description,MEC-0210,summary_paragraph,SRC-1503,Connection Charges; Capital Charges,supports,high,Monthly invoicing and capital contribution options.
+CIT-014012,charge_info,MEC-0210,governing_code,SRC-1502,Section 14 contents,supports,high,Part 1 sits in CUSC Section 14.
+CIT-014013,charge_info,MEC-0210,governing_code_section,SRC-1502,Section 14 contents,supports,high,Paragraph range 14.2 to 14.13 is Part 1.
+CIT-014014,charge_info,MEC-0210,charging_basis,SRC-1502,14.3.21; 14.3.10 to 14.3.12,supports,high,Annual charge formula and capital contribution options.
+CIT-014015,charge_info,MEC-0210,charging_unit,SRC-1502,14.3.21,supports,high,Charges are amounts in pounds per asset per financial year.
+CIT-014016,charge_info,MEC-0210,tariff_period,SRC-1502,14.3.21,supports,medium,The formula gives the charge for Financial Year n.
+CIT-014017,charge_info,MEC-0210,single_published_rate,SRC-1502,14.3.21,supports,high,"Charge is worked out per asset and site, not a single rate."
+CIT-014018,charge_info,MEC-0210,notes,SRC-1502,14.3.9; 14.4.4,supports,high,40-year life and 6% return.
+CIT-014019,mechanism,MEC-0211,name,SRC-1500,Chapter 3 title and case for change,supports,high,Decision on the distribution connection charging boundary; the charge is paid on connecting.
+CIT-014020,mechanism,MEC-0211,mechanism_class,SRC-1500,Chapter 3 case for change,supports,medium,Upfront charge on connecting customers; class is a judgement against the lookup definitions.
+CIT-014021,mechanism,MEC-0211,category,SRC-1500,Chapter 3 case for change,supports,medium,Reinforcement costs split between the customer and DUoS payers.
+CIT-014022,mechanism,MEC-0211,notes,SRC-1500,"Chapter 3, footnote 58 and boundary decision",supports,high,CCCM in DCUSA Schedule 22; IDNOs use own methodologies; new boundary.
+CIT-014023,mechanism,MEC-0211,status,SRC-1501,Implementation date 1 April 2023,supports,medium,New boundary in force from 1 April 2023; arrangement continues.
+CIT-014024,mechanism,MEC-0211,jurisdiction,SRC-1500,Chapter 3,supports,medium,Ofgem decision for Great Britain distribution networks.
+CIT-014025,mechanism,MEC-0211,commodity,SRC-0042,,supports,high,Charges have commodity not applicable by project rule.
+CIT-014026,mechanism,MEC-0211,direction,SRC-0042,,supports,high,Charges have direction not applicable by project rule.
+CIT-014027,mechanism,MEC-0211,status_as_of,SRC-1501,,supports,medium,Implementation date and date checked.
+CIT-014028,description,MEC-0211,summary_paragraph,SRC-1500,Chapter 3 summary; paras 3.50 to 3.67,supports,high,"Boundary depths, thresholds and DUoS recovery of reinforcement."
+CIT-014029,description,MEC-0211,summary_paragraph,SRC-1501,Background; The proposal,supports,high,Implementation 1 April 2023 and Schedule 22 retained for earlier applications.
+CIT-014030,charge_info,MEC-0211,governing_code,SRC-1500,footnote 58,supports,high,CCCM is in DCUSA Schedule 22.
+CIT-014031,charge_info,MEC-0211,governing_code_section,SRC-1501,Background; The proposal,supports,medium,Schedule 22 and Schedule 32 named.
+CIT-014032,charge_info,MEC-0211,charging_basis,SRC-1500,Chapter 3 case for change; details of our decision,supports,high,Extension assets paid by the customer; reinforcement depth and high-cost cap.
+CIT-014033,charge_info,MEC-0211,charging_unit,SRC-1500,Chapter 3,supports,medium,Charges are amounts in pounds; thresholds are per kW and per kVA.
+CIT-014034,charge_info,MEC-0211,single_published_rate,SRC-1500,Chapter 3,supports,medium,Priced per application.
+CIT-014035,charge_info,MEC-0211,notes,SRC-1501,Background,supports,high,In-flight applications stay under the earlier Schedule 22.
+CIT-014036,charge_info,MEC-0124,legal_basis,SRC-1505,Introduction,supports,high,"Statement prepared consistent with Standard Licence Condition 14; methodologies from DCUSA Schedules 16, 18, 29. One DNO statement (Electricity North West); other DNOs not read."
+CIT-014037,charge_info,MEC-0124,charging_basis,SRC-1505,Charge application: supercustomer and site-specific billing,supports,high,"Fixed, unit, capacity, excess capacity and reactive power components. One DNO statement (Electricity North West); other DNOs not read."
+CIT-014038,charge_info,MEC-0124,charging_unit,SRC-1505,Annex 1,supports,high,Unit charges are in pence per kWh; fixed in p/MPAN/day. One DNO statement (Electricity North West); other DNOs not read.
+CIT-014039,charge_info,MEC-0124,tariff_period,SRC-1505,Cover page and version control,supports,medium,Tariffs for 2026-27 effective 1 April 2026. One DNO statement (Electricity North West); other DNOs not read.
+CIT-014040,charge_info,MEC-0124,single_published_rate,SRC-1505,Annex 1,supports,high,"Many tariffs per area, not one rate. One DNO statement (Electricity North West); other DNOs not read."
+CIT-014041,charge_info,MEC-0124,exemptions_summary,SRC-1505,Components of charges; sections 10 and 11,supports,high,No Residual tariffs for certified non-final demand sites and qualifying back-up connections. One DNO statement (Electricity North West); other DNOs not read.
+CIT-014042,charge_info,MEC-0124,notes,SRC-1505,Annex 1,supports,medium,Rates differ by area and tariff. One DNO statement (Electricity North West); other DNOs not read.
+CIT-014043,charge_info,MEC-0124,zone_basis,SRC-1505,"Glossary, Distributor IDs",supports,high,Distributor IDs 10 to 23 list the 14 distribution service areas.
+CIT-014044,charge_info,MEC-0124,locational,SRC-1505,"Glossary, Distributor IDs; Annex 1",supports,high,Each DNO area publishes its own tariffs.
+CIT-014045,mechanism,MEC-0124,notes,SRC-1505,"Glossary, Distribution Network Operator; Distributor IDs",supports,high,DNO operates one of 14 distribution service areas and publishes its own statement.
+CIT-014046,eligibility,ELG-000048,*,SRC-1505,"Glossary, User; charge application",supports,high,"User is a party with a use of system agreement, e.g. supplier, generator or LDNO; invoices go to the User."
+CIT-014047,eligibility,ELG-001164,*,SRC-1505,Site-specific billed charges; Annex 1 generation tariffs,supports,high,"Generation tariffs exist with capacity, reactive and unit credit components."
+CIT-014048,eligibility,ELG-001160,*,SRC-1502,14.2.3,supports,medium,"Methodology applies to both connections existing at vesting and later ones, without discrimination between Users."
+CIT-014049,eligibility,ELG-001161,*,SRC-1502,14.2.3,supports,medium,Same methodology applies to all Users.
+CIT-014050,eligibility,ELG-001162,*,SRC-1500,"Chapter 3, generation boundary",supports,medium,Shallow-ish boundary for generation connections.
+CIT-014051,eligibility,ELG-001163,*,SRC-1500,"Chapter 3, demand boundary",supports,medium,Fully shallow boundary for demand connections.
+CIT-014052,mechanism_org_role,MOR-001330,*,SRC-1503,,supports,medium,"Owns the connection charging methodology in CUSC Section 14, invoices one twelfth of the connection charge each month and recovers transmission owners' costs."
+CIT-014053,mechanism_org_role,MOR-001331,*,SRC-1507,,supports,medium,The Authority decides CUSC modification proposals (CMP434 and CMP435 decided 15 April 2025); connection charging objectives are set in the NESO licence.
+CIT-014054,mechanism_org_role,MOR-001332,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014055,mechanism_org_role,MOR-001333,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014056,mechanism_org_role,MOR-001334,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014057,mechanism_org_role,MOR-001335,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014058,mechanism_org_role,MOR-001336,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014059,mechanism_org_role,MOR-001337,*,SRC-1500,,supports,medium,"DNOs set connection charges with the Common Connection Charging Methodology in DCUSA Schedule 22 (decision footnote 58); this row is for the DNO group, each licensee area is a separate licence."
+CIT-014060,mechanism_org_role,MOR-001338,*,SRC-1501,,supports,medium,Authority approved DCP406 (Alternative) and DCP406A on 9 February 2023 to put the Access SCR connection boundary into the DCUSA.
+CIT-014061,mechanism_relationship,REL-0490,*,SRC-1502,,supports,high,CUSC 14.2.4: the first step in setting connection charges is to define the boundary between single-user connection assets (charged here) and shared infrastructure assets (recovered through use of system charges).
+CIT-014062,mechanism_relationship,REL-0491,*,SRC-1500,,supports,high,Network reinforcement costs are split between the connecting customer (connection charge) and DUoS payers; the connection charging boundary decides the split.
+CIT-014063,parameter_values,PAR-001600,value,SRC-1501,The proposal (HCPT paragraph),supports,high,Generation threshold kept at GBP 200/kW.
+CIT-014064,parameter_values,PAR-001601,value,SRC-1501,The proposal (HCPT paragraph),supports,high,"Demand threshold of GBP 1,720/kVA introduced."
+CIT-014065,parameter_values,PAR-001600,value,SRC-1500,The generation high-cost cap,supports,high,Decision keeps the generation cap at GBP 200/kW.
+CIT-014066,parameter_values,PAR-001601,value,SRC-1500,The demand high-cost cap,supports,high,Decision sets the demand cap at GBP 1720/kVA.
+CIT-014067,parameter_values,PAR-001602,value,SRC-1502,14.4.4,supports,medium,Return % = 6% in the one-off charge formula; para 14.11 uses 6% as an illustrative rate for annual charges.
+CIT-014068,parameter_values,PAR-001602,value,SRC-1503,Capital Charges,supports,high,Guide states the rate of return applied to NAV is 6% (effective 1 April 2024).
+CIT-014069,parameter_values,PAR-001603,value,SRC-1502,14.3.9,supports,high,"Standard terms: 40-year life, straight-line depreciation."
+CIT-014070,milestone,MIL-000560,milestone_date,SRC-1500,,supports,high,"Ofgem formally launched the Access and Forward-Looking Charges Significant Code Review, which led to the connection boundary reform."
+CIT-014071,milestone,MIL-000561,milestone_date,SRC-1500,,supports,high,Ofgem published the Access SCR final decision and its direction to DNOs to raise DCUSA changes.
+CIT-014072,milestone,MIL-000562,milestone_date,SRC-1501,,supports,high,"Ofgem approved DCUSA DCP406 (Alternative) and DCP406A, which put the new boundary and high-cost thresholds into the connection charging methodology."
+CIT-014073,milestone,MIL-000563,milestone_date,SRC-1501,,supports,high,Implementation date of DCP406: fully shallow boundary for demand and shallow-ish for generation; earlier arrangements stay for applications made before this dat
+CIT-014074,milestone,MIL-000564,milestone_date,SRC-1504,,supports,high,"Ofgem launched a dedicated DUoS Significant Code Review, separate from the Access SCR."
+CIT-014075,milestone,MIL-000565,milestone_date,SRC-1158,,supports,high,Ofgem published guidance on managing the effects of surplus residual charges in DUoS charges.
+CIT-014076,milestone,MIL-000566,milestone_date,SRC-0114,,supports,medium,Ofgem update: DUoS reform not to be prioritised until the REMA and Energy Cost Allocation and Recovery work is clearer.
+CIT-014077,milestone,MIL-000567,milestone_date,SRC-1506,,supports,high,"Ofgem decided CMP434 (WACM2) and CMP435 (Original), the CUSC changes for the TMO4+ connections reform (Gate 2 criteria and the Gate 2 to Whole Queue process). T"
+CIT-014078,milestone,MIL-000568,milestone_date,SRC-1506,,supports,high,Implementation date of CMP434 and CMP435 (see the 15 April 2025 entry).

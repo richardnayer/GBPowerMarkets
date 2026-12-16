@@ -1,0 +1,14 @@
+﻿code,label,definition,source_id
+launched,Launched,"The mechanism or sub-market first opened to participants, for example its first auction, first application window or go-live date.",SRC-0129
+first_delivery,First delivery,"The first day on which providers delivered, or were paid, under the mechanism or sub-market.",SRC-0129
+closed,Closed,"The mechanism or sub-market ended for all participants. A closure to new entrants only is mechanism.closed_to_new_entrants_from, not a milestone.",SRC-0129
+final_investment_decision,Final investment decision,A project supported by the mechanism reached its final investment decision.,SRC-0129
+first_contract_signed,First contract signed,The first contract under the mechanism was signed.,SRC-0129
+application_window_opened,Application window opened,An application or qualification window of the mechanism or sub-market opened.,SRC-0129
+application_window_closed,Application window closed,An application or qualification window of the mechanism or sub-market closed.,SRC-0129
+auction_held,Auction held,An auction or sealed-bid window of the mechanism or sub-market took place (the bidding date).,SRC-0129
+results_published,Results published,"The results of a round, auction or application window were published.",SRC-0129
+announced,Announced,"A government or regulator announces a decision, agreement or planned change; the date is the date of the announcement, not of the change.",SRC-1309
+scope_extended,Scope extended,"An existing scheme or market starts to cover a new activity, sector or product.",SRC-1309
+rate_changed,Rate changed,"A change to the headline rate, charge or tax rate of a scheme or tax (the dated values are in PARAMETER_VALUES).",SRC-1414
+funding_changed,Funding changed,"A change to who pays for a scheme or how it is funded, for example costs leaving consumer bills.",SRC-0111
