@@ -16,6 +16,30 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-111 · Apply reserve and restoration summaries (main session)
+**Outcome:** done
+**Summary:** Applied R-111: summaries for MEC-0010..0013 and MEC-0024 (every live market now has one), rewritten BR summaries, 8 reserve platform roles, 39 citations. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-16-R-111-reserve-descriptions-platform-roles.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-16 · R-111 · Reserve descriptions and platform roles (MEC-0010..0015, MEC-0024)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new).
+**Summary:** Drafted DESCRIPTION rows for Quick Reserve, Slow Reserve and Restoration Services (5), rewrote the two Balancing Reserve summaries to remove the unsupported "ahead of the day-ahead energy market" timing (BR clears at 14:00 D-1 in the EAC auction), and added neso_eac and neso_smp platform roles for MEC-0012..0015 (8). 39 citations, no new sources.
+**Proposal:** research/proposals/2026-12-16-R-111-reserve-descriptions-platform-roles.md (drafts research/drafts/R-111/approved/)
+**Sources consulted:** https://www.neso.energy/document/364336/download ; https://www.neso.energy/document/375811/download ; https://www.neso.energy/document/377621/download ; https://www.neso.energy/document/303546/download ; https://www.neso.energy/document/378251/download ; https://www.neso.energy/industry-information/balancing-services/system-security-services/restoration-services
+**Open questions for human:** four, with recommendations, in the proposal (BR wording, SMP roles, OBP wording, MEC-0024 status).
+**Suggested new backlog items:** R-180, R-181, R-182
+
+## 2026-12-16 · R-078 · Instrument details for the EEX GB power futures (MEC-0040, 0047, 0054)
+**Outcome:** done, pending review (CSV/ untouched; dry run validator 0 errors, 12 warnings, none new; optional folders merge clean).
+**Summary:** Read EEX Contract Specifications release 0106a in full for the GB parts (the current release, SRC-0228) plus the EEX power futures page and ECC company page. Drafted 3 INSTRUMENT_INFO rows (financial settlement, GBP 0.01 tick, 1 MW lot, last-trading rules; the web page's "cash/physical" is a contradicts citation), ECC clearing_house roles (new ORG-0080), 15 listed-maturity values and 3 minimum-lot values, 167 citations covering the mechanism, sub-market and instrument cells, and proposed deprecating peak Day and Weekend sub-markets SUB-000010/11 (not in the specification). No MARKET_INFO row (class exchange_derivative has none); descriptions already agree with the specification.
+**Proposal:** research/proposals/2026-12-15-R-078-eex-gb-power-futures-instrument-details.md
+**Sources consulted:** https://www.eex.com/fileadmin/EEX/Downloads/Rules/Contract_Specifications/20261120_EEX_Contract_Spezifications_0106a_E_FINAL.pdf ; https://www.eex.com/en/markets/power/power-futures ; https://www.eex.com/en/markets/trading-ressources/rules-and-regulations ; https://www.ecc.de/en/about-ecc/company
+**Open questions for human:** six, in the proposal.
+**Suggested new backlog items:** R-176, R-177, R-178, R-179
+
 ## 2026-12-16 · R-024 · Apply ICE contract details and clearing house (main session)
 **Outcome:** done
 **Summary:** Applied R-024: 5 INSTRUMENT_INFO rows (the first), ICE Clear Europe (ORG-0075) with 5 clearing-house roles, minimum trade sizes, 90 citations, new codes `spread` and `min_trade_size`. Decisions logged in research/review_queue.md.

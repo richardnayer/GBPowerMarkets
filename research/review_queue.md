@@ -169,3 +169,11 @@ Applied 2026-12-16, tag `r024`, backup `research/backups/2026-12-16-pre-r024/`. 
 - **Q7 [gap]** MEC-0035/0037/0039 `settlement_type` blank for the options and the spread (not stated); spark spread contract size and tick blank (ICE's page is inconsistent).
 - **Q8 [judgement]** MEC-0035/0037 `status_as_of` set to 2026-12-15.
 
+## R-111 · Reserve and restoration summaries, reserve platform roles (MEC-0010..0015, 0024)
+Applied 2026-12-16, tag `r111`, backup `research/backups/2026-12-16-pre-r111/`. Every live market now has a summary.
+
+- **Q1 [judgement]** MEC-0014/0015 Balancing Reserve summaries rewritten: BR is cleared in the single EAC auction at 14:00 D-1 (Procurement Rules, Guidance p.17); the NESO page's "ahead of the day-ahead energy market" claim dropped and kept as a `context` citation (R-180).
+- **Q2 [judgement]** MEC-0012..0015 Eight `market_platform` roles: NESO EAC and NESO SMP for Slow Reserve and Balancing Reserve (the backlog asked for EAC only; SMP follows the Quick Reserve pattern).
+- **Q3 [judgement]** MEC-0010..0015 Summaries say "NESO's OBP system" without expanding the acronym (R-182).
+- **Q4 [gap]** MEC-0024 Restoration Services status and tender dates unchanged (R-135).
+

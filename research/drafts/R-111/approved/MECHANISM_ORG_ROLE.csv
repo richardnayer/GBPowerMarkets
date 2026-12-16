@@ -1,0 +1,9 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000950,MEC-0012,,ORG-0001,market_platform,neso_eac,,,SRC-0292,"Orders are submitted and cleared on EAC with response, QR and the other reserve products (PDF p.17 (auction) and p.15 (order submission)).",proposed,,
+MOR-000951,MEC-0012,,ORG-0001,market_platform,neso_smp,,,SRC-0292,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.11).,proposed,,
+MOR-000952,MEC-0013,,ORG-0001,market_platform,neso_eac,,,SRC-0292,"Orders are submitted and cleared on EAC with response, QR and the other reserve products (PDF p.17 (auction) and p.15 (order submission)).",proposed,,
+MOR-000953,MEC-0013,,ORG-0001,market_platform,neso_smp,,,SRC-0292,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.11).,proposed,,
+MOR-000954,MEC-0014,,ORG-0001,market_platform,neso_eac,,,SRC-0295,"Orders are submitted and cleared on EAC with response, QR and the other reserve products (PDF p.17 (auction) and p.18 (order submission)).",proposed,,
+MOR-000955,MEC-0014,,ORG-0001,market_platform,neso_smp,,,SRC-0295,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.18).,proposed,,
+MOR-000956,MEC-0015,,ORG-0001,market_platform,neso_eac,,,SRC-0295,"Orders are submitted and cleared on EAC with response, QR and the other reserve products (PDF p.17 (auction) and p.18 (order submission)).",proposed,,
+MOR-000957,MEC-0015,,ORG-0001,market_platform,neso_smp,,,SRC-0295,Units are registered and pre-qualified on the Single Markets Platform before bidding on EAC (PDF p.18).,proposed,,
