@@ -262,3 +262,14 @@ Applied 2026-12-16, tag `r050`, backup `research/backups/2026-12-16-pre-r050/`.
 - **Q7 [gap]** MEC-0137 Northern Ireland Environment Agency not yet added as the fifth regulator (R-208).
 - **[structure]** MEC-0190..0193 New lookup codes: org types `environmental_regulator`, `financial_regulator`; role `registry_administrator`; auction type `sealed_single_sided`; market structure `single_seller`; milestone types `announced`, `scope_extended`; units `tco2e`, `gbp_per_litre`, `month`; 10 parameters.
 - **[gap]** MEC-0190 First-auction clearing price (GBP 43.99 in press reports) not stored: no primary source. Per-auction calendar and results not stored (R-208).
+
+## R-046 · Closed and legacy support schemes (MEC-0131, MEC-0195..0198)
+Applied 2026-12-16, tag `r046`, backup `research/backups/2026-12-16-pre-r046/`.
+
+- **[structure]** MEC-0195..0198 New mechanisms: FIDeR investment contracts (MEC-0195, `live`, closed to new entrants 2014-04-23), Supplemental and Demand Side Balancing Reserve (MEC-0196/0197, `closed`), Offshore Hybrid Asset pilot (MEC-0198, `planned`). New codes: technology `biomass_conversion`, parameter `total_cost`.
+- **Q1 [judgement]** MEC-0131 Renewables Obligation and Feed-in Tariff closures to new entrants recorded as `application_window_closed` milestones (the `closed` milestone means the scheme itself ends).
+- **Q2 [gap]** MEC-0195 FIDeR has no `status_as_of`: no source after October 2015 (R-214).
+- **Q3 [judgement]** MEC-0195 `funded_by` MEC-0127 (supplier obligation levy) at medium confidence, inferred from the contracts' transfer to LCCC.
+- **Q4 [judgement]** MEC-0196/0197 SBR and DSBR `launched` milestone is Ofgem's December 2013 approval, not first delivery.
+- **Q5 [gap]** Feed-in Tariff generation tariffs (about 900 rows) not stored; needs a storage shape first (R-212).
+- **[judgement]** MEC-0195 DECC policy-owner and counterparty roles end 2016-07-13 (when DECC ceased); no current operator is sourced, so X13 warns.

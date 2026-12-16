@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+total_cost,Total cost incurred,"The total cost a body reports it incurred for a service in a period, as submitted for cost recovery (for example NGET for SBR and DSBR in a winter). Unit gbp. Qualify by service and period.",SRC-1353

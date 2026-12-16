@@ -1,0 +1,8 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001100,MEC-0195,generation,provider,yes,Renewable projects that passed the FIDeR phases (eight awarded),,proposed,,
+ELG-001101,MEC-0196,generation,provider,yes,Power stations tendered for contracts; in 2014/15 three stations were contracted,,proposed,,
+ELG-001102,MEC-0197,demand,provider,yes,Large electricity users and aggregators who shift or shed demand on instruction,,proposed,,
+ELG-001103,MEC-0116,generation,provider,yes,Stations accredited by Ofgem; closed to new capacity from 1 April 2017,,proposed,,
+ELG-001104,MEC-0116,supplier,charged_party,yes,Licensed suppliers must present ROCs or pay the buy-out price,,proposed,,
+ELG-001105,MEC-0117,generation,provider,yes,Accredited installations of up to 5 MW (2 kW micro CHP); closed to new applicants from 1 April 2019,,proposed,,
+ELG-001106,MEC-0117,supplier,charged_party,yes,FIT licensees pay the tariffs; all licensed suppliers share the cost through levelisation,,proposed,,

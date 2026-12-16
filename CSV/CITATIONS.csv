@@ -4529,3 +4529,188 @@ CIT-012216,mechanism_org_role,MOR-001261,org_id,SRC-1307,first paragraph,support
 CIT-012217,mechanism_org_role,MOR-001262,org_id,SRC-1305,Description,supports,high,Contract listed on ICE Futures Europe under its regulations.
 CIT-012218,mechanism_org_role,MOR-001263,org_id,SRC-1305,Delivery Terms,supports,medium,Delivery is via ICE Clear Europe's account at the UK Emissions Trading Registry.
 CIT-012219,mechanism_org_role,MOR-001264,org_id,SRC-1306,Description,supports,high,Contract listed on ICE Futures Europe under its regulations.
+CIT-012500,mechanism,MEC-0195,name,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012501,mechanism,MEC-0195,acronym,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012502,mechanism,MEC-0195,mechanism_class,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012503,mechanism,MEC-0195,category,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012504,mechanism,MEC-0195,jurisdiction,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012505,mechanism,MEC-0195,commodity,SRC-1350,Executive summary and para 2.3,supports,medium,Scheme name as used by the evaluation; class and category are judgements against the lookup definitions (strike-price contracts for renewable generation).
+CIT-012506,mechanism,MEC-0195,status,SRC-1350,paras 10.42 to 10.44,supports,low,"Contracts were in force and partly transferred to LCCC when the report was written (October 2015); no later source read, so status_as_of is blank."
+CIT-012507,mechanism,MEC-0195,closed_to_new_entrants_from,SRC-1351,page summary,supports,medium,Eight projects awarded contracts on 23 April 2014; no later awards are mentioned.
+CIT-012508,mechanism,MEC-0195,closed_to_new_entrants_from,SRC-1350,para 2.3 and Phase 3 description,supports,medium,Process concluded; awards announced 23 April 2014.
+CIT-012509,mechanism,MEC-0195,direction,SRC-0042,LK_DIRECTION,supports,high,Schemes have no delivery direction; not_applicable by project convention.
+CIT-012510,mechanism,MEC-0195,notes,SRC-1350,Table 1; paras 10.44,supports,high,Eight projects by technology; two biomass conversion contracts awaiting State aid approval at the time.
+CIT-012511,mechanism,MEC-0196,name,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012512,mechanism,MEC-0196,acronym,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012513,mechanism,MEC-0196,mechanism_class,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012514,mechanism,MEC-0196,category,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012515,mechanism,MEC-0196,jurisdiction,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012516,mechanism,MEC-0196,commodity,SRC-1356,footnote 1 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012517,mechanism,MEC-0196,status,SRC-1356,Our decision,supports,medium,Cost recovery for 2017/18 removed and 2016/17 the last year; no later procurement found in the sources read.
+CIT-012518,mechanism,MEC-0196,status_as_of,SRC-1356,,supports,low,Date is the check date; the latest source on the service is the 28 April 2017 cost decision (SRC-1355).
+CIT-012519,mechanism,MEC-0196,direction,SRC-1356,footnote 1,supports,medium,"A generation service held on standby, so an upward reserve."
+CIT-012520,mechanism,MEC-0196,notes,SRC-1355,letter and Table 1,supports,high,Winter 2016/17 SBR cost and absence of DSBR.
+CIT-012521,mechanism,MEC-0196,notes,SRC-1356,Our decision,supports,high,7 March 2017 direction.
+CIT-012522,mechanism,MEC-0197,name,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012523,mechanism,MEC-0197,acronym,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012524,mechanism,MEC-0197,mechanism_class,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012525,mechanism,MEC-0197,category,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012526,mechanism,MEC-0197,jurisdiction,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012527,mechanism,MEC-0197,commodity,SRC-1356,footnote 2 and background,supports,medium,Name and purpose from Ofgem; class and category are judgements: a reserve service procured by the system operator.
+CIT-012528,mechanism,MEC-0197,status,SRC-1356,Our decision,supports,medium,Cost recovery for 2017/18 removed; no DSBR procured for 2016/17 (SRC-1355).
+CIT-012529,mechanism,MEC-0197,status_as_of,SRC-1356,,supports,low,Date is the check date; latest source is the 2017 cost decision.
+CIT-012530,mechanism,MEC-0197,direction,SRC-1356,footnote 2,supports,medium,Demand shifted or shed on instruction supports the system like an upward reserve.
+CIT-012531,mechanism,MEC-0197,notes,SRC-1355,letter para after Table 1,supports,high,NGET published in August 2016 its decision not to procure DSBR for 2016/17.
+CIT-012532,mechanism,MEC-0197,notes,SRC-1356,footnote 2 and Our decision,supports,high,Description of the service and the 2017/18 removal.
+CIT-012533,mechanism,MEC-0198,name,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012534,mechanism,MEC-0198,acronym,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012535,mechanism,MEC-0198,mechanism_class,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012536,mechanism,MEC-0198,category,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012537,mechanism,MEC-0198,jurisdiction,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012538,mechanism,MEC-0198,commodity,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012539,mechanism,MEC-0198,direction,SRC-1362,paras 1.1 to 1.3,supports,medium,"Name from the consultation; class and category are judgements (cap and floor revenue regime, like MEC-0120); commodity and direction copied from MEC-0120."
+CIT-012540,mechanism,MEC-0198,status,SRC-1362,paras 1.2 and 1.3,supports,medium,Two projects approved in principle and progressing through the pilot; not yet in operation.
+CIT-012541,mechanism,MEC-0198,status_as_of,SRC-1362,,supports,medium,Latest source is the 17 September 2026 consultation (closed 15 October 2026).
+CIT-012542,mechanism,MEC-0198,notes,SRC-1361,Background,supports,high,"Window dates, projects and developer."
+CIT-012543,description,MEC-0195,summary_paragraph,SRC-1350,Table 1; sections 7 and 10,supports,high,"Projects, dates, strike price basis, 15-year terms and transfer to LCCC."
+CIT-012544,description,MEC-0195,summary_paragraph,SRC-1351,page summary,supports,high,Eight awards on 23 April 2014; signed with the Secretary of State.
+CIT-012545,description,MEC-0195,summary_paragraph,SRC-1352,page text,supports,medium,Levy Control Framework budget and maximum strike prices.
+CIT-012546,description,MEC-0196,summary_paragraph,SRC-1356,Background; Our decision,supports,high,"Approval December 2013, last-resort use, 2017/18 removal."
+CIT-012547,description,MEC-0196,summary_paragraph,SRC-1357,slide 4,supports,high,Three 2014/15 stations.
+CIT-012548,description,MEC-0196,summary_paragraph,SRC-1355,letter,supports,high,About 3.5 GW de-rated for 2016/17.
+CIT-012549,description,MEC-0196,summary_paragraph,SRC-1358,Background,supports,medium,Costs recovered through BSUoS (stated for tender option payments; the cost decisions treat all costs alike).
+CIT-012550,description,MEC-0197,summary_paragraph,SRC-1356,footnote 2; Our decision,supports,high,Service definition and 2017/18 removal.
+CIT-012551,description,MEC-0197,summary_paragraph,SRC-1357,slides 8 and 9,supports,high,2014/15 contracting and 2015/16 tender rounds.
+CIT-012552,description,MEC-0197,summary_paragraph,SRC-1355,letter,supports,high,No DSBR procured for 2016/17.
+CIT-012553,description,MEC-0198,summary_paragraph,SRC-1361,Background and Decision,supports,high,"Window dates, projects, 2035 condition."
+CIT-012554,description,MEC-0198,summary_paragraph,SRC-1359,Decision,supports,high,"In principle approval, November 2024."
+CIT-012555,description,MEC-0198,summary_paragraph,SRC-1360,Introduction,supports,high,"Narrow cap and floor, 25-year regime, further parameters April 2025."
+CIT-012556,description,MEC-0198,summary_paragraph,SRC-1362,paras 1.1 to 1.3,supports,high,Asset definition and September 2026 consultation.
+CIT-012557,scheme_info,MEC-0195,legal_basis,SRC-1351,page summary,supports,medium,Page names the Energy Act 2013 as the legal basis and a Secretary of State statement with each contract; the section was not read.
+CIT-012558,scheme_info,MEC-0195,allocation_method,SRC-1350,section 7 (Phases 1 to 3),supports,medium,"Phased applications ranked against an available budget, then contracts; judged to fit application_window."
+CIT-012559,scheme_info,MEC-0195,max_agreement_length,SRC-1350,Table 1,supports,high,15 years for the offshore wind and CHP contracts.
+CIT-012560,scheme_info,MEC-0195,eligibility_summary,SRC-1352,page text,supports,high,16 qualifying projects by technology; eight awarded (GT para 2.3).
+CIT-012561,scheme_info,MEC-0195,notes,SRC-1350,Table 1,supports,high,Contract lengths and end dates.
+CIT-012562,scheme_info,MEC-0198,allocation_method,SRC-1361,Background,supports,medium,Pilot open for applications September to October 2022.
+CIT-012563,scheme_info,MEC-0198,min_agreement_length,SRC-1360,section 3 (25-year licence period),supports,high,Cap and floor applies over a 25-year regime duration.
+CIT-012564,scheme_info,MEC-0198,max_agreement_length,SRC-1360,section 3 (25-year licence period),supports,high,Cap and floor applies over a 25-year regime duration.
+CIT-012565,scheme_info,MEC-0198,eligibility_summary,SRC-1362,paras 1.1 and 1.2,supports,high,"Definition of OHAs, NSIs and MPIs."
+CIT-012566,scheme_info,MEC-0198,notes,SRC-1360,Introduction,supports,high,Applies only to the two pilot NSIs.
+CIT-012567,scheme_info,MEC-0116,allocation_method,SRC-0072,scheme page,supports,medium,Ofgem accredits stations and issues ROCs on application; judged to fit issued_on_application.
+CIT-012568,scheme_info,MEC-0116,eligibility_summary,SRC-0072,scheme page,supports,high,Accreditation by Ofgem; closure to new capacity.
+CIT-012569,scheme_info,MEC-0116,eligibility_summary,SRC-0076,Closure and grace periods,supports,high,Closed to most new applications on 31 March 2017; grace periods to 31 March 2019.
+CIT-012570,scheme_info,MEC-0117,allocation_method,SRC-0078,scheme page,supports,medium,Ofgem processes FIT accreditation applications; judged to fit issued_on_application.
+CIT-012571,scheme_info,MEC-0117,indexation,SRC-1365,page text,supports,high,Tariffs adjusted by CPI of 3.4% from 1 April 2026.
+CIT-012572,scheme_info,MEC-0117,eligibility_summary,SRC-0078,scheme page,supports,high,"Technologies, 5 MW (2 kW micro CHP) limit and closure from 1 April 2019."
+CIT-012573,mechanism,MEC-0116,acronym,SRC-0072,scheme page title,supports,high,Page title uses RO.
+CIT-012574,mechanism,MEC-0117,acronym,SRC-0078,scheme page title,supports,high,Page title uses FIT.
+CIT-012575,mechanism,MEC-0116,commodity,SRC-0072,scheme page,supports,medium,Certificates are issued per MWh of eligible renewable electricity; active_power by project convention.
+CIT-012576,mechanism,MEC-0117,commodity,SRC-0078,scheme page,supports,medium,Tariffs are paid per kWh generated and exported; active_power by project convention.
+CIT-012577,milestone,MIL-000500,milestone_date,SRC-1350,,supports,medium,The Invitation to Participate (Update 1) was published in March 2013; Phase 1 ran March to June 2013.
+CIT-012578,milestone,MIL-000501,milestone_date,SRC-1350,,supports,high,DECC announced the eight Investment Contract awards on 23 April 2014 (the GOV.UK page says the same).
+CIT-012579,milestone,MIL-000502,milestone_date,SRC-1350,,supports,medium,"All contracts were signed in May 2014 (laid before Parliament on 4 June 2014, SRC-1351)."
+CIT-012580,milestone,MIL-000503,milestone_date,SRC-1356,,supports,medium,"The Authority approved the NGET application to introduce SBR and DSBR in December 2013; first service winter 2014/15. An approval date, not a first delivery date."
+CIT-012581,milestone,MIL-000504,milestone_date,SRC-1356,,supports,high,Ofgem direction removing SBR and DSBR cost recovery for 2017/18; the last winter procured was 2016/17.
+CIT-012582,milestone,MIL-000505,milestone_date,SRC-1356,,supports,medium,"The Authority approved the NGET application to introduce SBR and DSBR in December 2013; first service winter 2014/15. An approval date, not a first delivery date."
+CIT-012583,milestone,MIL-000506,milestone_date,SRC-1356,,supports,high,Ofgem direction removing SBR and DSBR cost recovery for 2017/18; NGET had already decided not to procure DSBR for 2016/17.
+CIT-012584,milestone,MIL-000507,milestone_date,SRC-1361,,supports,medium,Pilot open for applications from September 2022.
+CIT-012585,milestone,MIL-000508,milestone_date,SRC-1361,,supports,medium,Applications closed in October 2022 (day not stated); two eligible projects went to the IPA.
+CIT-012586,milestone,MIL-000509,milestone_date,SRC-1359,,supports,high,IPA decision: LionLink and Nautilus granted a Pilot OHA regime in principle.
+CIT-012587,milestone,MIL-000510,milestone_date,SRC-0072,,supports,high,Closed to new generating capacity from 1 April 2017 (Ofgem wording; DESNZ says most new applications closed on 31 March 2017).
+CIT-012588,milestone,MIL-000511,milestone_date,SRC-0076,,supports,high,End of the limited grace periods that extended the deadline for certain projects.
+CIT-012589,milestone,MIL-000512,milestone_date,SRC-0076,,supports,medium,Generators leave the scheme between 2027 and 2037; 2037 is the last year stated.
+CIT-012590,milestone,MIL-000513,milestone_date,SRC-0078,,supports,high,"Closed to new applicants from 1 April 2019, with exceptions for grid or radar delay grace periods and MCS-FIT installations commissioned before that date."
+CIT-012591,parameter_values,PAR-001450,value,SRC-1363,"buy-out price table, row 2009-2010",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012592,parameter_values,PAR-001451,value,SRC-1363,"obligation level table, row 2009-2010",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012593,parameter_values,PAR-001452,value,SRC-0075,"buy-out price table, row 2010 to 11",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012594,parameter_values,PAR-001452,value,SRC-1363,"table, row 2010-11",supports,high,Second Ofgem page gives the same value.
+CIT-012595,parameter_values,PAR-001453,value,SRC-0075,"obligation level table, row 2010 to 11",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012596,parameter_values,PAR-001453,value,SRC-1363,"table, row 2010-11",supports,high,Second Ofgem page gives the same value.
+CIT-012597,parameter_values,PAR-001454,value,SRC-0075,"buy-out price table, row 2011 to 12",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012598,parameter_values,PAR-001454,value,SRC-1363,"table, row 2011-12",supports,high,Second Ofgem page gives the same value.
+CIT-012599,parameter_values,PAR-001455,value,SRC-0075,"obligation level table, row 2011 to 12",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012600,parameter_values,PAR-001455,value,SRC-1363,"table, row 2011-12",supports,high,Second Ofgem page gives the same value.
+CIT-012601,parameter_values,PAR-001456,value,SRC-0075,"buy-out price table, row 2012 to 13",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012602,parameter_values,PAR-001456,value,SRC-1363,"table, row 2012-13",supports,high,Second Ofgem page gives the same value.
+CIT-012603,parameter_values,PAR-001457,value,SRC-0075,"obligation level table, row 2012 to 13",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012604,parameter_values,PAR-001457,value,SRC-1363,"table, row 2012-13",supports,high,Second Ofgem page gives the same value.
+CIT-012605,parameter_values,PAR-001458,value,SRC-0075,"buy-out price table, row 2013 to 14",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012606,parameter_values,PAR-001458,value,SRC-1363,"table, row 2013-14",supports,high,Second Ofgem page gives the same value.
+CIT-012607,parameter_values,PAR-001459,value,SRC-0075,"obligation level table, row 2013 to 14",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012608,parameter_values,PAR-001459,value,SRC-1363,"table, row 2013-14",supports,high,Second Ofgem page gives the same value.
+CIT-012609,parameter_values,PAR-001460,value,SRC-0075,"buy-out price table, row 2014 to 15",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012610,parameter_values,PAR-001460,value,SRC-1363,"table, row 2014-15",supports,high,Second Ofgem page gives the same value.
+CIT-012611,parameter_values,PAR-001461,value,SRC-0075,"obligation level table, row 2014 to 15",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012612,parameter_values,PAR-001461,value,SRC-1363,"table, row 2014-15",supports,high,Second Ofgem page gives the same value.
+CIT-012613,parameter_values,PAR-001462,value,SRC-0075,"buy-out price table, row 2015 to 16",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012614,parameter_values,PAR-001462,value,SRC-1363,"table, row 2015-16",supports,high,Second Ofgem page gives the same value.
+CIT-012615,parameter_values,PAR-001463,value,SRC-0075,"obligation level table, row 2015 to 16",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012616,parameter_values,PAR-001463,value,SRC-1363,"table, row 2015-16",supports,high,Second Ofgem page gives the same value.
+CIT-012617,parameter_values,PAR-001464,value,SRC-0075,"buy-out price table, row 2016 to 17",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012618,parameter_values,PAR-001464,value,SRC-1363,"table, row 2016-17",supports,high,Second Ofgem page gives the same value.
+CIT-012619,parameter_values,PAR-001465,value,SRC-0075,"obligation level table, row 2016 to 17",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012620,parameter_values,PAR-001465,value,SRC-1363,"table, row 2016-17",supports,high,Second Ofgem page gives the same value.
+CIT-012621,parameter_values,PAR-001466,value,SRC-0075,"buy-out price table, row 2017 to 18",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012622,parameter_values,PAR-001466,value,SRC-1363,"table, row 2017-18",supports,high,Second Ofgem page gives the same value.
+CIT-012623,parameter_values,PAR-001467,value,SRC-0075,"obligation level table, row 2017 to 18",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012624,parameter_values,PAR-001467,value,SRC-1363,"table, row 2017-18",supports,high,Second Ofgem page gives the same value.
+CIT-012625,parameter_values,PAR-001468,value,SRC-0075,"buy-out price table, row 2018 to 19",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012626,parameter_values,PAR-001468,value,SRC-1363,"table, row 2018-19",supports,high,Second Ofgem page gives the same value.
+CIT-012627,parameter_values,PAR-001469,value,SRC-0075,"obligation level table, row 2018 to 19",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012628,parameter_values,PAR-001469,value,SRC-1363,"table, row 2018-19",supports,high,Second Ofgem page gives the same value.
+CIT-012629,parameter_values,PAR-001470,value,SRC-0075,"buy-out price table, row 2019 to 20",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012630,parameter_values,PAR-001470,value,SRC-1363,"table, row 2019-20",supports,high,Second Ofgem page gives the same value.
+CIT-012631,parameter_values,PAR-001471,value,SRC-0075,"obligation level table, row 2019 to 20",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012632,parameter_values,PAR-001471,value,SRC-1363,"table, row 2019-20",supports,high,Second Ofgem page gives the same value.
+CIT-012633,parameter_values,PAR-001472,value,SRC-0075,"buy-out price table, row 2020 to 21",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012634,parameter_values,PAR-001472,value,SRC-1363,"table, row 2020-21",supports,high,Second Ofgem page gives the same value.
+CIT-012635,parameter_values,PAR-001473,value,SRC-0075,"obligation level table, row 2020 to 21",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012636,parameter_values,PAR-001473,value,SRC-1363,"table, row 2020-21",supports,high,Second Ofgem page gives the same value.
+CIT-012637,parameter_values,PAR-001474,value,SRC-0075,"buy-out price table, row 2021 to 22",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012638,parameter_values,PAR-001474,value,SRC-1363,"table, row 2021-22",supports,high,Second Ofgem page gives the same value.
+CIT-012639,parameter_values,PAR-001475,value,SRC-0075,"obligation level table, row 2021 to 22",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012640,parameter_values,PAR-001475,value,SRC-1363,"table, row 2021-22",supports,high,Second Ofgem page gives the same value.
+CIT-012641,parameter_values,PAR-001476,value,SRC-0075,"buy-out price table, row 2022 to 23",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012642,parameter_values,PAR-001476,value,SRC-1363,"table, row 2022-23",supports,high,Second Ofgem page gives the same value.
+CIT-012643,parameter_values,PAR-001477,value,SRC-0075,"obligation level table, row 2022 to 23",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012644,parameter_values,PAR-001477,value,SRC-1363,"table, row 2022-23",supports,high,Second Ofgem page gives the same value.
+CIT-012645,parameter_values,PAR-001478,value,SRC-0075,"buy-out price table, row 2023 to 24",supports,high,Buy-out price per ROC for the obligation period.
+CIT-012646,parameter_values,PAR-001478,value,SRC-1363,"table, row 2023-24",supports,high,Second Ofgem page gives the same value.
+CIT-012647,parameter_values,PAR-001479,value,SRC-0075,"obligation level table, row 2023 to 24",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012648,parameter_values,PAR-001479,value,SRC-1363,"table, row 2023-24",supports,high,Second Ofgem page gives the same value.
+CIT-012649,parameter_values,PAR-001480,value,SRC-0075,"obligation level table, row 2024 to 25",supports,high,Obligation level for the period (ROCs per MWh).
+CIT-012650,parameter_values,PAR-001481,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012651,parameter_values,PAR-001482,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012652,parameter_values,PAR-001483,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012653,parameter_values,PAR-001484,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012654,parameter_values,PAR-001485,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012655,parameter_values,PAR-001486,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012656,parameter_values,PAR-001487,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012657,parameter_values,PAR-001488,value,SRC-1350,Table 1 (executive summary),supports,high,Strike price in GBP/MWh (2012 prices) for this project.
+CIT-012658,parameter_values,PAR-001489,value,SRC-1353,Table 1,supports,high,Ofgem table of costs NGET incurred.
+CIT-012659,parameter_values,PAR-001490,value,SRC-1353,Table 1,supports,high,Ofgem table of costs NGET incurred.
+CIT-012660,parameter_values,PAR-001491,value,SRC-1354,Table 1,supports,high,Ofgem table of costs NGET incurred.
+CIT-012661,parameter_values,PAR-001492,value,SRC-1354,Table 1,supports,high,Ofgem table of costs NGET incurred.
+CIT-012662,parameter_values,PAR-001493,value,SRC-1355,Table 1,supports,high,Ofgem table of costs NGET incurred.
+CIT-012663,parameter_values,PAR-001494,value,SRC-1364,Mutualisation Range (Article 38 (1) (d)),supports,high,Trigger range for FIT year 17 set by the Secretary of State.
+CIT-012664,parameter_values,PAR-001495,value,SRC-1364,Mutualisation Range (Article 38 (1) (d)),supports,high,Trigger range for FIT year 17 set by the Secretary of State.
+CIT-012665,mechanism_org_role,MOR-001270,*,SRC-1351,,supports,medium,DECC ran the FIDeR process and published the contracts; the Energy Act 2013 is the legal basis.
+CIT-012666,mechanism_org_role,MOR-001271,*,SRC-1351,,supports,medium,Contracts were signed on behalf of the Secretary of State for Energy and Climate Change; two biomass conversion contracts were still managed by DECC in October 2015 (SRC-1350).
+CIT-012667,mechanism_org_role,MOR-001272,*,SRC-1350,,supports,medium,Offshore wind and CHP contracts transferred to LCCC; August 2014 is given as a month only. Six of the eight had transferred by October 2015.
+CIT-012668,mechanism_org_role,MOR-001273,*,SRC-1356,,supports,medium,"NGET procured, tested and used SBR as the system operator of the time."
+CIT-012669,mechanism_org_role,MOR-001274,*,SRC-1356,,supports,medium,"Ofgem approved the service, set cost recovery and reviewed the costs each winter."
+CIT-012670,mechanism_org_role,MOR-001275,*,SRC-1356,,supports,medium,"NGET procured, tested and used DSBR as the system operator of the time."
+CIT-012671,mechanism_org_role,MOR-001276,*,SRC-1356,,supports,medium,"Ofgem approved the service, set cost recovery and reviewed the costs each winter."
+CIT-012672,mechanism_org_role,MOR-001277,*,SRC-1360,,supports,medium,"Ofgem sets and applies the pilot regime (framework, IPA and regime parameter decisions)."
+CIT-012673,eligibility,ELG-001100,*,SRC-1350,,supports,medium,"Contracts awarded to generators of wind, biomass conversion and biomass CHP."
+CIT-012674,eligibility,ELG-001101,*,SRC-1357,,supports,medium,SBR is a generation service (Ofgem footnote 1; slides).
+CIT-012675,eligibility,ELG-001102,*,SRC-1356,,supports,medium,DSBR is a demand-side service (Ofgem footnote 2).
+CIT-012676,eligibility,ELG-001103,*,SRC-0072,,supports,medium,Accredited stations receive ROCs.
+CIT-012677,eligibility,ELG-001104,*,SRC-0072,,supports,medium,Ofgem scheme page: suppliers present ROCs or pay into the buy-out fund.
+CIT-012678,eligibility,ELG-001105,*,SRC-0078,,supports,medium,Ofgem FIT page.
+CIT-012679,eligibility,ELG-001106,*,SRC-0078,,supports,medium,Ofgem FIT page: licensees pay; Ofgem levelises across suppliers.
+CIT-012680,mechanism_relationship,REL-0460,*,SRC-1350,,supports,medium,"The Investment Contracts were described as an early form of Contracts for Difference, run as a proof of concept for the CfD."
+CIT-012681,mechanism_relationship,REL-0461,*,SRC-1351,,supports,medium,Once transferred to LCCC the contracts are treated like other CfDs; the page makes transfer depend on regulations letting suppliers pay the counterparty. Medium confidence: the CfD supplier obligation levy is not named for FIDeR contracts.
+CIT-012682,mechanism_relationship,REL-0462,*,SRC-1358,,supports,medium,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).
+CIT-012683,mechanism_relationship,REL-0463,*,SRC-1358,,supports,medium,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).
+CIT-012684,mechanism_relationship,REL-0464,*,SRC-1362,,supports,medium,The pilot uses the cap and floor model; Ofgem proposes the Third Window framework for the two pilot projects.

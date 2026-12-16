@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-046 · Closed and legacy support schemes (FIDeR, SBR, DSBR, OHA pilot; RO and FIT histories)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings: 3 new, on MEC-0195 roles).
+**Summary:** Four new mechanisms (MEC-0195 FIDeR, 0196 SBR, 0197 DSBR, 0198 OHA pilot) with descriptions, scheme info, roles, relationships and milestones; the Transitional Arrangements already exist as SUB-000352 so were not duplicated. 46 parameter values: RO buy-out price and obligation level 2009-10 to 2024-25, 8 FIDeR strike prices (2012 prices), SBR/DSBR costs by winter, FIT year 17 mutualisation range. Closure milestones for RO and FIT; core-field citations and eligibility for both. FIT generation tariffs deferred (about 900 rows).
+**Proposal:** research/proposals/2026-12-16-R-046-closed-legacy-support-schemes.md (drafts research/drafts/R-046/, builder build_r046.py)
+**Sources consulted:** Grant Thornton FIDeR evaluation; GOV.UK FIDeR pages; Ofgem SBR/DSBR decision letters 2015-2017; National Grid SBR slides; Ofgem OHA decisions 2024-2026; Ofgem RO pages; FIT year 17 determination and tariff table; Capacity Market TA phase 3 evaluation.
+**Open questions for human:** see proposal.
+**Suggested new backlog items:** R-212, R-213, R-214, R-215
+
 ## 2026-12-16 · R-050 · UK ETS auctions, secondary market, regulators, caps and CPS rate history
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 6 warnings, none new).
 **Summary:** Drafted MEC-0190 (UK ETS allowance auctions) and MEC-0191..0193 (ICE UKA futures, daily futures, options) with market and instrument info, descriptions, relationships, 15 roles, 5 organisations (EA, SEPA, NRW, OPRED, FCA), 46 parameter values (CPS rates 2013 to 2016, auction reserve price 22 / 28 / 29.01, cost containment thresholds, caps, annual auction volumes, the 6 Oct 2021 partial clear), 9 milestones, 17 sources and 220 citations. The auctioneer is DESNZ and ICE is the platform; the registry administrator is the Environment Agency.

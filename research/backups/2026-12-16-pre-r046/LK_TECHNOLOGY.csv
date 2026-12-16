@@ -1,0 +1,16 @@
+﻿code,label,definition,source_id
+act,Advanced conversion technology (ACT),Generation from gas or liquid made by gasifying or pyrolysing biomass or waste. A CfD technology type.,SRC-0122
+anaerobic_digestion,Anaerobic digestion,"Generation from gas made by the anaerobic digestion of material, other than landfill or sewage gas. The CfD framework lists it for stations above 5 MW.",SRC-0122
+dedicated_biomass_chp,Dedicated biomass with CHP,A biomass-fuelled station that also supplies useful heat (combined heat and power). A CfD technology type.,SRC-0122
+energy_from_waste_chp,Energy from waste with CHP,A station generating from waste that also supplies useful heat (combined heat and power). A CfD technology type.,SRC-0122
+floating_offshore_wind,Floating offshore wind,Offshore wind that qualifies as a floating offshore wind unit under the CfD Allocation Regulations. The CfD treats it as a technology type separate from fixed-bottom offshore wind.,SRC-0122
+geothermal,Geothermal,Generation from naturally occurring heat below ground. A CfD technology type.,SRC-0122
+hydro,Hydro,Hydroelectric generation. The CfD framework lists it for stations above 5 MW and below 50 MW.,SRC-0122
+landfill_gas,Landfill gas,Generation from gas given off by landfill sites. A CfD technology type.,SRC-0122
+offshore_wind,Offshore wind,Wind generation at sea on fixed-bottom foundations. In the CfD this technology type also covers units notified as Offshore Wind Scotland for most allocation rules.,SRC-0122
+onshore_wind,Onshore wind,Wind generation on land. The CfD framework lists it for stations above 5 MW.,SRC-0122
+remote_island_wind,Remote island wind,"Onshore wind on remote islands, which the CfD treats as a separate technology type (stations above 5 MW).",SRC-0122
+sewage_gas,Sewage gas,Generation from gas given off by sewage treatment. A CfD technology type.,SRC-0122
+solar_pv,Solar photovoltaic,Generation from solar radiation captured by photovoltaic panels. The CfD framework lists it for stations above 5 MW.,SRC-0122
+tidal_stream,Tidal stream,Generation from tidal stream currents. A CfD technology type.,SRC-0122
+wave,Wave,Generation from waves. A CfD technology type.,SRC-0122

@@ -94,3 +94,8 @@ REL-0450,MEC-0190,MEC-0137,part_of,,,SRC-1309,The auctions are the primary sale 
 REL-0451,MEC-0191,MEC-0137,has_underlying,,,SRC-1304,The future is physically delivered in UK allowances (decision D8 of R-089). Its December contract prices are the cost containment reference.,proposed,,
 REL-0452,MEC-0192,MEC-0191,variant_of,,,SRC-1305,Daily contract (DUK) with the same lot size and delivery in UK allowances as the monthly UKA future.,proposed,,
 REL-0453,MEC-0193,MEC-0191,has_underlying,,,SRC-1306,Option on UKA Futures; exercises into one lot of the December future of the relevant year.,proposed,,
+REL-0460,MEC-0195,MEC-0031,variant_of,,,SRC-1350,"The Investment Contracts were described as an early form of Contracts for Difference, run as a proof of concept for the CfD.",proposed,,
+REL-0461,MEC-0195,MEC-0127,funded_by,,,SRC-1351,Once transferred to LCCC the contracts are treated like other CfDs; the page makes transfer depend on regulations letting suppliers pay the counterparty. Medium confidence: the CfD supplier obligation levy is not named for FIDeR contracts.,proposed,,
+REL-0462,MEC-0196,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).,proposed,,
+REL-0463,MEC-0197,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).,proposed,,
+REL-0464,MEC-0198,MEC-0120,variant_of,,,SRC-1362,The pilot uses the cap and floor model; Ofgem proposes the Third Window framework for the two pilot projects.,proposed,,

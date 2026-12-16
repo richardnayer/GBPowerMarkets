@@ -14,3 +14,4 @@ sewage_gas,Sewage gas,Generation from gas given off by sewage treatment. A CfD t
 solar_pv,Solar photovoltaic,Generation from solar radiation captured by photovoltaic panels. The CfD framework lists it for stations above 5 MW.,SRC-0122
 tidal_stream,Tidal stream,Generation from tidal stream currents. A CfD technology type.,SRC-0122
 wave,Wave,Generation from waves. A CfD technology type.,SRC-0122
+biomass_conversion,Biomass conversion,A coal-fired generating unit converted to burn biomass. A technology type in the FID Enabling for Renewables investment contracts and the CfD.,SRC-1350

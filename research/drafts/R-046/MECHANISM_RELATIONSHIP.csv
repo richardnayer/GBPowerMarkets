@@ -1,0 +1,6 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0460,MEC-0195,MEC-0031,variant_of,,,SRC-1350,"The Investment Contracts were described as an early form of Contracts for Difference, run as a proof of concept for the CfD.",proposed,,
+REL-0461,MEC-0195,MEC-0127,funded_by,,,SRC-1351,Once transferred to LCCC the contracts are treated like other CfDs; the page makes transfer depend on regulations letting suppliers pay the counterparty. Medium confidence: the CfD supplier obligation levy is not named for FIDeR contracts.,proposed,,
+REL-0462,MEC-0196,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).,proposed,,
+REL-0463,MEC-0197,MEC-0125,funded_by,,,SRC-1358,NGET recovered SBR and DSBR costs through Balancing Services Use of System charges (stated for tender option payments; the cost decisions treat all costs alike).,proposed,,
+REL-0464,MEC-0198,MEC-0120,variant_of,,,SRC-1362,The pilot uses the cap and floor model; Ofgem proposes the Third Window framework for the two pilot projects.,proposed,,

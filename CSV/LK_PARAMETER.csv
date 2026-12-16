@@ -60,3 +60,4 @@ annual_auction_volume,Annual auction volume,"The total number of allowances offe
 auction_volume_offered,Auction volume offered,The number of allowances offered in one auction. Unit tco2e.,SRC-1310
 auction_volume_sold,Auction volume sold,The number of allowances sold in one auction. Unit tco2e.,SRC-1310
 excess_emissions_penalty,Excess emissions penalty,"The penalty per tonne of emissions for which allowances were not surrendered by the deadline, adjusted for inflation. Unit gbp_per_tco2e.",SRC-1313
+total_cost,Total cost incurred,"The total cost a body reports it incurred for a service in a period, as submitted for cost recovery (for example NGET for SBR and DSBR in a winter). Unit gbp. Qualify by service and period.",SRC-1353

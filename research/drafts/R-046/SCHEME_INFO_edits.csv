@@ -1,0 +1,6 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0116,allocation_method,,issued_on_application
+MEC-0116,eligibility_summary,,Renewable generating stations accredited by Ofgem under the Renewables Obligation Order 2015; the scheme is closed to new capacity from 1 April 2017 (grace periods to 31 March 2019). Suppliers are the obligated parties.
+MEC-0117,allocation_method,,issued_on_application
+MEC-0117,indexation,,cpi
+MEC-0117,eligibility_summary,,"Installations of up to 5 MW (2 kW for micro CHP) using solar PV, wind, hydro, anaerobic digestion or micro CHP, accredited by Ofgem; closed to new applicants from 1 April 2019 with limited exceptions."
