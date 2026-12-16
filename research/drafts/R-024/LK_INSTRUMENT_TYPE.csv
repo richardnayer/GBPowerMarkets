@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+spread,Spread contract,"A listed contract that trades the price difference between two underlying futures. A trade becomes one position in each underlying leg, so the contract settles through its legs (for the ICE UK Spark Spread, a gas future against the UK Base Electricity future).",SRC-0227

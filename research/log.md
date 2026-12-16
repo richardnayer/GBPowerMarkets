@@ -16,6 +16,24 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-024 · Apply ICE contract details and clearing house (main session)
+**Outcome:** done
+**Summary:** Applied R-024: 5 INSTRUMENT_INFO rows (the first), ICE Clear Europe (ORG-0075) with 5 clearing-house roles, minimum trade sizes, 90 citations, new codes `spread` and `min_trade_size`. Decisions logged in research/review_queue.md.
+**Proposal:** research/proposals/2026-12-15-R-024-ice-instrument-info-clearing-house.md
+**Sources consulted:** none beyond the agent's
+**Open questions for human:** see research/review_queue.md
+**Suggested new backlog items:** none
+
+## 2026-12-16 · R-024 · Instrument details and clearing houses: ICE UK electricity contracts (MEC-0035..0039)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 12 warnings, none new; optional folder dry-runs clean).
+**Summary:** Filled INSTRUMENT_INFO (5 rows) from ICE's contract specification PDFs, added ICE Clear Europe Limited (ORG-0075) with 5 clearing_house roles, confirmed REL-0031/0032 and added REL-0280 (spark spread to UBL), recorded the 3 lot to 1 lot minimum trade size change, replaced the copied MEC-0035 description. New codes: LK_INSTRUMENT_TYPE `spread`, LK_PARAMETER `min_trade_size`. Settlement type left blank for options and the spark spread (not stated).
+**Proposal:** research/proposals/2026-12-15-R-024-ice-instrument-info-clearing-house.md (drafts research/drafts/R-024/, builder build_r024.py)
+**Sources consulted:** ICE product pages and spec PDFs for 20788778, 20799523, 83049946, 83049566, 67738090; ICE circular 25/144; ICE Clear Europe EMIR Disclosure Statement v1.8; Companies House 06219884; Bank of England FMI supervision page (read only)
+**Open questions for human:** eight, each with a recommendation, in the proposal (new codes, direction, ICEU mapping, settlement blanks).
+**Suggested new backlog items:** R-172 (ICE tenors), R-173 (gas leg), R-174 (ICEU mapping, spark spread tick), R-175 (ICE contract rules)
+
+---
+
 ## 2026-12-16 · R-073 · Apply UK Power Networks flexibility services (main session)
 **Outcome:** done
 **Summary:** Applied R-073 main drafts (106 citations, sub-market, market and technical edits, 5 parameter values, 2 milestones). This completes the per-DNO items R-068..R-073. Decisions logged in research/review_queue.md.

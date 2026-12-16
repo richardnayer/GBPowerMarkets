@@ -1,0 +1,5 @@
+﻿relationship_id,field,old_value,new_value
+REL-0031,source_id,SRC-0061,SRC-0850
+REL-0031,notes,"The original dataset describes MEC-0035 as a single expiry option on the UK Base Electricity Futures (Gregorian) contract (description, MEC-0035). Medium confidence until R-024 reads the ICE page.",The ICE page for the season option describes a single expiry option on UK Base Electricity Futures (Gregorian) that expires equally into the six monthly futures of the season.
+REL-0032,source_id,SRC-0061,SRC-0226
+REL-0032,notes,Inferred from the product names only (low confidence); R-024 to confirm on the ICE product page.,The ICE page for the options says one lot of UK Base Electricity Options exercises into one lot of UK Base Electricity Futures (Gregorian).

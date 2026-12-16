@@ -1,0 +1,8 @@
+﻿parameter_value_id,mechanism_id,sub_market_id,order_type_id,parameter,qualifier,technology,zone,value,unit,price_base_year,valid_from,valid_to,as_of_date,value_status,source_id,notes,record_status,last_verified_date,last_verified_by
+PAR-000850,MEC-0036,,,min_trade_size,,,,3,mw,,,2026-01-29,2025-12-01,final,SRC-0215,Minimum futures trade size of 3 lots (1 lot = 1 MW) before the change; end date is the day before the new size starts.,proposed,,
+PAR-000851,MEC-0036,,,min_trade_size,,,,1,mw,,2026-01-30,,2025-12-01,final,SRC-0215,"Circular 25/144: from 30 January 2026, subject to regulatory processes; the product page read on 15 December 2026 shows 1 lot.",proposed,,
+PAR-000852,MEC-0038,,,min_trade_size,,,,3,mw,,,2026-01-29,2025-12-01,final,SRC-0215,As MEC-0036: 3 lots before the change.,proposed,,
+PAR-000853,MEC-0038,,,min_trade_size,,,,1,mw,,2026-01-30,,2025-12-01,final,SRC-0215,As MEC-0036: 1 lot from 30 January 2026.,proposed,,
+PAR-000854,MEC-0037,,,min_trade_size,,,,1,mw,,,,2026-12-15,final,SRC-0226,"Options: 1 lot = 1 MW (also EFP, EFS and block orders). No change history read.",proposed,,
+PAR-000855,MEC-0035,,,min_trade_size,,,,1,mw,,,,2026-12-15,final,SRC-0850,"Options: 1 lot = 1 MW (also EFP, EFS and block orders). No change history read.",proposed,,
+PAR-000856,MEC-0039,,,min_trade_size,electricity leg; 5 lots on the gas leg,,,3,mw,,,,2026-12-15,final,SRC-0227,"Minimum 3 lots, traded in 3-lot increments; the 3 lots are of UK Base Electricity futures paired with 5 lots of UK natural gas futures. Page still live after the facility was discontinued (SRC-0215).",proposed,,

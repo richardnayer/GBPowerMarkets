@@ -157,3 +157,15 @@ Applied 2026-12-16, tag `r073`, backup `research/backups/2026-12-16-pre-r073/`. 
 - **Q10 [judgement]** MEC-0110/0111 Grace factor 5% and performance multiplier 3 (multiplier medium: guidance says "3% Penalisation Multiplier"; settlement agreement not read).
 - **[gap]** MEC-0110 Availability unit kept GBP/MW/h (guidance, FMR-PD) with a low-confidence contradicting citation to the statement's Appendix C (GBP/MWh).
 
+## R-024 · ICE UK electricity contracts: instrument details and clearing house (MEC-0035..0039)
+Applied 2026-12-16, tag `r024`, backup `research/backups/2026-12-16-pre-r024/`. Main drafts only. First INSTRUMENT_INFO rows in the database.
+
+- **Q1 [structure]** MEC-0039 New LK_INSTRUMENT_TYPE code `spread` for the spark spread.
+- **Q2 [structure]** MEC-0035..0039 New LK_PARAMETER code `min_trade_size` (unit MW); UBL/UPL minimum 3 lots until 29 January 2026, 1 lot from 30 January 2026 (circular 25/144).
+- **Q3 [judgement]** MEC-0036/0038 Direction kept `not_applicable` for the physically delivered futures (traded both ways; `both` was the alternative).
+- **Q4 [judgement]** MEC-0035..0039 `dispatcher` and `dispatch_method` kept `not_applicable`.
+- **Q5 [judgement]** MEC-0035..0039 ICE Clear Europe added as ORG-0075 with five clearing-house roles; Bank of England (its supervisor) not added as an organisation yet.
+- **Q6 [gap]** MEC-0035/0037/0039 Clearing-house role cited at medium: ICE's pages name the venue "ICEU" without naming the clearer (R-174).
+- **Q7 [gap]** MEC-0035/0037/0039 `settlement_type` blank for the options and the spread (not stated); spark spread contract size and tick blank (ICE's page is inconsistent).
+- **Q8 [judgement]** MEC-0035/0037 `status_as_of` set to 2026-12-15.
+

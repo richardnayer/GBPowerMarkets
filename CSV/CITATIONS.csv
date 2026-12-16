@@ -3461,3 +3461,93 @@ CIT-007102,mechanism_org_role,MOR-000241,*,SRC-0016,"PDF p.3, p.12",supports,hig
 CIT-007103,mechanism_org_role,MOR-000241,*,SRC-0801,slide 11-12,supports,high,"Localflex covers registration, bidding, contract management and settlement; payments are made directly by UKPN. No change."
 CIT-007104,mechanism_org_role,MOR-000243,*,SRC-0016,"PDF p.3, p.12",supports,high,EPEX SPOT Localflex runs the long-term and day-ahead tenders for SU. No change.
 CIT-007105,mechanism_org_role,MOR-000243,*,SRC-0801,slide 11-12,supports,high,"Localflex covers registration, bidding, contract management and settlement; payments are made directly by UKPN. No change."
+CIT-007500,instrument_info,MEC-0035,instrument_type,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Option on the UBL future (single expiry).
+CIT-007501,instrument_info,MEC-0035,exercise_style,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,European style.
+CIT-007502,instrument_info,MEC-0035,load_shape,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Underlying is the UK Base Electricity future (all hours).
+CIT-007503,instrument_info,MEC-0035,contract_code,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Symbol UBS.
+CIT-007504,instrument_info,MEC-0035,contract_size,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Unit of trading and 1 lot are 1 MW.
+CIT-007505,instrument_info,MEC-0035,contract_size_unit,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,MW.
+CIT-007506,instrument_info,MEC-0035,tick_size,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,One pence per MWh.
+CIT-007507,instrument_info,MEC-0035,tick_size_unit,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Pence per MWh = GBP 0.01/MWh.
+CIT-007508,instrument_info,MEC-0035,currency,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Price in pounds and pence per MWh.
+CIT-007509,instrument_info,MEC-0035,last_trading_rule,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Expiration date text.
+CIT-007510,instrument_info,MEC-0035,settlement_type,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),context,medium,Specification states no settlement method for the option; field left blank.
+CIT-007511,mechanism,MEC-0035,name,SRC-0850,Product page title,supports,high,ICE product name matches.
+CIT-007512,mechanism,MEC-0035,mechanism_class,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Exchange-listed ICE Futures Europe product (MIC IFEU) cleared through ICE Clear Europe.
+CIT-007513,instrument_info,MEC-0036,instrument_type,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Futures contract (physical delivery).
+CIT-007514,instrument_info,MEC-0036,exercise_style,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Not an option.
+CIT-007515,instrument_info,MEC-0036,load_shape,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,"Continuous baseload delivery, 23:00-22:59 LLT Monday to Sunday."
+CIT-007516,instrument_info,MEC-0036,contract_code,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Symbol UBL.
+CIT-007517,instrument_info,MEC-0036,contract_size,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Unit of trading 1 MW; 1 lot = 1 MW.
+CIT-007518,instrument_info,MEC-0036,contract_size_unit,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,MW.
+CIT-007519,instrument_info,MEC-0036,tick_size,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,One pence (GBP 0.01) per MWh.
+CIT-007520,instrument_info,MEC-0036,tick_size_unit,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,GBP 0.01/MWh.
+CIT-007521,instrument_info,MEC-0036,currency,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Pence and pounds per MWh.
+CIT-007522,instrument_info,MEC-0036,settlement_type,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,"Settlement method: physical delivery (sic, ""Pysical"")."
+CIT-007523,instrument_info,MEC-0036,last_trading_rule,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Trading ceases at 17:00 LLT two business days before delivery starts.
+CIT-007524,mechanism,MEC-0036,name,SRC-0010,Product page title,supports,high,ICE product name matches.
+CIT-007525,mechanism,MEC-0036,mechanism_class,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Exchange-listed ICE Futures Europe product (MIC IFEU) cleared through ICE Clear Europe.
+CIT-007526,instrument_info,MEC-0037,instrument_type,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Option; one lot exercises into one lot of the future.
+CIT-007527,instrument_info,MEC-0037,exercise_style,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,European style.
+CIT-007528,instrument_info,MEC-0037,load_shape,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Underlying is the UK Base Electricity future (all hours).
+CIT-007529,instrument_info,MEC-0037,contract_code,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Symbol UBL.
+CIT-007530,instrument_info,MEC-0037,contract_size,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Unit of trading and 1 lot are 1 MW.
+CIT-007531,instrument_info,MEC-0037,contract_size_unit,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,MW.
+CIT-007532,instrument_info,MEC-0037,tick_size,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,One pence per MWh.
+CIT-007533,instrument_info,MEC-0037,tick_size_unit,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,GBP 0.01/MWh.
+CIT-007534,instrument_info,MEC-0037,currency,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Price in pounds and pence per MWh.
+CIT-007535,instrument_info,MEC-0037,last_trading_rule,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Expiration/last trading day text.
+CIT-007536,instrument_info,MEC-0037,settlement_type,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),context,medium,Specification states no settlement method for the option; field left blank.
+CIT-007537,mechanism,MEC-0037,name,SRC-0226,Product page title,supports,high,ICE product name matches.
+CIT-007538,mechanism,MEC-0037,mechanism_class,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Exchange-listed ICE Futures Europe product (MIC IFEU) cleared through ICE Clear Europe.
+CIT-007539,instrument_info,MEC-0038,instrument_type,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Futures contract (physical delivery).
+CIT-007540,instrument_info,MEC-0038,exercise_style,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Not an option.
+CIT-007541,instrument_info,MEC-0038,load_shape,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,"Continuous peakload basis, 07:00-19:00 LLT Monday to Friday."
+CIT-007542,instrument_info,MEC-0038,contract_code,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Symbol UPL.
+CIT-007543,instrument_info,MEC-0038,contract_size,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Unit of trading 1 MW; 1 lot = 1 MW.
+CIT-007544,instrument_info,MEC-0038,contract_size_unit,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,MW.
+CIT-007545,instrument_info,MEC-0038,tick_size,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,1 pence per MWh.
+CIT-007546,instrument_info,MEC-0038,tick_size_unit,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,GBP 0.01/MWh.
+CIT-007547,instrument_info,MEC-0038,currency,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Pence per MWh.
+CIT-007548,instrument_info,MEC-0038,settlement_type,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,"Settlement method: physical delivery (sic, ""Pysical"")."
+CIT-007549,instrument_info,MEC-0038,last_trading_rule,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Trading ceases at 17:00 LLT two business days before delivery starts.
+CIT-007550,mechanism,MEC-0038,name,SRC-0225,Product page title,supports,high,ICE product name matches.
+CIT-007551,mechanism,MEC-0038,mechanism_class,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Exchange-listed ICE Futures Europe product (MIC IFEU) cleared through ICE Clear Europe.
+CIT-007552,instrument_info,MEC-0039,instrument_type,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Spread: a trade gives a position in each of two futures legs.
+CIT-007553,instrument_info,MEC-0039,exercise_style,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,No exercise: not an option.
+CIT-007554,instrument_info,MEC-0039,contract_code,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,"Contract symbol ""UBL / M""."
+CIT-007555,instrument_info,MEC-0039,currency,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Pound Sterling and pence.
+CIT-007556,instrument_info,MEC-0039,last_trading_rule,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,Close of business two business days before the delivery period of the underlying legs.
+CIT-007557,instrument_info,MEC-0039,settlement_type,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),context,medium,Specification states no settlement method for the spread (settles into its legs); field left blank.
+CIT-007558,mechanism,MEC-0039,name,SRC-0227,Product page title,supports,high,ICE product name matches.
+CIT-007559,mechanism,MEC-0039,mechanism_class,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Exchange-listed ICE Futures Europe product (MIC IFEU) cleared through ICE Clear Europe.
+CIT-007560,mechanism,MEC-0035,status_as_of,SRC-0850,"Product page, generated 15 Dec 2026",supports,medium,Date the product page was read; it is in ICE's live product guide with expiry details. The page states no status.
+CIT-007561,mechanism,MEC-0037,status_as_of,SRC-0226,"Product page, generated 15 Dec 2026",supports,medium,Date the product page was read; it is in ICE's live product guide with expiry details. The page states no status.
+CIT-007562,description,MEC-0035,summary_paragraph,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,high,"Single expiry season option on UBL, six monthly futures, 26 seasons, strikes GBP 1.00, automatic exercise, expiry five calendar days before the contract month."
+CIT-007563,organisations,ORG-0075,name,SRC-0851,Para 1.1,supports,high,Names ICE Clear Europe Limited as the Clearing House.
+CIT-007564,organisations,ORG-0075,org_type,SRC-0851,Paras 9.1-9.2,supports,high,"Authorised CCP under UK EMIR and a recognised clearing house, supervised by the Bank of England; SRC-0123 defines a CCP."
+CIT-007565,organisations,ORG-0075,registry_id,SRC-0002,Company 06219884,supports,high,"Companies House: ICE CLEAR EUROPE LIMITED, 06219884, active private limited company incorporated 19 April 2007 (read 2026-12-15)."
+CIT-007566,mechanism_org_role,MOR-000850,*,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026): clearing venue ICEU,supports,medium,Clearing venue ICEU is read as ICE Clear Europe (SRC-0851 file name); the page itself does not spell it out.
+CIT-007567,mechanism_org_role,MOR-000850,role,SRC-0851,"Paras 1.1, 9.1",context,medium,ICE Clear Europe is a central counterparty (clearing_house role per SRC-0123).
+CIT-007568,mechanism_org_role,MOR-000851,*,SRC-0010,Contract specification (product page and spec PDF read 15 Dec 2026): clearing venue ICEU,supports,high,ICE Clear Europe clears the contract.
+CIT-007569,mechanism_org_role,MOR-000851,role,SRC-0851,"Paras 1.1, 9.1",context,medium,ICE Clear Europe is a central counterparty (clearing_house role per SRC-0123).
+CIT-007570,mechanism_org_role,MOR-000852,*,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026): clearing venue ICEU,supports,medium,Clearing venue ICEU is read as ICE Clear Europe (SRC-0851 file name); the page itself does not spell it out.
+CIT-007571,mechanism_org_role,MOR-000852,role,SRC-0851,"Paras 1.1, 9.1",context,medium,ICE Clear Europe is a central counterparty (clearing_house role per SRC-0123).
+CIT-007572,mechanism_org_role,MOR-000853,*,SRC-0225,Contract specification (product page and spec PDF read 15 Dec 2026): clearing venue ICEU,supports,high,ICE Clear Europe clears the contract.
+CIT-007573,mechanism_org_role,MOR-000853,role,SRC-0851,"Paras 1.1, 9.1",context,medium,ICE Clear Europe is a central counterparty (clearing_house role per SRC-0123).
+CIT-007574,mechanism_org_role,MOR-000854,*,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026): clearing venue ICEU,supports,medium,Clearing venue ICEU is read as ICE Clear Europe (SRC-0851 file name); the page itself does not spell it out.
+CIT-007575,mechanism_org_role,MOR-000854,role,SRC-0851,"Paras 1.1, 9.1",context,medium,ICE Clear Europe is a central counterparty (clearing_house role per SRC-0123).
+CIT-007576,mechanism_relationship,REL-0031,*,SRC-0850,Description / exercise procedure,supports,high,Option expires into the UK Base Electricity Future (Gregorian): has_underlying confirmed.
+CIT-007577,mechanism_relationship,REL-0032,*,SRC-0226,Description / exercise procedure,supports,high,Option expires into the UK Base Electricity Future (Gregorian): has_underlying confirmed.
+CIT-007578,mechanism_relationship,REL-0280,*,SRC-0227,Description and settlement,supports,high,Spark spread results in a short or long position in UK Base Electricity (Gregorian) futures; settles at each leg's expiry.
+CIT-007579,parameter_values,PAR-000850,value,SRC-0215,Circular 25/144 table,supports,high,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007580,parameter_values,PAR-000851,value,SRC-0215,Circular 25/144 table,supports,high,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007581,parameter_values,PAR-000852,value,SRC-0215,Circular 25/144 table,supports,high,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007582,parameter_values,PAR-000853,value,SRC-0215,Circular 25/144 table,supports,high,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007583,parameter_values,PAR-000854,value,SRC-0226,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007584,parameter_values,PAR-000855,value,SRC-0850,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007585,parameter_values,PAR-000856,value,SRC-0227,Contract specification (product page and spec PDF read 15 Dec 2026),supports,medium,Minimum trade size in lots (1 lot = 1 MW).
+CIT-007586,parameter_values,PAR-000850,valid_to,SRC-0215,Circular 25/144 table,supports,high,Change takes effect 30 January 2026.
+CIT-007587,parameter_values,PAR-000851,valid_from,SRC-0215,Circular 25/144 table,supports,high,Change takes effect 30 January 2026.
+CIT-007588,parameter_values,PAR-000852,valid_to,SRC-0215,Circular 25/144 table,supports,high,Change takes effect 30 January 2026.
+CIT-007589,parameter_values,PAR-000853,valid_from,SRC-0215,Circular 25/144 table,supports,high,Change takes effect 30 January 2026.

@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+min_trade_size,Minimum trade size,"The smallest quantity the exchange accepts for one trade or block trade in a contract (for the ICE UK electricity futures, expressed in MW because one lot is 1 MW).",SRC-0215

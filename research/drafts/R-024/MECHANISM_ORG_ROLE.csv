@@ -1,0 +1,6 @@
+﻿role_id,mechanism_id,sub_market_id,org_id,role,platform_code,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+MOR-000850,MEC-0035,,ORG-0075,clearing_house,,,,SRC-0850,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,
+MOR-000851,MEC-0036,,ORG-0075,clearing_house,,,,SRC-0010,Contract specification names ICE Clear Europe Clearing Rules for Clearing Members; clearing venue ICEU.,proposed,,
+MOR-000852,MEC-0037,,ORG-0075,clearing_house,,,,SRC-0226,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,
+MOR-000853,MEC-0038,,ORG-0075,clearing_house,,,,SRC-0225,Contract specification names ICE Clear Europe Clearing Rules for Clearing Members; clearing venue ICEU.,proposed,,
+MOR-000854,MEC-0039,,ORG-0075,clearing_house,,,,SRC-0227,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,

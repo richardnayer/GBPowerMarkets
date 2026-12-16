@@ -296,3 +296,8 @@ MOR-000752,MEC-0141,,ORG-0014,dispatch_platform,flexible_power,,,SRC-0752,Legacy
 MOR-000780,MEC-0142,,ORG-0020,operator,,,,SRC-0750,SSEN holds the legacy contract (SRC-0750 PDF p.8).,proposed,,
 MOR-000781,MEC-0143,,ORG-0020,operator,,,,SRC-0750,SSEN holds the legacy contract (SRC-0750 PDF p.8).,proposed,,
 MOR-000782,MEC-0144,,ORG-0020,operator,,,,SRC-0751,SSEN is the Company under the service terms.,proposed,,
+MOR-000850,MEC-0035,,ORG-0075,clearing_house,,,,SRC-0850,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,
+MOR-000851,MEC-0036,,ORG-0075,clearing_house,,,,SRC-0010,Contract specification names ICE Clear Europe Clearing Rules for Clearing Members; clearing venue ICEU.,proposed,,
+MOR-000852,MEC-0037,,ORG-0075,clearing_house,,,,SRC-0226,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,
+MOR-000853,MEC-0038,,ORG-0075,clearing_house,,,,SRC-0225,Contract specification names ICE Clear Europe Clearing Rules for Clearing Members; clearing venue ICEU.,proposed,,
+MOR-000854,MEC-0039,,ORG-0075,clearing_house,,,,SRC-0227,Product page lists clearing venue ICEU; ICE Clear Europe publishes its disclosure statement under the file name ICEU_EMIR_Disclosure_Statement (SRC-0851).,proposed,,
