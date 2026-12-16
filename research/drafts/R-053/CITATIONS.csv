@@ -1,0 +1,187 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-013000,mechanism,MEC-0200,name,SRC-1400,page title / heading,supports,high,Scheme or tax name as given by the source.
+CIT-013001,mechanism,MEC-0200,status,SRC-1400,"ECO4 page, runs to 31 December 2026",supports,high,Status as read from the source on 2026-12-16.
+CIT-013002,mechanism,MEC-0200,status_as_of,SRC-1400,"ECO4 page, runs to 31 December 2026",supports,high,Status read from the source on the accessed date.
+CIT-013003,mechanism,MEC-0200,mechanism_class,SRC-1400,,supports,medium,"Judgement from the lookup definition: a supplier-funded government scheme (policy_levy; ECO and WHD are obligations rather than rates, see proposal question)."
+CIT-013004,mechanism,MEC-0200,category,SRC-1400,,supports,medium,Category from the purpose the source gives.
+CIT-013005,mechanism,MEC-0200,jurisdiction,SRC-1400,,supports,medium,Coverage as stated by the source (Great Britain or UK).
+CIT-013006,mechanism,MEC-0200,direction,SRC-0042,,supports,high,not_applicable: a charge or tax has no delivery direction (project convention).
+CIT-013007,mechanism,MEC-0200,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (project convention)."
+CIT-013008,mechanism,MEC-0200,notes,SRC-1400,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013009,mechanism,MEC-0200,notes,SRC-1402,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013010,mechanism,MEC-0200,notes,SRC-0111,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013011,description,MEC-0200,summary_paragraph,SRC-1400,whole page,supports,high,Summary restates the facts of this source in own words.
+CIT-013012,mechanism,MEC-0201,name,SRC-1401,page title / heading,supports,high,Scheme or tax name as given by the source.
+CIT-013013,mechanism,MEC-0201,status,SRC-1401,"status line, ended 31 March 2026",supports,high,Status as read from the source on 2026-12-16.
+CIT-013014,mechanism,MEC-0201,status_as_of,SRC-1401,"status line, ended 31 March 2026",supports,high,Status read from the source on the accessed date.
+CIT-013015,mechanism,MEC-0201,mechanism_class,SRC-1401,,supports,medium,"Judgement from the lookup definition: a supplier-funded government scheme (policy_levy; ECO and WHD are obligations rather than rates, see proposal question)."
+CIT-013016,mechanism,MEC-0201,category,SRC-1401,,supports,medium,Category from the purpose the source gives.
+CIT-013017,mechanism,MEC-0201,jurisdiction,SRC-1401,,supports,medium,Coverage as stated by the source (Great Britain or UK).
+CIT-013018,mechanism,MEC-0201,direction,SRC-0042,,supports,high,not_applicable: a charge or tax has no delivery direction (project convention).
+CIT-013019,mechanism,MEC-0201,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (project convention)."
+CIT-013020,mechanism,MEC-0201,notes,SRC-1401,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013021,mechanism,MEC-0201,notes,SRC-1403,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013022,mechanism,MEC-0201,notes,SRC-0111,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013023,description,MEC-0201,summary_paragraph,SRC-1401,whole page,supports,high,Summary restates the facts of this source in own words.
+CIT-013024,mechanism,MEC-0202,name,SRC-1405,page title / heading,supports,high,Scheme or tax name as given by the source.
+CIT-013025,mechanism,MEC-0202,status,SRC-1405,scheme overview,supports,high,Status as read from the source on 2026-12-16.
+CIT-013026,mechanism,MEC-0202,status_as_of,SRC-1405,scheme overview,supports,high,Status read from the source on the accessed date.
+CIT-013027,mechanism,MEC-0202,mechanism_class,SRC-1405,,supports,medium,"Judgement from the lookup definition: a supplier-funded government scheme (policy_levy; ECO and WHD are obligations rather than rates, see proposal question)."
+CIT-013028,mechanism,MEC-0202,category,SRC-1405,,supports,medium,Category from the purpose the source gives.
+CIT-013029,mechanism,MEC-0202,jurisdiction,SRC-1405,,supports,medium,Coverage as stated by the source (Great Britain or UK).
+CIT-013030,mechanism,MEC-0202,direction,SRC-0042,,supports,high,not_applicable: a charge or tax has no delivery direction (project convention).
+CIT-013031,mechanism,MEC-0202,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (project convention)."
+CIT-013032,mechanism,MEC-0202,notes,SRC-1406,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013033,mechanism,MEC-0202,notes,SRC-1405,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013034,description,MEC-0202,summary_paragraph,SRC-1405,whole page,supports,high,Summary restates the facts of this source in own words.
+CIT-013035,mechanism,MEC-0203,name,SRC-1411,page title / heading,supports,high,Scheme or tax name as given by the source.
+CIT-013036,mechanism,MEC-0203,status,SRC-1411,introduction,supports,high,Status as read from the source on 2026-12-16.
+CIT-013037,mechanism,MEC-0203,status_as_of,SRC-1411,introduction,supports,high,Status read from the source on the accessed date.
+CIT-013038,mechanism,MEC-0203,mechanism_class,SRC-1411,,supports,medium,Judgement from the lookup definition: a tax collected by HMRC.
+CIT-013039,mechanism,MEC-0203,category,SRC-1411,,supports,medium,Category from the purpose the source gives.
+CIT-013040,mechanism,MEC-0203,jurisdiction,SRC-1411,,supports,medium,Coverage as stated by the source (Great Britain or UK).
+CIT-013041,mechanism,MEC-0203,direction,SRC-0042,,supports,high,not_applicable: a charge or tax has no delivery direction (project convention).
+CIT-013042,mechanism,MEC-0203,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (project convention)."
+CIT-013043,mechanism,MEC-0203,notes,SRC-1411,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013044,mechanism,MEC-0203,notes,SRC-1414,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013045,description,MEC-0203,summary_paragraph,SRC-1411,whole page,supports,high,Summary restates the facts of this source in own words.
+CIT-013046,mechanism,MEC-0204,name,SRC-1417,page title / heading,supports,high,Scheme or tax name as given by the source.
+CIT-013047,mechanism,MEC-0204,status,SRC-1417,rates sections,supports,high,Status as read from the source on 2026-12-16.
+CIT-013048,mechanism,MEC-0204,status_as_of,SRC-1417,rates sections,supports,high,Status read from the source on the accessed date.
+CIT-013049,mechanism,MEC-0204,mechanism_class,SRC-1417,,supports,medium,Judgement from the lookup definition: a tax collected by HMRC.
+CIT-013050,mechanism,MEC-0204,category,SRC-1417,,supports,medium,Category from the purpose the source gives.
+CIT-013051,mechanism,MEC-0204,jurisdiction,SRC-1417,,supports,medium,Coverage as stated by the source (Great Britain or UK).
+CIT-013052,mechanism,MEC-0204,direction,SRC-0042,,supports,high,not_applicable: a charge or tax has no delivery direction (project convention).
+CIT-013053,mechanism,MEC-0204,commodity,SRC-0042,,supports,high,"not_applicable: a charge, levy or tax trades no commodity (project convention)."
+CIT-013054,mechanism,MEC-0204,notes,SRC-1417,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013055,mechanism,MEC-0204,notes,SRC-1418,see source,supports,high,Facts in the notes are stated by this source.
+CIT-013056,description,MEC-0204,summary_paragraph,SRC-1417,whole page,supports,high,Summary restates the facts of this source in own words.
+CIT-013057,description,MEC-0200,summary_paragraph,SRC-1402,see source,supports,high,Further facts in the summary come from this source.
+CIT-013058,description,MEC-0200,summary_paragraph,SRC-1404,see source,supports,high,Further facts in the summary come from this source.
+CIT-013059,description,MEC-0200,summary_paragraph,SRC-0111,see source,supports,high,Further facts in the summary come from this source.
+CIT-013060,description,MEC-0201,summary_paragraph,SRC-1403,see source,supports,high,Further facts in the summary come from this source.
+CIT-013061,description,MEC-0201,summary_paragraph,SRC-0111,see source,supports,high,Further facts in the summary come from this source.
+CIT-013062,description,MEC-0202,summary_paragraph,SRC-1406,see source,supports,high,Further facts in the summary come from this source.
+CIT-013063,description,MEC-0202,summary_paragraph,SRC-1408,see source,supports,high,Further facts in the summary come from this source.
+CIT-013064,description,MEC-0202,summary_paragraph,SRC-1410,see source,supports,high,Further facts in the summary come from this source.
+CIT-013065,description,MEC-0203,summary_paragraph,SRC-1412,see source,supports,high,Further facts in the summary come from this source.
+CIT-013066,description,MEC-0203,summary_paragraph,SRC-1413,see source,supports,high,Further facts in the summary come from this source.
+CIT-013067,description,MEC-0203,summary_paragraph,SRC-1416,see source,supports,high,Further facts in the summary come from this source.
+CIT-013068,description,MEC-0203,summary_paragraph,SRC-1414,see source,supports,high,Further facts in the summary come from this source.
+CIT-013069,description,MEC-0204,summary_paragraph,SRC-1418,see source,supports,high,Further facts in the summary come from this source.
+CIT-013070,description,MEC-0204,summary_paragraph,SRC-1419,see source,supports,high,Further facts in the summary come from this source.
+CIT-013071,charge_info,MEC-0200,legal_basis,SRC-1404,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013072,charge_info,MEC-0200,governing_code,SRC-1404,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013073,charge_info,MEC-0200,charging_basis,SRC-0111,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013074,charge_info,MEC-0200,single_published_rate,SRC-0111,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013075,charge_info,MEC-0200,locational,SRC-0111,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013076,charge_info,MEC-0200,exemptions_summary,SRC-0111,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013077,charge_info,MEC-0200,notes,SRC-0111,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013078,charge_info,MEC-0201,governing_code,SRC-1401,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013079,charge_info,MEC-0201,charging_basis,SRC-0111,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013080,charge_info,MEC-0201,single_published_rate,SRC-0111,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013081,charge_info,MEC-0201,locational,SRC-0111,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013082,charge_info,MEC-0201,notes,SRC-0111,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013083,charge_info,MEC-0202,legal_basis,SRC-1406,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013084,charge_info,MEC-0202,governing_code,SRC-1406,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013085,charge_info,MEC-0202,charging_basis,SRC-1405,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013086,charge_info,MEC-0202,charging_unit,SRC-1405,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013087,charge_info,MEC-0202,tariff_period,SRC-1405,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013088,charge_info,MEC-0202,locational,SRC-1405,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013089,charge_info,MEC-0202,zone_basis,SRC-1405,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013090,charge_info,MEC-0202,single_published_rate,SRC-1405,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013091,charge_info,MEC-0202,exemptions_summary,SRC-1405,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013092,charge_info,MEC-0202,notes,SRC-1405,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013093,charge_info,MEC-0203,legal_basis,SRC-1416,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013094,charge_info,MEC-0203,governing_code,SRC-1416,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013095,charge_info,MEC-0203,charging_basis,SRC-1411,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013096,charge_info,MEC-0203,charging_unit,SRC-1411,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013097,charge_info,MEC-0203,locational,SRC-1411,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013098,charge_info,MEC-0203,single_published_rate,SRC-1411,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013099,charge_info,MEC-0203,exemptions_summary,SRC-1411,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013100,charge_info,MEC-0203,notes,SRC-1411,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013101,charge_info,MEC-0204,legal_basis,SRC-1418,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013102,charge_info,MEC-0204,governing_code,SRC-1418,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013103,charge_info,MEC-0204,charging_basis,SRC-1417,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013104,charge_info,MEC-0204,charging_unit,SRC-1417,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013105,charge_info,MEC-0204,locational,SRC-1417,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013106,charge_info,MEC-0204,zone_basis,SRC-1417,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013107,charge_info,MEC-0204,single_published_rate,SRC-1417,see source,supports,medium,"Stated by, or read directly from, the source for this field."
+CIT-013108,charge_info,MEC-0204,exemptions_summary,SRC-1417,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013109,charge_info,MEC-0204,notes,SRC-1417,see source,supports,high,"Stated by, or read directly from, the source for this field."
+CIT-013110,eligibility,ELG-001120,applies,SRC-1404,article 4,supports,high,Charged party as stated by the source.
+CIT-013111,eligibility,ELG-001121,applies,SRC-0111,PDF p.1,supports,medium,Charged party as stated by the source.
+CIT-013112,eligibility,ELG-001122,applies,SRC-1401,obligation statement,supports,high,Charged party as stated by the source.
+CIT-013113,eligibility,ELG-001123,applies,SRC-0111,PDF p.1,supports,medium,Charged party as stated by the source.
+CIT-013114,eligibility,ELG-001124,applies,SRC-1406,"supplier obligation threshold, intro and para 3.1",supports,high,Charged party as stated by the source.
+CIT-013115,eligibility,ELG-001125,applies,SRC-1405,funding statement,supports,high,Charged party as stated by the source.
+CIT-013116,eligibility,ELG-001126,applies,SRC-1416,s279(3)-(4),supports,high,Charged party as stated by the source.
+CIT-013117,eligibility,ELG-001127,applies,SRC-1417,rates and qualifying use sections,supports,high,Charged party as stated by the source.
+CIT-013118,mechanism_org_role,MOR-001290,role,SRC-1400,see source,supports,high,Ofgem administers ECO4 on behalf of DESNZ.
+CIT-013119,mechanism_org_role,MOR-001291,role,SRC-1400,see source,supports,high,DESNZ sets ECO4 policy and legislation.
+CIT-013120,mechanism_org_role,MOR-001292,role,SRC-1401,see source,supports,high,Ofgem administers GBIS on behalf of DESNZ.
+CIT-013121,mechanism_org_role,MOR-001293,role,SRC-1401,see source,supports,high,DESNZ set GBIS policy and legislation.
+CIT-013122,mechanism_org_role,MOR-001294,role,SRC-1405,see source,supports,high,Ofgem administers the industry initiatives and helps suppliers comply.
+CIT-013123,mechanism_org_role,MOR-001295,role,SRC-1406,see source,supports,high,"DESNZ keeps overall responsibility, publishes eligibility statements and sets the aggregate core spending estimate (guidance para 1.22)."
+CIT-013124,mechanism_org_role,MOR-001296,role,SRC-1415,see source,supports,high,HMRC administers the levy.
+CIT-013125,mechanism_org_role,MOR-001297,role,SRC-1417,see source,supports,high,HMRC publishes the VAT rules and collects the tax; suppliers apply the rate.
+CIT-013126,milestone,MIL-000520,*,SRC-1400,see source,supports,high,ECO4 covers measures installed from 1 April 2022 (the Order came into force on 27 July 2022).
+CIT-013127,milestone,MIL-000521,*,SRC-0111,see source,supports,high,Price cap allowance for ECO and GBIS set to zero: the cost of the scheme leaves consumer bills.
+CIT-013128,milestone,MIL-000522,*,SRC-1402,see source,supports,high,End date of ECO4 after the nine-month extension (originally 31 March 2026); no successor supplier obligation.
+CIT-013129,milestone,MIL-000523,*,SRC-1401,see source,supports,high,Scheme began in April 2023.
+CIT-013130,milestone,MIL-000524,*,SRC-0111,see source,supports,high,Price cap allowance for ECO and GBIS set to zero.
+CIT-013131,milestone,MIL-000525,*,SRC-1401,see source,supports,high,GBIS ended on 31 March 2026 and is closed to new installations.
+CIT-013132,milestone,MIL-000526,*,SRC-1405,see source,supports,high,Scheme first introduced in 2011 (year only).
+CIT-013133,milestone,MIL-000527,*,SRC-1406,see source,supports,high,"Scheme years 16 to 20 end on 31 March 2031 (end of the current scheme period, not necessarily of the scheme)."
+CIT-013134,milestone,MIL-000528,*,SRC-1411,see source,supports,high,The levy applies to generation from 1 January 2023.
+CIT-013135,milestone,MIL-000529,*,SRC-1414,see source,supports,high,Rate rises from 45% to 55% for electricity generated from 1 July 2026 (enacted in the Taxation (Energy and Vehicles) Act 2026).
+CIT-013136,milestone,MIL-000530,*,SRC-1411,see source,supports,high,"Generation period ends 31 March 2028; the government intends to extend the levy (SRC-1414), legislation to follow."
+CIT-013137,milestone,MIL-000531,*,SRC-1417,see source,supports,high,Temporary zero rate begins for qualifying electricity in Great Britain.
+CIT-013138,milestone,MIL-000532,*,SRC-1417,see source,supports,high,Zero rate period ends on 30 June 2027; the reduced rate resumes unless extended again.
+CIT-013139,mechanism_relationship,REL-0470,*,SRC-1403,proposals section,supports,high,Mid-scheme changes let suppliers meet up to 75% of their GBIS target through ECO4 delivery.
+CIT-013140,parameter_values,PAR-001500,value,SRC-1404,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013141,parameter_values,PAR-001501,value,SRC-1404,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013142,parameter_values,PAR-001502,value,SRC-1404,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013143,parameter_values,PAR-001503,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013144,parameter_values,PAR-001504,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013145,parameter_values,PAR-001505,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013146,parameter_values,PAR-001506,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013147,parameter_values,PAR-001507,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013148,parameter_values,PAR-001508,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013149,parameter_values,PAR-001509,value,SRC-1406,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013150,parameter_values,PAR-001510,value,SRC-1406,see source,supports,medium,Value as stated by the source for this scope and period.
+CIT-013151,parameter_values,PAR-001511,value,SRC-1411,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013152,parameter_values,PAR-001512,value,SRC-1416,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013153,parameter_values,PAR-001513,value,SRC-1413,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013154,parameter_values,PAR-001514,value,SRC-1413,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013155,parameter_values,PAR-001515,value,SRC-1413,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013156,parameter_values,PAR-001516,value,SRC-1413,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013157,parameter_values,PAR-001517,value,SRC-1412,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013158,parameter_values,PAR-001518,value,SRC-1416,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013159,parameter_values,PAR-001519,value,SRC-1418,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013160,parameter_values,PAR-001520,value,SRC-1417,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013161,parameter_values,PAR-001521,value,SRC-1417,see source,supports,high,Value as stated by the source for this scope and period.
+CIT-013162,parameter_values,PAR-001520,valid_to,SRC-1419,article 1(2),contradicts,medium,The Order as made ends the zero rate on 31 March 2027; later Notice 701/19 gives 30 June 2027 (Budget 2026 extension).
+CIT-013163,parameter_values,PAR-001520,valid_to,SRC-1418,period statement,contradicts,medium,"Policy paper of 8 September 2026 gives 31 March 2027, before the extension."
+CIT-013164,parameter_values,PAR-001512,value,SRC-1411,rate statement,supports,high,Manual also states 55% for generation on or after 1 July 2026.
+CIT-013165,parameter_values,PAR-001512,valid_from,SRC-1415,effective date,supports,high,Rate applies to electricity generated from 1 July 2026.
+CIT-013166,sources,SRC-1400,reuse_terms,SRC-1400,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013167,sources,SRC-1401,reuse_terms,SRC-1401,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013168,sources,SRC-1402,reuse_terms,SRC-1402,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013169,sources,SRC-1403,reuse_terms,SRC-1403,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013170,sources,SRC-1404,reuse_terms,SRC-1404,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013171,sources,SRC-1405,reuse_terms,SRC-1405,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013172,sources,SRC-1406,reuse_terms,SRC-1406,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013173,sources,SRC-1407,reuse_terms,SRC-1407,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013174,sources,SRC-1408,reuse_terms,SRC-1408,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013175,sources,SRC-1409,reuse_terms,SRC-1409,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013176,sources,SRC-1410,reuse_terms,SRC-1410,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013177,sources,SRC-1411,reuse_terms,SRC-1411,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013178,sources,SRC-1412,reuse_terms,SRC-1412,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013179,sources,SRC-1413,reuse_terms,SRC-1413,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013180,sources,SRC-1414,reuse_terms,SRC-1414,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013181,sources,SRC-1415,reuse_terms,SRC-1415,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013182,sources,SRC-1416,reuse_terms,SRC-1416,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013183,sources,SRC-1417,reuse_terms,SRC-1417,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013184,sources,SRC-1418,reuse_terms,SRC-1418,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.
+CIT-013185,sources,SRC-1419,reuse_terms,SRC-1419,publisher terms recorded for this publisher (R-019),supports,medium,Wording follows the terms already recorded for the publisher.

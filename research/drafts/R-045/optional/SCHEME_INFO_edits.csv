@@ -1,0 +1,3 @@
+﻿mechanism_id,field,old_value,new_value
+MEC-0031,notes,"Annual rounds from AR5. Contract length 15 or 20 years by technology (AR7). Allocation method and indexation not recorded: the only source read was a law-firm summary of AR8, held until the primary allocation framework is read (R-045). Funded by the CfD supplier obligation levy (relationship).",Annual rounds from AR5. Contract length 15 or 20 years by technology (AR7 and AR8). Indexation: the strike price is indexed to CPI from a base year (AR8 base year 2024; the base CPI is the October CPI of the year before). Funded by the CfD supplier obligation levy (relationship). AR8 round details are on its sub-market row.
+MEC-0031,allocation_method,,sealed_bid_auction

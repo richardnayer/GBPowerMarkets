@@ -273,3 +273,16 @@ Applied 2026-12-16, tag `r046`, backup `research/backups/2026-12-16-pre-r046/`.
 - **Q4 [judgement]** MEC-0196/0197 SBR and DSBR `launched` milestone is Ofgem's December 2013 approval, not first delivery.
 - **Q5 [gap]** Feed-in Tariff generation tariffs (about 900 rows) not stored; needs a storage shape first (R-212).
 - **[judgement]** MEC-0195 DECC policy-owner and counterparty roles end 2016-07-13 (when DECC ceased); no current operator is sourced, so X13 warns.
+
+## R-053 · Policy costs, levies and taxes (MEC-0200..0204)
+Applied 2026-12-16, tag `r053`, backup `research/backups/2026-12-16-pre-r053/`. Main drafts plus option `whd_spending_caps`.
+
+- **[structure]** MEC-0200..0204 New mechanisms: ECO4 (MEC-0200), Great British Insulation Scheme (MEC-0201, closed 31 March 2026), Warm Home Discount (MEC-0202), Electricity Generator Levy (MEC-0203), VAT on electricity (MEC-0204).
+- **Q1 [judgement]** MEC-0200/0201/0202 Supplier obligations classed `policy_levy` (nearest existing class; they are not rate-based levies).
+- **Q2 [structure]** MEC-0200..0204 New lookup codes: parameters `rebate_amount`, `spending_target`, `spending_estimate`, `customer_threshold`, `volume_threshold`, `benchmark_price`, `revenue_allowance`, `spending_cap`; categories `consumer_support`, `public_revenue`; milestone types `rate_changed`, `funding_changed`.
+- **Q3 [judgement]** MEC-0204 VAT zero rate ends 30 June 2027 (HMRC Notice 701/19, October 2026) over 31 March 2027 (SI 2026/987 as made); the amending instrument was not read (R-216).
+- **Q4 [judgement]** MEC-0200 ECO4 kept `live` until its 31 December 2026 end, with a planned closure milestone.
+- **Q5 [judgement]** MEC-0202 WHD planned `closed` milestone 31 March 2031 marks the end of the current scheme period, not necessarily of the scheme.
+- **Q6 [gap]** MEC-0201 GBIS legal basis and participant threshold left blank (no source read states them).
+- **[judgement]** MEC-0202 WHD spending caps (boiler replacement, debt write-off, financial assistance) stored from the optional folder: sourced data.
+- **[gap]** MEC-0131 Five R-053 items still have no row (SoLR levy, licence fees, DCC charges, CCAs, network charging compensation) and the RO-to-Exchequer funding change is not yet on MEC-0131 (R-217..R-219).

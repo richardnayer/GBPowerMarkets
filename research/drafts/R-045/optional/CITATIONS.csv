@@ -1,0 +1,90 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-013500,sub_market,SUB-000068,status,SRC-1453,opening paragraph,supports,high,"The budget notice of 19 Nov 2026 says AR8 opened to applications on 20 July 2026, so the round is under way (applications closed, auction not yet reported)."
+CIT-013501,sub_market,SUB-000068,status,SRC-1463,change history,context,medium,No results publication is listed on the statutory notices page up to 19 Nov 2026.
+CIT-013502,sub_market,SUB-000068,status_as_of,SRC-1463,change history,context,medium,Latest AR8 item read is the budget notice of 19 Nov 2026; checked 2026-12-16.
+CIT-013503,sub_market,SUB-000068,min_contract_length,SRC-1458,clause 3 and footnotes 4-5,supports,high,Expiry is the 15th anniversary of the start date or end of the target commissioning window for most technologies.
+CIT-013504,sub_market,SUB-000068,max_contract_length,SRC-1458,clause 3 and footnotes 4-5,supports,high,"Expiry is the 20th anniversary for offshore wind, floating, other deepwater, onshore, remote island wind and solar PV."
+CIT-013505,sub_market,SUB-000068,notes,SRC-1457,whole notice,supports,high,Round established 23 April 2026.
+CIT-013506,sub_market,SUB-000068,notes,SRC-1451,Tables 1 and 2,supports,high,"Application dates, delivery years and valuation years by pot."
+CIT-013507,sub_market,SUB-000068,notes,SRC-1452,Table 1 and text,supports,high,"Pot structure, bid visibility across pots 1 to 4, two clearing prices in Pot 3, ASPs unchanged from AR7."
+CIT-013508,sub_market,SUB-000068,notes,SRC-1453,"Table 1 (rendered page), text",supports,high,"Notional initial budgets, no minima or maxima, separate clearing prices in Pot 3 only."
+CIT-013509,sub_market,SUB-000068,notes,SRC-1454,"paras 3-9, 14-16",supports,high,No capacity caps; Scottish offshore wind has its own clearing price; final budgets published with results.
+CIT-013510,sub_market,SUB-000068,notes,SRC-1456,budget paragraph,supports,high,Clean Industry Bonus total GBP 515m.
+CIT-013511,sub_market,SUB-000068,notes,SRC-1460,Summary of decisions; chapter 7 final policy,supports,high,Gate 1 projects excluded (Gate 1 CPCR excepted) for AR8; new other deepwater offshore wind category; extended bid visibility.
+CIT-013512,sub_market,SUB-000068,notes,SRC-1462,section 6.3,supports,high,Closed pay-as-clear auction after the sealed-bid closing date.
+CIT-013513,sub_market,SUB-000068,notes,SRC-1450,"Schedule 8; Rules 13.1, 13.4",supports,high,Bid visibility technologies; bids and valuation in 2024 prices.
+CIT-013514,sub_market,SUB-000068,notes,SRC-1458,clause 9.1,supports,high,Base Year 2024.
+CIT-013515,scheme_info,MEC-0031,notes,SRC-1459,definition of Base Year CPI,supports,high,Strike price indexed to CPI relative to the base-year CPI (October CPI of the year before the Base Year).
+CIT-013516,scheme_info,MEC-0031,notes,SRC-1458,clause 9.1,supports,high,AR8 Base Year is 2024.
+CIT-013517,scheme_info,MEC-0031,indexation,SRC-1459,definition of Base Year CPI,supports,high,CPI-based indexation of the strike price.
+CIT-013518,parameter_values,PAR-001550,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013519,parameter_values,PAR-001550,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013520,parameter_values,PAR-001550,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013521,parameter_values,PAR-001551,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013522,parameter_values,PAR-001551,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013523,parameter_values,PAR-001551,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013524,parameter_values,PAR-001552,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013525,parameter_values,PAR-001552,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013526,parameter_values,PAR-001552,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013527,parameter_values,PAR-001553,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013528,parameter_values,PAR-001553,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013529,parameter_values,PAR-001553,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013530,parameter_values,PAR-001554,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013531,parameter_values,PAR-001554,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013532,parameter_values,PAR-001554,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013533,parameter_values,PAR-001555,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013534,parameter_values,PAR-001555,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013535,parameter_values,PAR-001555,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013536,parameter_values,PAR-001556,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013537,parameter_values,PAR-001556,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013538,parameter_values,PAR-001556,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013539,parameter_values,PAR-001557,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013540,parameter_values,PAR-001557,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013541,parameter_values,PAR-001557,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013542,parameter_values,PAR-001558,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013543,parameter_values,PAR-001558,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013544,parameter_values,PAR-001558,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013545,parameter_values,PAR-001559,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013546,parameter_values,PAR-001559,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013547,parameter_values,PAR-001559,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013548,parameter_values,PAR-001560,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013549,parameter_values,PAR-001560,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013550,parameter_values,PAR-001560,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013551,parameter_values,PAR-001561,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013552,parameter_values,PAR-001561,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013553,parameter_values,PAR-001561,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013554,parameter_values,PAR-001562,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013555,parameter_values,PAR-001562,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013556,parameter_values,PAR-001562,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013557,parameter_values,PAR-001563,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013558,parameter_values,PAR-001563,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013559,parameter_values,PAR-001563,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013560,parameter_values,PAR-001564,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013561,parameter_values,PAR-001564,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013562,parameter_values,PAR-001564,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013563,parameter_values,PAR-001565,value,SRC-1453,Table 2,supports,high,Value stated in the notice or framework.
+CIT-013564,parameter_values,PAR-001565,value,SRC-1450,Appendix 1,supports,high,Framework Appendix 1 lists the same value by delivery year.
+CIT-013565,parameter_values,PAR-001565,value,SRC-1452,Table 2,supports,high,The Pot and Price Notice lists the same value.
+CIT-013566,parameter_values,PAR-001566,value,SRC-1453,Table 1 (rendered page),supports,high,Value stated in the notice or framework.
+CIT-013567,parameter_values,PAR-001567,value,SRC-1453,Table 1 (rendered page),supports,high,Value stated in the notice or framework.
+CIT-013568,parameter_values,PAR-001568,value,SRC-1453,Table 1 (rendered page),supports,high,Value stated in the notice or framework.
+CIT-013569,parameter_values,PAR-001569,value,SRC-1453,Table 1 (rendered page),supports,high,Value stated in the notice or framework.
+CIT-013570,parameter_values,PAR-001570,value,SRC-1453,Table 1 (rendered page),supports,high,Value stated in the notice or framework.
+CIT-013571,parameter_values,PAR-001571,value,SRC-1455,budget paragraph,supports,high,Value stated in the notice or framework.
+CIT-013572,parameter_values,PAR-001572,value,SRC-1456,budget paragraph,supports,high,Value stated in the notice or framework.
+CIT-013573,parameter_values,PAR-001573,value,SRC-1450,Rule 13.7,supports,high,Value stated in the notice or framework.
+CIT-013574,parameter_values,PAR-001574,value,SRC-1450,Rule 4.1(a)(i),supports,high,Value stated in the notice or framework.
+CIT-013575,milestone,MIL-000540,*,SRC-1457,,supports,high,Secretary of State established AR8 by allocation round notice (regulation 4).
+CIT-013576,milestone,MIL-000541,*,SRC-1464,,supports,high,"Final AR8 Contract Allocation Framework, standard terms and the application window and pot and price notices published."
+CIT-013577,milestone,MIL-000542,*,SRC-1451,,supports,high,Application opening date set by the application window notice; the contract budget notice says the round opened on this date.
+CIT-013578,milestone,MIL-000543,*,SRC-1451,,supports,high,Application closing date set by the application window notice.
+CIT-013579,milestone,MIL-000544,*,SRC-1453,,supports,high,"Contract Budget Notice for AR8 given to NESO (notional initial budgets, administrative strike prices)."
+CIT-013580,milestone,MIL-000545,*,SRC-1461,,supports,medium,"Clean Industry Bonus application window (separate from the CfD application window), as confirmed on GOV.UK on 22 April 2026; no source read confirms it ran."
+CIT-013581,milestone,MIL-000546,*,SRC-1461,,supports,medium,"Clean Industry Bonus application window close, as above."
+CIT-013582,lk_parameter,clean_industry_bonus_budget,*,SRC-1456,,supports,high,Code defined from the cited AR8 document.
+CIT-013583,lk_parameter,pot_budget,*,SRC-1453,,supports,high,Code defined from the cited AR8 document.
+CIT-013584,lk_parameter,max_flexible_bids,*,SRC-1450,,supports,high,Code defined from the cited AR8 document.
+CIT-013585,lk_technology,other_deepwater_offshore_wind,*,SRC-1450,"Schedule 1, ODOW conditions",supports,high,"Conditions: not a conventional monopile, jacket or gravity base; water depth of at least 50 m."
+CIT-013586,lk_allocation_method,sealed_bid_auction,*,SRC-1450,Rules 13 and 19,supports,high,Sealed bids ranked by strike price and cleared at the clearing price capped at the administrative strike price.
+CIT-013587,scheme_info,MEC-0031,allocation_method,SRC-1450,Rules 13 and 19,supports,medium,AR8 framework: sealed bids ranked by strike price and cleared at a clearing price; read for AR8 only (earlier rounds: R-146).
+CIT-013588,scheme_info,MEC-0031,allocation_method,SRC-1462,sections 4 and 6.3,supports,medium,NESO describes the AR8 auction as closed and pay-as-clear.

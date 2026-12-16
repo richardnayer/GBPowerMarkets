@@ -11,3 +11,5 @@ investment_support,Investment support,"Encouraging investment in new low-carbon 
 decarbonisation,Decarbonisation,"Cutting, pricing or accounting for greenhouse-gas emissions linked to electricity supply, for example certificates that show electricity came from renewable sources, or a price or tax on carbon emissions that discourages high-carbon generation.",SRC-0082
 network_cost_recovery,Network cost recovery,"Recovering the cost of electricity networks, including schemes that spread distribution costs across a wider base of customers.",SRC-0098
 balancing_cost_recovery,Balancing cost recovery,"Recovering the cost of balancing supply and demand in real time and of running the central balancing and settlement arrangements, as distinct from the cost of the network assets.",SRC-0099
+consumer_support,Consumer support,"Schemes whose purpose is to cut household energy costs or fund energy-efficiency work for low-income or fuel-poor households, paid for through suppliers.",SRC-1405
+public_revenue,Public revenue,Taxes whose purpose is to raise or shape government revenue from electricity supply or generation.,SRC-1414

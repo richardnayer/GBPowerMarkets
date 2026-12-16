@@ -1,0 +1,4 @@
+﻿code,label,definition,source_id
+clean_industry_bonus_budget,Clean Industry Bonus budget,The budget the Secretary of State sets for the Clean Industry Bonus (extra CfD support for offshore wind projects that commit to supply-chain standards) in one allocation round. Unit gbp_million.,SRC-1456
+pot_budget,Pot budget,"The monetary budget a CfD contract budget notice gives one pot of technologies, per delivery and valuation year, in the stated price base. Unit gbp. A notional initial budget is not a spending limit: the government sets final budgets after seeing anonymised bids.",SRC-1453
+max_flexible_bids,Maximum flexible bids per application,"The most extra sealed bids (varying capacity or target dates) one application may submit in a CfD allocation round, where its technology has no bid visibility. Unit count.",SRC-1450

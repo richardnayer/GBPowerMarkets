@@ -1,0 +1,3 @@
+﻿code,label,definition,source_id
+rate_changed,Rate changed,"A change to the headline rate, charge or tax rate of a scheme or tax (the dated values are in PARAMETER_VALUES).",SRC-1414
+funding_changed,Funding changed,"A change to who pays for a scheme or how it is funded, for example costs leaving consumer bills.",SRC-0111

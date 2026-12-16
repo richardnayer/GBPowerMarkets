@@ -16,6 +16,14 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-053 · Other policy costs, levies and taxes (ECO4, GBIS, WHD, EGL, VAT)
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 7 warnings, none new; optional folder dry-run clean).
+**Summary:** None of the ten listed items had a mechanism row. Drafted five with primary sources (MEC-0200..0204): ECO4, GBIS, Warm Home Discount, Electricity Generator Levy (45% to 55% from 1 July 2026, benchmark GBP 82.61/MWh for 2026/27) and VAT on electricity (temporary 0% in Great Britain from 1 October 2026 to 30 June 2027). 20 sources (SRC-1400..1419), 22 dated values, 13 milestones, 186 citations, 7 parameter codes, 2 categories, 2 milestone types. SoLR levy, licence fees, DCC, CCA/BIC/network compensation and RO to Exchequer left as R-217..R-219 (ID range limit).
+**Proposal:** research/proposals/2026-12-16-R-053-policy-costs-levies-taxes.md (drafts research/drafts/R-053/, builder build_r053.py)
+**Sources consulted:** Ofgem ECO, GBIS and WHD pages and WHD guidance v3.0; GOV.UK ECO4 extension response and consultation, WHD consultation response, eligibility statement and news; HMRC EGL manual (EGL01100, 20500, 21000), EGL policy paper and technical note; legislation.gov.uk (SI 2022/875 art 4, SI 2026/389 contents, SI 2026/987, Finance (No. 2) Act 2023 s279); HMRC VAT Notice 701/19 and the zero-rate policy paper
+**Open questions for human:** six, each with a recommendation, in the proposal (policy_levy class for obligations, new codes, VAT end date conflict, ECO4 status, WHD closed milestone, GBIS blanks).
+**Suggested new backlog items:** R-216 (follow-up on the five rows), R-217 (SoLR levy), R-218 (licence fees, DCC), R-219 (CCA, BIC, network compensation, RO to Exchequer)
+
 ## 2026-12-16 · R-046 · Closed and legacy support schemes (FIDeR, SBR, DSBR, OHA pilot; RO and FIT histories)
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 9 warnings: 3 new, on MEC-0195 roles).
 **Summary:** Four new mechanisms (MEC-0195 FIDeR, 0196 SBR, 0197 DSBR, 0198 OHA pilot) with descriptions, scheme info, roles, relationships and milestones; the Transitional Arrangements already exist as SUB-000352 so were not duplicated. 46 parameter values: RO buy-out price and obligation level 2009-10 to 2024-25, 8 FIDeR strike prices (2012 prices), SBR/DSBR costs by winter, FIT year 17 mutualisation range. Closure milestones for RO and FIT; core-field citations and eligibility for both. FIT generation tariffs deferred (about 900 rows).

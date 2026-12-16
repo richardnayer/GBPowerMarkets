@@ -1,0 +1,8 @@
+﻿code,label,definition,source_id
+rebate_amount,Rebate amount,A fixed bill rebate given to each eligible household under a supplier obligation (Warm Home Discount core group rebate; unit gbp_per_household).,SRC-1406
+spending_target,Spending target,The amount a scheme requires suppliers in aggregate to spend on a category of activity in a scheme year (Warm Home Discount non-core spending).,SRC-1406
+spending_estimate,Spending estimate,"A forecast of the total spend a scheme will cause in a scheme year, set before the year (Warm Home Discount core group estimate).",SRC-1406
+customer_threshold,Customer threshold,"The number of domestic customers at or above which a supplier takes part in a supplier obligation (ECO4, Warm Home Discount).",SRC-1406
+volume_threshold,Volume threshold,"The yearly volume of energy (MWh) at or above which a party takes part in, or is charged under, a scheme: supply for ECO4, attributed generation for the Electricity Generator Levy.",SRC-1416
+benchmark_price,Benchmark price,The reference price per MWh above which receipts count as exceptional for the Electricity Generator Levy; indexed to CPI.,SRC-1413
+revenue_allowance,Revenue allowance,"A yearly amount of receipts deducted before a tax rate is applied (Electricity Generator Levy, GBP 10 million).",SRC-1412

@@ -1,0 +1,9 @@
+﻿eligibility_id,mechanism_id,participant_type,participation_role,applies,conditions,notes,record_status,last_verified_date,last_verified_by
+ELG-001120,MEC-0200,supplier,charged_party,yes,"Suppliers or groups meeting the 150,000 domestic customer and supply tests",,proposed,,
+ELG-001121,MEC-0200,demand,charged_party,yes,Cost recovered from domestic customers through tariffs until 31 March 2026,,proposed,,
+ELG-001122,MEC-0201,supplier,charged_party,yes,Medium and large energy companies,,proposed,,
+ELG-001123,MEC-0201,demand,charged_party,yes,Cost recovered from domestic customers through tariffs until 31 March 2026,,proposed,,
+ELG-001124,MEC-0202,supplier,charged_party,yes,"Domestic suppliers with 1,000 or more GB domestic customers (smaller suppliers may join voluntarily)",,proposed,,
+ELG-001125,MEC-0202,demand,charged_party,yes,Funded through a levy on all domestic gas and electricity customers,,proposed,,
+ELG-001126,MEC-0203,generation,charged_party,yes,"UK generators with attributed generation above 50,000 MWh a year",,proposed,,
+ELG-001127,MEC-0204,demand,charged_party,yes,Customers pay VAT on electricity; suppliers charge and account for it; reduced and zero rates for qualifying use,,proposed,,

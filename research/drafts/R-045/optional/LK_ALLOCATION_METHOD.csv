@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+sealed_bid_auction,Sealed-bid auction,"Each applicant submits sealed bids (strike prices); bids are ranked from lowest to highest and accepted while the pot and overall budgets allow, and successful bids are paid the clearing price (pay-as-clear), capped at the administrative strike price.",SRC-1450

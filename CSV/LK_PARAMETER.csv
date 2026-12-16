@@ -61,3 +61,11 @@ auction_volume_offered,Auction volume offered,The number of allowances offered i
 auction_volume_sold,Auction volume sold,The number of allowances sold in one auction. Unit tco2e.,SRC-1310
 excess_emissions_penalty,Excess emissions penalty,"The penalty per tonne of emissions for which allowances were not surrendered by the deadline, adjusted for inflation. Unit gbp_per_tco2e.",SRC-1313
 total_cost,Total cost incurred,"The total cost a body reports it incurred for a service in a period, as submitted for cost recovery (for example NGET for SBR and DSBR in a winter). Unit gbp. Qualify by service and period.",SRC-1353
+rebate_amount,Rebate amount,A fixed bill rebate given to each eligible household under a supplier obligation (Warm Home Discount core group rebate; unit gbp_per_household).,SRC-1406
+spending_target,Spending target,The amount a scheme requires suppliers in aggregate to spend on a category of activity in a scheme year (Warm Home Discount non-core spending).,SRC-1406
+spending_estimate,Spending estimate,"A forecast of the total spend a scheme will cause in a scheme year, set before the year (Warm Home Discount core group estimate).",SRC-1406
+customer_threshold,Customer threshold,"The number of domestic customers at or above which a supplier takes part in a supplier obligation (ECO4, Warm Home Discount).",SRC-1406
+volume_threshold,Volume threshold,"The yearly volume of energy (MWh) at or above which a party takes part in, or is charged under, a scheme: supply for ECO4, attributed generation for the Electricity Generator Levy.",SRC-1416
+benchmark_price,Benchmark price,The reference price per MWh above which receipts count as exceptional for the Electricity Generator Levy; indexed to CPI.,SRC-1413
+revenue_allowance,Revenue allowance,"A yearly amount of receipts deducted before a tax rate is applied (Electricity Generator Levy, GBP 10 million).",SRC-1412
+spending_cap,Spending cap,The most a scheme lets suppliers count towards their obligation for one category of activity in a scheme year (Warm Home Discount non-core caps).,SRC-1406
