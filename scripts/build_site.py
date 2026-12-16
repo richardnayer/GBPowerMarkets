@@ -285,6 +285,16 @@ class Page:
 # --------------------------------------------------------------------------
 # Value rendering
 # --------------------------------------------------------------------------
+def fmt_num(v):
+    """Plain decimal with thousands separators; never scientific notation."""
+    if isinstance(v, float) and v.is_integer():
+        v = int(v)
+    if isinstance(v, int):
+        return f"{v:,}"
+    txt = f"{v:,.6f}".rstrip("0").rstrip(".")
+    return txt if txt not in ("0", "-0") else f"{v:.3g}"
+
+
 def render_value(d, page, table, key, field, value, section):
     if value in (None, ""):
         code = d.missing.get((table, key, field))
@@ -296,8 +306,7 @@ def render_value(d, page, table, key, field, value, section):
             return f'<span class="na" title="{esc(defn)}">{esc(lab)}</span>'
         return None
     if isinstance(value, float):
-        value = int(value) if value.is_integer() else value
-        value = f"{value:g}" if isinstance(value, float) else value
+        value = fmt_num(value)
     lab, defn = d.label(table, field, value)
     if field.endswith("_mechanism_id") and value in d.mechs:
         return f'<a href="{slug(value)}.html">{esc(d.mech_name(value))}</a>'
@@ -309,7 +318,7 @@ def render_value(d, page, table, key, field, value, section):
     if isinstance(value, str) and re.fullmatch(r"P[0-9YMWDTHS]+", value):
         return f'<span title="{esc(value)}">{esc(iso_duration(value))}</span>'
     if isinstance(value, float):
-        value = f"{value:g}"
+        value = fmt_num(value)
     return esc(lab)
 
 
@@ -535,7 +544,7 @@ def market_page(d, mid):
             ulab = d.lk["lk_unit"].get(p["unit"], (p["unit"], ""))[0] if p["unit"] else ""
             val = p["value"]
             if isinstance(val, float):
-                val = f"{val:,.6g}"
+                val = fmt_num(val)
             base = f" ({esc(p['price_base_year'])} prices)" if p.get("price_base_year") else ""
             vcell = f"{esc(val)} {esc(ulab)}{base}" + page.cite("parameter_values", p["parameter_value_id"], "value", sec, plab, "x", need=False)
             vcell += page.row_cite("parameter_values", p["parameter_value_id"], sec, plab)
@@ -544,7 +553,8 @@ def market_page(d, mid):
             if stat and stat != "final":
                 slab, sdef = d.lk["lk_value_status"].get(stat, (stat, ""))
                 badge = f' <span class="badge badge-{esc(stat)}" title="{esc(sdef)}">{esc(slab)}</span>'
-            period = " to ".join(x for x in [p["valid_from"] or "", p["valid_to"] or ""] if x) or (p["as_of_date"] or "")
+            period = " to ".join(f'<span class="nw">{esc(x)}</span>' for x in [p["valid_from"] or "", p["valid_to"] or ""] if x) \
+                or esc(p["as_of_date"] or "")
             tech = d.lk.get("lk_technology", {}).get(p["technology"], (p["technology"], ""))[0] if p["technology"] else ""
             scope_bits = [tech, p["qualifier"], p["zone"]]
             if not grouped and p["sub_market_id"]:
@@ -552,11 +562,16 @@ def market_page(d, mid):
             scope = ", ".join(x for x in scope_bits if x)
             groups.setdefault(g, []).append(
                 f'<tr><td><span class="coded" title="{esc(pdef)}">{esc(plab)}</span></td><td>{esc(scope)}</td>'
-                f"<td class='num'>{vcell}{badge}</td><td>{esc(period)}</td><td class='small'>{esc(p['notes'] or '')}</td></tr>")
+                f"<td class='num'>{vcell}{badge}</td><td>{period}</td><td class='small'>{esc(p['notes'] or '')}</td></tr>")
         head = ('<table class="data"><tr><th>Parameter</th><th>Scope</th><th>Value</th>'
                 '<th>Valid</th><th>Notes</th></tr>')
         html_out = ""
+        fold = len(groups) > 2
         for g, rows in groups.items():
+            if g and fold:
+                html_out += (f'<details class="group"><summary>{esc(g)} <span class="small">({len(rows)} value'
+                             f'{"s" if len(rows) != 1 else ""})</span></summary>' + head + "".join(rows) + "</table></details>")
+                continue
             if g:
                 html_out += f"<h3>{esc(g)}</h3>"
             html_out += head + "".join(rows) + "</table>"
@@ -739,7 +754,7 @@ def compare_cell(d, table, mid, field):
         return None
     lab, _ = d.label(table, field, v)
     if isinstance(lab, float):
-        lab = f"{lab:g}"
+        lab = fmt_num(lab)
     if isinstance(lab, str) and re.fullmatch(r"P[0-9YMWDTHS]+", lab):
         lab = iso_duration(lab)
     return str(lab), field in cites
@@ -1060,6 +1075,11 @@ table.compare tr.hl td,table.compare th.hl{background:#dbe9ff}
 table.compare td.mname,table.compare.tr th{white-space:normal;min-width:11em}
 table.compare.tr th:first-child{background:#eaecf0}
 td.unsourced{color:#72777d;font-style:italic}
+.nw{white-space:nowrap}
+details.group{margin:.4em 0;border:1px solid #c8ccd1;background:#f8f9fa}
+details.group>summary{cursor:pointer;padding:.35em .6em;font-weight:bold;font-family:system-ui,sans-serif}
+details.group[open]>summary{border-bottom:1px solid #c8ccd1}
+details.group table.data{margin:0;width:100%}
 footer{text-align:center;font-family:system-ui,sans-serif;font-size:.8em;color:#72777d;margin:1em}
 @media (max-width:800px){.infobox{float:none;width:100%;margin:0 0 1em}main{padding:1em}}
 """
