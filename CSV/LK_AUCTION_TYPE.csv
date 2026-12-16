@@ -1,2 +1,3 @@
 ﻿code,label,definition,source_id
 sealed_double_sided,Sealed (closed) double-sided auction,"Buyers and sellers both submit priced orders before gate closure. No participant sees the other orders, and all orders are cleared together in one run.",SRC-0046
+sealed_single_sided,"Sealed-bid, single-sided","Only buyers submit priced bids, in one bidding window without seeing other bids, and all successful bidders pay the same clearing price, as in the sale of emissions allowances by an authority.",SRC-1310

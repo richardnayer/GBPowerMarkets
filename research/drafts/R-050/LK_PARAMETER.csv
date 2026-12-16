@@ -1,0 +1,11 @@
+﻿code,label,definition,source_id
+auction_reserve_price,Auction reserve price,The lowest price at which bids are accepted in an allowance auction; bids below it are not accepted. Unit gbp_per_tco2e.,SRC-1310
+cost_containment_trigger_multiple,Cost containment trigger multiple,How many times the two-year average price the monthly average allowance price must exceed for the cost containment mechanism to apply. Unit multiplier.,SRC-1310
+cost_containment_consecutive_months,Cost containment consecutive months,How many consecutive months the monthly average price must stay above the trigger multiple for the cost containment mechanism to apply. Unit month.,SRC-1310
+cap_base,Base cap,The base cap on emissions allowances for an allocation period before the hospital and small emitter reduction factor. Unit tco2e.,SRC-1309
+cap_final,Final cap,The cap on emissions allowances for an allocation period after the hospital and small emitter reduction factor; it sets auction volumes and the industry cap on free allocation. Unit tco2e.,SRC-1309
+hospital_small_emitter_reduction_factor,Hospital and small emitter reduction factor,The factor that reduces the base cap for the hospital and small emitters that are not subject to a surrender obligation. Unit percent.,SRC-1309
+annual_auction_volume,Annual auction volume,"The total number of allowances offered in a calendar year's auctions, as the sum of the volumes in the auction calendar. Unit tco2e.",SRC-1310
+auction_volume_offered,Auction volume offered,The number of allowances offered in one auction. Unit tco2e.,SRC-1310
+auction_volume_sold,Auction volume sold,The number of allowances sold in one auction. Unit tco2e.,SRC-1310
+excess_emissions_penalty,Excess emissions penalty,"The penalty per tonne of emissions for which allowances were not surrendered by the deadline, adjusted for inflation. Unit gbp_per_tco2e.",SRC-1313

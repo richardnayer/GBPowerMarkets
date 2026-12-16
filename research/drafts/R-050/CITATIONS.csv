@@ -1,0 +1,221 @@
+﻿citation_id,table_name,record_key,field_name,source_id,locator,support,confidence,quote_or_note
+CIT-012000,sources,SRC-1300,reuse_terms,SRC-1300,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012001,sources,SRC-1301,reuse_terms,SRC-1301,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012002,sources,SRC-1302,reuse_terms,SRC-1302,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012003,sources,SRC-1303,reuse_terms,SRC-1303,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012004,sources,SRC-1304,reuse_terms,SRC-1304,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012005,sources,SRC-1305,reuse_terms,SRC-1305,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012006,sources,SRC-1306,reuse_terms,SRC-1306,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012007,sources,SRC-1307,reuse_terms,SRC-1307,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012008,sources,SRC-1308,reuse_terms,SRC-1308,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012009,sources,SRC-1309,reuse_terms,SRC-1309,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012010,sources,SRC-1310,reuse_terms,SRC-1310,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012011,sources,SRC-1311,reuse_terms,SRC-1311,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012012,sources,SRC-1312,reuse_terms,SRC-1312,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012013,sources,SRC-1313,reuse_terms,SRC-1313,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012014,sources,SRC-1314,reuse_terms,SRC-1314,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012015,sources,SRC-1316,reuse_terms,SRC-1316,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012016,sources,SRC-1315,reuse_terms,SRC-1315,document or site terms,context,medium,Reuse statement as shown on the publisher's site or document; facts and links only.
+CIT-012017,lk_org_type,environmental_regulator,definition,SRC-1313,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012018,lk_org_type,financial_regulator,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012019,lk_org_role,registry_administrator,definition,SRC-1313,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012020,lk_auction_type,sealed_single_sided,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012021,lk_market_structure,single_seller,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012022,lk_milestone_type,announced,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012023,lk_milestone_type,scope_extended,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012024,lk_unit,tco2e,definition,SRC-0108,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012025,lk_unit,gbp_per_litre,definition,SRC-1312,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012026,lk_unit,month,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012027,lk_parameter,auction_reserve_price,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012028,lk_parameter,cost_containment_trigger_multiple,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012029,lk_parameter,cost_containment_consecutive_months,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012030,lk_parameter,cap_base,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012031,lk_parameter,cap_final,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012032,lk_parameter,hospital_small_emitter_reduction_factor,definition,SRC-1309,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012033,lk_parameter,annual_auction_volume,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012034,lk_parameter,auction_volume_offered,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012035,lk_parameter,auction_volume_sold,definition,SRC-1310,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012036,lk_parameter,excess_emissions_penalty,definition,SRC-1313,see source row,supports,medium,"Definition written for this database from the cited source; the source uses the idea, not this wording."
+CIT-012037,organisations,ORG-0115,name,SRC-1313,see notes,supports,high,Body named in the source.
+CIT-012038,organisations,ORG-0115,org_type,SRC-1313,see notes,supports,medium,Type chosen for the role the source gives the body; the source does not use the type name.
+CIT-012039,organisations,ORG-0116,name,SRC-1313,see notes,supports,high,Body named in the source.
+CIT-012040,organisations,ORG-0116,org_type,SRC-1313,see notes,supports,medium,Type chosen for the role the source gives the body; the source does not use the type name.
+CIT-012041,organisations,ORG-0117,name,SRC-1313,see notes,supports,high,Body named in the source.
+CIT-012042,organisations,ORG-0117,org_type,SRC-1313,see notes,supports,medium,Type chosen for the role the source gives the body; the source does not use the type name.
+CIT-012043,organisations,ORG-0118,name,SRC-1313,see notes,supports,high,Body named in the source.
+CIT-012044,organisations,ORG-0118,org_type,SRC-1313,see notes,supports,medium,Type chosen for the role the source gives the body; the source does not use the type name.
+CIT-012045,organisations,ORG-0119,name,SRC-1309,see notes,supports,high,Body named in the source.
+CIT-012046,organisations,ORG-0119,org_type,SRC-1309,see notes,supports,medium,Type chosen for the role the source gives the body; the source does not use the type name.
+CIT-012047,organisations,ORG-0115,url,SRC-1313,GOV.UK organisation page,context,medium,Organisation page confirms the body and its public-body status.
+CIT-012048,organisations,ORG-0118,parent_org_id,SRC-1313,GOV.UK organisation page for OPRED,context,medium,OPRED's GOV.UK page names DESNZ as its parent department.
+CIT-012049,mechanism,MEC-0190,name,SRC-1303,contract or page title,supports,high,The source uses this product name or describes this product.
+CIT-012050,mechanism,MEC-0190,status,SRC-1303,page generated or updated 2026-12-16 or 2026-12-10,supports,high,Auction contract specification generated 16 December 2026; GOV.UK page updated 10 December 2026 gives the 2027 calendar.
+CIT-012051,mechanism,MEC-0190,status_as_of,SRC-1303,PDF generation date,supports,high,Status read on the stated date.
+CIT-012052,mechanism,MEC-0190,commodity,SRC-1303,contract description,supports,high,"Contracts are for UK Allowances, each entitling the holder to emit one tonne of CO2e."
+CIT-012053,mechanism,MEC-0190,mechanism_class,SRC-1310,see source,supports,medium,Class chosen for the product type (lookup definition); the source does not use the class name.
+CIT-012054,mechanism,MEC-0190,category,SRC-1309,see source,supports,medium,Category decarbonisation: the allowances are the carbon price instrument of the UK ETS.
+CIT-012055,mechanism,MEC-0190,direction,SRC-0042,,supports,high,not_applicable: allowances have no delivery direction (project convention).
+CIT-012056,mechanism,MEC-0190,jurisdiction,SRC-1309,legislation list,supports,low,Judgement: gb to match MEC-0137 (project owner decision 2026-11-24); not stated for the product.
+CIT-012057,mechanism,MEC-0190,notes,SRC-1303,see source,supports,medium,Notes restate facts from the cited sources.
+CIT-012058,mechanism,MEC-0191,name,SRC-1304,contract or page title,supports,high,The source uses this product name or describes this product.
+CIT-012059,mechanism,MEC-0191,status,SRC-1304,page generated or updated 2026-12-16 or 2026-12-10,supports,high,Product listed with current contract specification (ICE pages generated 16 December 2026).
+CIT-012060,mechanism,MEC-0191,status_as_of,SRC-1304,PDF generation date,supports,high,Status read on the stated date.
+CIT-012061,mechanism,MEC-0191,commodity,SRC-1304,contract description,supports,high,"Contracts are for UK Allowances, each entitling the holder to emit one tonne of CO2e."
+CIT-012062,mechanism,MEC-0191,mechanism_class,SRC-1304,see source,supports,medium,Class chosen for the product type (lookup definition); the source does not use the class name.
+CIT-012063,mechanism,MEC-0191,category,SRC-1307,see source,supports,medium,Category decarbonisation: the allowances are the carbon price instrument of the UK ETS.
+CIT-012064,mechanism,MEC-0191,direction,SRC-0042,,supports,high,not_applicable: allowances have no delivery direction (project convention).
+CIT-012065,mechanism,MEC-0191,jurisdiction,SRC-1309,legislation list,supports,low,Judgement: gb to match MEC-0137 (project owner decision 2026-11-24); not stated for the product.
+CIT-012066,mechanism,MEC-0191,notes,SRC-1304,see source,supports,medium,Notes restate facts from the cited sources.
+CIT-012067,mechanism,MEC-0192,name,SRC-1305,contract or page title,supports,high,The source uses this product name or describes this product.
+CIT-012068,mechanism,MEC-0192,status,SRC-1305,page generated or updated 2026-12-16 or 2026-12-10,supports,high,Product listed with current contract specification (ICE pages generated 16 December 2026).
+CIT-012069,mechanism,MEC-0192,status_as_of,SRC-1305,PDF generation date,supports,high,Status read on the stated date.
+CIT-012070,mechanism,MEC-0192,commodity,SRC-1305,contract description,supports,high,"Contracts are for UK Allowances, each entitling the holder to emit one tonne of CO2e."
+CIT-012071,mechanism,MEC-0192,mechanism_class,SRC-1305,see source,supports,medium,Class chosen for the product type (lookup definition); the source does not use the class name.
+CIT-012072,mechanism,MEC-0192,category,SRC-1307,see source,supports,medium,Category decarbonisation: the allowances are the carbon price instrument of the UK ETS.
+CIT-012073,mechanism,MEC-0192,direction,SRC-0042,,supports,high,not_applicable: allowances have no delivery direction (project convention).
+CIT-012074,mechanism,MEC-0192,jurisdiction,SRC-1309,legislation list,supports,low,Judgement: gb to match MEC-0137 (project owner decision 2026-11-24); not stated for the product.
+CIT-012075,mechanism,MEC-0192,notes,SRC-1305,see source,supports,medium,Notes restate facts from the cited sources.
+CIT-012076,mechanism,MEC-0193,name,SRC-1306,contract or page title,supports,high,The source uses this product name or describes this product.
+CIT-012077,mechanism,MEC-0193,status,SRC-1306,page generated or updated 2026-12-16 or 2026-12-10,supports,high,Product listed with current contract specification (ICE pages generated 16 December 2026).
+CIT-012078,mechanism,MEC-0193,status_as_of,SRC-1306,PDF generation date,supports,high,Status read on the stated date.
+CIT-012079,mechanism,MEC-0193,commodity,SRC-1306,contract description,supports,high,"Contracts are for UK Allowances, each entitling the holder to emit one tonne of CO2e."
+CIT-012080,mechanism,MEC-0193,mechanism_class,SRC-1306,see source,supports,medium,Class chosen for the product type (lookup definition); the source does not use the class name.
+CIT-012081,mechanism,MEC-0193,category,SRC-1306,see source,supports,medium,Category decarbonisation: the allowances are the carbon price instrument of the UK ETS.
+CIT-012082,mechanism,MEC-0193,direction,SRC-0042,,supports,high,not_applicable: allowances have no delivery direction (project convention).
+CIT-012083,mechanism,MEC-0193,jurisdiction,SRC-1309,legislation list,supports,low,Judgement: gb to match MEC-0137 (project owner decision 2026-11-24); not stated for the product.
+CIT-012084,mechanism,MEC-0193,notes,SRC-1306,see source,supports,medium,Notes restate facts from the cited sources.
+CIT-012085,mechanism,MEC-0192,acronym,SRC-1305,contract symbol,supports,medium,The spec table lists DUK against the contract symbol.
+CIT-012086,mechanism,MEC-0137,notes,SRC-1309,Auctions; secondary market,supports,high,ICE Futures Europe hosts the auctions and the secondary market for UKA derivatives.
+CIT-012087,mechanism,MEC-0137,status_as_of,SRC-1309,page updated 10 December 2026,supports,high,"Page of 10 December 2026 describes the scheme as operating, with 2026 and 2027 auctions."
+CIT-012088,market_info,MEC-0190,market_structure,SRC-1310,regs 20-23,supports,medium,"The Treasury-appointed auctioneer sells allowances to bidders through one platform: one seller, many buyers."
+CIT-012089,market_info,MEC-0190,gate_closure_time,SRC-1301,Auction Calendar table,supports,high,Bidding window 12:00 to 14:00 UK time for every auction; gate closure is the close of the window.
+CIT-012090,market_info,MEC-0190,gate_closure_time_zone,SRC-1301,Auction Calendar table,supports,high,Times are given as UK time.
+CIT-012091,market_info,MEC-0190,auction_type,SRC-1310,"reg 4(3), reg 6",supports,high,Bidders submit bids in one window without seeing others; only buyers bid.
+CIT-012092,market_info,MEC-0190,pricing_rule,SRC-1310,"reg 4(4), reg 6(6)",supports,high,Every successful bidder pays the same auction clearing price whatever it bid.
+CIT-012093,market_info,MEC-0190,notes,SRC-1310,"regs 5, 6, 7",supports,high,"Lot size, bid format, reserve price, rollover and clearing price rules."
+CIT-012094,market_info,MEC-0190,notes,SRC-1303,contract specification,supports,high,"Auction contract UK5, 500 allowances per lot, delivery the day after the last trading day."
+CIT-012095,market_info,MEC-0190,notes,SRC-1308,Auction fees,supports,medium,Fee paid by successful bidders to ICE of GBP 1.75 per contract.
+CIT-012096,instrument_info,MEC-0191,instrument_type,SRC-1304,description,supports,high,Described as a deliverable futures contract.
+CIT-012097,instrument_info,MEC-0191,contract_size,SRC-1304,Contract Size,supports,high,"One lot is 1,000 UK allowances."
+CIT-012098,instrument_info,MEC-0191,contract_size_unit,SRC-1304,Contract Size,supports,high,"Allowances, each one tonne of CO2e."
+CIT-012099,instrument_info,MEC-0191,tick_size,SRC-1304,Minimum Price Fluctuation,supports,high,GBP 0.01 per tonne.
+CIT-012100,instrument_info,MEC-0191,tick_size_unit,SRC-1304,Minimum Price Fluctuation,supports,high,Price per tonne of CO2e.
+CIT-012101,instrument_info,MEC-0191,currency,SRC-1304,Price Quotation,supports,high,Pound sterling and pence per tonne.
+CIT-012102,instrument_info,MEC-0191,last_trading_rule,SRC-1304,Last Trading Day,supports,high,Rule as stated in the sheet.
+CIT-012103,instrument_info,MEC-0191,notes,SRC-1304,contract specification,supports,high,Notes restate the sheet.
+CIT-012104,instrument_info,MEC-0191,contract_code,SRC-1304,Contract Symbol,supports,medium,"Symbol appears in the sheet table (UKA for monthly, DUK for daily)."
+CIT-012105,instrument_info,MEC-0191,settlement_type,SRC-1304,Settlement Method,supports,high,Physical delivery.
+CIT-012106,instrument_info,MEC-0192,instrument_type,SRC-1305,description,supports,high,Described as a deliverable futures contract.
+CIT-012107,instrument_info,MEC-0192,contract_size,SRC-1305,Contract Size,supports,high,"One lot is 1,000 UK allowances."
+CIT-012108,instrument_info,MEC-0192,contract_size_unit,SRC-1305,Contract Size,supports,high,"Allowances, each one tonne of CO2e."
+CIT-012109,instrument_info,MEC-0192,tick_size,SRC-1305,Minimum Price Fluctuation,supports,high,GBP 0.01 per tonne.
+CIT-012110,instrument_info,MEC-0192,tick_size_unit,SRC-1305,Minimum Price Fluctuation,supports,high,Price per tonne of CO2e.
+CIT-012111,instrument_info,MEC-0192,currency,SRC-1305,Price Quotation,supports,high,Pound sterling and pence per tonne.
+CIT-012112,instrument_info,MEC-0192,last_trading_rule,SRC-1305,Last Trading Day,supports,high,Rule as stated in the sheet.
+CIT-012113,instrument_info,MEC-0192,notes,SRC-1305,contract specification,supports,high,Notes restate the sheet.
+CIT-012114,instrument_info,MEC-0192,contract_code,SRC-1305,Contract Symbol,supports,medium,"Symbol appears in the sheet table (UKA for monthly, DUK for daily)."
+CIT-012115,instrument_info,MEC-0192,settlement_type,SRC-1305,Settlement Method,supports,high,Physical delivery.
+CIT-012116,instrument_info,MEC-0193,instrument_type,SRC-1306,description,supports,high,Described as an option on UKA Futures.
+CIT-012117,instrument_info,MEC-0193,contract_size,SRC-1306,Contract Size,supports,high,"One lot is 1,000 UK allowances."
+CIT-012118,instrument_info,MEC-0193,contract_size_unit,SRC-1306,Contract Size,supports,high,"Allowances, each one tonne of CO2e."
+CIT-012119,instrument_info,MEC-0193,tick_size,SRC-1306,Minimum Price Fluctuation,supports,high,GBP 0.01 per tonne.
+CIT-012120,instrument_info,MEC-0193,tick_size_unit,SRC-1306,Minimum Price Fluctuation,supports,high,Price per tonne of CO2e.
+CIT-012121,instrument_info,MEC-0193,currency,SRC-1306,Price Quotation,supports,high,Pound sterling and pence per tonne.
+CIT-012122,instrument_info,MEC-0193,last_trading_rule,SRC-1306,Last Trading Day,supports,high,Rule as stated in the sheet.
+CIT-012123,instrument_info,MEC-0193,notes,SRC-1306,contract specification,supports,high,Notes restate the sheet.
+CIT-012124,instrument_info,MEC-0193,exercise_style,SRC-1306,Option Style,supports,high,"European, exercised automatically."
+CIT-012125,instrument_info,MEC-0191,notes,SRC-1307,first paragraph,supports,high,UKA futures launched on 19 May 2021 and clear at ICE Clear Europe.
+CIT-012126,instrument_info,MEC-0192,notes,SRC-1307,UKA Daily Futures,supports,medium,Release said daily futures were scheduled to launch on 21 May 2021.
+CIT-012127,description,MEC-0190,summary_paragraph,SRC-1303,see source,supports,high,Facts in the summary come from the cited source.
+CIT-012128,description,MEC-0191,summary_paragraph,SRC-1304,see source,supports,high,Facts in the summary come from the cited source.
+CIT-012129,description,MEC-0192,summary_paragraph,SRC-1305,see source,supports,high,Facts in the summary come from the cited source.
+CIT-012130,description,MEC-0193,summary_paragraph,SRC-1306,see source,supports,high,Facts in the summary come from the cited source.
+CIT-012131,description,MEC-0190,summary_paragraph,SRC-1310,"regs 4-7, 12, 20, 22",supports,high,"Sealed bids, lots, clearing price, rollover, cost containment, auctioneer appointment."
+CIT-012132,description,MEC-0190,summary_paragraph,SRC-1311,"regs 6(9), 6(9A)",supports,high,Reserve price GBP 28 from 8 April 2026 and annual uprating from 1 January 2027.
+CIT-012133,description,MEC-0190,summary_paragraph,SRC-1301,ARP section,supports,high,Reserve price GBP 29.01 from 1 January 2027; 2027 calendar.
+CIT-012134,description,MEC-0190,summary_paragraph,SRC-1300,calendar,supports,high,2026 calendar of 25 auctions.
+CIT-012135,description,MEC-0191,summary_paragraph,SRC-1310,reg 12(4),supports,medium,Cost containment prices are the December futures' end-of-day settlement prices.
+CIT-012136,description,MEC-0191,summary_paragraph,SRC-1307,first paragraph,supports,high,Futures launched 19 May 2021 alongside the first auction.
+CIT-012137,charge_info,MEC-0137,notes,SRC-1313,Surrender deadline; compliance cycle,supports,high,"Surrender by 30 April, mandatory GBP 100 per tonne penalty (inflation-adjusted), report date 31 March."
+CIT-012138,charge_info,MEC-0137,notes,SRC-1316,Key dates,supports,high,Free allocation provided by 28 February each year; verified emissions report by 31 March; surrender by 30 April.
+CIT-012139,charge_info,MEC-0137,exemptions_summary,SRC-1314,"Q9, Q10",supports,high,Electricity generators get free allocation only for measurable heat from high-efficiency cogeneration or district heating; natural gas used for electricity is not eligible.
+CIT-012140,charge_info,MEC-0137,exemptions_summary,SRC-1315,"policy note, free allocation for electricity generators",supports,high,"The 2023 Order's note gives the same rule and the exceptions for pre-2019 sales, up to 5% and certain CHP electricity."
+CIT-012141,charge_info,MEC-0137,exemptions_summary,SRC-1316,Electricity generators,supports,high,Northern Ireland electricity generators remain in the EU ETS under the Ireland/Northern Ireland Protocol.
+CIT-012142,parameter_values,PAR-001400,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012143,parameter_values,PAR-001401,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012144,parameter_values,PAR-001402,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012145,parameter_values,PAR-001403,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Per gross GJ.
+CIT-012146,parameter_values,PAR-001404,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012147,parameter_values,PAR-001405,value,SRC-1312,"Table 3, rate from 2013-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012148,parameter_values,PAR-001406,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012149,parameter_values,PAR-001407,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012150,parameter_values,PAR-001408,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012151,parameter_values,PAR-001409,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Per gross GJ.
+CIT-012152,parameter_values,PAR-001410,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012153,parameter_values,PAR-001411,value,SRC-1312,"Table 3, rate from 2014-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012154,parameter_values,PAR-001412,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012155,parameter_values,PAR-001413,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012156,parameter_values,PAR-001414,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012157,parameter_values,PAR-001415,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Per gross GJ.
+CIT-012158,parameter_values,PAR-001416,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012159,parameter_values,PAR-001417,value,SRC-1312,"Table 3, rate from 2015-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland.
+CIT-012160,parameter_values,PAR-001418,value,SRC-1312,"Table 3, rate from 2016-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Last row of the table; no end date stated.
+CIT-012161,parameter_values,PAR-001419,value,SRC-1312,"Table 3, rate from 2016-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Last row of the table; no end date stated.
+CIT-012162,parameter_values,PAR-001420,value,SRC-1312,"Table 3, rate from 2016-04-01",supports,high,Carbon Price Support rate; does not apply in Northern Ireland. Last row of the table; no end date stated.
+CIT-012163,parameter_values,PAR-000088,value,SRC-1312,"Table 3, rate from 1 April 2016",supports,high,"HMRC's historical rates table gives the same 2016 rate for natural gas (0.00331), a cross-check of the existing citation."
+CIT-012164,parameter_values,PAR-000089,value,SRC-1312,"Table 3, rate from 1 April 2016",supports,high,"HMRC's historical rates table gives the same 2016 rate for LPG (0.05280), a cross-check of the existing citation."
+CIT-012165,parameter_values,PAR-000090,value,SRC-1312,"Table 3, rate from 1 April 2016",supports,high,"HMRC's historical rates table gives the same 2016 rate for coal and other solid fuels (1.54790), a cross-check of the existing citation."
+CIT-012166,parameter_values,PAR-001421,value,SRC-1311,Explanatory text and reg 6(9),supports,high,"The 2026 regulations raise the price from GBP 22; the 2021 regulations as made set GBP 22 from 22 April 2021 (reg 1, reg 6(9))."
+CIT-012167,parameter_values,PAR-001422,value,SRC-1311,reg 6(9) as amended,supports,high,"Raised by SI 2026/214, in force 8 April 2026; unchanged until the annual uprating on 1 January 2027."
+CIT-012168,parameter_values,PAR-001423,value,SRC-1301,Auction Reserve Price Increase,supports,high,"Annual uprating by the GDP deflator formula in regulation 6(9A); effective from 1 January 2027, first affecting the 13 January 2027 auction. Later years follow the same rule."
+CIT-012169,parameter_values,PAR-001424,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 2 times the 2-year average for 3 consecutive months, last consecutive month in 2021. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012170,parameter_values,PAR-001425,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 2 times the 2-year average for 3 consecutive months, last consecutive month in 2021. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012171,parameter_values,PAR-001426,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 2.5 times the 2-year average for 3 consecutive months, last consecutive month in 2022. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012172,parameter_values,PAR-001427,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 2.5 times the 2-year average for 3 consecutive months, last consecutive month in 2022. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012173,parameter_values,PAR-001428,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 3 times the 2-year average for 6 consecutive months, last consecutive month in 2023 or later. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012174,parameter_values,PAR-001429,value,SRC-1310,reg 12(3),supports,high,"Regulation 12(3): applies when the monthly average carbon price exceeds 3 times the 2-year average for 6 consecutive months, last consecutive month in 2023 or later. The monthly average uses the end-of-day settlement price of the relevant December futures contract. GOV.UK words the periods by month (to January 2022; February 2022 to January 2023; from February 2023): see the proposal."
+CIT-012175,parameter_values,PAR-001430,value,SRC-1309,Cap and HSERF table,supports,high,Figure for the allocation period as stated on the page; the page does not say whether it is a total for the period or per year. The final cap may change if the scheme expands.
+CIT-012176,parameter_values,PAR-001431,value,SRC-1309,Cap and HSERF table,supports,high,Figure for the allocation period as stated on the page; the page does not say whether it is a total for the period or per year. The final cap may change if the scheme expands.
+CIT-012177,parameter_values,PAR-001432,value,SRC-1309,Cap and HSERF table,supports,high,The base cap multiplied by this factor gives the final cap (reg 9(1)(a) of the Auctioning Regulations).
+CIT-012178,parameter_values,PAR-001433,value,SRC-1309,Cap and HSERF table,supports,high,Figure for the allocation period as stated on the page; the page does not say whether it is a total for the period or per year. The final cap may change if the scheme expands.
+CIT-012179,parameter_values,PAR-001434,value,SRC-1309,Cap and HSERF table,supports,high,Figure for the allocation period as stated on the page; the page does not say whether it is a total for the period or per year. The final cap may change if the scheme expands.
+CIT-012180,parameter_values,PAR-001435,value,SRC-1309,Cap and HSERF table,supports,high,The base cap multiplied by this factor gives the final cap (reg 9(1)(a) of the Auctioning Regulations).
+CIT-012181,parameter_values,PAR-001436,value,SRC-1302,Auction Calendar table,supports,medium,Sum of the 25 auction volumes in the revised calendar of 3 September 2025. The total is computed here from the per-auction volumes.
+CIT-012182,parameter_values,PAR-001437,value,SRC-1300,Auction Calendar table,supports,medium,"Sum of the 25 auction volumes in the revised calendar (circular 26/109), which includes the extra 983,000 for domestic maritime from 12 August 2026. GOV.UK says 'just under 53 million'. The total is computed here from the per-auction volumes."
+CIT-012183,parameter_values,PAR-001438,value,SRC-1301,Auction Calendar table,supports,medium,Sum of the 25 auction volumes in the 2027 calendar. GOV.UK says 'just over 45.5 million'. The total is computed here from the per-auction volumes.
+CIT-012184,parameter_values,PAR-001439,value,SRC-1307,Auction paragraph,supports,high,All allowances offered were sold. The release gives no clearing price (press reports of GBP 43.99 were not read in a primary source).
+CIT-012185,parameter_values,PAR-001440,value,SRC-1307,Auction paragraph,supports,high,The release says all allowances offered were sold.
+CIT-012186,parameter_values,PAR-001441,value,SRC-1309,Partially cleared auctions,supports,high,The only auction that has partially cleared to date.
+CIT-012187,parameter_values,PAR-001442,value,SRC-1309,Partially cleared auctions,supports,high,"1,038,500 unsold allowances were redistributed to the 20 October, 3 November, 17 November and 1 December 2021 auctions."
+CIT-012188,parameter_values,PAR-001443,value,SRC-1309,Partially cleared auctions,supports,high,Clearing price of the 6 October 2021 auction (partially cleared).
+CIT-012189,parameter_values,PAR-001444,value,SRC-1310,reg 5(1),supports,high,Regulation 5(1): the minimum bid is one lot and each lot is 500 allowances.
+CIT-012190,parameter_values,PAR-001445,value,SRC-1313,Surrender deadline,supports,high,"Mandatory penalty per tonne for allowances not surrendered by 30 April, adjusted by an inflation factor (the factor is not given); payable even if the allowances are surrendered later."
+CIT-012191,milestone,MIL-000480,milestone_date,SRC-0108,What is the UK ETS?,supports,high,The UK ETS began on 1 January 2021 after the UK left the EU ETS.
+CIT-012192,milestone,MIL-000481,milestone_date,SRC-1307,Auction paragraph,supports,high,"First UK ETS auction, on ICE Futures Europe: 6,052,000 allowances offered and all sold. Auctioning Regulations in force 22 April 2021."
+CIT-012193,milestone,MIL-000482,milestone_date,SRC-1309,Partially cleared auctions,supports,high,"The only partially cleared auction: 4,149,000 of 5,187,500 allowances sold at GBP 60.00; the rest rolled into the next four auctions."
+CIT-012194,milestone,MIL-000483,milestone_date,SRC-1307,first paragraph,supports,high,"ICE launched UKA futures on 19 May 2021, cleared at ICE Clear Europe."
+CIT-012195,milestone,MIL-000484,milestone_date,SRC-0108,What is the UK ETS?,supports,high,"Domestic maritime emissions came into the UK ETS on 1 July 2026; 983,000 extra allowances were added to the remaining 2026 auctions from 12 August 2026 (SRC-1300)."
+CIT-012196,milestone,MIL-000485,milestone_date,SRC-1309,UK-EU linking,supports,high,The UK and EU agreed in May 2025 to work towards linking their carbon markets; talks began in late 2025.
+CIT-012197,milestone,MIL-000486,milestone_date,SRC-1309,UK-EU linking,supports,high,UK-EU Summit announced that a linking agreement had been concluded. SRC-0108 gives a target to operationalise the link from 1 January 2028.
+CIT-012198,milestone,MIL-000487,milestone_date,SRC-1309,Cost Containment Mechanism,supports,medium,The UK ETS Authority published its final decision on the future of the cost containment mechanism in December 2025 (its content was not read).
+CIT-012199,milestone,MIL-000488,milestone_date,SRC-1312,Table 3,supports,high,First Carbon Price Support rate (GBP 4.94 per tCO2 equivalent) took effect on 1 April 2013.
+CIT-012200,mechanism_relationship,REL-0450,relationship_type,SRC-1309,see source,supports,high,The auctions are the primary sale of UK ETS allowances under the Auctioning Regulations 2021 made under the scheme.
+CIT-012201,mechanism_relationship,REL-0451,relationship_type,SRC-1304,see source,supports,high,The future is physically delivered in UK allowances (decision D8 of R-089). Its December contract prices are the cost containment reference.
+CIT-012202,mechanism_relationship,REL-0452,relationship_type,SRC-1305,see source,supports,high,Daily contract (DUK) with the same lot size and delivery in UK allowances as the monthly UKA future.
+CIT-012203,mechanism_relationship,REL-0453,relationship_type,SRC-1306,see source,supports,high,Option on UKA Futures; exercises into one lot of the December future of the relevant year.
+CIT-012204,eligibility,ELG-001080,applies,SRC-1309,Who Can Bid in Auctions,supports,medium,"Operators and groups, state bodies, investment firms and credit institutions with a registry account may bid; power-generating installations are UK ETS operators. Other participant types are not listed."
+CIT-012205,mechanism_org_role,MOR-001250,org_id,SRC-1309,Auctioneer and oversight,supports,high,"DESNZ is the UK auctioneer, appointed by HM Treasury (regulation 20 lets the Treasury appoint the auctioneer); the auctioneer sets the calendar and volumes (regulation 8) and appoints the platform (regulation 22). Recorded as delivery_body because the auctioneer holds the auctions."
+CIT-012206,mechanism_org_role,MOR-001251,org_id,SRC-1309,Key organisations,supports,high,"ICE Futures Europe provides the auction platform; the auctioneer appoints a recognised auction platform for up to 3 years, renewable for up to 2 (regulation 22). The appointment term was not read in any notice."
+CIT-012207,mechanism_org_role,MOR-001252,org_id,SRC-1311,"Made by; regs 6(9D), 20",supports,medium,"HM Treasury makes the Auctioning Regulations (SI 2026/214 was made by the Treasury), appoints the auctioneer, may set the reserve price by direction and takes the final cost containment decision if the Authority does not agree."
+CIT-012208,mechanism_org_role,MOR-001253,org_id,SRC-1309,Key organisations,supports,high,The FCA has a market and auction oversight role; the 2021 Recognised Auction Platforms regulations gave it this role.
+CIT-012209,mechanism_org_role,MOR-001254,org_id,SRC-1303,Delivery Terms,supports,medium,Allowances for the auction contract are delivered from ICE Clear Europe's account at the UK Emissions Trading Registry.
+CIT-012210,mechanism_org_role,MOR-001255,org_id,SRC-1313,Regulators,supports,high,"Environment Agency is the UK ETS regulator for installations in England; there are five regulators, assigned by location under article 10 of the Order. The Northern Ireland Environment Agency is the fifth and is not yet in ORGANISATIONS."
+CIT-012211,mechanism_org_role,MOR-001256,org_id,SRC-1313,Regulators,supports,high,"SEPA is the UK ETS regulator for installations in Scotland; there are five regulators, assigned by location under article 10 of the Order. The Northern Ireland Environment Agency is the fifth and is not yet in ORGANISATIONS."
+CIT-012212,mechanism_org_role,MOR-001257,org_id,SRC-1313,Regulators,supports,high,"Natural Resources Wales is the UK ETS regulator for installations in Wales; there are five regulators, assigned by location under article 10 of the Order. The Northern Ireland Environment Agency is the fifth and is not yet in ORGANISATIONS."
+CIT-012213,mechanism_org_role,MOR-001258,org_id,SRC-1313,Regulators,supports,high,"OPRED is the UK ETS regulator for installations in the UK continental shelf; there are five regulators, assigned by location under article 10 of the Order. The Northern Ireland Environment Agency is the fifth and is not yet in ORGANISATIONS."
+CIT-012214,mechanism_org_role,MOR-001259,org_id,SRC-1313,Registry and registry administrator,supports,high,Day-to-day administration of the UK Emissions Trading Registry for the UK ETS authority is done by the Environment Agency; regulators instruct it to open operator holding accounts.
+CIT-012215,mechanism_org_role,MOR-001260,org_id,SRC-1304,Description,supports,high,Contract listed on ICE Futures Europe under its regulations.
+CIT-012216,mechanism_org_role,MOR-001261,org_id,SRC-1307,first paragraph,supports,high,UKA futures clear at ICE Clear Europe; delivery is through its account at the registry.
+CIT-012217,mechanism_org_role,MOR-001262,org_id,SRC-1305,Description,supports,high,Contract listed on ICE Futures Europe under its regulations.
+CIT-012218,mechanism_org_role,MOR-001263,org_id,SRC-1305,Delivery Terms,supports,medium,Delivery is via ICE Clear Europe's account at the UK Emissions Trading Registry.
+CIT-012219,mechanism_org_role,MOR-001264,org_id,SRC-1306,Description,supports,high,Contract listed on ICE Futures Europe under its regulations.

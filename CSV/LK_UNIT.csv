@@ -26,3 +26,6 @@ multiplier,multiplier (dimensionless),"A dimensionless factor applied to a quant
 gbp_per_household,GBP per household,Pounds sterling paid once for each participating household (SSEN Load Managed Area Interim Payment).,SRC-0750
 gbp_per_month,GBP per month,"Pounds sterling per month, a flat monthly charge per party (BSC Base Monthly Charge).",SRC-1062
 gbp_per_item_month,GBP per item per month,"Pounds sterling per month for each item charged (a metering system, BM Unit or premises); the qualifier names the item (BSC Main and SVA Specified Charges).",SRC-1062
+tco2e,tonnes CO2e (allowances),Tonnes of carbon dioxide equivalent; one emissions allowance covers one tonne.,SRC-0108
+gbp_per_litre,GBP per litre,Pounds sterling per litre of fuel.,SRC-1312
+month,months,A number of calendar months.,SRC-1310

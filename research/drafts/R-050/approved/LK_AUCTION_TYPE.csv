@@ -1,0 +1,2 @@
+﻿code,label,definition,source_id
+sealed_single_sided,"Sealed-bid, single-sided","Only buyers submit priced bids, in one bidding window without seeing other bids, and all successful bidders pay the same clearing price, as in the sale of emissions allowances by an authority.",SRC-1310

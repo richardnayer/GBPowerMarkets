@@ -16,6 +16,15 @@ Entry template:
 
 ---
 
+## 2026-12-16 · R-050 · UK ETS auctions, secondary market, regulators, caps and CPS rate history
+**Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 6 warnings, none new).
+**Summary:** Drafted MEC-0190 (UK ETS allowance auctions) and MEC-0191..0193 (ICE UKA futures, daily futures, options) with market and instrument info, descriptions, relationships, 15 roles, 5 organisations (EA, SEPA, NRW, OPRED, FCA), 46 parameter values (CPS rates 2013 to 2016, auction reserve price 22 / 28 / 29.01, cost containment thresholds, caps, annual auction volumes, the 6 Oct 2021 partial clear), 9 milestones, 17 sources and 220 citations. The auctioneer is DESNZ and ICE is the platform; the registry administrator is the Environment Agency.
+**Proposal:** research/proposals/2026-12-16-R-050-uk-ets-auctions-cps-history.md (drafts research/drafts/R-050/, builder build_r050.py)
+**Sources consulted:** GOV.UK Taking part in the UK ETS markets, Participating, How to comply, FAQs; ICE circulars 25/098, 26/109, 26/173 and UKA specs; ICE 2021 press release; SI 2021/484 and SI 2026/214; HMRC Environmental Taxes Bulletin; SI 2023/1387 note; local Written Statements copy (CPS).
+**Open questions for human:** eight, with recommendations, in the proposal.
+**Suggested new backlog items:** R-208, R-209, R-210, R-211
+
+
 ## 2026-12-16 · R-019 · Publication readiness: licence, reuse terms, wording check, notices
 **Outcome:** done, pending review (CSV/ untouched; dry-run validator 0 errors, 6 warnings, none new).
 **Summary:** Recommends CC BY 4.0 for the dataset and site text (MIT for code), with OGL attribution; the ODbL, CC0 and CC BY-NC options are compared in the proposal. Read the terms of 17 publisher sites directly (Elexon, EMRS, Nord Pool, ICE, EEX, ECC, ENA, Northern Powergrid, ENWL, National Grid, NESO, Ofgem, Companies House, SEMOpx, OGL and the BMRS and NESO open licences) and drafted 105 `reuse_terms` edits, 17 terms-page sources (SRC-1200..1216), 106 citations (CIT-011000..011105) and 25 rewordings of notes that copied 12 or more words from restricted publishers (longest run found 17; the database is otherwise in own words). Elexon confirmed: browse and download only for operating or participating in the BSC arrangements, all commercial use prohibited. Not readable and recorded as not established: EPEX legal notice, SPEN, UKPN, SSEN, DCUSA, UK Parliament, Electron (manual-source rows added). Notice drafts (attribution, site footer and licence page, README section) are in research/drafts/R-019/notices/.

@@ -1,0 +1,5 @@
+﻿relationship_id,from_mechanism_id,to_mechanism_id,relationship_type,valid_from,valid_to,source_id,notes,record_status,last_verified_date,last_verified_by
+REL-0450,MEC-0190,MEC-0137,part_of,,,SRC-1309,The auctions are the primary sale of UK ETS allowances under the Auctioning Regulations 2021 made under the scheme.,proposed,,
+REL-0451,MEC-0191,MEC-0137,has_underlying,,,SRC-1304,The future is physically delivered in UK allowances (decision D8 of R-089). Its December contract prices are the cost containment reference.,proposed,,
+REL-0452,MEC-0192,MEC-0191,variant_of,,,SRC-1305,Daily contract (DUK) with the same lot size and delivery in UK allowances as the monthly UKA future.,proposed,,
+REL-0453,MEC-0193,MEC-0191,has_underlying,,,SRC-1306,Option on UKA Futures; exercises into one lot of the December future of the relevant year.,proposed,,

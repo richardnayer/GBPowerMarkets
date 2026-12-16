@@ -249,3 +249,16 @@ Applied 2026-12-16, tag `r019`, backup `research/backups/2026-12-16-pre-r019/`. 
 - **Q3 [judgement, open — your decision]** Deep links kept as citation links despite link terms from EMR Settlement, Electricity North West, Northern Powergrid and ENA.
 - **Q4 [judgement]** Quotation cap of about 15 words, no whole-sentence quotes from restricted publishers (longest stored quote today 13 words). 25 near-verbatim cells (12-17 words) reworded; the 9-11 word pairs are left for R-203.
 - **[gap]** 15 sources' terms not established (pages blocked): EPEX legal notice, SPEN, UKPN, SSEN, DCUSA, UK Parliament, Electron (R-201).
+
+## R-050 · UK ETS auctions, UKA futures and CPS history (MEC-0136..0137, MEC-0190..0193)
+Applied 2026-12-16, tag `r050`, backup `research/backups/2026-12-16-pre-r050/`.
+
+- **Q1 [structure]** MEC-0190..0193 New mechanisms: UK ETS allowance auctions (MEC-0190, `part_of` MEC-0137), ICE UKA Futures, UKA Daily Futures and UKA Options (MEC-0191..0193).
+- **Q2 [judgement]** MEC-0190 DESNZ recorded as `delivery_body` (it is the auctioneer, appointed by HM Treasury); no new `auctioneer` role code. ICE Futures Europe is the auction platform.
+- **Q3 [judgement]** MEC-0190 HM Treasury kept as `policy_owner` at medium confidence (SI 2026/214 regs 6 and 20).
+- **Q4 [judgement]** MEC-0190 Cost containment periods keyed to the legislation's years (2021, 2022, 2023+), not GOV.UK's month-based wording.
+- **Q5 [gap]** MEC-0190 Cap figures stored per allocation period as stated; the source does not say whether period total or yearly (R-209).
+- **Q6 [judgement]** MEC-0190 Annual auction volumes 2025-2027 are sums computed from the per-auction calendars (GOV.UK's rounded totals agree); notes say so. A departure from "only what a source states" — reverse if you prefer.
+- **Q7 [gap]** MEC-0137 Northern Ireland Environment Agency not yet added as the fifth regulator (R-208).
+- **[structure]** MEC-0190..0193 New lookup codes: org types `environmental_regulator`, `financial_regulator`; role `registry_administrator`; auction type `sealed_single_sided`; market structure `single_seller`; milestone types `announced`, `scope_extended`; units `tco2e`, `gbp_per_litre`, `month`; 10 parameters.
+- **[gap]** MEC-0190 First-auction clearing price (GBP 43.99 in press reports) not stored: no primary source. Per-auction calendar and results not stored (R-208).

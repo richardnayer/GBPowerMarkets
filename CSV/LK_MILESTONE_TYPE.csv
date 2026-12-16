@@ -8,3 +8,5 @@ application_window_opened,Application window opened,An application or qualificat
 application_window_closed,Application window closed,An application or qualification window of the mechanism or sub-market closed.,SRC-0129
 auction_held,Auction held,An auction or sealed-bid window of the mechanism or sub-market took place (the bidding date).,SRC-0129
 results_published,Results published,"The results of a round, auction or application window were published.",SRC-0129
+announced,Announced,"A government or regulator announces a decision, agreement or planned change; the date is the date of the announcement, not of the change.",SRC-1309
+scope_extended,Scope extended,"An existing scheme or market starts to cover a new activity, sector or product.",SRC-1309

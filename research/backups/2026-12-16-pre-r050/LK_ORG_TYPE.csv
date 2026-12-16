@@ -1,0 +1,20 @@
+﻿code,label,definition,source_id
+system_operator,System operator,Body licensed to run the GB electricity system in real time and to buy the balancing services it needs.,SRC-0001
+dno,Distribution network operator (group),"A distribution network operator as it presents itself to the market, usually a trading name covering one or more licensed distribution companies.",SRC-0015
+dno_licensee,Distribution licensee,A company that holds an Ofgem electricity distribution licence for one of the 14 regional DNO licence areas.,SRC-0003
+exchange,Exchange,An organised trading venue that lists standard power contracts (spot or derivatives) and matches buyers and sellers.,SRC-0005
+regulator,Regulator,The body that regulates the GB energy sector and its licensees.,SRC-0025
+government_department,Government department,A UK government department that sets energy policy and owns government-backed schemes.,SRC-0024
+counterparty,Scheme counterparty,A company that holds the contracts with scheme participants and makes or collects the scheme payments.,SRC-0021
+settlement_agent,Settlement agent,A company that calculates and administers settlement of a scheme on behalf of its counterparty or settlement body.,SRC-0020
+code_administrator,Code administrator,A company that administers an industry code and runs the central systems and processes that the code requires.,SRC-0019
+industry_body,Industry body,An association of licensed companies that develops shared guidance and standards but does not run mechanisms itself.,SRC-0028
+platform_provider,Platform provider,"A company or joint initiative that runs a software platform on which buyers and providers register, trade, dispatch or settle flexibility services, without itself buying or selling the service.",SRC-0013
+statutory_authority,Statutory authority,"A body, or a group of governments acting together, that legislation names to run a scheme and that is not a company.",SRC-0108
+tax_authority,Tax authority,"A government body that collects a tax and publishes its rates and guidance, but does not set energy policy or run a scheme itself.",SRC-0107
+registry,Public registry,"A public body that keeps an official register and makes it available to the public, for example the register of companies.",SRC-0140
+official_publisher,Official publisher,A government body that is the official archive or publisher of legislation and other state records.,SRC-0141
+contractual_body,Contractual body,A body formed by contract among member organisations to coordinate common tasks; it has no legal personality of its own.,SRC-0142
+code_company,Code company,The company that is named as a party to an industry code agreement and carries its legal framework. It is not necessarily the body that provides the code secretariat.,SRC-0143
+clearing_house,Clearing house (CCP),"A company that acts as a central counterparty: it interposes itself between the parties to contracts traded on one or more markets, becoming buyer to every seller and seller to every buyer.",SRC-0123
+transmission_licensee,Transmission licensee,A company that holds an Ofgem electricity transmission licence (owns or operates part of the GB transmission network).,SRC-0003
